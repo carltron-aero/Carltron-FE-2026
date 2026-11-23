@@ -1,5 +1,10 @@
 # Carltron Future Engineers 2026
 
+> [!IMPORTANT]
+> **Documentation status**
+>
+> The documentation currently shown here is an interim version. We are preparing the complete International Final edition of our engineering journal and will update this README with the version we are submitting for evaluation by the deadline set out in the WRO rules.
+
 ![Team Carltron's robot with its international bodywork and front light illuminated](v-photos/international-front.jpg)
 
 This is the Future Engineers project repository by Team Carltron for the 2026 World Robot Olympiad International Final in Puerto Rico. Our starting point is the robot we used at the German final, where we achieved second place and qualified for the International Final. It uses front-wheel steering, rear-wheel drive, optical odometry, a scanning LiDAR, and an upward-facing wide-angle color camera.

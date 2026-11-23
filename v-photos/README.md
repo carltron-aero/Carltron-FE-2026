@@ -1,23 +1,55 @@
 # Vehicle photographs
 
-## International bodywork
+## Three-quarter views
 
-| Front three-quarter view | Rear three-quarter view |
-| --- | --- |
-| ![Front of the robot with the international shell fitted and its front light illuminated](international-front.jpg) | ![Rear of the robot with the international shell fitted and its rear light illuminated](international-rear.jpg) |
+![Front-left three-quarter view showing the steering axle, LiDAR and Raspberry Pi](chassis-front-three-quarter.jpg)
+
+*Front three-quarter view.*
+
+![Rear-right three-quarter view showing the drive motor and mainboard](chassis-rear-three-quarter.jpg)
+
+*Rear three-quarter view.*
 
 ## Chassis views
 
-These six views show the chassis described in the [hardware baseline](../docs/hardware.md). We removed the outer shell to expose the sensors, drivetrain and electronics. The LiDAR cover and the upward-facing camera stay on the chassis. The [annotated views](details.md) identify the components and switches.
+The outer shell is removed to expose the sensors, drivetrain and electronics. The LiDAR cover and upward-facing camera stay on the chassis. Each callout identifies hardware visible in that photograph. [Power and sensors](../docs/hardware.md) · [Earlier annotated photo set](details.md)
 
-| Front | Rear |
-| --- | --- |
-| ![Front of chassis with the steering axle and the LiDAR above it](chassis-front.jpg) | ![Rear of chassis with the Raspberry Pi ports and the drive motor visible](chassis-rear.jpg) |
+### Front
 
-| Left | Right |
-| --- | --- |
-| ![Left side of the chassis](chassis-left.jpg) | ![Right side of the chassis](chassis-right.jpg) |
+![Front view identifying the fisheye camera, LiDAR scanner, shell light contacts and removable nose](annotated-front.png)
 
-| Top | Bottom |
-| --- | --- |
-| ![Chassis from above with the camera, wiring and electronics visible](chassis-top.jpg) | ![Underside of the chassis showing the battery compartments and fan openings](chassis-bottom.jpg) |
+[Original front photograph](chassis-front.jpg)
+
+### Rear
+
+![Rear view identifying the Raspberry Pi ports, drive motor, reduction gear and magnetic shell locator](annotated-rear.png)
+
+[Original rear photograph](chassis-rear.jpg)
+
+### Left
+
+![Left view identifying the Raspberry Pi cooler, battery switch and removable nose](annotated-left.png)
+
+[Original left photograph](chassis-left.jpg)
+
+### Right
+
+![Right view identifying the camera cable guide, start switch and steered front wheel](annotated-right.png)
+
+[Original right photograph](chassis-right.jpg)
+
+### Top
+
+![Top view identifying the OTOS boards, converter, motor driver, inertial sensor, fisheye camera and Raspberry Pi](annotated-top.png)
+
+[Original top photograph](chassis-top.jpg)
+
+### Underside
+
+![Underside identifying the floor-sensor windows, front steering linkage, battery packs and cooling fans](annotated-bottom.png)
+
+[Original underside photograph](chassis-bottom.jpg)
+
+## International bodywork
+
+The front and rear photographs show the international outer shell fitted, with the light strips switched on. [Front bodywork](international-front.jpg) · [Rear bodywork](international-rear.jpg)
