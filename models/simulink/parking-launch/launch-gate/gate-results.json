@@ -1,0 +1,224 @@
+{
+  "schema": "carltron-parking-launch-gate-results-v1",
+  "laterAttempts": 8,
+  "baselineAttempts": 5,
+  "baselineMatchesAcrossOriginPerturbations": 5,
+  "opticalThresholdMm": 5,
+  "opticalConsecutiveFrames": 2,
+  "opticalTimestampPerturbationMs": 35,
+  "cases": [
+    {
+      "run": "parking-precision-05f882fe50bb",
+      "slot": 1,
+      "variant": "baseline",
+      "completed": true,
+      "loggedSwitchMs": 303.19907299963234,
+      "dutyAtSwitchPct": 7.40062786800263,
+      "optical5MmMs": 591.74259750579949,
+      "opticalMinusSwitchMs": 288.54352450616716,
+      "baselineReplay": {
+        "originPerturbationMm": [
+          -0.1,
+          0,
+          0.1
+        ],
+        "oneTickMs": [
+          303.19907299963234,
+          303.19907299963234,
+          303.19907299963234
+        ],
+        "twoFreshPosesMs": [
+          590.91162200002145,
+          590.91162200002145,
+          590.91162200002145
+        ],
+        "twoPoseDelayMs": [
+          287.71254900038912,
+          287.71254900038912,
+          287.71254900038912
+        ],
+        "reportedProgressFromFirstTickMm": 1.0091137783261317,
+        "speedAtSwitchMps": 0.012499717408815456,
+        "speedNextTickMps": 0.0011198691601761609,
+        "firstVelocityThresholdMs": 303.19907299963234
+      }
+    },
+    {
+      "run": "parking-precision-05f882fe50bb",
+      "slot": 2,
+      "variant": "preload_launch",
+      "completed": true,
+      "loggedSwitchMs": 145.58110300004046,
+      "dutyAtSwitchPct": 13.642140492058877,
+      "optical5MmMs": 188.55521849582146,
+      "opticalMinusSwitchMs": 42.974115495781007,
+      "baselineReplay": []
+    },
+    {
+      "run": "parking-precision-05f882fe50bb",
+      "slot": 3,
+      "variant": "preload_launch",
+      "completed": true,
+      "loggedSwitchMs": 255.3900689999864,
+      "dutyAtSwitchPct": 15.545903369419674,
+      "optical5MmMs": 299.3297435086788,
+      "opticalMinusSwitchMs": 43.939674508692406,
+      "baselineReplay": []
+    },
+    {
+      "run": "parking-precision-05f882fe50bb",
+      "slot": 4,
+      "variant": "baseline",
+      "completed": false,
+      "loggedSwitchMs": 1314.8414649995175,
+      "dutyAtSwitchPct": 13.452700463965822,
+      "optical5MmMs": 1352.4856365011146,
+      "opticalMinusSwitchMs": 37.644171501597157,
+      "baselineReplay": {
+        "originPerturbationMm": [
+          -0.1,
+          0,
+          0.1
+        ],
+        "oneTickMs": [
+          1314.8414649995175,
+          1314.8414649995175,
+          1314.8414649995175
+        ],
+        "twoFreshPosesMs": [
+          1333.3681679996516,
+          1333.3681679996516,
+          1333.3681679996516
+        ],
+        "twoPoseDelayMs": [
+          18.526703000134148,
+          18.526703000134148,
+          18.526703000134148
+        ],
+        "reportedProgressFromFirstTickMm": 0.60215423914922184,
+        "speedAtSwitchMps": 0.014011504525042639,
+        "speedNextTickMps": 0.014011477817601358,
+        "firstVelocityThresholdMs": 1314.8414649995175
+      }
+    },
+    {
+      "run": "parking-precision-bc18c064501a",
+      "slot": 4,
+      "variant": "baseline",
+      "completed": true,
+      "loggedSwitchMs": 1416.5719599996009,
+      "dutyAtSwitchPct": 13.92089666999709,
+      "optical5MmMs": 1463.7936685012392,
+      "opticalMinusSwitchMs": 47.221708501638204,
+      "baselineReplay": {
+        "originPerturbationMm": [
+          -0.1,
+          0,
+          0.1
+        ],
+        "oneTickMs": [
+          1416.5719599996009,
+          1416.5719599996009,
+          1416.5719599996009
+        ],
+        "twoFreshPosesMs": [
+          1435.2379020001536,
+          1435.2379020001536,
+          1435.2379020001536
+        ],
+        "twoPoseDelayMs": [
+          18.665942000552604,
+          18.665942000552604,
+          18.665942000552604
+        ],
+        "reportedProgressFromFirstTickMm": 1.2744123283097153,
+        "speedAtSwitchMps": 0.03339810159625569,
+        "speedNextTickMps": 0.033399500640062758,
+        "firstVelocityThresholdMs": 1416.5719599996009
+      }
+    },
+    {
+      "run": "parking-precision-bc18c064501a",
+      "slot": 5,
+      "variant": "preload_launch",
+      "completed": true,
+      "loggedSwitchMs": 146.2550790001842,
+      "dutyAtSwitchPct": 13.728094738178262,
+      "optical5MmMs": 186.17854349759,
+      "opticalMinusSwitchMs": 39.9234644974058,
+      "baselineReplay": []
+    },
+    {
+      "run": "parking-precision-bc18c064501a",
+      "slot": 6,
+      "variant": "baseline",
+      "completed": false,
+      "loggedSwitchMs": 1443.570020000152,
+      "dutyAtSwitchPct": 14.237481347987343,
+      "optical5MmMs": 1474.5526705091834,
+      "opticalMinusSwitchMs": 30.982650509031373,
+      "baselineReplay": {
+        "originPerturbationMm": [
+          -0.1,
+          0,
+          0.1
+        ],
+        "oneTickMs": [
+          1443.570020000152,
+          1443.570020000152,
+          1443.570020000152
+        ],
+        "twoFreshPosesMs": [
+          1462.0642230001977,
+          1462.0642230001977,
+          1462.0642230001977
+        ],
+        "twoPoseDelayMs": [
+          18.494203000045673,
+          18.494203000045673,
+          18.494203000045673
+        ],
+        "reportedProgressFromFirstTickMm": 1.5707483946072465,
+        "speedAtSwitchMps": 0.036452662828490842,
+        "speedNextTickMps": 0.036450267769549106,
+        "firstVelocityThresholdMs": 1443.570020000152
+      }
+    },
+    {
+      "run": "parking-precision-ab196e507637",
+      "slot": 6,
+      "variant": "baseline",
+      "completed": false,
+      "loggedSwitchMs": 1644.900401999621,
+      "dutyAtSwitchPct": 15.745697315996953,
+      "optical5MmMs": 1637.6065900039976,
+      "opticalMinusSwitchMs": -7.2938119956234,
+      "baselineReplay": {
+        "originPerturbationMm": [
+          -0.1,
+          0,
+          0.1
+        ],
+        "oneTickMs": [
+          1644.900401999621,
+          1644.900401999621,
+          1644.900401999621
+        ],
+        "twoFreshPosesMs": [
+          1663.8101730004564,
+          1663.8101730004564,
+          1663.8101730004564
+        ],
+        "twoPoseDelayMs": [
+          18.909771000835462,
+          18.909771000835462,
+          18.909771000835462
+        ],
+        "reportedProgressFromFirstTickMm": 2.4395064078914785,
+        "speedAtSwitchMps": 0.043412047240372634,
+        "speedNextTickMps": 0.044927004465414505,
+        "firstVelocityThresholdMs": 1644.900401999621
+      }
+    }
+  ]
+}

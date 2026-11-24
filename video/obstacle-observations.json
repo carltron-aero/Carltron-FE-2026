@@ -1,0 +1,14 @@
+{
+  "run": "a1616",
+  "source": "Selected right-camera depth frames used in the film. Ranges and row spans are observations of selected regions. Nominal heights are from the known field setup.",
+  "frame_rows": 100,
+  "vertical_field_of_view_deg": 60,
+  "examples": [
+    {"sign": "A", "time_s": 1.265119412000331, "range_mm": 431.98769703960016, "rows": 18, "nominal_height_mm": 100, "visible_color": "GREEN"},
+    {"sign": "B", "time_s": 5.439701082000283, "range_mm": 490.92656670511354, "rows": 16, "nominal_height_mm": 100, "visible_color": "RED"},
+    {"sign": "C", "time_s": 5.439701082000283, "range_mm": 1218.1468665897735, "rows": 6, "nominal_height_mm": 100, "visible_color": "GREEN"},
+    {"sign": "D", "time_s": 9.27599568900041, "range_mm": 775.2402921953095, "rows": 11, "nominal_height_mm": 100, "visible_color": "RED"},
+    {"sign": "E", "time_s": 12.808038148000378, "range_mm": 222.06843521722416, "rows": 33, "nominal_height_mm": 100, "visible_color": "RED"},
+    {"sign": "F", "time_s": 12.808038148000378, "range_mm": 865.051903114187, "rows": 5, "nominal_height_mm": 50, "visible_color": "RED"}
+  ]
+}

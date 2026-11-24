@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 185" role="img" aria-labelledby="title desc">
+  <title id="title">Beam measurement times in a 15 Hz LiDAR sweep</title>
+  <desc id="desc">Measurements span 0 to approximately 67 milliseconds. The middle of the sweep is at about 33 milliseconds. Each beam is associated with the pose at its own time. The corrected cloud is expressed at the midpoint before a wall fit is available.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="#315e78"/>
+    </marker>
+    <style>
+      text{font:17px Arial,sans-serif;fill:#17394b}
+      .detail{font-size:15px;fill:#355462}
+    </style>
+  </defs>
+  <path d="M81 76H722" fill="none" stroke="#315e78" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M100 65V87M400 59V93M700 65V87" fill="none" stroke="#315e78" stroke-width="2"/>
+  <path d="M160 71V81M220 71V81M280 71V81M340 71V81M460 71V81M520 71V81M580 71V81M640 71V81" fill="none" stroke="#7295a4"/>
+  <text x="100" y="29" text-anchor="middle">Sweep starts</text>
+  <text x="400" y="29" text-anchor="middle" font-weight="bold">Pose reference for the fitted walls</text>
+  <text x="700" y="29" text-anchor="middle">Sweep ends</text>
+  <text x="100" y="116" text-anchor="middle">0 ms</text>
+  <text x="400" y="116" text-anchor="middle">≈33 ms</text>
+  <text x="700" y="116" text-anchor="middle">≈67 ms</text>
+  <path d="M100 133V143H700V133" fill="none" stroke="#8ca7b5" stroke-width="1.3"/>
+  <text x="400" y="169" text-anchor="middle" class="detail">Each beam uses the car's pose at its own measurement time.</text>
+</svg>

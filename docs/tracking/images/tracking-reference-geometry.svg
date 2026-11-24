@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 400" role="img" aria-labelledby="title desc">
+  <title id="title">Optical Motion Tracking reference geometry</title>
+  <desc id="desc">A plan view shows the marker centre 100.72 millimetres behind the rear axle midpoint along the car heading. A side view shows that an oblique view of a raised marker intersects the mat beyond the marker's vertical projection. The right panel exaggerates marker height.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#206d7c"/>
+    </marker>
+    <marker id="dim" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M1 1L9 5L1 9" fill="none" stroke="#2d596c" stroke-width="1.2"/>
+    </marker>
+  </defs>
+  <style>
+    text{font-family:Arial,sans-serif;fill:#163844;font-size:18px}
+    .heading{font-size:22px;font-weight:bold}
+    .minor{fill:#456573;font-size:17px}
+    .construction{fill:none;stroke:#7794a3;stroke-width:1.6;stroke-dasharray:7 4}
+    .leader{fill:none;stroke:#5b7886;stroke-width:1.5}
+    .feature{fill:none;stroke:#206d7c;stroke-width:2.7}
+  </style>
+  <rect width="1120" height="400" fill="#fbfdfe"/>
+  <path d="M24 51H1096M545 67V375" fill="none" stroke="#c9d9e0"/>
+  <text x="27" y="35" class="heading">A · Marker to axle in plan</text>
+  <text x="574" y="35" class="heading">B · Raised marker in side view</text>
+  <text x="27" y="83" class="minor">Vehicle coordinates</text>
+  <text x="574" y="83" class="minor">Schematic · marker height exaggerated</text>
+
+  <path d="M284 139H455Q494 139 511 181V215Q494 257 455 257H284z" fill="#e9f1f4" stroke="#7196a6" stroke-width="2"/>
+  <path d="M148 198H284" stroke="#7196a6" stroke-width="8"/>
+  <rect x="107" y="157" width="82" height="82" fill="#fff" stroke="#3e6275" stroke-width="2"/>
+  <path d="M116 166h64v64h-64z" fill="#dcebee" stroke="#7393a1"/>
+  <path d="M116 166l64 64m0-64l-64 64" class="leader"/>
+  <path d="M61 198H512" class="construction"/>
+  <path d="M315 121v154" stroke="#153746" stroke-width="3"/>
+  <circle cx="148" cy="198" r="5" fill="#206d7c"/>
+  <circle cx="315" cy="198" r="6" fill="#206d7c" stroke="white" stroke-width="1.5"/>
+  <path d="M350 198h114" class="feature" marker-end="url(#arrow)"/>
+  <text x="376" y="177">Heading</text>
+  <path d="M148 157l-24-38H51M315 119v-15h131" class="leader"/>
+  <text x="51" y="112">Marker centre</text>
+  <text x="332" y="98">Rear axle midpoint</text>
+  <path d="M148 245v76m167-47v47" class="leader"/>
+  <path d="M151 312h161" fill="none" stroke="#2d596c" stroke-width="1.6" marker-start="url(#dim)" marker-end="url(#dim)"/>
+  <text x="231" y="343" text-anchor="middle">100.72 mm</text>
+
+  <path d="M588 311h505" stroke="#183e4c" stroke-width="2"/>
+  <text x="586" y="340" class="minor">Mat plane</text>
+  <path d="M670 125v185" class="construction"/>
+  <path d="M840 253h158" class="construction"/>
+  <path d="M670 125L1068 311" class="feature"/>
+  <path d="M636 112h22l12 13-12 13h-22z" fill="#e0eef2" stroke="#3a6574" stroke-width="2"/>
+  <circle cx="670" cy="125" r="4.5" fill="#206d7c"/>
+  <circle cx="944" cy="253" r="5.5" fill="#206d7c"/>
+  <path d="M944 253v58" class="construction"/>
+  <path d="M1068 311l-65-31" class="feature" marker-end="url(#arrow)"/>
+  <circle cx="1068" cy="311" r="5" fill="#206d7c"/>
+  <text x="613" y="104">Camera lens</text>
+  <text x="788" y="241" class="minor">Marker plane</text>
+  <text x="918" y="225" class="minor">Marker</text>
+  <path d="M948 230l-3 17m117 70l-46 46h-90" class="leader"/>
+  <text x="1090" y="383" text-anchor="end" class="minor">Uncorrected floor intersection</text>
+</svg>

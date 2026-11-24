@@ -1,0 +1,922 @@
+{
+  "targets": {
+    "sustained_speed_mps": 2.0,
+    "parking_speed_mps": 0.15,
+    "nominal_tyres_mm": 43.2,
+    "german_final_and_international_pinions": 21,
+    "german_final_and_international_differential_gear": 60,
+    "regional_pinion": 15,
+    "regional_differential_gear": 66
+  },
+  "reverse_fixed_effort": {
+    "date": "2026-11-06",
+    "mode": "Drive/Brake",
+    "source_csv_sha256": "e5501a5c693305b2913dd097e728cec179b9694d4ce117f6b869d2b2ad8f289f",
+    "trials": [
+      {
+        "trial": "rolling-r01-7pct-fixed",
+        "effort": 0.07,
+        "observed_hold_s": 3.98635263999995,
+        "optical_speed_mps": -0.00029811924209257457,
+        "otos_speed_mps": 0.0,
+        "completed_four_second_window": true,
+        "stop_reason": "rolling_hold_window_complete"
+      },
+      {
+        "trial": "rolling-r01-8pct-fixed",
+        "effort": 0.08,
+        "observed_hold_s": 3.9921265180000773,
+        "optical_speed_mps": 0.13350217646948778,
+        "otos_speed_mps": 0.132084804535624,
+        "completed_four_second_window": true,
+        "stop_reason": "rolling_hold_window_complete"
+      },
+      {
+        "trial": "rolling-r01-9pct-fixed",
+        "effort": 0.09,
+        "observed_hold_s": 2.4387123299998166,
+        "optical_speed_mps": 0.15592440219984174,
+        "otos_speed_mps": 0.1554278412396451,
+        "completed_four_second_window": false,
+        "stop_reason": "distance_limit"
+      },
+      {
+        "trial": "rolling-r01-10pct-fixed",
+        "effort": 0.1,
+        "observed_hold_s": 1.1984067169996706,
+        "optical_speed_mps": 0.17389387194844314,
+        "otos_speed_mps": 0.17385881162201425,
+        "completed_four_second_window": false,
+        "stop_reason": "distance_limit"
+      },
+      {
+        "trial": "rolling-r01-11pct-fixed",
+        "effort": 0.11,
+        "observed_hold_s": 0.3301568709998719,
+        "optical_speed_mps": null,
+        "otos_speed_mps": 0.19084484584755046,
+        "completed_four_second_window": false,
+        "stop_reason": "distance_limit"
+      },
+      {
+        "trial": "rolling-r02-11pct-fixed",
+        "effort": 0.11,
+        "observed_hold_s": 0.9914157590001196,
+        "optical_speed_mps": 0.19403906872587945,
+        "otos_speed_mps": 0.19305338952915882,
+        "completed_four_second_window": false,
+        "stop_reason": "distance_limit"
+      },
+      {
+        "trial": "rolling-r02-10pct-fixed",
+        "effort": 0.1,
+        "observed_hold_s": 0.41282127700014826,
+        "optical_speed_mps": null,
+        "otos_speed_mps": 0.17015101047734957,
+        "completed_four_second_window": false,
+        "stop_reason": "distance_limit"
+      },
+      {
+        "trial": "rolling-r02-9pct-fixed",
+        "effort": 0.09,
+        "observed_hold_s": 2.35643309399984,
+        "optical_speed_mps": 0.147015087123609,
+        "otos_speed_mps": 0.14688856360019872,
+        "completed_four_second_window": false,
+        "stop_reason": "distance_limit"
+      },
+      {
+        "trial": "rolling-r02-8pct-fixed",
+        "effort": 0.08,
+        "observed_hold_s": 3.990013511000143,
+        "optical_speed_mps": 0.07619542977029305,
+        "otos_speed_mps": 0.07527758839682111,
+        "completed_four_second_window": true,
+        "stop_reason": "rolling_hold_window_complete"
+      }
+    ]
+  },
+  "charged_pack_repeat": {
+    "date": "2026-11-24",
+    "virtual_layout": true,
+    "lap_ceiling_mps": 1.4,
+    "target_model_duty_ceiling": 0.86,
+    "comparison_sha256": "72a618b939ce2687c1d36f41ad14a329989d29ec1eb8e28fd91d5fd3d5b1204e",
+    "earlier": {
+      "run": "7f7f1",
+      "pack_condition": "earlier pack condition, voltage unmeasured",
+      "reverse_target_mps": 0.15,
+      "request_to_first_5mm_s": 6.617770658000154,
+      "motion_command_samples": 117,
+      "moving_median_speed_mps": 0.11697549459422193,
+      "moving_median_effort": 0.13323761755110403,
+      "lane_brake_to_park_s": 14.703348884999286,
+      "onboard_lap_median_speed_mps": [
+        0.5834745286101418,
+        1.1572674588220924,
+        1.189716115675337
+      ],
+      "parked_position_error_mm": 8.046223696497321,
+      "parked_heading_error_deg": 0.18522573992032676,
+      "command_csv_sha256": "6d576773bba424fda9e81e0d4b44ca355af74f17db8e5fcb0f2a54b087798bf5"
+    },
+    "charged": {
+      "run": "6a978",
+      "pack_condition": "charged packs fitted after a Pi reboot, voltage unmeasured",
+      "reverse_target_mps": 0.15,
+      "request_to_first_5mm_s": 0.16747506699999803,
+      "motion_command_samples": 105,
+      "moving_median_speed_mps": 0.12055448229407842,
+      "moving_median_effort": 0.14486632421755258,
+      "lane_brake_to_park_s": 5.663006802000012,
+      "onboard_lap_median_speed_mps": [
+        0.6843468789785007,
+        1.2863876578571505,
+        1.2338598627084085
+      ],
+      "parked_position_error_mm": 19.473954510798844,
+      "parked_heading_error_deg": 0.7442606337348252,
+      "command_csv_sha256": "6e5805ef5c4a900504446660cf97cbf909de13ca49940345cb751ac00a0e1a52"
+    }
+  },
+  "parking_cohort": {
+    "scope": "November physical bay-protocol campaigns. Initial setup and stationary checks excluded.",
+    "campaigns": [
+      {
+        "campaign": "parking-precision-028b204239c1",
+        "source_sha256": "78b28bad454ef9f18bef389917950a7001c58e09c8700bd544d0c9b183efa64a",
+        "cycles": [
+          {
+            "index": 1,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 2,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 3,
+            "score": "contained",
+            "optical_record": true
+          }
+        ]
+      },
+      {
+        "campaign": "parking-precision-05f882fe50bb",
+        "source_sha256": "eb85f75db709be61569fce5d70dd1dfc41aa689fc6d3cfa268d69de4b81455de",
+        "cycles": [
+          {
+            "index": 1,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 2,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 3,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 4,
+            "score": "contained",
+            "optical_record": true
+          }
+        ]
+      },
+      {
+        "campaign": "parking-precision-14f362dd3be4",
+        "source_sha256": "3c8f79239affffc70a1b0c19b96059b152bff4a811bdb832cf1f41ee6fb8fd63",
+        "cycles": [
+          {
+            "index": 1,
+            "score": "contained",
+            "optical_record": true
+          }
+        ]
+      },
+      {
+        "campaign": "parking-precision-17be6a777c51",
+        "source_sha256": "7b2c5c931ec3139d0985cbbef25ba48895269e298ba35b4909d478f0fa984db0",
+        "cycles": [
+          {
+            "index": 1,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 2,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 3,
+            "score": "contained",
+            "optical_record": true
+          }
+        ]
+      },
+      {
+        "campaign": "parking-precision-19a0f70271e4",
+        "source_sha256": "a30b63377c81453966abc5ffe588008e847ca7541ae882c7e96acbfd4e33d0a4",
+        "cycles": [
+          {
+            "index": 1,
+            "score": "interrupted before finish",
+            "optical_record": false
+          }
+        ]
+      },
+      {
+        "campaign": "parking-precision-213bafd3a830",
+        "source_sha256": "b34e14c47ae286fdf96605a4787ecc3b75efd751b267f0b7cdc5f1a5e5c05d5f",
+        "cycles": [
+          {
+            "index": 1,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 2,
+            "score": "contained",
+            "optical_record": true
+          }
+        ]
+      },
+      {
+        "campaign": "parking-precision-26684daf8e6e",
+        "source_sha256": "046ee9acee47b29cb4bb43676b28b929e7999f0efe5b2602601820652a558e6f",
+        "cycles": [
+          {
+            "index": 1,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 2,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 3,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 4,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 5,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 6,
+            "score": "interrupted before finish",
+            "optical_record": false
+          }
+        ]
+      },
+      {
+        "campaign": "parking-precision-2852253168c7",
+        "source_sha256": "ccb270c3f6372b26cc58667b3cafcaa500f9f675d089787a9bc40fdea2a11bf4",
+        "cycles": [
+          {
+            "index": 1,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 2,
+            "score": "contained",
+            "optical_record": true
+          }
+        ]
+      },
+      {
+        "campaign": "parking-precision-2d59818ecbd8",
+        "source_sha256": "27c04cc1697354aae785c1a6841e3be2362e9eb1a361b1b4eff62984ee8f15a5",
+        "cycles": [
+          {
+            "index": 1,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 2,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 3,
+            "score": "contained",
+            "optical_record": true
+          }
+        ]
+      },
+      {
+        "campaign": "parking-precision-3085f89ffe12",
+        "source_sha256": "006812555954af0842ced9541b3cf36c1af8491f27daa48923c2b1b173f0db2b",
+        "cycles": [
+          {
+            "index": 1,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 2,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 3,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 4,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 5,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 6,
+            "score": "contained",
+            "optical_record": true
+          }
+        ]
+      },
+      {
+        "campaign": "parking-precision-37969376876a",
+        "source_sha256": "39313570145d3597df73c6f723ff3933b10af5fecc2840f80387ffe7e37e52af",
+        "cycles": [
+          {
+            "index": 1,
+            "score": "contained",
+            "optical_record": true
+          }
+        ]
+      },
+      {
+        "campaign": "parking-precision-383f3d34b38a",
+        "source_sha256": "2abc8aed4bf9bb7d2db52a79e2aa1a2c77d3586f2474eee3fe6d6d948d471387",
+        "cycles": [
+          {
+            "index": 1,
+            "score": "interrupted before finish",
+            "optical_record": false
+          }
+        ]
+      },
+      {
+        "campaign": "parking-precision-4a4f4dd7f414",
+        "source_sha256": "150a29855d2b4cdb1ababe3d1360ca3518c036c8ba84d3cf0598288fc5eb6a28",
+        "cycles": [
+          {
+            "index": 1,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 2,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 3,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 4,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 5,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 6,
+            "score": "contained",
+            "optical_record": true
+          }
+        ]
+      },
+      {
+        "campaign": "parking-precision-4e85b61b0f86",
+        "source_sha256": "9628934f5ec4cca4b9fa62198c130482bc520de30591356f8b73049a72a22b0c",
+        "cycles": [
+          {
+            "index": 1,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 2,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 3,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 4,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 5,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 6,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 7,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 8,
+            "score": "contained",
+            "optical_record": true
+          }
+        ]
+      },
+      {
+        "campaign": "parking-precision-50d94ba12254",
+        "source_sha256": "dd4efa0443d80fb560c656dea3c728e7879addae27aae3942e9c6b7f7108bd9f",
+        "cycles": [
+          {
+            "index": 1,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 2,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 3,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 4,
+            "score": "contained",
+            "optical_record": true
+          }
+        ]
+      },
+      {
+        "campaign": "parking-precision-64ae37cd85ff",
+        "source_sha256": "915a7b52054ae8b1026accaca3443f10221c592676c0fed447dc2f7b70abb35f",
+        "cycles": [
+          {
+            "index": 1,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 2,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 3,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 4,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 5,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 6,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 7,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 8,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 9,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 10,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 11,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 12,
+            "score": "interrupted before finish",
+            "optical_record": false
+          }
+        ]
+      },
+      {
+        "campaign": "parking-precision-71c1e723973c",
+        "source_sha256": "28fbe0c581303d5fa5d92c96a559172d350f6e5243f8d7c9a95edfa642a453f1",
+        "cycles": [
+          {
+            "index": 1,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 2,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 3,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 4,
+            "score": "contained",
+            "optical_record": true
+          }
+        ]
+      },
+      {
+        "campaign": "parking-precision-7353ad5b1dea",
+        "source_sha256": "d54cf012d86851d494a022538c145c963ae6ab92e483247f00e162d43e4526b0",
+        "cycles": [
+          {
+            "index": 1,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 2,
+            "score": "contained",
+            "optical_record": true
+          }
+        ]
+      },
+      {
+        "campaign": "parking-precision-91e8bbe95b24",
+        "source_sha256": "f4a7d73da6da2b63b3f08a9992a6f7d01b223f34e221ca122bbf5f8fc3ef0212",
+        "cycles": [
+          {
+            "index": 1,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 2,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 3,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 4,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 5,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 6,
+            "score": "contained",
+            "optical_record": true
+          }
+        ]
+      },
+      {
+        "campaign": "parking-precision-ab196e507637",
+        "source_sha256": "227caaef1529a5993a5abdb214dfcdce142235fa78195beab27471b514c144b4",
+        "cycles": [
+          {
+            "index": 6,
+            "score": "interrupted before finish",
+            "optical_record": false
+          }
+        ]
+      },
+      {
+        "campaign": "parking-precision-afa1a8140537",
+        "source_sha256": "65448092714fdea3ab1e285165d65a0767a3f320cec0d729225cec4667402554",
+        "cycles": [
+          {
+            "index": 1,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 2,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 3,
+            "score": "interrupted before finish",
+            "optical_record": false
+          }
+        ]
+      },
+      {
+        "campaign": "parking-precision-bc18c064501a",
+        "source_sha256": "b1603bb45e1a0b5bb7c1f3e48fe7a07d12e627364fc357fdab251b007a911de6",
+        "cycles": [
+          {
+            "index": 4,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 5,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 6,
+            "score": "contained",
+            "optical_record": true
+          }
+        ]
+      },
+      {
+        "campaign": "parking-precision-c1dcc9a3d8db",
+        "source_sha256": "a261b6eef903fa700108e27da7729a224751f6eacf29671958204668fcf0d689",
+        "cycles": [
+          {
+            "index": 1,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 2,
+            "score": "contained",
+            "optical_record": true
+          }
+        ]
+      },
+      {
+        "campaign": "parking-precision-c3259bea1b35",
+        "source_sha256": "f3da8c93638ee97f029de24f6fd2cb592098a19aaa6438564afc17b98f5f3081",
+        "cycles": [
+          {
+            "index": 1,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 2,
+            "score": "contained",
+            "optical_record": true
+          }
+        ]
+      },
+      {
+        "campaign": "parking-precision-cc212b8e4d32",
+        "source_sha256": "12adde6a1fb7bd38f79367b36666707728c0373969ddc07da9aebfe1fd8bfc01",
+        "cycles": [
+          {
+            "index": 1,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 2,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 3,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 4,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 5,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 6,
+            "score": "contained",
+            "optical_record": true
+          }
+        ]
+      },
+      {
+        "campaign": "parking-precision-cd01a9d8f583",
+        "source_sha256": "681f07af97df5866c2c093c6e7e87660b8e264d547d5ad51b0b4670209aaf94e",
+        "cycles": [
+          {
+            "index": 1,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 2,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 3,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 4,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 5,
+            "score": "contained",
+            "optical_record": true
+          }
+        ]
+      },
+      {
+        "campaign": "parking-precision-d274cd94c09b",
+        "source_sha256": "640ef3de9decf8bb0bb54c622fc6b79a099bbe28871b14b7c1d6caad799c7442",
+        "cycles": [
+          {
+            "index": 1,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 2,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 3,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 4,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 5,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 6,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 7,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 8,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 9,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 10,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 11,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 12,
+            "score": "contained",
+            "optical_record": true
+          }
+        ]
+      },
+      {
+        "campaign": "parking-precision-d4f19a0fbd61",
+        "source_sha256": "72fde58221546234177afaca92ad12dcf0bbad822bde594e95b5f2bc480a084c",
+        "cycles": [
+          {
+            "index": 1,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 2,
+            "score": "contained",
+            "optical_record": true
+          }
+        ]
+      },
+      {
+        "campaign": "parking-precision-debf41e260fb",
+        "source_sha256": "565ddd137545b58bdd3fe7ca7acdc537164d75d48f2d83bf6f57af04a6339f7f",
+        "cycles": [
+          {
+            "index": 1,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 2,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 3,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 4,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 5,
+            "score": "contained",
+            "optical_record": true
+          },
+          {
+            "index": 6,
+            "score": "contained",
+            "optical_record": true
+          }
+        ]
+      },
+      {
+        "campaign": "parking-precision-df46c154bcb3",
+        "source_sha256": "9c09e03a513c6670f0cd3bdf7965c7c80c0bcc841452aa08df7a99365a478c79",
+        "cycles": [
+          {
+            "index": 1,
+            "score": "contained",
+            "optical_record": false
+          },
+          {
+            "index": 2,
+            "score": "interrupted before finish",
+            "optical_record": false
+          }
+        ]
+      }
+    ]
+  }
+}

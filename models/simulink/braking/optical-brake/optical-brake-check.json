@@ -1,0 +1,657 @@
+{
+  "schema": "carltron-optical-brake-comparison-v1",
+  "matlabRelease": "2026b",
+  "casesConsidered": 23,
+  "caseIdsOutsideFitSpeed": [
+    58,
+    61
+  ],
+  "qualifiedIdsAtZeroOffset": [
+    10,
+    11,
+    60,
+    78
+  ],
+  "commonInRangeIds": [
+    10,
+    60
+  ],
+  "summary": [
+    {
+      "referenceOffsetMs": -20,
+      "qualifiedInRange": {
+        "stops": 3,
+        "opticalMedianTravelMm": 15.667002359797607,
+        "rollingMedianAbsoluteErrorMm": 2.9208533980523388,
+        "fittedMedianAbsoluteErrorMm": 8.5765364142130878,
+        "fittedLowerError": 0,
+        "rollingLowerError": 3,
+        "largestFittedUnderpredictionMm": 9.2632153208151138
+      },
+      "commonInRange": {
+        "stops": 2,
+        "opticalMedianTravelMm": 14.866574199818501,
+        "rollingMedianAbsoluteErrorMm": 1.5683142935432457,
+        "fittedMedianAbsoluteErrorMm": 6.9130050898837521,
+        "fittedLowerError": 0,
+        "rollingLowerError": 2,
+        "largestFittedUnderpredictionMm": 8.5765364142130878
+      }
+    },
+    {
+      "referenceOffsetMs": -10,
+      "qualifiedInRange": {
+        "stops": 4,
+        "opticalMedianTravelMm": 13.313092043241568,
+        "rollingMedianAbsoluteErrorMm": 0.89596057238927784,
+        "fittedMedianAbsoluteErrorMm": 6.0235885568901963,
+        "fittedLowerError": 0,
+        "rollingLowerError": 4,
+        "largestFittedUnderpredictionMm": 6.9418032669357288
+      },
+      "commonInRange": {
+        "stops": 2,
+        "opticalMedianTravelMm": 13.140946967422565,
+        "rollingMedianAbsoluteErrorMm": 0.89596057238927784,
+        "fittedMedianAbsoluteErrorMm": 5.1873778574878155,
+        "fittedLowerError": 0,
+        "rollingLowerError": 2,
+        "largestFittedUnderpredictionMm": 6.1785554606631834
+      }
+    },
+    {
+      "referenceOffsetMs": 0,
+      "qualifiedInRange": {
+        "stops": 4,
+        "opticalMedianTravelMm": 10.86626870136206,
+        "rollingMedianAbsoluteErrorMm": 1.8033549270828946,
+        "fittedMedianAbsoluteErrorMm": 3.7525444171626319,
+        "fittedLowerError": 0,
+        "rollingLowerError": 4,
+        "largestFittedUnderpredictionMm": 4.0956637104748168
+      },
+      "commonInRange": {
+        "stops": 2,
+        "opticalMedianTravelMm": 11.417314612259247,
+        "rollingMedianAbsoluteErrorMm": 2.0967204830501611,
+        "fittedMedianAbsoluteErrorMm": 3.4637455023244974,
+        "fittedLowerError": 0,
+        "rollingLowerError": 2,
+        "largestFittedUnderpredictionMm": 3.7805745071128243
+      }
+    },
+    {
+      "referenceOffsetMs": 10,
+      "qualifiedInRange": {
+        "stops": 4,
+        "opticalMedianTravelMm": 9.1920494487978885,
+        "rollingMedianAbsoluteErrorMm": 3.9102335041733136,
+        "fittedMedianAbsoluteErrorMm": 1.4815002774350674,
+        "fittedLowerError": 4,
+        "rollingLowerError": 0,
+        "largestFittedUnderpredictionMm": 1.9425853183128252
+      },
+      "commonInRange": {
+        "stops": 2,
+        "opticalMedianTravelMm": 9.6161585458725085,
+        "rollingMedianAbsoluteErrorMm": 3.8978765494368997,
+        "fittedMedianAbsoluteErrorMm": 1.6625894359377589,
+        "fittedLowerError": 2,
+        "rollingLowerError": 0,
+        "largestFittedUnderpredictionMm": 1.9425853183128252
+      }
+    },
+    {
+      "referenceOffsetMs": 20,
+      "qualifiedInRange": {
+        "stops": 3,
+        "opticalMedianTravelMm": 7.7216004279594017,
+        "rollingMedianAbsoluteErrorMm": 5.8331873145229149,
+        "fittedMedianAbsoluteErrorMm": 0.45617820494671246,
+        "fittedLowerError": 3,
+        "rollingLowerError": 0,
+        "largestFittedUnderpredictionMm": 0.45617820494671246
+      },
+      "commonInRange": {
+        "stops": 2,
+        "opticalMedianTravelMm": 7.81345654171696,
+        "rollingMedianAbsoluteErrorMm": 5.7005785535924485,
+        "fittedMedianAbsoluteErrorMm": 0.59629077316450241,
+        "fittedLowerError": 2,
+        "rollingLowerError": 0,
+        "largestFittedUnderpredictionMm": 0.45617820494671246
+      }
+    }
+  ],
+  "cases": [
+    {
+      "id": 1,
+      "campaign": "parking-precision-028b204239c1",
+      "cycle": 1,
+      "startMps": 0.18313971987066541,
+      "rollingTravelMm": 14.03790599018178,
+      "fittedTravelMm": 8.39425599658906,
+      "otosTravelMm": 8.6949361463275316,
+      "opticalTravelByOffsetMm": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "qualificationByOffset": [
+        "camera_gap",
+        "camera_gap",
+        "camera_gap",
+        "camera_gap",
+        "camera_gap"
+      ]
+    },
+    {
+      "id": 2,
+      "campaign": "parking-precision-028b204239c1",
+      "cycle": 2,
+      "startMps": 0.18141132560762768,
+      "rollingTravelMm": 13.892804512605643,
+      "fittedTravelMm": 8.2721947806905511,
+      "otosTravelMm": 8.13584177582486,
+      "opticalTravelByOffsetMm": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "qualificationByOffset": [
+        "camera_gap",
+        "camera_gap",
+        "camera_gap",
+        "camera_gap",
+        "camera_gap"
+      ]
+    },
+    {
+      "id": 3,
+      "campaign": "parking-precision-028b204239c1",
+      "cycle": 3,
+      "startMps": 0.18291373315852805,
+      "rollingTravelMm": 14.018934042319579,
+      "fittedTravelMm": 8.3782965517735537,
+      "otosTravelMm": 8.3604489875677324,
+      "opticalTravelByOffsetMm": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "qualificationByOffset": [
+        "camera_gap",
+        "camera_gap",
+        "camera_gap",
+        "camera_gap",
+        "camera_gap"
+      ]
+    },
+    {
+      "id": 10,
+      "campaign": "parking-precision-26684daf8e6e",
+      "cycle": 1,
+      "startMps": 0.16975674112462635,
+      "rollingTravelMm": 12.914383405116373,
+      "fittedTravelMm": 7.4491344505278052,
+      "otosTravelMm": 8.2223962479179367,
+      "opticalTravelByOffsetMm": [
+        12.698608216082221,
+        11.645334704840252,
+        10.596050948063976,
+        9.39171976884063,
+        7.9053126554745177
+      ],
+      "qualificationByOffset": [
+        "qualified",
+        "qualified",
+        "qualified",
+        "qualified",
+        "qualified"
+      ]
+    },
+    {
+      "id": 11,
+      "campaign": "parking-precision-26684daf8e6e",
+      "cycle": 2,
+      "startMps": 0.1540773049978641,
+      "rollingTravelMm": 11.598069530320618,
+      "fittedTravelMm": 6.4037870389824931,
+      "otosTravelMm": 6.0790919255862343,
+      "opticalTravelByOffsetMm": [
+        15.667002359797607,
+        13.345590305918222,
+        10.49945074945731,
+        7.6533111929968527,
+        null
+      ],
+      "qualificationByOffset": [
+        "qualified",
+        "qualified",
+        "qualified",
+        "qualified",
+        "camera_gap"
+      ]
+    },
+    {
+      "id": 12,
+      "campaign": "parking-precision-26684daf8e6e",
+      "cycle": 4,
+      "startMps": 0.19743443352425377,
+      "rollingTravelMm": 15.237970186772028,
+      "fittedTravelMm": 9.4498616271548812,
+      "otosTravelMm": 8.176636476120887,
+      "opticalTravelByOffsetMm": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "qualificationByOffset": [
+        "camera_gap",
+        "camera_gap",
+        "camera_gap",
+        "camera_gap",
+        "camera_gap"
+      ]
+    },
+    {
+      "id": 13,
+      "campaign": "parking-precision-26684daf8e6e",
+      "cycle": 5,
+      "startMps": 0.18716935872098586,
+      "rollingTravelMm": 14.376200651176609,
+      "fittedTravelMm": 8.6848725592519873,
+      "otosTravelMm": 9.2595761234231979,
+      "opticalTravelByOffsetMm": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "qualificationByOffset": [
+        "camera_gap",
+        "camera_gap",
+        "camera_gap",
+        "camera_gap",
+        "camera_gap"
+      ]
+    },
+    {
+      "id": 14,
+      "campaign": "parking-precision-26684daf8e6e",
+      "cycle": 6,
+      "startMps": 0.19829224193889533,
+      "rollingTravelMm": 15.309984582505416,
+      "fittedTravelMm": 9.51378849297245,
+      "otosTravelMm": 8.218750776319375,
+      "opticalTravelByOffsetMm": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "qualificationByOffset": [
+        "camera_gap",
+        "camera_gap",
+        "camera_gap",
+        "camera_gap",
+        "camera_gap"
+      ]
+    },
+    {
+      "id": 27,
+      "campaign": "parking-precision-383f3d34b38a",
+      "cycle": 1,
+      "startMps": 0.18049314281266726,
+      "rollingTravelMm": 13.81572159056471,
+      "fittedTravelMm": 8.2073516423124939,
+      "otosTravelMm": 8.2729089787357761,
+      "opticalTravelByOffsetMm": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "qualificationByOffset": [
+        "mixed_camera_segment_or_pose_provenance",
+        "mixed_camera_segment_or_pose_provenance",
+        "mixed_camera_segment_or_pose_provenance",
+        "mixed_camera_segment_or_pose_provenance",
+        "mixed_camera_segment_or_pose_provenance"
+      ]
+    },
+    {
+      "id": 58,
+      "campaign": "parking-precision-71c1e723973c",
+      "cycle": 1,
+      "startMps": 0.59056074701757821,
+      "rollingTravelMm": 48.241556337126,
+      "fittedTravelMm": 47.768097852356348,
+      "otosTravelMm": 50.084454941296485,
+      "opticalTravelByOffsetMm": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "qualificationByOffset": [
+        "insufficient_positions",
+        "insufficient_positions",
+        "insufficient_positions",
+        "insufficient_positions",
+        "insufficient_positions"
+      ]
+    },
+    {
+      "id": 59,
+      "campaign": "parking-precision-71c1e723973c",
+      "cycle": 1,
+      "startMps": 0.17136769287485221,
+      "rollingTravelMm": 13.049625394898744,
+      "fittedTravelMm": 7.5629017393874811,
+      "otosTravelMm": 7.6361865473431738,
+      "opticalTravelByOffsetMm": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "qualificationByOffset": [
+        "insufficient_positions",
+        "insufficient_positions",
+        "insufficient_positions",
+        "insufficient_positions",
+        "insufficient_positions"
+      ]
+    },
+    {
+      "id": 60,
+      "campaign": "parking-precision-71c1e723973c",
+      "cycle": 2,
+      "startMps": 0.184042392221551,
+      "rollingTravelMm": 14.113686785502443,
+      "fittedTravelMm": 8.4580037693416941,
+      "otosTravelMm": 8.9173103099591273,
+      "opticalTravelByOffsetMm": [
+        17.034540183554782,
+        14.636559230004877,
+        12.238578276454518,
+        9.8405973229043866,
+        7.7216004279594017
+      ],
+      "qualificationByOffset": [
+        "qualified",
+        "qualified",
+        "qualified",
+        "qualified",
+        "qualified"
+      ]
+    },
+    {
+      "id": 61,
+      "campaign": "parking-precision-71c1e723973c",
+      "cycle": 3,
+      "startMps": 0.58360185566750122,
+      "rollingTravelMm": 47.6573462186468,
+      "fittedTravelMm": 47.061580203677039,
+      "otosTravelMm": 48.383059446507986,
+      "opticalTravelByOffsetMm": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "qualificationByOffset": [
+        "insufficient_positions",
+        "insufficient_positions",
+        "insufficient_positions",
+        "insufficient_positions",
+        "insufficient_positions"
+      ]
+    },
+    {
+      "id": 62,
+      "campaign": "parking-precision-71c1e723973c",
+      "cycle": 3,
+      "startMps": 0.17077789897538895,
+      "rollingTravelMm": 13.000111248671995,
+      "fittedTravelMm": 7.521249807280582,
+      "otosTravelMm": 7.5521146448306258,
+      "opticalTravelByOffsetMm": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "qualificationByOffset": [
+        "camera_gap",
+        "camera_gap",
+        "camera_gap",
+        "camera_gap",
+        "camera_gap"
+      ]
+    },
+    {
+      "id": 63,
+      "campaign": "parking-precision-71c1e723973c",
+      "cycle": 4,
+      "startMps": 0.18069505227722854,
+      "rollingTravelMm": 13.832672214777585,
+      "fittedTravelMm": 8.2216107238616747,
+      "otosTravelMm": 8.1365285622563484,
+      "opticalTravelByOffsetMm": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "qualificationByOffset": [
+        "camera_gap",
+        "camera_gap",
+        "camera_gap",
+        "camera_gap",
+        "camera_gap"
+      ]
+    },
+    {
+      "id": 77,
+      "campaign": "parking-precision-c3259bea1b35",
+      "cycle": 1,
+      "startMps": 0.16653749816952787,
+      "rollingTravelMm": 12.644122782612119,
+      "fittedTravelMm": 7.2341808341453122,
+      "otosTravelMm": 7.551626492992412,
+      "opticalTravelByOffsetMm": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "qualificationByOffset": [
+        "camera_gap",
+        "camera_gap",
+        "camera_gap",
+        "camera_gap",
+        "camera_gap"
+      ]
+    },
+    {
+      "id": 78,
+      "campaign": "parking-precision-c3259bea1b35",
+      "cycle": 2,
+      "startMps": 0.16920528527450446,
+      "rollingTravelMm": 12.868087799778008,
+      "fittedTravelMm": 7.4119721274477044,
+      "otosTravelMm": 7.3124720790566125,
+      "opticalTravelByOffsetMm": [
+        null,
+        13.280593780564914,
+        11.136486454660144,
+        8.9923791287551467,
+        7.0349004852550934
+      ],
+      "qualificationByOffset": [
+        "camera_gap",
+        "qualified",
+        "qualified",
+        "qualified",
+        "qualified"
+      ]
+    },
+    {
+      "id": 104,
+      "campaign": "parking-precision-debf41e260fb",
+      "cycle": 1,
+      "startMps": 0.16699390068713643,
+      "rollingTravelMm": 12.682438507843733,
+      "fittedTravelMm": 7.2645972019734266,
+      "otosTravelMm": 7.3777580593587873,
+      "opticalTravelByOffsetMm": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "qualificationByOffset": [
+        "missing_matched_replay",
+        "missing_matched_replay",
+        "missing_matched_replay",
+        "missing_matched_replay",
+        "missing_matched_replay"
+      ]
+    },
+    {
+      "id": 105,
+      "campaign": "parking-precision-debf41e260fb",
+      "cycle": 2,
+      "startMps": 0.17142341909834813,
+      "rollingTravelMm": 13.054303700966923,
+      "fittedTravelMm": 7.5668371901945166,
+      "otosTravelMm": 7.6293902956948543,
+      "opticalTravelByOffsetMm": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "qualificationByOffset": [
+        "missing_matched_replay",
+        "missing_matched_replay",
+        "missing_matched_replay",
+        "missing_matched_replay",
+        "missing_matched_replay"
+      ]
+    },
+    {
+      "id": 106,
+      "campaign": "parking-precision-debf41e260fb",
+      "cycle": 3,
+      "startMps": 0.174331107104141,
+      "rollingTravelMm": 13.298408784508135,
+      "fittedTravelMm": 7.772181503717551,
+      "otosTravelMm": 8.1835335556840487,
+      "opticalTravelByOffsetMm": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "qualificationByOffset": [
+        "missing_matched_replay",
+        "missing_matched_replay",
+        "missing_matched_replay",
+        "missing_matched_replay",
+        "missing_matched_replay"
+      ]
+    },
+    {
+      "id": 107,
+      "campaign": "parking-precision-debf41e260fb",
+      "cycle": 4,
+      "startMps": 0.17463923023742156,
+      "rollingTravelMm": 13.324276216997651,
+      "fittedTravelMm": 7.7939415182576388,
+      "otosTravelMm": 7.8540161820712848,
+      "opticalTravelByOffsetMm": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "qualificationByOffset": [
+        "missing_matched_replay",
+        "missing_matched_replay",
+        "missing_matched_replay",
+        "missing_matched_replay",
+        "missing_matched_replay"
+      ]
+    },
+    {
+      "id": 108,
+      "campaign": "parking-precision-debf41e260fb",
+      "cycle": 5,
+      "startMps": 0.1735688524930768,
+      "rollingTravelMm": 13.234416284232044,
+      "fittedTravelMm": 7.7183501952941915,
+      "otosTravelMm": 7.5299424492919549,
+      "opticalTravelByOffsetMm": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "qualificationByOffset": [
+        "missing_matched_replay",
+        "missing_matched_replay",
+        "missing_matched_replay",
+        "missing_matched_replay",
+        "missing_matched_replay"
+      ]
+    },
+    {
+      "id": 109,
+      "campaign": "parking-precision-debf41e260fb",
+      "cycle": 6,
+      "startMps": 0.17135874445613497,
+      "rollingTravelMm": 13.048874160758707,
+      "fittedTravelMm": 7.56226979163554,
+      "otosTravelMm": 7.3805460357383481,
+      "opticalTravelByOffsetMm": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "qualificationByOffset": [
+        "missing_matched_replay",
+        "missing_matched_replay",
+        "missing_matched_replay",
+        "missing_matched_replay",
+        "missing_matched_replay"
+      ]
+    }
+  ]
+}

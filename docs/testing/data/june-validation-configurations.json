@@ -1,0 +1,1498 @@
+{
+  "parser_revision": "8de7b26e218774c835904f282e59f043ab907d02",
+  "parser_path": "src/prod/robot_core/perception.py",
+  "parser_sha256": "23a0df65fe3d7280a304743e330006716fc9a98f6ca1fce8d7355d09b9436b13",
+  "defaults_for_changed_settings": {
+    "collision_lidar_depth_max_m": 0.22,
+    "collision_lidar_required": 2,
+    "collision_lidar_warning_depth_max_m": 0.3,
+    "collision_lidar_yaw_max_dps": 60.0,
+    "lidar_axis_correction_max_error_m": 0.12,
+    "lidar_correction_diagnostic_status_hz": 10.0,
+    "lidar_correction_status_detail": false
+  },
+  "profiles": [
+    {
+      "id": "P1",
+      "overrides": {}
+    },
+    {
+      "id": "P2",
+      "overrides": {
+        "lidar_axis_correction_max_error_m": 0.18
+      }
+    },
+    {
+      "id": "P3",
+      "overrides": {
+        "lidar_axis_correction_max_error_m": 0.18,
+        "lidar_correction_diagnostic_status_hz": 20.0,
+        "lidar_correction_status_detail": true
+      }
+    },
+    {
+      "id": "P4",
+      "overrides": {
+        "collision_lidar_yaw_max_dps": 100.0,
+        "lidar_axis_correction_max_error_m": 0.18,
+        "lidar_correction_diagnostic_status_hz": 20.0,
+        "lidar_correction_status_detail": true
+      }
+    },
+    {
+      "id": "P5",
+      "overrides": {
+        "collision_lidar_depth_max_m": 0.24,
+        "collision_lidar_yaw_max_dps": 100.0,
+        "lidar_axis_correction_max_error_m": 0.18,
+        "lidar_correction_diagnostic_status_hz": 20.0,
+        "lidar_correction_status_detail": true
+      }
+    },
+    {
+      "id": "P6",
+      "overrides": {
+        "collision_lidar_required": 1,
+        "collision_lidar_yaw_max_dps": 100.0,
+        "lidar_axis_correction_max_error_m": 0.18,
+        "lidar_correction_diagnostic_status_hz": 20.0,
+        "lidar_correction_status_detail": true
+      }
+    },
+    {
+      "id": "P7",
+      "overrides": {
+        "collision_lidar_warning_depth_max_m": 0.26,
+        "collision_lidar_yaw_max_dps": 100.0,
+        "lidar_axis_correction_max_error_m": 0.18,
+        "lidar_correction_diagnostic_status_hz": 20.0,
+        "lidar_correction_status_detail": true
+      }
+    }
+  ],
+  "argument_lists": [
+    {
+      "id": "A01",
+      "profile": "P3",
+      "argv": [
+        "--lidar-processing-worker-process",
+        "--drive-command-max-speed-mps",
+        "1.2",
+        "--linear-scalar",
+        "1.028",
+        "--angular-scalar",
+        "0.99582",
+        "--otos-offset-x",
+        "0.1261",
+        "--otos-offset-y",
+        "-0.0161",
+        "--otos-offset-h",
+        "181",
+        "--lidar-correction-mode",
+        "apply",
+        "--lidar-axis-correction-heading",
+        "--lidar-wall-distance-full-m",
+        "0.44",
+        "--lidar-wall-distance-min-authority",
+        "0.00",
+        "--lidar-wall-distance-min-m",
+        "0.33",
+        "--lidar-axis-correction-max-error-m",
+        "0.14",
+        "--lidar-correction-status-detail",
+        "--lidar-correction-diagnostic-status-hz",
+        "20",
+        "--lidar-axis-trend-window",
+        "5",
+        "--lidar-axis-trend-min-samples",
+        "3",
+        "--lidar-axis-trend-sign-ratio",
+        "0.65",
+        "--lidar-axis-correction-max-step-deg",
+        "0.08",
+        "--unpark-forward-duty-max",
+        "0.58",
+        "--unpark-reverse-duty-max",
+        "0.58",
+        "--lidar-axis-correction-max-step-m",
+        "0.014",
+        "--smart-parking-turn-radius-m",
+        "0.12",
+        "--smart-parking-heading-target-deg",
+        "88.3",
+        "--lidar-axis-correction-max-error-m",
+        "0.18",
+        "--unpark-front-anchor-clearance-m",
+        "0.018",
+        "--unpark-front-wall-min-clearance-m",
+        "0.018",
+        "--smart-parking-reverse-turn-speed-mps",
+        "0.12",
+        "--smart-parking-straight-reverse-speed-mps",
+        "0.14"
+      ]
+    },
+    {
+      "id": "A02",
+      "profile": "P4",
+      "argv": [
+        "--lidar-processing-worker-process",
+        "--drive-command-max-speed-mps",
+        "1.2",
+        "--linear-scalar",
+        "1.028",
+        "--angular-scalar",
+        "0.99582",
+        "--otos-offset-x",
+        "0.1261",
+        "--otos-offset-y",
+        "-0.0161",
+        "--otos-offset-h",
+        "181",
+        "--lidar-correction-mode",
+        "apply",
+        "--lidar-axis-correction-heading",
+        "--lidar-wall-distance-full-m",
+        "0.44",
+        "--lidar-wall-distance-min-authority",
+        "0.00",
+        "--lidar-wall-distance-min-m",
+        "0.33",
+        "--lidar-axis-correction-max-error-m",
+        "0.14",
+        "--lidar-correction-status-detail",
+        "--lidar-correction-diagnostic-status-hz",
+        "20",
+        "--lidar-axis-trend-window",
+        "5",
+        "--lidar-axis-trend-min-samples",
+        "3",
+        "--lidar-axis-trend-sign-ratio",
+        "0.65",
+        "--lidar-axis-correction-max-step-deg",
+        "0.08",
+        "--unpark-forward-duty-max",
+        "0.58",
+        "--unpark-reverse-duty-max",
+        "0.58",
+        "--lidar-axis-correction-max-step-m",
+        "0.014",
+        "--smart-parking-turn-radius-m",
+        "0.12",
+        "--smart-parking-heading-target-deg",
+        "88.3",
+        "--lidar-axis-correction-max-error-m",
+        "0.18",
+        "--unpark-front-anchor-clearance-m",
+        "0.018",
+        "--unpark-front-wall-min-clearance-m",
+        "0.018",
+        "--smart-parking-reverse-turn-speed-mps",
+        "0.12",
+        "--smart-parking-straight-reverse-speed-mps",
+        "0.14",
+        "--collision-lidar-yaw-max-dps",
+        "100"
+      ]
+    },
+    {
+      "id": "A03",
+      "profile": "P4",
+      "argv": [
+        "--lidar-processing-worker-process",
+        "--drive-command-max-speed-mps",
+        "1.2",
+        "--linear-scalar",
+        "1.028",
+        "--angular-scalar",
+        "0.99582",
+        "--otos-offset-x",
+        "0.1261",
+        "--otos-offset-y",
+        "-0.0161",
+        "--otos-offset-h",
+        "181",
+        "--lidar-correction-mode",
+        "apply",
+        "--lidar-axis-correction-heading",
+        "--lidar-wall-distance-full-m",
+        "0.44",
+        "--lidar-wall-distance-min-authority",
+        "0.00",
+        "--lidar-wall-distance-min-m",
+        "0.33",
+        "--lidar-axis-correction-max-error-m",
+        "0.14",
+        "--lidar-correction-status-detail",
+        "--lidar-correction-diagnostic-status-hz",
+        "20",
+        "--lidar-axis-trend-window",
+        "5",
+        "--lidar-axis-trend-min-samples",
+        "3",
+        "--lidar-axis-trend-sign-ratio",
+        "0.65",
+        "--lidar-axis-correction-max-step-deg",
+        "0.08",
+        "--unpark-forward-duty-max",
+        "0.58",
+        "--unpark-reverse-duty-max",
+        "0.58",
+        "--lidar-axis-correction-max-step-m",
+        "0.014",
+        "--smart-parking-turn-radius-m",
+        "0.12",
+        "--smart-parking-heading-target-deg",
+        "88.3",
+        "--lidar-axis-correction-max-error-m",
+        "0.18",
+        "--unpark-front-anchor-clearance-m",
+        "0.018",
+        "--unpark-front-wall-min-clearance-m",
+        "0.018",
+        "--smart-parking-reverse-turn-speed-mps",
+        "0.12",
+        "--smart-parking-straight-reverse-speed-mps",
+        "0.14",
+        "--collision-lidar-yaw-max-dps",
+        "100",
+        "--collision-lidar-active-hard-brake",
+        "--collision-lidar-active-hard-brake-hold-s",
+        "1.0"
+      ]
+    },
+    {
+      "id": "A04",
+      "profile": "P6",
+      "argv": [
+        "--lidar-processing-worker-process",
+        "--drive-command-max-speed-mps",
+        "1.2",
+        "--linear-scalar",
+        "1.028",
+        "--angular-scalar",
+        "0.99582",
+        "--otos-offset-x",
+        "0.1261",
+        "--otos-offset-y",
+        "-0.0161",
+        "--otos-offset-h",
+        "181",
+        "--lidar-correction-mode",
+        "apply",
+        "--lidar-axis-correction-heading",
+        "--lidar-wall-distance-full-m",
+        "0.44",
+        "--lidar-wall-distance-min-authority",
+        "0.00",
+        "--lidar-wall-distance-min-m",
+        "0.33",
+        "--lidar-axis-correction-max-error-m",
+        "0.14",
+        "--lidar-correction-status-detail",
+        "--lidar-correction-diagnostic-status-hz",
+        "20",
+        "--lidar-axis-trend-window",
+        "5",
+        "--lidar-axis-trend-min-samples",
+        "3",
+        "--lidar-axis-trend-sign-ratio",
+        "0.65",
+        "--lidar-axis-correction-max-step-deg",
+        "0.08",
+        "--unpark-forward-duty-max",
+        "0.58",
+        "--unpark-reverse-duty-max",
+        "0.58",
+        "--lidar-axis-correction-max-step-m",
+        "0.014",
+        "--smart-parking-turn-radius-m",
+        "0.12",
+        "--smart-parking-heading-target-deg",
+        "88.3",
+        "--lidar-axis-correction-max-error-m",
+        "0.18",
+        "--unpark-front-anchor-clearance-m",
+        "0.018",
+        "--unpark-front-wall-min-clearance-m",
+        "0.018",
+        "--smart-parking-reverse-turn-speed-mps",
+        "0.12",
+        "--smart-parking-straight-reverse-speed-mps",
+        "0.14",
+        "--collision-lidar-yaw-max-dps",
+        "100",
+        "--collision-lidar-active-hard-brake",
+        "--collision-lidar-active-hard-brake-hold-s",
+        "1.0",
+        "--collision-lidar-window",
+        "5",
+        "--collision-lidar-required",
+        "1"
+      ]
+    },
+    {
+      "id": "A05",
+      "profile": "P4",
+      "argv": [
+        "--lidar-processing-worker-process",
+        "--drive-command-max-speed-mps",
+        "1.2",
+        "--linear-scalar",
+        "1.028",
+        "--angular-scalar",
+        "0.99582",
+        "--otos-offset-x",
+        "0.1261",
+        "--otos-offset-y",
+        "-0.0161",
+        "--otos-offset-h",
+        "181",
+        "--lidar-correction-mode",
+        "apply",
+        "--lidar-axis-correction-heading",
+        "--lidar-wall-distance-full-m",
+        "0.44",
+        "--lidar-wall-distance-min-authority",
+        "0.00",
+        "--lidar-wall-distance-min-m",
+        "0.33",
+        "--lidar-axis-correction-max-error-m",
+        "0.14",
+        "--lidar-correction-status-detail",
+        "--lidar-correction-diagnostic-status-hz",
+        "20",
+        "--lidar-axis-trend-window",
+        "5",
+        "--lidar-axis-trend-min-samples",
+        "3",
+        "--lidar-axis-trend-sign-ratio",
+        "0.65",
+        "--lidar-axis-correction-max-step-deg",
+        "0.08",
+        "--unpark-forward-duty-max",
+        "0.58",
+        "--unpark-reverse-duty-max",
+        "0.58",
+        "--lidar-axis-correction-max-step-m",
+        "0.014",
+        "--smart-parking-turn-radius-m",
+        "0.12",
+        "--smart-parking-heading-target-deg",
+        "88.3",
+        "--lidar-axis-correction-max-error-m",
+        "0.18",
+        "--unpark-front-anchor-clearance-m",
+        "0.018",
+        "--unpark-front-wall-min-clearance-m",
+        "0.018",
+        "--smart-parking-reverse-turn-speed-mps",
+        "0.12",
+        "--smart-parking-straight-reverse-speed-mps",
+        "0.14",
+        "--collision-lidar-yaw-max-dps",
+        "100",
+        "--collision-lidar-active-hard-brake",
+        "--collision-lidar-active-hard-brake-hold-s",
+        "1.0",
+        "--collision-lidar-window",
+        "5",
+        "--collision-lidar-required",
+        "2",
+        "--collision-lidar-warning-depth-max-m",
+        "0.30"
+      ]
+    },
+    {
+      "id": "A06",
+      "profile": "P7",
+      "argv": [
+        "--lidar-processing-worker-process",
+        "--drive-command-max-speed-mps",
+        "1.2",
+        "--linear-scalar",
+        "1.028",
+        "--angular-scalar",
+        "0.99582",
+        "--otos-offset-x",
+        "0.1261",
+        "--otos-offset-y",
+        "-0.0161",
+        "--otos-offset-h",
+        "181",
+        "--lidar-correction-mode",
+        "apply",
+        "--lidar-axis-correction-heading",
+        "--lidar-wall-distance-full-m",
+        "0.44",
+        "--lidar-wall-distance-min-authority",
+        "0.00",
+        "--lidar-wall-distance-min-m",
+        "0.33",
+        "--lidar-axis-correction-max-error-m",
+        "0.14",
+        "--lidar-correction-status-detail",
+        "--lidar-correction-diagnostic-status-hz",
+        "20",
+        "--lidar-axis-trend-window",
+        "5",
+        "--lidar-axis-trend-min-samples",
+        "3",
+        "--lidar-axis-trend-sign-ratio",
+        "0.65",
+        "--lidar-axis-correction-max-step-deg",
+        "0.08",
+        "--unpark-forward-duty-max",
+        "0.58",
+        "--unpark-reverse-duty-max",
+        "0.58",
+        "--lidar-axis-correction-max-step-m",
+        "0.014",
+        "--smart-parking-turn-radius-m",
+        "0.12",
+        "--smart-parking-heading-target-deg",
+        "88.3",
+        "--lidar-axis-correction-max-error-m",
+        "0.18",
+        "--unpark-front-anchor-clearance-m",
+        "0.018",
+        "--unpark-front-wall-min-clearance-m",
+        "0.018",
+        "--smart-parking-reverse-turn-speed-mps",
+        "0.12",
+        "--smart-parking-straight-reverse-speed-mps",
+        "0.14",
+        "--collision-lidar-yaw-max-dps",
+        "100",
+        "--collision-lidar-active-hard-brake",
+        "--collision-lidar-active-hard-brake-hold-s",
+        "1.0",
+        "--collision-lidar-window",
+        "5",
+        "--collision-lidar-required",
+        "2",
+        "--collision-lidar-warning-depth-max-m",
+        "0.26",
+        "--collision-lidar-depth-max-m",
+        "0.22",
+        "--collision-lidar-min-points",
+        "18"
+      ]
+    },
+    {
+      "id": "A07",
+      "profile": "P5",
+      "argv": [
+        "--lidar-processing-worker-process",
+        "--drive-command-max-speed-mps",
+        "1.2",
+        "--linear-scalar",
+        "1.028",
+        "--angular-scalar",
+        "0.99582",
+        "--otos-offset-x",
+        "0.1261",
+        "--otos-offset-y",
+        "-0.0161",
+        "--otos-offset-h",
+        "181",
+        "--lidar-correction-mode",
+        "apply",
+        "--lidar-axis-correction-heading",
+        "--lidar-wall-distance-full-m",
+        "0.44",
+        "--lidar-wall-distance-min-authority",
+        "0.00",
+        "--lidar-wall-distance-min-m",
+        "0.33",
+        "--lidar-axis-correction-max-error-m",
+        "0.14",
+        "--lidar-correction-status-detail",
+        "--lidar-correction-diagnostic-status-hz",
+        "20",
+        "--lidar-axis-trend-window",
+        "5",
+        "--lidar-axis-trend-min-samples",
+        "3",
+        "--lidar-axis-trend-sign-ratio",
+        "0.65",
+        "--lidar-axis-correction-max-step-deg",
+        "0.08",
+        "--unpark-forward-duty-max",
+        "0.58",
+        "--unpark-reverse-duty-max",
+        "0.58",
+        "--lidar-axis-correction-max-step-m",
+        "0.014",
+        "--smart-parking-turn-radius-m",
+        "0.12",
+        "--smart-parking-heading-target-deg",
+        "88.3",
+        "--lidar-axis-correction-max-error-m",
+        "0.18",
+        "--unpark-front-anchor-clearance-m",
+        "0.018",
+        "--unpark-front-wall-min-clearance-m",
+        "0.018",
+        "--smart-parking-reverse-turn-speed-mps",
+        "0.12",
+        "--smart-parking-straight-reverse-speed-mps",
+        "0.14",
+        "--collision-lidar-yaw-max-dps",
+        "100",
+        "--collision-lidar-active-hard-brake",
+        "--collision-lidar-active-hard-brake-hold-s",
+        "1.0",
+        "--collision-lidar-window",
+        "5",
+        "--collision-lidar-required",
+        "2",
+        "--collision-lidar-warning-depth-max-m",
+        "0.30",
+        "--collision-lidar-depth-max-m",
+        "0.24",
+        "--collision-lidar-min-points",
+        "18"
+      ]
+    },
+    {
+      "id": "A08",
+      "profile": "P5",
+      "argv": [
+        "--lidar-processing-worker-process",
+        "--drive-command-max-speed-mps",
+        "1.2",
+        "--linear-scalar",
+        "1.028",
+        "--angular-scalar",
+        "0.99582",
+        "--otos-offset-x",
+        "0.1261",
+        "--otos-offset-y",
+        "-0.0161",
+        "--otos-offset-h",
+        "181",
+        "--lidar-correction-mode",
+        "apply",
+        "--lidar-axis-correction-heading",
+        "--lidar-wall-distance-full-m",
+        "0.44",
+        "--lidar-wall-distance-min-authority",
+        "0.00",
+        "--lidar-wall-distance-min-m",
+        "0.33",
+        "--lidar-axis-correction-max-error-m",
+        "0.14",
+        "--lidar-correction-status-detail",
+        "--lidar-correction-diagnostic-status-hz",
+        "20",
+        "--lidar-axis-trend-window",
+        "5",
+        "--lidar-axis-trend-min-samples",
+        "3",
+        "--lidar-axis-trend-sign-ratio",
+        "0.65",
+        "--lidar-axis-correction-max-step-deg",
+        "0.08",
+        "--unpark-forward-duty-max",
+        "0.58",
+        "--unpark-reverse-duty-max",
+        "0.58",
+        "--lidar-axis-correction-max-step-m",
+        "0.014",
+        "--smart-parking-turn-radius-m",
+        "0.12",
+        "--smart-parking-heading-target-deg",
+        "88.3",
+        "--lidar-axis-correction-max-error-m",
+        "0.18",
+        "--unpark-front-anchor-clearance-m",
+        "0.018",
+        "--unpark-front-wall-min-clearance-m",
+        "0.018",
+        "--smart-parking-reverse-turn-speed-mps",
+        "0.12",
+        "--smart-parking-straight-reverse-speed-mps",
+        "0.14",
+        "--collision-lidar-yaw-max-dps",
+        "100",
+        "--collision-lidar-active-hard-brake",
+        "--collision-lidar-active-hard-brake-hold-s",
+        "1.0",
+        "--collision-lidar-window",
+        "5",
+        "--collision-lidar-required",
+        "2",
+        "--collision-lidar-warning-depth-max-m",
+        "0.30",
+        "--collision-lidar-depth-max-m",
+        "0.24",
+        "--collision-lidar-min-points",
+        "18",
+        "--collision-lidar-strong-single-hard-trigger"
+      ]
+    },
+    {
+      "id": "A09",
+      "profile": "P4",
+      "argv": [
+        "--lidar-processing-worker-process",
+        "--drive-command-max-speed-mps",
+        "1.2",
+        "--linear-scalar",
+        "1.028",
+        "--angular-scalar",
+        "0.99582",
+        "--otos-offset-x",
+        "0.1261",
+        "--otos-offset-y",
+        "-0.0161",
+        "--otos-offset-h",
+        "181",
+        "--lidar-correction-mode",
+        "apply",
+        "--lidar-axis-correction-heading",
+        "--lidar-wall-distance-full-m",
+        "0.44",
+        "--lidar-wall-distance-min-authority",
+        "0.00",
+        "--lidar-wall-distance-min-m",
+        "0.33",
+        "--lidar-axis-correction-max-error-m",
+        "0.14",
+        "--lidar-correction-status-detail",
+        "--lidar-correction-diagnostic-status-hz",
+        "20",
+        "--lidar-axis-trend-window",
+        "5",
+        "--lidar-axis-trend-min-samples",
+        "3",
+        "--lidar-axis-trend-sign-ratio",
+        "0.65",
+        "--lidar-axis-correction-max-step-deg",
+        "0.08",
+        "--unpark-forward-duty-max",
+        "0.58",
+        "--unpark-reverse-duty-max",
+        "0.58",
+        "--lidar-axis-correction-max-step-m",
+        "0.014",
+        "--smart-parking-turn-radius-m",
+        "0.12",
+        "--smart-parking-heading-target-deg",
+        "88.3",
+        "--lidar-axis-correction-max-error-m",
+        "0.18",
+        "--unpark-front-anchor-clearance-m",
+        "0.018",
+        "--unpark-front-wall-min-clearance-m",
+        "0.018",
+        "--smart-parking-reverse-turn-speed-mps",
+        "0.12",
+        "--smart-parking-straight-reverse-speed-mps",
+        "0.14",
+        "--collision-lidar-yaw-max-dps",
+        "100",
+        "--collision-lidar-active-hard-brake",
+        "--collision-lidar-active-hard-brake-hold-s",
+        "1.0",
+        "--collision-lidar-window",
+        "5",
+        "--collision-lidar-required",
+        "2",
+        "--collision-lidar-warning-depth-max-m",
+        "0.30",
+        "--collision-lidar-depth-max-m",
+        "0.22",
+        "--collision-lidar-min-points",
+        "18",
+        "--collision-lidar-strong-single-hard-trigger"
+      ]
+    },
+    {
+      "id": "A10",
+      "profile": "P3",
+      "argv": [
+        "--lidar-processing-worker-process",
+        "--drive-command-max-speed-mps",
+        "1.2",
+        "--linear-scalar",
+        "1.028",
+        "--angular-scalar",
+        "0.99582",
+        "--otos-offset-x",
+        "0.1261",
+        "--otos-offset-y",
+        "-0.0161",
+        "--otos-offset-h",
+        "181",
+        "--lidar-correction-mode",
+        "apply",
+        "--lidar-axis-correction-heading",
+        "--lidar-wall-distance-full-m",
+        "0.44",
+        "--lidar-wall-distance-min-authority",
+        "0.00",
+        "--lidar-wall-distance-min-m",
+        "0.33",
+        "--lidar-axis-correction-max-error-m",
+        "0.14",
+        "--lidar-correction-status-detail",
+        "--lidar-correction-diagnostic-status-hz",
+        "20",
+        "--lidar-axis-trend-window",
+        "5",
+        "--lidar-axis-trend-min-samples",
+        "3",
+        "--lidar-axis-trend-sign-ratio",
+        "0.65",
+        "--lidar-axis-correction-max-step-deg",
+        "0.08",
+        "--unpark-forward-duty-max",
+        "0.58",
+        "--unpark-reverse-duty-max",
+        "0.58",
+        "--lidar-axis-correction-max-step-m",
+        "0.014",
+        "--smart-parking-turn-radius-m",
+        "0.12",
+        "--smart-parking-heading-target-deg",
+        "88.3",
+        "--lidar-axis-correction-max-error-m",
+        "0.18",
+        "--unpark-front-anchor-clearance-m",
+        "0.018",
+        "--unpark-front-wall-min-clearance-m",
+        "0.018",
+        "--smart-parking-reverse-turn-speed-mps",
+        "0.12",
+        "--smart-parking-straight-reverse-speed-mps",
+        "0.14",
+        "--collision-lidar-active-hard-brake",
+        "--collision-persistent-recovery"
+      ]
+    },
+    {
+      "id": "A11",
+      "profile": "P3",
+      "argv": [
+        "--lidar-processing-worker-process",
+        "--drive-command-max-speed-mps",
+        "1.2",
+        "--linear-scalar",
+        "1.028",
+        "--angular-scalar",
+        "0.99582",
+        "--otos-offset-x",
+        "0.1261",
+        "--otos-offset-y",
+        "-0.0161",
+        "--otos-offset-h",
+        "181",
+        "--lidar-correction-mode",
+        "apply",
+        "--lidar-axis-correction-heading",
+        "--lidar-wall-distance-full-m",
+        "0.44",
+        "--lidar-wall-distance-min-authority",
+        "0.00",
+        "--lidar-wall-distance-min-m",
+        "0.33",
+        "--lidar-axis-correction-max-error-m",
+        "0.14",
+        "--lidar-correction-status-detail",
+        "--lidar-correction-diagnostic-status-hz",
+        "20",
+        "--lidar-axis-trend-window",
+        "5",
+        "--lidar-axis-trend-min-samples",
+        "3",
+        "--lidar-axis-trend-sign-ratio",
+        "0.65",
+        "--lidar-axis-correction-max-step-deg",
+        "0.08",
+        "--unpark-forward-duty-max",
+        "0.58",
+        "--unpark-reverse-duty-max",
+        "0.58",
+        "--lidar-axis-correction-max-step-m",
+        "0.014",
+        "--smart-parking-turn-radius-m",
+        "0.12",
+        "--smart-parking-heading-target-deg",
+        "88.3",
+        "--lidar-axis-correction-max-error-m",
+        "0.18",
+        "--unpark-front-anchor-clearance-m",
+        "0.018",
+        "--unpark-front-wall-min-clearance-m",
+        "0.018",
+        "--smart-parking-reverse-turn-speed-mps",
+        "0.12",
+        "--smart-parking-straight-reverse-speed-mps",
+        "0.14",
+        "--collision-lidar-active-hard-brake",
+        "--collision-persistent-recovery",
+        "--navigation-adaptive-corridor-min-lookahead-m",
+        "0.22",
+        "--navigation-adaptive-corridor-max-lookahead-m",
+        "0.32"
+      ]
+    },
+    {
+      "id": "A12",
+      "profile": "P2",
+      "argv": [
+        "--lidar-processing-worker-process",
+        "--drive-command-max-speed-mps",
+        "1.2",
+        "--linear-scalar",
+        "1.028",
+        "--angular-scalar",
+        "0.99582",
+        "--otos-offset-x",
+        "0.1261",
+        "--otos-offset-y",
+        "-0.0161",
+        "--otos-offset-h",
+        "181",
+        "--lidar-correction-mode",
+        "apply",
+        "--lidar-axis-correction-heading",
+        "--lidar-wall-distance-full-m",
+        "0.44",
+        "--lidar-wall-distance-min-authority",
+        "0.00",
+        "--lidar-wall-distance-min-m",
+        "0.33",
+        "--lidar-axis-correction-max-error-m",
+        "0.14",
+        "--lidar-axis-trend-window",
+        "5",
+        "--lidar-axis-trend-min-samples",
+        "3",
+        "--lidar-axis-trend-sign-ratio",
+        "0.65",
+        "--lidar-axis-correction-max-step-deg",
+        "0.08",
+        "--unpark-forward-duty-max",
+        "0.58",
+        "--unpark-reverse-duty-max",
+        "0.58",
+        "--lidar-axis-correction-max-step-m",
+        "0.014",
+        "--smart-parking-turn-radius-m",
+        "0.12",
+        "--smart-parking-heading-target-deg",
+        "88.3",
+        "--lidar-axis-correction-max-error-m",
+        "0.18",
+        "--unpark-front-anchor-clearance-m",
+        "0.018",
+        "--unpark-front-wall-min-clearance-m",
+        "0.018",
+        "--smart-parking-reverse-turn-speed-mps",
+        "0.12",
+        "--smart-parking-straight-reverse-speed-mps",
+        "0.14",
+        "--collision-lidar-active-hard-brake",
+        "--collision-persistent-recovery",
+        "--navigation-adaptive-corridor-min-lookahead-m",
+        "0.22",
+        "--navigation-adaptive-corridor-max-lookahead-m",
+        "0.32"
+      ]
+    },
+    {
+      "id": "A13",
+      "profile": "P1",
+      "argv": [
+        "--lidar-processing-worker-process",
+        "--drive-command-max-speed-mps",
+        "1.2",
+        "--linear-scalar",
+        "1.028",
+        "--angular-scalar",
+        "0.99582",
+        "--otos-offset-x",
+        "0.1261",
+        "--otos-offset-y",
+        "-0.0161",
+        "--otos-offset-h",
+        "181",
+        "--lidar-correction-mode",
+        "apply",
+        "--lidar-axis-correction-heading",
+        "--lidar-wall-distance-full-m",
+        "0.44",
+        "--lidar-wall-distance-min-authority",
+        "0.00",
+        "--lidar-wall-distance-min-m",
+        "0.33",
+        "--lidar-axis-correction-max-error-m",
+        "0.14",
+        "--lidar-axis-trend-window",
+        "5",
+        "--lidar-axis-trend-min-samples",
+        "3",
+        "--lidar-axis-trend-sign-ratio",
+        "0.65",
+        "--lidar-axis-correction-max-step-deg",
+        "0.08",
+        "--unpark-forward-duty-max",
+        "0.58",
+        "--unpark-reverse-duty-max",
+        "0.58",
+        "--lidar-axis-correction-max-step-m",
+        "0.014",
+        "--smart-parking-turn-radius-m",
+        "0.12",
+        "--smart-parking-heading-target-deg",
+        "88.3",
+        "--lidar-axis-correction-max-error-m",
+        "0.12",
+        "--unpark-front-anchor-clearance-m",
+        "0.018",
+        "--unpark-front-wall-min-clearance-m",
+        "0.018",
+        "--smart-parking-reverse-turn-speed-mps",
+        "0.12",
+        "--smart-parking-straight-reverse-speed-mps",
+        "0.14",
+        "--collision-lidar-active-hard-brake",
+        "--collision-persistent-recovery",
+        "--navigation-adaptive-corridor-min-lookahead-m",
+        "0.22",
+        "--navigation-adaptive-corridor-max-lookahead-m",
+        "0.32"
+      ]
+    }
+  ],
+  "runs": [
+    {
+      "run_id": "2026-06-13_19-34-26",
+      "manifest_sha256": "2ce060041b467dde1bf975d02c09ba885dd9ec51298a15c3eccc004fdb4604d6",
+      "arguments": "A01"
+    },
+    {
+      "run_id": "2026-06-13_19-42-35",
+      "manifest_sha256": "33246a79d705c6f6c8b352bd157ca8c1d6aaae215f38792538311384ff9993c9",
+      "arguments": "A01"
+    },
+    {
+      "run_id": "2026-06-13_19-45-29",
+      "manifest_sha256": "875aa19ce18f9200744b2df484bf712e0b1a42a24f610bd107b958112887c804",
+      "arguments": "A01"
+    },
+    {
+      "run_id": "2026-06-13_19-55-04",
+      "manifest_sha256": "d1217a0332123817dc586f87468856950d03600242e26e5f888cf84477c8d8b2",
+      "arguments": "A02"
+    },
+    {
+      "run_id": "2026-06-13_20-00-43",
+      "manifest_sha256": "3da1302063dcf719e71122cdea94a22b4270e05824b6cadad776f0955d1e9b20",
+      "arguments": "A03"
+    },
+    {
+      "run_id": "2026-06-13_20-03-58",
+      "manifest_sha256": "cc703fad520887116b160d40e6c01f3c6efb3379d16ab2189ff89cee4f519215",
+      "arguments": "A04"
+    },
+    {
+      "run_id": "2026-06-13_20-21-49",
+      "manifest_sha256": "3ab6430d27d9e8046de437cde2bf88c1fd10b1e3723c18b1feb8d5b2ce637db0",
+      "arguments": "A05"
+    },
+    {
+      "run_id": "2026-06-13_20-25-51",
+      "manifest_sha256": "0c8247c8f2b723f01d01f86aa82122ce776624c2a547739c618a3a026de9f7d4",
+      "arguments": "A06"
+    },
+    {
+      "run_id": "2026-06-13_20-28-19",
+      "manifest_sha256": "f44f127a4593e8ae136e95cc13896a2503e43bb3581e765b0da6c6bcfe6bccf9",
+      "arguments": "A07"
+    },
+    {
+      "run_id": "2026-06-13_20-52-29",
+      "manifest_sha256": "e1299c41a898432b96e5dd8a9ab05697b37783de93a0bc71c69e01e87a11243a",
+      "arguments": "A08"
+    },
+    {
+      "run_id": "2026-06-13_21-08-51",
+      "manifest_sha256": "cc9ed3697c7e8653c25430b649417021c00c45ebba2f3bb50773e4665b439dc4",
+      "arguments": "A09"
+    },
+    {
+      "run_id": "2026-06-13_22-21-16",
+      "manifest_sha256": "1792421bc8d7a87aa1866645fe2455b612f6ca153d87a7b437e3ad44cc66cc75",
+      "arguments": "A10"
+    },
+    {
+      "run_id": "2026-06-13_22-23-36",
+      "manifest_sha256": "bb8ae19336a08cbd3dd2637601ef0d46387181e1ba99293a764d3465924746db",
+      "arguments": "A10"
+    },
+    {
+      "run_id": "2026-06-13_22-25-17",
+      "manifest_sha256": "a252531f10a91f9ba00fd374b5be5655260f62ed8ff5f4eeb423e280d7e245fb",
+      "arguments": "A10"
+    },
+    {
+      "run_id": "2026-06-13_22-26-55",
+      "manifest_sha256": "924dc8a30f6df9404c758b68586f163927a54ebf377117163432e92f6c0d4147",
+      "arguments": "A10"
+    },
+    {
+      "run_id": "2026-06-13_22-29-32",
+      "manifest_sha256": "6ccec33223d403b0550851a6b8e2eaf2ba8b48e5de8ddf79aae6c921d157a105",
+      "arguments": "A10"
+    },
+    {
+      "run_id": "2026-06-13_22-42-11",
+      "manifest_sha256": "220fb1f7dede6cbbec54a8c85cc49b7078f585884a48120dc41fdeccff5364ed",
+      "arguments": "A10"
+    },
+    {
+      "run_id": "2026-06-13_22-43-32",
+      "manifest_sha256": "80c10dc05ac1ebadb77afc16d886016b2a7d395508659145a4cd735a160e1d53",
+      "arguments": "A10"
+    },
+    {
+      "run_id": "2026-06-13_22-44-47",
+      "manifest_sha256": "411652d60a03680c689ed80f25c0c4369247a9239d8db39ea50f03962a4e9e6b",
+      "arguments": "A10"
+    },
+    {
+      "run_id": "2026-06-13_22-51-58",
+      "manifest_sha256": "ec8b9b633678961587b0badd1e4ba9353cdcf8f2e168914b5ff1e8d34bd87007",
+      "arguments": "A11"
+    },
+    {
+      "run_id": "2026-06-13_22-53-09",
+      "manifest_sha256": "48330a9543563c23423a83f28017e9999bd41b8cb747333751454a4847762bbe",
+      "arguments": "A11"
+    },
+    {
+      "run_id": "2026-06-13_23-05-39",
+      "manifest_sha256": "3fa4cfa116b57ecfd25d34ad503f46d2eb6f1cccc9e4e483b4e5ba13386db228",
+      "arguments": "A11"
+    },
+    {
+      "run_id": "2026-06-13_23-26-26",
+      "manifest_sha256": "69fb21a8c60bc3e85cb32b17da062bc0009817617027c64aada309f44a7e6f7e",
+      "arguments": "A11"
+    },
+    {
+      "run_id": "2026-06-14_17-52-09",
+      "manifest_sha256": "6f823b4aa0aaba9e3b3bf60633532df6e764ce9f44ffd88ff9d519794e4ff0c6",
+      "arguments": "A11"
+    },
+    {
+      "run_id": "2026-06-14_17-56-32",
+      "manifest_sha256": "07018cfe6083c6c0f6ebb58e2dc84c25410559ec57eaf8f370b5eb12fc633d70",
+      "arguments": "A11"
+    },
+    {
+      "run_id": "2026-06-14_17-57-59",
+      "manifest_sha256": "3fd2e8d7d912b209f9d0e79d742b18d61b650310eb625050bd90fb3a6f1853b8",
+      "arguments": "A11"
+    },
+    {
+      "run_id": "2026-06-14_18-00-23",
+      "manifest_sha256": "1ab43d3b7328e82210abf6db4274f09e4a1d3cdb48bb9128c5fe64419e7bca18",
+      "arguments": "A11"
+    },
+    {
+      "run_id": "2026-06-14_18-02-36",
+      "manifest_sha256": "1fecc8ba1e2a0307b81205a9d392c2b0cc2d9a5c772cba8fdec1ceab4dbd9ca8",
+      "arguments": "A11"
+    },
+    {
+      "run_id": "2026-06-14_18-03-41",
+      "manifest_sha256": "24b5cb69a873d60187db9df0a9195b7e26d4376fb40aad3ba1643e0dcaac52f3",
+      "arguments": "A11"
+    },
+    {
+      "run_id": "2026-06-14_18-05-07",
+      "manifest_sha256": "7d2807f6f5192333a265a119a1a4750fd177ef649a7e5d9b5cb7bcdb532c7767",
+      "arguments": "A11"
+    },
+    {
+      "run_id": "2026-06-14_18-16-13",
+      "manifest_sha256": "271f940038397bbdd61979469e65db998bd6c749bdf04c436be54c4f021be8a2",
+      "arguments": "A12"
+    },
+    {
+      "run_id": "2026-06-14_18-18-41",
+      "manifest_sha256": "f38f3f62bd8395e46a9dd3e9386d80b0a61d6bf99267be32858feff2eb017a10",
+      "arguments": "A12"
+    },
+    {
+      "run_id": "2026-06-14_18-20-40",
+      "manifest_sha256": "735fe5f042a5718026e3867de5350d6548cc20642407734f3ff84534cece559d",
+      "arguments": "A12"
+    },
+    {
+      "run_id": "2026-06-14_18-21-50",
+      "manifest_sha256": "ee6bcf4753f834ed647eba95e896fe1f71c1b772754003bf127c93f11e80d2a1",
+      "arguments": "A12"
+    },
+    {
+      "run_id": "2026-06-14_18-22-57",
+      "manifest_sha256": "72d075e2c4f001a05bba8acdc10031d0bd002b90af56f28aabed6da85abb2fe3",
+      "arguments": "A12"
+    },
+    {
+      "run_id": "2026-06-14_18-24-55",
+      "manifest_sha256": "791e06f22621d8522c169e4aea654987b2cf4d5c1e666f84883b763a9e28da59",
+      "arguments": "A12"
+    },
+    {
+      "run_id": "2026-06-14_18-26-06",
+      "manifest_sha256": "656eed795e7f8b25afd6f690fc2e7b5caa91cb6f1ed97712e54480a82593ddb9",
+      "arguments": "A12"
+    },
+    {
+      "run_id": "2026-06-14_18-27-19",
+      "manifest_sha256": "15ffbe01ccd543ff6fd04cfbbc25ffec46a9952993a4a2c9778a31b7b4e485e2",
+      "arguments": "A12"
+    },
+    {
+      "run_id": "2026-06-14_18-28-26",
+      "manifest_sha256": "b5458f2e1a07266c66dcd65d40b8c75398a54cb39ce8bda07e354a0a01bda873",
+      "arguments": "A12"
+    },
+    {
+      "run_id": "2026-06-14_18-29-57",
+      "manifest_sha256": "6eb386d0dd1a34c6a1db91d1c4790c179eb2d13fd2d61af3ca0845ca8eb2c2d1",
+      "arguments": "A12"
+    },
+    {
+      "run_id": "2026-06-14_18-31-15",
+      "manifest_sha256": "376947856dd02a63a37bf69ca62b44c8ab4b793cb5a6f1cc83d6db33383b9d73",
+      "arguments": "A12"
+    },
+    {
+      "run_id": "2026-06-14_18-32-59",
+      "manifest_sha256": "10db514bc48124ebb4c3e0ad79a70c575f0993961922540e9476c0e6184fc963",
+      "arguments": "A12"
+    },
+    {
+      "run_id": "2026-06-14_18-34-11",
+      "manifest_sha256": "e56ff0ed9640ab616ef5c5fe052eaf213aa2a1144a498bed1e2142772a8dc40f",
+      "arguments": "A12"
+    },
+    {
+      "run_id": "2026-06-14_18-36-02",
+      "manifest_sha256": "72c4642a996531560f6e9ffc7f52864a051d3b32659e3ce7f323bab4a7073a9c",
+      "arguments": "A12"
+    },
+    {
+      "run_id": "2026-06-14_18-37-31",
+      "manifest_sha256": "b57d71f6f3099e589d40cb7ef90dae681e03bb30cd36af05aa14eeb2476d7bcc",
+      "arguments": "A12"
+    },
+    {
+      "run_id": "2026-06-14_18-39-00",
+      "manifest_sha256": "08905a05c39d05170fccb88f1d69aa119dc25baa77f161eb6bb35fda6c5d8a97",
+      "arguments": "A12"
+    },
+    {
+      "run_id": "2026-06-14_18-40-26",
+      "manifest_sha256": "2d4fb58ae49451d71866c446c6d8146c14f225625daa31b9c32a6cac9a653ca9",
+      "arguments": "A12"
+    },
+    {
+      "run_id": "2026-06-14_18-51-24",
+      "manifest_sha256": "3e20d5178defe655dd24fbb9a83959a38f11b36f202df9c2760d20dc9c93996d",
+      "arguments": "A12"
+    },
+    {
+      "run_id": "2026-06-15_13-10-13",
+      "manifest_sha256": "834b90483c4b6c906158ce59a4328e2d287a8b53834cc627a71ff2eb1c457ffb",
+      "arguments": "A12"
+    },
+    {
+      "run_id": "2026-06-15_13-26-10",
+      "manifest_sha256": "5207229e0268b592b504766baa43a9a4c5bf9ae7f18ddf6f5c94d3b4e6bfbd71",
+      "arguments": "A12"
+    },
+    {
+      "run_id": "2026-06-15_13-28-46",
+      "manifest_sha256": "41a98c36d12e8dea64e6ef6dd5924b1e3f65cf7e0a9739698dfde7e79c7f2d76",
+      "arguments": "A12"
+    },
+    {
+      "run_id": "2026-06-15_13-30-14",
+      "manifest_sha256": "1180d92300be39684e8fed7810a71bf78137ab30de7fc01fa132e09059e091fd",
+      "arguments": "A12"
+    },
+    {
+      "run_id": "2026-06-15_13-31-49",
+      "manifest_sha256": "3075b0a299defe838c74c37d7cdf1a484d4756d8fb0f744e3494efb83eeaee23",
+      "arguments": "A12"
+    },
+    {
+      "run_id": "2026-06-15_13-33-20",
+      "manifest_sha256": "3c1c2d0a02ff319d92135785bfe980a5bd151390ab311d2f63a39f1e99198652",
+      "arguments": "A12"
+    },
+    {
+      "run_id": "2026-06-15_13-40-11",
+      "manifest_sha256": "834dd351554fea37c7da53e7af117b8f2bdbff0f7c512f432edacf39e3e948a2",
+      "arguments": "A13"
+    },
+    {
+      "run_id": "2026-06-15_13-41-29",
+      "manifest_sha256": "f5d53d3fb1247777b3c8eef247371072e109a08e81d37a0f5ab153191072701f",
+      "arguments": "A13"
+    },
+    {
+      "run_id": "2026-06-15_13-43-08",
+      "manifest_sha256": "799f4645d5fcac44f14b371e7b4500c426a59269a57e3546cfec64ff8281795d",
+      "arguments": "A13"
+    },
+    {
+      "run_id": "2026-06-15_13-44-39",
+      "manifest_sha256": "be4031fe1da87d7ddf101ea7d441958991a62828bb6b39ef32bef7ffba2f5475",
+      "arguments": "A13"
+    },
+    {
+      "run_id": "2026-06-15_13-46-26",
+      "manifest_sha256": "6d9c27bae771d319f4de36bff1d7053c8e363abc19ec3b6c371ed22664e08c08",
+      "arguments": "A13"
+    },
+    {
+      "run_id": "2026-06-15_13-47-50",
+      "manifest_sha256": "16df82d3b26cdd04703f68359bc37e92a31a0d07dfcb7a414d9ee19d0ba2b73c",
+      "arguments": "A13"
+    },
+    {
+      "run_id": "2026-06-15_13-49-25",
+      "manifest_sha256": "bbb957e78e0d6a5b2daa6482f2dea1c1f6d4adbdb0468df6553bf5b5adba2008",
+      "arguments": "A13"
+    },
+    {
+      "run_id": "2026-06-15_13-50-35",
+      "manifest_sha256": "0a0942f51e3f7df5b61dd850c3108a593cdb23d214bc854ab28f565a7ed96ea7",
+      "arguments": "A13"
+    },
+    {
+      "run_id": "2026-06-15_13-52-41",
+      "manifest_sha256": "382dc3abce88a44e0609e7bf3cd00231070d8c261b15dbfc786af8bcf8790af2",
+      "arguments": "A13"
+    },
+    {
+      "run_id": "2026-06-15_13-54-01",
+      "manifest_sha256": "c2706f9958529c6f8f45b8375893d710a5161bfcd22ea33e07802814e9ca16c9",
+      "arguments": "A13"
+    },
+    {
+      "run_id": "2026-06-15_13-55-13",
+      "manifest_sha256": "c56aa3045cdbde8500c0cad3f9a5b71a3c94f49775de027f7b1caf063080670c",
+      "arguments": "A13"
+    },
+    {
+      "run_id": "2026-06-15_13-56-56",
+      "manifest_sha256": "3ed8890e888b6a9c37b1a79f08f963edc3b9183fca9fa19ff46e30bf81848e4a",
+      "arguments": "A13"
+    },
+    {
+      "run_id": "2026-06-15_13-59-20",
+      "manifest_sha256": "103edcb626a3e0b5a04bd9b6b4feb2f4b0276426d7c9851d905381202f43b82b",
+      "arguments": "A13"
+    },
+    {
+      "run_id": "2026-06-15_14-00-43",
+      "manifest_sha256": "134633e6989ff740fef8777aae0e1c71368cc716cdc2407b51c349e4fb621229",
+      "arguments": "A13"
+    },
+    {
+      "run_id": "2026-06-15_14-02-11",
+      "manifest_sha256": "4b5a26e57e3e562643a1add72e8b1e16d2b462ae6223920feffc0fa3f7a4c037",
+      "arguments": "A13"
+    },
+    {
+      "run_id": "2026-06-15_14-03-52",
+      "manifest_sha256": "2ba9493b21a87e1c59e2522facc51fb9e6a8aaa23fe10b7187061922836c45e9",
+      "arguments": "A13"
+    },
+    {
+      "run_id": "2026-06-15_14-06-11",
+      "manifest_sha256": "077daf6c1f91d35f1689671496e77a44c665ea7b274140f50636dd099dba048d",
+      "arguments": "A13"
+    },
+    {
+      "run_id": "2026-06-15_14-07-28",
+      "manifest_sha256": "298b637513fe3be3827e5bc2ac3b9c705413ecae902d7c8e491baf739e375b34",
+      "arguments": "A13"
+    },
+    {
+      "run_id": "2026-06-15_14-08-52",
+      "manifest_sha256": "3547ddde576e7f4a85e3bb020ca5186862d7c3dc128b690292d4a2ebb7778901",
+      "arguments": "A13"
+    },
+    {
+      "run_id": "2026-06-15_14-10-03",
+      "manifest_sha256": "0829da96d577fb2b060d7ac1fa0af3ec1180cb21bd40c081e75a9c1168382241",
+      "arguments": "A13"
+    },
+    {
+      "run_id": "2026-06-15_14-11-51",
+      "manifest_sha256": "824e0ba7939005ee3de3b3f12d0a87b02342c02c5f3529ca19ee612554e82f74",
+      "arguments": "A13"
+    },
+    {
+      "run_id": "2026-06-15_14-13-16",
+      "manifest_sha256": "a377a4da084664f61615e6144280966639a6a7c68588d157b6300d070abbb934",
+      "arguments": "A13"
+    },
+    {
+      "run_id": "2026-06-15_15-59-11",
+      "manifest_sha256": "7402864c461b2dc3036aa7196d093edf061d6f5d86c92431039f9ef478dcc625",
+      "arguments": "A13"
+    },
+    {
+      "run_id": "2026-06-15_16-00-27",
+      "manifest_sha256": "95da3d6575014667a933e5f3834f3dc8a2aa2b0dc073979fa786522a809ad698",
+      "arguments": "A13"
+    },
+    {
+      "run_id": "2026-06-15_16-01-59",
+      "manifest_sha256": "8db05b73f0750c5bdeec30e7254a9674477909b800bc3e103f2e08951a0ffe04",
+      "arguments": "A13"
+    },
+    {
+      "run_id": "2026-06-15_16-04-08",
+      "manifest_sha256": "83b96796be90e44da323d5c0292b7bbbf11a118e8f95d788332b3ec09dfbee42",
+      "arguments": "A13"
+    },
+    {
+      "run_id": "2026-06-15_16-06-40",
+      "manifest_sha256": "601e67d7f00cb0bfb3f2888fe50a4fc6ba1c7cd52844db26d6b8f0d08ed6487b",
+      "arguments": "A13"
+    },
+    {
+      "run_id": "2026-06-15_16-08-30",
+      "manifest_sha256": "41891e8b8985c8a94428cb6384d4f8be4b8719cabb395a86eecc94f4ad95aad7",
+      "arguments": "A13"
+    },
+    {
+      "run_id": "2026-06-15_16-10-07",
+      "manifest_sha256": "9feee78718eb9c25942ec1ae284c8659175396aa713320519113d18ebc5fbc0c",
+      "arguments": "A13"
+    },
+    {
+      "run_id": "2026-06-15_16-12-35",
+      "manifest_sha256": "d5a2e43fa0bc3c433e9134a1374cc45218ea0dabeef5cbe2a1b56f7368840669",
+      "arguments": "A13"
+    },
+    {
+      "run_id": "2026-06-15_16-13-55",
+      "manifest_sha256": "862ac65976c00ef160fa81407a7e8778565ee54eac3724aa7e1db6e2e83faf99",
+      "arguments": "A13"
+    },
+    {
+      "run_id": "2026-06-15_16-16-03",
+      "manifest_sha256": "6d80b04dfb98e2b0694399eeb5af704b6d8af161010ebba4f73c56f6a5398fa4",
+      "arguments": "A13"
+    },
+    {
+      "run_id": "2026-06-15_16-17-26",
+      "manifest_sha256": "6dad3145a640d226b3e1e1051df3a0b0cefb9769b7cf8f6fc0f74bcfb6a91f60",
+      "arguments": "A13"
+    },
+    {
+      "run_id": "2026-06-15_16-19-29",
+      "manifest_sha256": "85165f5b384236bf1c11212566555d51082abfd71eda9370ce7be9feffba94e3",
+      "arguments": "A13"
+    },
+    {
+      "run_id": "2026-06-15_16-22-13",
+      "manifest_sha256": "fc517cbf4c209bd499ac14092f2eef352bd41eebc654351695beaef5f4a2ffbf",
+      "arguments": "A13"
+    },
+    {
+      "run_id": "2026-06-15_16-24-20",
+      "manifest_sha256": "4015ac49c0dbeef008a625eb75d795adbc325c969a03822b901921993f84d390",
+      "arguments": "A13"
+    },
+    {
+      "run_id": "2026-06-15_16-26-03",
+      "manifest_sha256": "c342727eaab80cfd917ec678eb7c2364b387b87fdd3257d544563e79b215a3fd",
+      "arguments": "A13"
+    },
+    {
+      "run_id": "2026-06-15_16-29-03",
+      "manifest_sha256": "a6a99142252be8b3093e25b986e8118d349fd1ac8fe87a77d87ae6931a829e10",
+      "arguments": "A13"
+    },
+    {
+      "run_id": "2026-06-15_16-30-14",
+      "manifest_sha256": "e82080cd10c6a1a5a9cad8130545b36050dfff12cade8bcc2422c87e1b4ca6d4",
+      "arguments": "A13"
+    },
+    {
+      "run_id": "2026-06-15_16-32-08",
+      "manifest_sha256": "3c2adf66332a20ee9394ed20c87686ad03edd96bfaf4989ac56cd41acaca0ff7",
+      "arguments": "A13"
+    },
+    {
+      "run_id": "2026-06-15_16-33-26",
+      "manifest_sha256": "a0c008fd2391ca186a63c6ef0816b8d03a15b820b958a43300abed368551a15f",
+      "arguments": "A13"
+    },
+    {
+      "run_id": "2026-06-15_16-35-02",
+      "manifest_sha256": "2c24a94789c6bc90eaa0a3d0df9f0c26cde21bff03389d2b31ae72d5d8cf3673",
+      "arguments": "A13"
+    },
+    {
+      "run_id": "2026-06-15_16-36-19",
+      "manifest_sha256": "08f944d50a9394f9428fb16d35d94cb1f0a2fe789698e08fe55da97c3c89b661",
+      "arguments": "A13"
+    },
+    {
+      "run_id": "2026-06-15_16-38-20",
+      "manifest_sha256": "9857a9ae4016b8de7ef222350654298c2656954095f8b4b02a9a2a6389ec2a44",
+      "arguments": "A13"
+    },
+    {
+      "run_id": "2026-06-15_16-39-46",
+      "manifest_sha256": "47af9851189b99b08cb8e7ed1cdc822d17629753d0b958e72cb59773b0c896b7",
+      "arguments": "A13"
+    },
+    {
+      "run_id": "2026-06-15_16-41-37",
+      "manifest_sha256": "71200213bfa949c87b8544082b3144978b43f20748e8288738ebb17b000f3842",
+      "arguments": "A13"
+    },
+    {
+      "run_id": "2026-06-15_16-43-19",
+      "manifest_sha256": "6f5391c3dc83840527cff6edfdaa10a29f61aa672de2c08a68fb50d56056b92d",
+      "arguments": "A13"
+    },
+    {
+      "run_id": "2026-06-15_16-45-18",
+      "manifest_sha256": "9b5f266b3d19b8d128b045591b4a74eeb24b5c34ec0383e1988b6c1103127658",
+      "arguments": "A13"
+    },
+    {
+      "run_id": "2026-06-15_16-46-48",
+      "manifest_sha256": "f1c50edcab6f4804afd70acb7f9cc47d53bee1408c0ebc4755474532d8d2c7ec",
+      "arguments": "A13"
+    },
+    {
+      "run_id": "2026-06-15_16-48-52",
+      "manifest_sha256": "0d805a9de8b908d24ae71657497be42f04ed7406b0db3191cf90aea921712567",
+      "arguments": "A13"
+    },
+    {
+      "run_id": "2026-06-15_16-50-50",
+      "manifest_sha256": "5f4e78181dc78fc8ef41b06713bf5f4d5292205f92b815182b2f48c7f0ff0400",
+      "arguments": "A13"
+    }
+  ]
+}

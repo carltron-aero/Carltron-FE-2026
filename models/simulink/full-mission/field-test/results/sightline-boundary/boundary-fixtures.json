@@ -1,0 +1,452 @@
+[
+  {
+    "id": "boundary_240mm_90ms",
+    "direction": "CLOCK",
+    "slot": "left_60_50",
+    "color": "GREEN",
+    "speed": 0.65,
+    "silence": [
+      0,
+      0
+    ],
+    "dynamics": [
+      3.0,
+      2.4,
+      1.0,
+      0.01,
+      0.109576,
+      0.107861
+    ],
+    "guard": [
+      1,
+      0.1968,
+      0.03535533905932738,
+      0.01,
+      0.25,
+      2.1
+    ],
+    "visibilityM": 0.58,
+    "cameraLagS": 0.09,
+    "rawRangeM": 0.43,
+    "pixelCamera": true,
+    "blankUntilS": 0,
+    "seed": 26112466,
+    "light": 0.82,
+    "pillars": [
+      {
+        "id": "left_60_50",
+        "color": "GREEN"
+      },
+      {
+        "id": "top_40_100",
+        "color": "GREEN"
+      },
+      {
+        "id": "top_60_0",
+        "color": "RED"
+      },
+      {
+        "id": "right_60_50",
+        "color": "GREEN"
+      }
+    ],
+    "sensorCourse": true,
+    "observer": "competition-ring",
+    "odometryScale": 1.012,
+    "gyroBiasDegS": 0.6,
+    "lidarLatencyS": 0.06,
+    "scanNoiseM": 0.003,
+    "dropBeamFraction": 0.015,
+    "stopAtContact": true,
+    "requireColourEvidence": true,
+    "layoutDraw": {
+      "family": "sightline_confirmation",
+      "case": "late_cw"
+    },
+    "pillarMatrix": {
+      "profile": {
+        "seed": 26112466
+      },
+      "lidarRevealLeadM": 0.55,
+      "cameraRevealLeadM": 0.24,
+      "lidarOnsetS": 0.0,
+      "cameraOnsetS": 0.0
+    },
+    "sightlineCandidate": true
+  },
+  {
+    "id": "boundary_240mm_180ms",
+    "direction": "CLOCK",
+    "slot": "left_60_50",
+    "color": "GREEN",
+    "speed": 0.65,
+    "silence": [
+      0,
+      0
+    ],
+    "dynamics": [
+      3.0,
+      2.4,
+      1.0,
+      0.01,
+      0.109576,
+      0.107861
+    ],
+    "guard": [
+      1,
+      0.1968,
+      0.03535533905932738,
+      0.01,
+      0.25,
+      2.1
+    ],
+    "visibilityM": 0.58,
+    "cameraLagS": 0.18,
+    "rawRangeM": 0.43,
+    "pixelCamera": true,
+    "blankUntilS": 0,
+    "seed": 26112466,
+    "light": 0.82,
+    "pillars": [
+      {
+        "id": "left_60_50",
+        "color": "GREEN"
+      },
+      {
+        "id": "top_40_100",
+        "color": "GREEN"
+      },
+      {
+        "id": "top_60_0",
+        "color": "RED"
+      },
+      {
+        "id": "right_60_50",
+        "color": "GREEN"
+      }
+    ],
+    "sensorCourse": true,
+    "observer": "competition-ring",
+    "odometryScale": 1.012,
+    "gyroBiasDegS": 0.6,
+    "lidarLatencyS": 0.06,
+    "scanNoiseM": 0.003,
+    "dropBeamFraction": 0.015,
+    "stopAtContact": true,
+    "requireColourEvidence": true,
+    "layoutDraw": {
+      "family": "sightline_confirmation",
+      "case": "late_cw"
+    },
+    "pillarMatrix": {
+      "profile": {
+        "seed": 26112466
+      },
+      "lidarRevealLeadM": 0.55,
+      "cameraRevealLeadM": 0.24,
+      "lidarOnsetS": 0.0,
+      "cameraOnsetS": 0.0
+    },
+    "sightlineCandidate": true
+  },
+  {
+    "id": "boundary_280mm_90ms",
+    "direction": "CLOCK",
+    "slot": "left_60_50",
+    "color": "GREEN",
+    "speed": 0.65,
+    "silence": [
+      0,
+      0
+    ],
+    "dynamics": [
+      3.0,
+      2.4,
+      1.0,
+      0.01,
+      0.109576,
+      0.107861
+    ],
+    "guard": [
+      1,
+      0.1968,
+      0.03535533905932738,
+      0.01,
+      0.25,
+      2.1
+    ],
+    "visibilityM": 0.58,
+    "cameraLagS": 0.09,
+    "rawRangeM": 0.43,
+    "pixelCamera": true,
+    "blankUntilS": 0,
+    "seed": 26112466,
+    "light": 0.82,
+    "pillars": [
+      {
+        "id": "left_60_50",
+        "color": "GREEN"
+      },
+      {
+        "id": "top_40_100",
+        "color": "GREEN"
+      },
+      {
+        "id": "top_60_0",
+        "color": "RED"
+      },
+      {
+        "id": "right_60_50",
+        "color": "GREEN"
+      }
+    ],
+    "sensorCourse": true,
+    "observer": "competition-ring",
+    "odometryScale": 1.012,
+    "gyroBiasDegS": 0.6,
+    "lidarLatencyS": 0.06,
+    "scanNoiseM": 0.003,
+    "dropBeamFraction": 0.015,
+    "stopAtContact": true,
+    "requireColourEvidence": true,
+    "layoutDraw": {
+      "family": "sightline_confirmation",
+      "case": "late_cw"
+    },
+    "pillarMatrix": {
+      "profile": {
+        "seed": 26112466
+      },
+      "lidarRevealLeadM": 0.55,
+      "cameraRevealLeadM": 0.28,
+      "lidarOnsetS": 0.0,
+      "cameraOnsetS": 0.0
+    },
+    "sightlineCandidate": true
+  },
+  {
+    "id": "boundary_280mm_180ms",
+    "direction": "CLOCK",
+    "slot": "left_60_50",
+    "color": "GREEN",
+    "speed": 0.65,
+    "silence": [
+      0,
+      0
+    ],
+    "dynamics": [
+      3.0,
+      2.4,
+      1.0,
+      0.01,
+      0.109576,
+      0.107861
+    ],
+    "guard": [
+      1,
+      0.1968,
+      0.03535533905932738,
+      0.01,
+      0.25,
+      2.1
+    ],
+    "visibilityM": 0.58,
+    "cameraLagS": 0.18,
+    "rawRangeM": 0.43,
+    "pixelCamera": true,
+    "blankUntilS": 0,
+    "seed": 26112466,
+    "light": 0.82,
+    "pillars": [
+      {
+        "id": "left_60_50",
+        "color": "GREEN"
+      },
+      {
+        "id": "top_40_100",
+        "color": "GREEN"
+      },
+      {
+        "id": "top_60_0",
+        "color": "RED"
+      },
+      {
+        "id": "right_60_50",
+        "color": "GREEN"
+      }
+    ],
+    "sensorCourse": true,
+    "observer": "competition-ring",
+    "odometryScale": 1.012,
+    "gyroBiasDegS": 0.6,
+    "lidarLatencyS": 0.06,
+    "scanNoiseM": 0.003,
+    "dropBeamFraction": 0.015,
+    "stopAtContact": true,
+    "requireColourEvidence": true,
+    "layoutDraw": {
+      "family": "sightline_confirmation",
+      "case": "late_cw"
+    },
+    "pillarMatrix": {
+      "profile": {
+        "seed": 26112466
+      },
+      "lidarRevealLeadM": 0.55,
+      "cameraRevealLeadM": 0.28,
+      "lidarOnsetS": 0.0,
+      "cameraOnsetS": 0.0
+    },
+    "sightlineCandidate": true
+  },
+  {
+    "id": "boundary_320mm_90ms",
+    "direction": "CLOCK",
+    "slot": "left_60_50",
+    "color": "GREEN",
+    "speed": 0.65,
+    "silence": [
+      0,
+      0
+    ],
+    "dynamics": [
+      3.0,
+      2.4,
+      1.0,
+      0.01,
+      0.109576,
+      0.107861
+    ],
+    "guard": [
+      1,
+      0.1968,
+      0.03535533905932738,
+      0.01,
+      0.25,
+      2.1
+    ],
+    "visibilityM": 0.58,
+    "cameraLagS": 0.09,
+    "rawRangeM": 0.43,
+    "pixelCamera": true,
+    "blankUntilS": 0,
+    "seed": 26112466,
+    "light": 0.82,
+    "pillars": [
+      {
+        "id": "left_60_50",
+        "color": "GREEN"
+      },
+      {
+        "id": "top_40_100",
+        "color": "GREEN"
+      },
+      {
+        "id": "top_60_0",
+        "color": "RED"
+      },
+      {
+        "id": "right_60_50",
+        "color": "GREEN"
+      }
+    ],
+    "sensorCourse": true,
+    "observer": "competition-ring",
+    "odometryScale": 1.012,
+    "gyroBiasDegS": 0.6,
+    "lidarLatencyS": 0.06,
+    "scanNoiseM": 0.003,
+    "dropBeamFraction": 0.015,
+    "stopAtContact": true,
+    "requireColourEvidence": true,
+    "layoutDraw": {
+      "family": "sightline_confirmation",
+      "case": "late_cw"
+    },
+    "pillarMatrix": {
+      "profile": {
+        "seed": 26112466
+      },
+      "lidarRevealLeadM": 0.55,
+      "cameraRevealLeadM": 0.32,
+      "lidarOnsetS": 0.0,
+      "cameraOnsetS": 0.0
+    },
+    "sightlineCandidate": true
+  },
+  {
+    "id": "boundary_320mm_180ms",
+    "direction": "CLOCK",
+    "slot": "left_60_50",
+    "color": "GREEN",
+    "speed": 0.65,
+    "silence": [
+      0,
+      0
+    ],
+    "dynamics": [
+      3.0,
+      2.4,
+      1.0,
+      0.01,
+      0.109576,
+      0.107861
+    ],
+    "guard": [
+      1,
+      0.1968,
+      0.03535533905932738,
+      0.01,
+      0.25,
+      2.1
+    ],
+    "visibilityM": 0.58,
+    "cameraLagS": 0.18,
+    "rawRangeM": 0.43,
+    "pixelCamera": true,
+    "blankUntilS": 0,
+    "seed": 26112466,
+    "light": 0.82,
+    "pillars": [
+      {
+        "id": "left_60_50",
+        "color": "GREEN"
+      },
+      {
+        "id": "top_40_100",
+        "color": "GREEN"
+      },
+      {
+        "id": "top_60_0",
+        "color": "RED"
+      },
+      {
+        "id": "right_60_50",
+        "color": "GREEN"
+      }
+    ],
+    "sensorCourse": true,
+    "observer": "competition-ring",
+    "odometryScale": 1.012,
+    "gyroBiasDegS": 0.6,
+    "lidarLatencyS": 0.06,
+    "scanNoiseM": 0.003,
+    "dropBeamFraction": 0.015,
+    "stopAtContact": true,
+    "requireColourEvidence": true,
+    "layoutDraw": {
+      "family": "sightline_confirmation",
+      "case": "late_cw"
+    },
+    "pillarMatrix": {
+      "profile": {
+        "seed": 26112466
+      },
+      "lidarRevealLeadM": 0.55,
+      "cameraRevealLeadM": 0.32,
+      "lidarOnsetS": 0.0,
+      "cameraOnsetS": 0.0
+    },
+    "sightlineCandidate": true
+  }
+]

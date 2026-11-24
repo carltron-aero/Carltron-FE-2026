@@ -1,0 +1,724 @@
+"""Separate Pi motion and mission scheduling, with one owner of the PWM device."""
+import ctypes
+from collections import deque
+import gc
+import json
+import math
+import multiprocessing as mp
+import os
+from pathlib import Path
+import pickle
+import queue
+import sys
+import threading
+import time
+from types import SimpleNamespace
+
+from .optical_veto import veto_command
+from .perception import RobotPerception
+
+
+def measurement_imports():
+    root = Path(__file__).resolve().parents[3] / "tools"
+    for folder in (root / "measurement", root / "localization"):
+        if str(folder) not in sys.path:
+            sys.path.insert(0, str(folder))
+
+
+class LatestPacket:
+    """One trusted local publisher. Copy bytes under a short lock, decode outside it."""
+    def __init__(self, ctx, capacity, *, staged=False):
+        self.buffers = tuple(ctx.RawArray("B", capacity) for _ in range(2 if staged else 1))
+        self.staged = staged
+        self.size = ctx.RawValue("I")
+        self.seq = ctx.RawValue("Q")
+        self.lock = ctx.Lock()
+
+    def put(self, message, timing=None):
+        mark = timing.append if timing is not None else None
+        if mark:
+            mark(time.monotonic())
+        data = pickle.dumps(message, protocol=5)
+        if mark:
+            mark(time.monotonic())
+        generation = self.seq.value + 1
+        buffer = self.buffers[generation % len(self.buffers)]
+        if len(data) > len(buffer):
+            raise ValueError("motion mailbox capacity exceeded")
+        if self.staged:
+            # The reader copies only the committed slot and holds the lock
+            # through that copy. Only this producer can advance the generation.
+            ctypes.memmove(buffer, data, len(data))
+        if mark:
+            mark(time.monotonic())
+        acquired = self.lock.acquire(False) if self.staged else self.lock.acquire(timeout=.003)
+        if mark:
+            mark(time.monotonic())
+        if not acquired:
+            return False
+        try:
+            if not self.staged:
+                ctypes.memmove(buffer, data, len(data))
+            self.size.value = len(data)
+            self.seq.value = generation
+        finally:
+            self.lock.release()
+        return True
+
+    def take(self, previous):
+        if not self.lock.acquire(False):
+            return previous, None
+        try:
+            seq = self.seq.value
+            if seq == previous or not seq:
+                return previous, None
+            data = ctypes.string_at(self.buffers[seq % len(self.buffers)], self.size.value)
+        finally:
+            self.lock.release()
+        return seq, pickle.loads(data)
+
+
+def stopped(reason, prior=None):
+    # Preserve a fixed parking arc's steering on a temporary localization hold.
+    cmd = dict(prior or {})
+    parking = cmd.get("smart_parking") or {}
+    keep = parking.get("state") in ("parking_entry", "parking_final")
+    steer = cmd.get("steering_norm", 0.) if keep else 0.
+    cmd.update(actuation_allowed=False, reason=reason, brake=True, neutral_stop=False,
+               terminal_idle=False, brake_level=1., brake_preserve_steering=keep,
+               target_speed_mps=0., raw_target_speed_mps=0., direct_drive_power=None,
+               steering_norm=steer, steering_deg=cmd.get("steering_deg", 0.) if keep else 0.)
+    return cmd
+
+
+class FieldPose:
+    def __init__(self):
+        from curve_shadow import ShadowFusion
+        from motion_feedback import MotionHistory
+        self.qualify = ShadowFusion.qualified_pose
+        self.history = MotionHistory()
+        self.snapshot = None
+        self.error = None
+        self.control_odometry = None
+
+    def sample(self, now, *, blocking=True, allow_otos_travel=False):
+        snap = self.history.extend(self.snapshot, now)
+        pose = self.qualify(snap, self.error, now, False, allow_otos_travel)
+        pose.motion_sampled_s = time.monotonic()
+        pose.x -= 1.5
+        pose.y -= 1.5
+        pose.h = math.degrees(pose.h)
+        pose.vh = math.degrees(pose.vh)
+        return pose
+
+
+class MotionView:
+    fast_navigation_steering = RobotPerception.fast_navigation_steering
+    _otos_travel_clearance = RobotPerception._otos_travel_clearance
+
+    def __init__(self, args, mailbox, localization_bus=None, optical=None, terminal=None):
+        self.args, self.mailbox = args, mailbox
+        self.localization_bus = localization_bus
+        self.posterior_reader = None
+        if localization_bus is not None:
+            from .localization_process import PosteriorReader
+            self.posterior_reader = PosteriorReader(localization_bus)
+        self.competition_estimator = FieldPose()
+        self.shared = self
+        self.otos = SimpleNamespace(t=0., vh=0.)
+        self.navigation_steering_reference = None
+        self._otos_travel_near_field = None
+        self.seq = self.stop_seq = 0
+        self.frame = {}
+        self.last_cmd = None
+        self.drivebase_applied_motion = None
+        self.cached_led = self.lidar_timing = {}
+        self.optical = optical
+        self.optical_seq = 0
+        self.optical_status = (0., False)
+        self.terminal = terminal
+
+    def veto_reason(self, now):
+        if self.terminal is not None:
+            try:
+                os.read(self.terminal, 1)
+            except BlockingIOError:
+                pass
+            except OSError:
+                return "foreground_supervisor_closed"
+            else:
+                return "foreground_supervisor_closed"
+        if self.optical is not None:
+            self.optical_seq, status = self.optical.take(self.optical_seq)
+            if status is not None:
+                self.optical_status = status
+            deadline, danger = self.optical_status
+            if danger:
+                return "external_optical_clearance"
+            if self.args.external_optical_require_fresh and now > deadline:
+                return "external_optical_pose_stale"
+        return ""
+
+    def drive_command_for_actuation(self, args=None):
+        # RobotPerception's tracking law calls shared.drive_command_for_actuation(args)
+        # once for the authorized command before projecting onto its fixed reference.
+        if args is not None:
+            return dict(self.frame["command"])
+        self.seq, fresh = self.mailbox.take(self.seq)
+        if fresh is not None:
+            self.frame = fresh
+            self.navigation_steering_reference = fresh["reference"]
+            if self.posterior_reader is None:
+                self.competition_estimator.snapshot, self.competition_estimator.error = fresh["estimator"]
+            self._otos_travel_near_field = fresh["clearance"]
+            self.cached_led, self.lidar_timing = fresh["led"]
+        if self.posterior_reader is not None:
+            self.posterior_reader.refresh(self.competition_estimator)
+        now = time.monotonic()
+        f = self.frame
+        reason = self.veto_reason(now)
+        if reason:
+            return veto_command(stopped(reason, self.last_cmd), reason)
+        if not f or now < f["issued"] or now > f["valid_until"]:
+            return stopped("mission_command_expired", self.last_cmd)
+        if f["stop_seq"] != self.stop_seq:
+            self.stop_seq = f["stop_seq"]
+            return dict(f["last_stop"])
+        cmd = f["command"]
+        if cmd.get("actuation_allowed") and "plan_deadline" in f and now > f["plan_deadline"]:
+            return stopped("mission_plan_expired", self.last_cmd)
+        if cmd.get("actuation_allowed") and not (
+            self.navigation_steering_reference and cmd.get("source") == "navigation"
+            and cmd.get("reason") == "ok" and not cmd.get("allow_reverse")
+            and not cmd.get("brake") and cmd.get("target_speed_mps", 0.) > 0.
+        ):
+            try:
+                # The local sensor may have failed since the last mission decision.
+                parking = cmd.get("smart_parking") or {}
+                arc = (parking.get("state") in ("parking_entry", "parking_final")
+                       and cmd.get("reason") == "ok" and cmd.get("target_speed_mps", 0.) < 0.
+                       and cmd.get("steering_norm"))
+                pose = self.competition_estimator.sample(now, allow_otos_travel=bool(
+                    self.args.navigation_otos_travel_fallback and arc))
+                if arc and pose.otos_travel_mode and pose.otos_map_travel_m > .10:
+                    raise ValueError("parking arc OTOS travel budget exhausted")
+            except ValueError as exc:
+                return stopped(str(exc), cmd)
+        self.last_cmd = RobotPerception.drive_command_for_actuation(self)
+        self.last_cmd["mission_generation"] = self.seq
+        self.last_cmd["mission_transfer_age_ms"] = (now-f["issued"])*1000
+        return self.last_cmd
+
+    def update_otos(self, pose):
+        if self.localization_bus is not None:
+            self.localization_bus.otos(pose)
+        self.competition_estimator.history.observe(pose)
+        self.otos = pose
+
+    def drive_feedback_pose(self, pose):
+        estimator = self.competition_estimator
+        snap = estimator.snapshot
+        if not snap or estimator.error or pose.otos_status_raw & 0x80:
+            return None
+        health = snap.get("translation_quality") or {}
+        if (estimator.history.points and health.get("translation_used")
+                and snap["last_source"] >= estimator.history.fault_t):
+            return pose
+        if health.get("state") == "bridging" and health.get("map_backed_translation"):
+            try:
+                state = estimator.sample(time.monotonic())
+            except ValueError:
+                return None
+            state.speed_source = "gyro_lidar_forward"
+            return state
+        return None
+
+    def cached_payload(self):
+        return self.cached_led
+
+    def timing_snapshot(self):
+        return self.lidar_timing
+
+    # The parent publishes the original trace and full telemetry on receipt.
+    def update_drive_actuation_status(self, *args, **kwargs):
+        pass
+
+    update_drivebase_telemetry = update_drive_actuation_status
+    record_timing = update_drive_actuation_status
+
+
+class MemoryOutputs:
+    """No device handles. The ordinary DriveBase controller and writer run against this sink."""
+    PWM1_PATH, PWM2_PATH, PWM3_PATH = "led", "reverse", "forward"
+
+    def __init__(self):
+        self.steering = None
+
+    def set_steering_angle(self, angle):
+        changed = angle != self.steering
+        self.steering = angle
+        return changed
+
+    def unused(self, *args, **kwargs):
+        pass
+
+    setup_pwm_servo = setup_pwm_led = setup_pwm_drive = cleanup_pwm_servo = unused
+    set_drive = set_drive_brake = set_led = brake = coast = write = start = stop = unused
+
+
+class RawHistory:
+    def __init__(self, channel):
+        self.channel = channel
+        self.drops = self.pending = 0
+
+    def submit(self, record):
+        item = dict(record, dropped_status_bits=self.pending)
+        try:
+            self.channel.put_nowait(item)
+        except queue.Full:
+            self.pending |= record["status"] & 0xc2
+            self.drops += 1
+        else:
+            self.pending = 0
+
+
+def run_motion(args, mailbox, applied, raw, traces, shutdown, heartbeat, shutdown_report, replay=None,
+               localization_bus=None, optical=None, terminal_fd=None, control_cpu=None):
+    from perception_web_test import DriveControlThread, OTOSThread
+    measurement_imports()
+    sys.setswitchinterval(.0005)
+    drive_enabled = args.enable_drive_control
+    if replay is not None and drive_enabled:
+        raise ValueError("Recorded input requires memory outputs")
+    shared_interpreter = args.lab_motion_shared_interpreter
+    if shared_interpreter and drive_enabled:
+        raise ValueError("Shared-interpreter timing rehearsal requires memory outputs")
+    if control_cpu is not None:
+        os.sched_setaffinity(0, {control_cpu})
+    terminal = terminal_fd.detach() if terminal_fd is not None else None
+    view = MotionView(args, mailbox, localization_bus, optical, terminal)
+    drive = DriveControlThread(args, view)
+    drive.simulated_io = None if drive_enabled else MemoryOutputs()
+    drive.remote_log_queue = traces
+    history = RawHistory(raw)
+    reader = OTOSThread(args, view, drive, history)
+    if replay is not None:
+        reader.thread = threading.Thread(target=replay.feed, args=(reader,), name="recorded-otos", daemon=True)
+    parent = None if shared_interpreter else mp.parent_process()
+    # Exclude the static import graph from later full collections in the owner.
+    if not shared_interpreter:
+        from . import drivebase
+        gc.collect()
+        gc.freeze()
+    slow_collections = deque(maxlen=128)
+    collection_start = 0.
+    def measure_collection(phase, info):
+        nonlocal collection_start
+        stamp = time.monotonic()
+        if phase == "start":
+            collection_start = stamp
+        elif collection_start and stamp-collection_start > .002:
+            slow_collections.append((collection_start, stamp, info["generation"]))
+    gc.callbacks.append(measure_collection)
+    reader.start()
+    drive.thread.start()
+    try:
+        while not shutdown.wait(.01) and (parent is None or parent.is_alive()):
+            if not drive.thread.is_alive() or not reader.thread.is_alive():
+                raise RuntimeError("motion IO thread exited")
+            if drive.telemetry_command:
+                heartbeat.value = drive.telemetry_command[0]
+            if drive.db is not None:
+                if drive.telemetry_command and not drive.db.control_threads_alive():
+                    raise RuntimeError("DriveBase control or actuator writer exited")
+                applied.put((*drive.db.applied_motion_and_brake_since(), time.monotonic()))
+    finally:
+        drive.stop()
+        reader.stop()
+        if terminal is not None:
+            os.close(terminal)
+        gc.callbacks.remove(measure_collection)
+        # Leave disk writes to the parent so recording I/O cannot hold up the motion owner at shutdown.
+        shutdown_report.put(dict(simulated_outputs=not drive_enabled, sensor_drops=history.drops,
+            shared_interpreter=shared_interpreter, slow_collections=list(slow_collections),
+            trace_drops=drive.drive_log_dropped_rows, received_generation=view.seq,
+            terminal_supervisor=terminal is not None, optical_source_updates=view.optical_seq,
+            optical_pose_seen=view.optical_status[0] > 0,
+            last_control_tick=heartbeat.value))
+
+
+def run_optical_source(args, mailbox, shutdown):
+    from .optical_veto import OpticalVeto
+    veto = OpticalVeto(args.external_optical_url, args.external_optical_key_file,
+                       args.external_optical_require_fresh)
+    try:
+        veto.start()
+        last = None
+        parent = mp.parent_process()
+        while not shutdown.wait(.005) and parent.is_alive():
+            status = veto.status
+            if status != last and mailbox.put(status):
+                last = status
+    finally:
+        veto.stop()
+
+
+class CompetitionMotion:
+    def __init__(self, args, perception, logger, raw_capture, optical_veto, *, replay=None):
+        ctx = mp.get_context("spawn")
+        if replay is not None and args.enable_drive_control:
+            raise ValueError("Recorded input requires memory outputs")
+        self.replay = replay
+        self.args, self.perception, self.logger = args, perception, logger
+        requested_cpu = os.getenv("CARLTRON_CONTROL_CPU")
+        self.control_cpu = None if requested_cpu is None else int(requested_cpu)
+        if self.control_cpu is not None:
+            # Validate the placement before spawning the actuator owner. Its
+            # siblings inherit the launcher affinity and keep doing background work there.
+            inherited = os.sched_getaffinity(0)
+            os.sched_setaffinity(0, {self.control_cpu})
+            os.sched_setaffinity(0, inherited)
+        self.raw_capture = raw_capture
+        self.mailbox = LatestPacket(ctx, 512*1024, staged=True)
+        self.applied = LatestPacket(ctx, 256)
+        self.raw, self.traces = ctx.Queue(2048), ctx.Queue(512)
+        self.shutdown = ctx.Event()
+        self.heartbeat = ctx.RawValue("d")
+        self.shutdown_report = LatestPacket(ctx, 16 * 1024)
+        self.report = Path(args.drive_debug_log).parent / "motion-owner.json" if args.drive_debug_log else Path(args.log_root) / "motion-owner.json"
+        self.report.parent.mkdir(parents=True, exist_ok=True)
+        self.inline = args.lab_motion_shared_interpreter
+        self.optical_process = None
+        self.optical_mailbox = None
+        if optical_veto is not None and not self.inline:
+            # Process.start() releases its argument references before the child
+            # necessarily opens the named semaphore on Linux.
+            self.optical_mailbox = LatestPacket(ctx, 256)
+            self.optical_process = ctx.Process(target=run_optical_source,
+                args=(args, self.optical_mailbox, self.shutdown), name="competition-optical-veto")
+        terminal = None
+        if replay is None and not self.inline and perception.shared.terminal_control_fd is not None:
+            from multiprocessing.reduction import DupFd
+            terminal = DupFd(perception.shared.terminal_control_fd)
+        factory = threading.Thread if self.inline else ctx.Process
+        self.process = factory(target=run_motion, args=(args, self.mailbox, self.applied, self.raw, self.traces,
+                                     self.shutdown, self.heartbeat, self.shutdown_report, replay,
+                                     getattr(perception.competition_estimator, "bus", None), self.optical_mailbox,
+                                     terminal, self.control_cpu),
+                               name="competition-motion")
+        if self.inline:
+            self.process.daemon = True
+        self.finish = threading.Event()
+        self.raw_finished = threading.Event()
+        self.pose_condition = threading.Condition()
+        self.observed_poses = deque(maxlen=512)
+        self.observation_drops = 0
+        self.estimator_ingress_age_ms = deque(maxlen=100000)
+        self.threads = []
+        self.stop_seq = 0
+        self.last_stop = None
+        self.previous_enabled = True
+        self.synthetic_reference = None
+        self.last_applied = ("", 0., None, 0.)
+        self.applied_seq = 0
+        self.led = ({}, {})
+        self.led_t = -math.inf
+        self.bench_start = None
+        self.bench_trace_pauses = set()
+        self.publications = deque(maxlen=30000)
+        self.authority_stages = deque(maxlen=30000)
+        self.mailbox_stages = deque(maxlen=30000)
+        self.parent_gc_pauses = deque(maxlen=256)
+        self.parent_gc_start = 0.
+        self.parent_gc_callback = self._observe_parent_gc
+        self.defer_parent_gc = not self.inline
+        self.restore_parent_gc = False
+
+    def start(self):
+        self.logger._open_drive_debug_log()
+        self.process.start()
+        self.started = time.monotonic()
+        gc.callbacks.append(self.parent_gc_callback)
+        if self.optical_process is not None:
+            self.optical_process.start()
+        if self.args.enable_drive_control or self.replay is not None:
+            self.perception.shared.drivebase_applied_motion = self.read_applied_motion
+            self.perception.shared.drivebase_brake_since = self.read_brake_since
+        for fn in (self._raw_loop, self._pose_observer_loop, self._trace_loop, self._publish_loop):
+            thread = threading.Thread(target=fn, name=fn.__name__, daemon=True)
+            self.threads.append(thread)
+            thread.start()
+        # Cyclic collection can pause every parent thread, including authority
+        # publication. The child actuator and recorder retain their own GC.
+        self.restore_parent_gc = self.defer_parent_gc and gc.isenabled()
+        if self.restore_parent_gc:
+            gc.disable()
+
+    def _read_applied_receipt(self):
+        self.applied_seq, receipt = self.applied.take(self.applied_seq)
+        if receipt is not None:
+            self.last_applied = receipt
+        return self.last_applied
+
+    def read_applied_motion(self):
+        return self._read_applied_receipt()[:2]
+
+    def read_brake_since(self, now):
+        mode, _, brake_since, observed = self._read_applied_receipt()
+        if mode == "brake" and 0 <= now-observed <= .040:
+            return brake_since
+        return None
+
+    def _observe_parent_gc(self, phase, info):
+        now = time.monotonic()
+        if phase == "start":
+            self.parent_gc_start = now
+        elif self.parent_gc_start and now-self.parent_gc_start > .002:
+            self.parent_gc_pauses.append((self.parent_gc_start, now, info["generation"]))
+
+    def _publish(self):
+        p = self.perception
+        began = time.monotonic()
+        cpu = time.thread_time()
+        timing = []
+        command, reference = p.shared.motion_authority_for_actuation(self.args, timing)
+        checked = time.monotonic()
+        now = timing[0]
+        worker = p.competition_estimator.worker
+        snapshot, error = None, None
+        if worker is not None and not hasattr(p.competition_estimator, "bus"):
+            with worker.lock:
+                snapshot, error = worker.snapshot, worker.error
+        if not self.args.enable_drive_control and self.replay is None and worker is not None:
+            # Drive-disabled Pi rehearsal uses the actual bay orientation and a fixed
+            # nearby path. Only the process with a memory-only device sink sees it.
+            if self.synthetic_reference is None:
+                from .navigation_steering import SteeringPath, SteeringReference
+                pose = p.competition_estimator.sample(now)
+                h = math.radians(pose.h)
+                self.synthetic_reference = []
+                for n in range(64):
+                    bend = .5*math.sin(2*math.pi*n/64)
+                    points = [dict(x=pose.x+math.cos(h)*d-math.sin(h)*bend*d*d,
+                                   y=pose.y+math.sin(h)*d+math.cos(h)*bend*d*d, distance_m=d)
+                              for d in (i*.025 for i in range(56))]
+                    path = SteeringPath.from_navigation(dict(path=points, straightness_metrics={}, lookahead_distance_m=.34))
+                    self.synthetic_reference.append(SteeringReference(path, 0., .05))
+                self.bench_start = time.monotonic()
+                p.competition_estimator.inhibited_bench_start = self.bench_start
+            command = dict(source="navigation", reason="ok", enabled=True, actuation_allowed=True,
+                           t=now, published_t=now, target_speed_mps=.7, raw_target_speed_mps=.7,
+                           steering_norm=0., steering_deg=0.)
+            elapsed = max(0., now-self.bench_start)
+            if 6.0 <= elapsed < 6.15:
+                # The normal owner must expire its mission authority while the publisher is silent.
+                return
+            reference = (now, self.synthetic_reference[int(elapsed*64) % 64])
+        enabled = bool(command.get("actuation_allowed"))
+        if not enabled and self.previous_enabled:
+            self.stop_seq += 1
+            self.last_stop = command
+        self.previous_enabled = enabled
+        # Bound both the original plan and the authority/safety heartbeat.
+        valid_until = now+.06
+        plan_deadline = valid_until
+        if enabled:
+            plan_deadline = command["t"]+self.args.drive_control_command_timeout_s
+            deadman = command.get("deadman") or {}
+            if "age_ms" in deadman:  # remaining time returned by _simple_drive_deadman
+                valid_until = min(valid_until, deadman["t"]+deadman["age_ms"]*.001)
+        before_write = time.monotonic()
+        mailbox_timing = []
+        published = self.mailbox.put(dict(issued=now, valid_until=valid_until, plan_deadline=plan_deadline,
+            command=command, reference=reference, estimator=(snapshot, error),
+            clearance=p._otos_travel_near_field, led=self.led, stop_seq=self.stop_seq, last_stop=self.last_stop),
+            timing=mailbox_timing)
+        finished = time.monotonic()
+        self.mailbox_stages.append((*mailbox_timing, finished, self.mailbox.seq.value, published))
+        self.publications.append((now, finished, published))
+        self.authority_stages.append((began, now, checked, before_write, finished, time.thread_time()-cpu,
+                                      self.mailbox.seq.value, "published" if published else "mailbox_timeout"))
+
+    def _update_led(self):
+        p = self.perception
+        now = time.monotonic()
+        if now - self.led_t >= .15:
+            payload = p.shared.cached_payload() or {}
+            nav = payload.get("navigation") or {}
+            led = dict(competition_start=payload.get("competition_start"),
+                       navigation={k: nav.get(k) for k in ("color_confirmation","hold_reason")})
+            self.led = led, {"lidar_scan_arrival": p.shared.timing_snapshot().get("lidar_scan_arrival", {})}
+            self.led_t = now
+
+    def _publish_loop(self):
+        if self.control_cpu is not None:
+            os.sched_setaffinity(0, {self.control_cpu})
+        period = 1/self.args.drive_control_rate
+        deadline = time.monotonic()
+        while not self.shutdown.is_set():
+            try:
+                self._publish()
+            except ValueError as exc:
+                if self.args.enable_drive_control:
+                    print(f"Motion publication rejected: {exc}", file=sys.stderr, flush=True)
+            deadline += period
+            self.shutdown.wait(max(0., deadline-time.monotonic()))
+            deadline = max(deadline, time.monotonic()-period)
+
+    def _raw_loop(self):
+        from .perception import Pose
+        pending = 0
+        while True:
+            try:
+                record = self.raw.get(timeout=.08)
+            except queue.Empty:
+                if self.finish.is_set():
+                    self.raw_finished.set()
+                    with self.pose_condition:
+                        self.pose_condition.notify_all()
+                    return
+                continue
+            if self.replay is not None:
+                self.replay.wait_for_parent(record["received_t"])
+            if self.raw_capture is not None:
+                self.raw_capture.submit(record)
+            pending |= record.get("dropped_status_bits", 0)
+            status = record["status"]
+            if not record["admitted_to_control"]:
+                pending |= status & 0xc2
+                continue
+            pose = Pose(record["received_t"], *record["position_m_deg"], *record["velocity_mps_dps"],
+                        otos_status_raw=status|pending, otos_status_read_s=record["status_t"],
+                        read_started_s=record["started_t"], read_completed_s=record["received_t"])
+            pending = 0
+            if self.args.navigation_otos_travel_fallback:
+                self.perception._near_field_otos.append(pose)
+            self.perception.competition_estimator.add_otos(pose, observe=False)
+            self.estimator_ingress_age_ms.append(1000*(time.monotonic()-pose.t))
+            with self.pose_condition:
+                if len(self.observed_poses) == self.observed_poses.maxlen:
+                    self.observation_drops += 1
+                self.observed_poses.append(pose)
+                self.pose_condition.notify()
+
+    def _pose_observer_loop(self):
+        # A busy shared perception/UI lock or a passive comparison must never
+        # leave fresh samples waiting behind it on the way into the estimator.
+        while True:
+            with self.pose_condition:
+                self.pose_condition.wait_for(lambda: self.observed_poses or self.raw_finished.is_set(), timeout=.1)
+                if not self.observed_poses:
+                    if self.raw_finished.is_set() or self.finish.is_set() and not self.threads[0].is_alive():
+                        return
+                    continue
+                samples = list(self.observed_poses)
+                self.observed_poses.clear()
+            self.perception.shared.update_otos_batch(samples)
+            observer = self.perception.competition_estimator.control_odometry
+            if observer is not None:
+                for pose in samples:
+                    observer.observe(pose)
+
+    def _trace_loop(self):
+        last = None
+        while True:
+            if not self.args.enable_drive_control and self.bench_start is not None:
+                elapsed = time.monotonic()-self.bench_start
+                for start, hold in ((2., .05), (3., .10), (4., .25)):
+                    if elapsed >= start and start not in self.bench_trace_pauses:
+                        self.bench_trace_pauses.add(start)
+                        time.sleep(hold)
+            self._update_led()
+            try:
+                item = self.traces.get(timeout=.08)
+            except queue.Empty:
+                if self.finish.is_set():
+                    return
+                continue
+            _, cmd, _, sample, after, *_ = item
+            metrics = sample[0]
+            t = metrics.get("drive_telemetry_t")
+            if (self.args.enable_drive_control or self.replay is not None) and t is not None and t != last:
+                self.perception.update_drive_actuation_status(cmd, now=after)
+                self.perception.update_drivebase_telemetry(metrics, now=t)
+                last = t
+            if self.logger.drive_log_queue is not None:
+                try:
+                    self.logger.drive_log_queue.put_nowait(item)
+                except queue.Full:
+                    self.logger.drive_log_dropped_rows += 1
+
+    def failed(self):
+        beat = self.heartbeat.value
+        expired = time.monotonic()-(beat or self.started) > (.25 if beat else 12.)
+        return (not self.process.is_alive() or expired or any(not t.is_alive() for t in self.threads)
+                or self.optical_process is not None and not self.optical_process.is_alive())
+
+    def stop(self):
+        unhealthy = self.failed()
+        gc.callbacks.remove(self.parent_gc_callback)
+        self.shutdown.set()
+        if self.optical_process is not None and self.optical_process.pid is not None:
+            self.optical_process.join(timeout=.35)
+            if self.optical_process.is_alive():
+                self.optical_process.terminate()
+                self.optical_process.join(timeout=.35)
+        self.process.join(timeout=.10 if unhealthy else 1.25)
+        forced = self.process.is_alive()
+        if forced and not self.inline:
+            self.process.kill()
+            self.process.join()
+        exitcode = getattr(self.process, "exitcode", None)
+        if self.args.enable_drive_control and (exitcode or forced):
+            # Only after the sole writer has exited. Its last hardware PWM setting
+            # can persist after SIGKILL.
+            from . import hw_pwm
+            hw_pwm.coast()
+        self.finish.set()
+        for thread in self.threads:
+            thread.join(timeout=2)
+        if self.restore_parent_gc:
+            gc.enable()
+        self.perception.shared.drivebase_applied_motion = None
+        self.perception.shared.drivebase_brake_since = None
+        self.logger._close_drive_debug_log()
+        self.raw.close()
+        self.traces.close()
+        _, shutdown_result = self.shutdown_report.take(0)
+        no_report = "Motion owner did not return its shutdown report"
+        result = shutdown_result if shutdown_result is not None else {"shutdown_error": no_report}
+        from statistics import quantiles
+        sent = [end for _, end, ok in self.publications if ok]
+        gaps = sorted((b-a)*1000 for a,b in zip(sent, sent[1:]))
+        result["mission_transfer"] = dict(attempts=len(self.publications), missed_writes=len(self.publications)-len(sent),
+            max_gap_ms=max(gaps, default=None), p99_gap_ms=quantiles(gaps, n=100)[98] if len(gaps)>1 else None,
+            gaps_over_40_ms=[(t, (t-s)*1000) for s,t in zip(sent,sent[1:]) if t-s>.04])
+        self.report.with_name("authority-stages.json").write_text(json.dumps(dict(
+            columns=("began_s","lock_entered_s","checked_s","before_write_s","write_done_s",
+                     "thread_cpu_s","generation","result"), rows=list(self.authority_stages))),
+            encoding="utf-8")
+        self.report.with_name("mailbox-stages.json").write_text(json.dumps(dict(
+            columns=("serialize_start_s", "serialize_end_s", "lock_attempt_s", "lock_return_s",
+                     "commit_end_s", "generation", "published"), rows=list(self.mailbox_stages))),
+            encoding="utf-8")
+        result["parent_memory_collection"] = dict(frozen_objects=gc.get_freeze_count(),
+                                                   paused_during_motion=self.defer_parent_gc,
+                                                   pauses_over_2_ms=list(self.parent_gc_pauses))
+        if sys.platform.startswith("linux"):
+            import resource
+            result["parent_peak_rss_kib"] = resource.getrusage(resource.RUSAGE_SELF).ru_maxrss
+        result.update(observer_history_drops=self.observation_drops, recorder_drops=self.logger.drive_log_dropped_rows)
+        result["control_cpu"] = self.control_cpu
+        if self.estimator_ingress_age_ms:
+            import numpy as np
+            key = ("otos_read_to_parent_history_ms" if hasattr(self.perception.competition_estimator, "bus")
+                   else "otos_read_to_estimator_submit_ms")
+            result[key] = dict(zip(("median", "p95", "p99", "max"),
+                np.percentile(self.estimator_ingress_age_ms, (50, 95, 99, 100)).tolist()))
+        if self.bench_start is not None:
+            result.update(rehearsal_start=self.bench_start, trace_pause_starts=sorted(self.bench_trace_pauses))
+        self.report.write_text(json.dumps(result), encoding="utf-8")
+        if exitcode or forced:
+            raise RuntimeError(f"motion owner failed to shut down cleanly (exit {exitcode})")
+        if shutdown_result is None:
+            raise RuntimeError(no_report)

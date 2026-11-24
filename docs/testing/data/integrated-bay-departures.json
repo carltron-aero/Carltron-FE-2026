@@ -1,0 +1,202 @@
+{
+  "date": "2026-11-19",
+  "field": "Physical car, virtual signs and virtual parking bay",
+  "time_origin": "First enabled drive command above 0.10 m/s. All event times are seconds from that command.",
+  "phase_definitions": {
+    "handoff": "First detailed drive sample in navigation",
+    "passes": "Increments of the full-gate pass counter during navigation",
+    "lane_brake": "Parking-state start timestamp",
+    "parked": "Parked-state timestamp"
+  },
+  "park_target_xy_mm": [
+    1725.5,
+    115.0
+  ],
+  "camera": "Camera 2. X and Y are rear-axle millimetres in field-corner coordinates. Final samples span -0.15 to +0.85 s around the parked event.",
+  "source_analysis_sha256": "84679bdbcfc010e5e31d89e98e6a7426dfb461d8be9431349c9a4a9480624aa6",
+  "runs": [
+    {
+      "run": "international-west50-20261119T051322-39694",
+      "field_observation": "Operator ended the trial during departure.",
+      "requested_duty_limit": 0.33344,
+      "alignment_hold_interval_s": [
+        20.916003,
+        32.7922
+      ],
+      "source_sha256": {
+        "events.jsonl": "04dc4b481fca756efec55841d9b6e69c2c861d2465194e611318e7d18594d743",
+        "drive_debug_commands.csv": "33faf87ce067a7073fb5b730d09b656a4bd611576604eb0ecb38aa8e664039d2",
+        "drive_debug.csv": "ae99f03416a23c3e2fec8979e8fef9611c0d10b5fc6dd229e8f57c3161a04b3a",
+        "replay.json": "13185fee400a1f280c5801c9a06806a1ff60c976e8840974091ecec2de4dab14"
+      },
+      "events_s": {
+        "handoff": null,
+        "passes": [],
+        "lane_brake": null,
+        "parked": null
+      }
+    },
+    {
+      "run": "international-west50-20261119T052003-b569d",
+      "field_observation": "Completed without a reported manual intervention.",
+      "requested_duty_limit": 0.33344,
+      "alignment_hold_interval_s": [
+        6.304,
+        6.398085
+      ],
+      "source_sha256": {
+        "events.jsonl": "c6976de8ad5c6cbfd1fa6967fe02284657ae556c3976a5de2d7c628c0603ca33",
+        "drive_debug_commands.csv": "1533d0a8a0c7cc3b0c666a4efc1297451de1f22e139e429f11e051679bb9ef8e",
+        "drive_debug.csv": "ef7b927c3cd2a81b7911e3b2340cf60a98c702c4806f8115ea7f81b295192984",
+        "replay.json": "4c1c077768da7e4f04ac002a27f17d7b956122e0cbcf27f36f3c0a40959dda78"
+      },
+      "events_s": {
+        "handoff": 6.416804,
+        "passes": [
+          15.895757,
+          27.232387,
+          37.931687
+        ],
+        "lane_brake": 39.439299,
+        "parked": 46.781296
+      },
+      "navigation_applied_duty": {
+        "samples": 327,
+        "maximum": 0.33344
+      },
+      "final_camera_xy_by_time": [
+        [
+          46.668992,
+          1733.5882669016462,
+          115.02527799966353
+        ],
+        [
+          46.764996,
+          1732.5547092668344,
+          117.53950732036041
+        ],
+        [
+          46.861006,
+          1733.4207152279744,
+          118.05770988296717
+        ],
+        [
+          46.973052,
+          1732.335680038801,
+          118.05466254618885
+        ],
+        [
+          47.06902,
+          1732.491976852964,
+          114.95611348337967
+        ],
+        [
+          47.165019,
+          1733.591650564307,
+          117.6724360021901
+        ],
+        [
+          47.261014,
+          1734.2262775563765,
+          116.04757064393641
+        ],
+        [
+          47.373022,
+          1735.019017507039,
+          117.14145297373558
+        ],
+        [
+          47.469011,
+          1731.404712303473,
+          117.74252608973347
+        ],
+        [
+          47.565012,
+          1732.888745242096,
+          115.24753147036739
+        ]
+      ]
+    },
+    {
+      "run": "international-west50-20261119T052114-7ffd2",
+      "field_observation": "Operator nudged the stopped car during bay alignment.",
+      "requested_duty_limit": 0.4,
+      "alignment_hold_interval_s": [
+        6.480219,
+        21.197188
+      ],
+      "source_sha256": {
+        "events.jsonl": "a05f1a4b2d325f12b52f00ad04dcbbe79212410ba5ae0ba7a7452ec8681abd32",
+        "drive_debug_commands.csv": "a3308cd7abfedabd81db6f8e895b68deaa96fa75dae100c05cdb03f148bfef64",
+        "drive_debug.csv": "d8432b62c0a4c342c178b6e6c5aa52c875eaea8607849d97ae6430bfb155a554",
+        "replay.json": "21bbf2152a090cd53ebd2b361191fbaf3a8e020d2dc34ef44ecf08b8a80fce2a"
+      },
+      "events_s": {
+        "handoff": 21.22082,
+        "passes": [
+          31.110718,
+          41.385201,
+          51.409585
+        ],
+        "lane_brake": 54.169896,
+        "parked": 60.385809
+      },
+      "navigation_applied_duty": {
+        "samples": 327,
+        "maximum": 0.33344
+      },
+      "final_camera_xy_by_time": [
+        [
+          60.277118,
+          1732.6065416749354,
+          106.69257788906235
+        ],
+        [
+          60.373143,
+          1731.0811941140341,
+          106.08737306366413
+        ],
+        [
+          60.485136,
+          1733.3613697609999,
+          105.56944876455894
+        ],
+        [
+          60.581119,
+          1731.8282769494328,
+          103.46444618865766
+        ],
+        [
+          60.677146,
+          1732.1268694002101,
+          106.66371211198323
+        ],
+        [
+          60.773132,
+          1731.8614436360417,
+          107.04520485813292
+        ],
+        [
+          60.885126,
+          1731.6497658784895,
+          105.75630470677532
+        ],
+        [
+          60.981119,
+          1733.0497478044783,
+          103.59271619732449
+        ],
+        [
+          61.077112,
+          1733.8224916907623,
+          105.42232652404465
+        ],
+        [
+          61.173134,
+          1733.080065829313,
+          105.8927718474473
+        ]
+      ]
+    }
+  ]
+}

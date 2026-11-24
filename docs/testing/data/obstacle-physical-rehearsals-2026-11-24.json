@@ -1,0 +1,162 @@
+{
+  "configuration": {
+    "direction": "clockwise",
+    "physical_signs": 6,
+    "physical_bay_dividers": true,
+    "forward_speed_ceiling_mps": 0.95,
+    "start_pose": "Preset stationary bay pose",
+    "navigation": "Recorded route and sign map supplied to planner; moving pose, steering and control onboard",
+    "course_to_field_yaw_deg": 90,
+    "preloaded_layout": {
+      "bottom_60_50": "GREEN",
+      "left_40_0": "RED",
+      "left_60_100": "GREEN",
+      "top_60_50": "RED",
+      "right_60_100": "RED",
+      "right_60_0": "SHORT_RED"
+    },
+    "short_red": "Physical short red sign with the passing side for green supplied by the test profile"
+  },
+  "source_comparison_sha256": "661b824715bb2d56be7860ac0200e44691ecfe3bbf68701c64f9c46f5cc35ea2",
+  "clock": "First authorised moving command to confirmed parked; parking stages are relative to the lane stop command",
+  "runs": [
+    {
+      "run": "a1616",
+      "archive_sha256": "13edf19a9ece5388f479ec9c6a0eddb1a1c649ac4bc92813514c099c63f7f16f",
+      "departure_s": 2.728341,
+      "lap_gate_s": [
+        16.151932,
+        23.080856,
+        30.370673
+      ],
+      "lane_stop_s": 31.604972,
+      "parked_s": 37.482302,
+      "lane_stop_to_parked_s": 5.877329,
+      "final_turn_attempts": 1,
+      "observation_holds": 4,
+      "stages_after_lane_stop_s": [
+        [
+          "lap_stop",
+          0.005068,
+          0.145035
+        ],
+        [
+          "parking_entry",
+          0.155276,
+          1.925228
+        ],
+        [
+          "parking_settling",
+          1.93503,
+          2.145043
+        ],
+        [
+          "parking_stage_adjust",
+          2.155036,
+          2.675033
+        ],
+        [
+          "parking_settling",
+          2.685284,
+          2.885026
+        ],
+        [
+          "parking_final",
+          2.89503,
+          5.465029
+        ],
+        [
+          "parking_settling",
+          5.475046,
+          5.875047
+        ]
+      ]
+    },
+    {
+      "run": "8eb24",
+      "archive_sha256": "08ca1986167b586bb57400c4340fd03971dd9e0b13aaf6c38bfa9464417494b4",
+      "departure_s": 2.638329,
+      "lap_gate_s": [
+        16.120831,
+        22.150813,
+        30.260507
+      ],
+      "lane_stop_s": 31.497586,
+      "parked_s": 40.093606,
+      "lane_stop_to_parked_s": 8.59602,
+      "final_turn_attempts": 1,
+      "observation_holds": 4,
+      "stages_after_lane_stop_s": [
+        [
+          "lap_stop",
+          0.012333,
+          0.14235
+        ],
+        [
+          "parking_entry",
+          0.152332,
+          2.082344
+        ],
+        [
+          "parking_settling",
+          2.092334,
+          2.283013
+        ],
+        [
+          "parking_stage_pull_forward",
+          2.292332,
+          3.712337
+        ],
+        [
+          "parking_settling",
+          3.722344,
+          3.892329
+        ],
+        [
+          "parking_staging",
+          3.902333,
+          5.062329
+        ],
+        [
+          "parking_settling",
+          5.07272,
+          5.282335
+        ],
+        [
+          "parking_final",
+          5.292334,
+          8.192339
+        ],
+        [
+          "parking_settling",
+          8.202334,
+          8.592336
+        ]
+      ]
+    }
+  ],
+  "restaging_diagnosis": {
+    "run": "8eb24",
+    "source_member": "drive_debug_commands.csv",
+    "source_trace_sha256": "c6f00a3f80a93563f70481c23b50dae23ba34eddfe89f36393648dca46300d97",
+    "event": "First parking_stage_pull_forward command",
+    "command_monotonic_t_s": 3590.900391773,
+    "pose_x_m_y_m_heading_deg": [
+      0.2999855117643184,
+      -1.1885294462232272,
+      91.43574026005066
+    ],
+    "staging_target_x_m_y_m_heading_deg": [
+      0.28750000000000003,
+      -1.232,
+      90
+    ],
+    "along_error_mm": -43.144,
+    "lateral_error_mm": 13.571,
+    "axial_trim_max_lateral_error_mm": 12.0,
+    "reconstructed_reverse_connector_samples": 21,
+    "reconstructed_reverse_connector_peak_curvature_per_m": 38.697,
+    "connector_curvature_limit_per_m": 3.0
+  },
+  "restaging_method": "Use the first row of the pull-forward state. Resolve the vector from logged pose to target along and across the car's reported heading. The direct reverse connector is reconstructed as a cubic Hermite curve with endpoint tangent magnitudes equal to chord length and reverse tangent directions. Its sampled maximum is a geometry check on that recorded pose."
+}

@@ -1,0 +1,710 @@
+[
+  {
+    "id": "holdout-11736020",
+    "direction": "COUNTER",
+    "slot": "right_60_50",
+    "color": "GREEN",
+    "speed": 0.7,
+    "silence": [
+      0,
+      0
+    ],
+    "dynamics": [
+      3.0,
+      2.4,
+      1.0,
+      0.01,
+      0.109576,
+      0.107861
+    ],
+    "guard": [
+      1,
+      0.1968,
+      0.03535533905932738,
+      0.01,
+      0.25,
+      2.1
+    ],
+    "visibilityM": 0.56,
+    "cameraLagS": 0.1,
+    "rawRangeM": 0.43,
+    "pixelCamera": true,
+    "blankUntilS": 0,
+    "seed": 11736020,
+    "light": 0.68,
+    "pillars": [
+      {
+        "id": "right_60_50",
+        "color": "GREEN"
+      },
+      {
+        "id": "top_40_0",
+        "color": "GREEN"
+      },
+      {
+        "id": "left_60_0",
+        "color": "RED"
+      },
+      {
+        "id": "left_60_100",
+        "color": "RED"
+      }
+    ],
+    "sensorCourse": true,
+    "observer": "competition-ring",
+    "odometryScale": 1.01,
+    "gyroBiasDegS": 0.5,
+    "lidarLatencyS": 0.07,
+    "scanNoiseM": 0.003,
+    "dropBeamFraction": 0.015,
+    "stopAtContact": true
+  },
+  {
+    "id": "holdout-11736021",
+    "direction": "CLOCK",
+    "slot": "left_60_50",
+    "color": "GREEN",
+    "speed": 0.7,
+    "silence": [
+      0,
+      0
+    ],
+    "dynamics": [
+      3.0,
+      2.4,
+      1.0,
+      0.01,
+      0.109576,
+      0.107861
+    ],
+    "guard": [
+      1,
+      0.1968,
+      0.03535533905932738,
+      0.01,
+      0.25,
+      2.1
+    ],
+    "visibilityM": 0.78,
+    "cameraLagS": 0.05,
+    "rawRangeM": 0.43,
+    "pixelCamera": true,
+    "blankUntilS": 0,
+    "seed": 11736021,
+    "light": 0.68,
+    "pillars": [
+      {
+        "id": "left_60_50",
+        "color": "GREEN"
+      },
+      {
+        "id": "top_60_50",
+        "color": "GREEN"
+      },
+      {
+        "id": "right_40_0",
+        "color": "RED"
+      }
+    ],
+    "sensorCourse": true,
+    "observer": "competition-ring",
+    "odometryScale": 1.02,
+    "gyroBiasDegS": 0.8,
+    "lidarLatencyS": 0.04,
+    "scanNoiseM": 0.003,
+    "dropBeamFraction": 0.015,
+    "stopAtContact": true
+  },
+  {
+    "id": "holdout-11736022",
+    "direction": "COUNTER",
+    "slot": "right_60_50",
+    "color": "GREEN",
+    "speed": 0.7,
+    "silence": [
+      0,
+      0
+    ],
+    "dynamics": [
+      3.0,
+      2.4,
+      1.0,
+      0.01,
+      0.109576,
+      0.107861
+    ],
+    "guard": [
+      1,
+      0.1968,
+      0.03535533905932738,
+      0.01,
+      0.25,
+      2.1
+    ],
+    "visibilityM": 0.68,
+    "cameraLagS": 0.05,
+    "rawRangeM": 0.43,
+    "pixelCamera": true,
+    "blankUntilS": 0,
+    "seed": 11736022,
+    "light": 0.68,
+    "pillars": [
+      {
+        "id": "right_60_50",
+        "color": "GREEN"
+      },
+      {
+        "id": "top_60_0",
+        "color": "RED"
+      },
+      {
+        "id": "top_40_100",
+        "color": "RED"
+      },
+      {
+        "id": "left_60_0",
+        "color": "RED"
+      },
+      {
+        "id": "left_40_100",
+        "color": "GREEN"
+      }
+    ],
+    "sensorCourse": true,
+    "observer": "competition-ring",
+    "odometryScale": 1.02,
+    "gyroBiasDegS": 0.8,
+    "lidarLatencyS": 0.07,
+    "scanNoiseM": 0.003,
+    "dropBeamFraction": 0.015,
+    "stopAtContact": true
+  },
+  {
+    "id": "holdout-11736023",
+    "direction": "CLOCK",
+    "slot": "left_60_50",
+    "color": "RED",
+    "speed": 0.7,
+    "silence": [
+      0,
+      0
+    ],
+    "dynamics": [
+      3.0,
+      2.4,
+      1.0,
+      0.01,
+      0.109576,
+      0.107861
+    ],
+    "guard": [
+      1,
+      0.1968,
+      0.03535533905932738,
+      0.01,
+      0.25,
+      2.1
+    ],
+    "visibilityM": 0.68,
+    "cameraLagS": 0.15,
+    "rawRangeM": 0.43,
+    "pixelCamera": true,
+    "blankUntilS": 0,
+    "seed": 11736023,
+    "light": 0.68,
+    "pillars": [
+      {
+        "id": "left_60_50",
+        "color": "RED"
+      },
+      {
+        "id": "top_40_0",
+        "color": "GREEN"
+      },
+      {
+        "id": "right_60_0",
+        "color": "RED"
+      }
+    ],
+    "sensorCourse": true,
+    "observer": "competition-ring",
+    "odometryScale": 1.01,
+    "gyroBiasDegS": -0.5,
+    "lidarLatencyS": 0.05,
+    "scanNoiseM": 0.003,
+    "dropBeamFraction": 0.015,
+    "stopAtContact": true
+  },
+  {
+    "id": "holdout-11736024",
+    "direction": "COUNTER",
+    "slot": "right_60_50",
+    "color": "RED",
+    "speed": 0.7,
+    "silence": [
+      0,
+      0
+    ],
+    "dynamics": [
+      3.0,
+      2.4,
+      1.0,
+      0.01,
+      0.109576,
+      0.107861
+    ],
+    "guard": [
+      1,
+      0.1968,
+      0.03535533905932738,
+      0.01,
+      0.25,
+      2.1
+    ],
+    "visibilityM": 0.56,
+    "cameraLagS": 0.1,
+    "rawRangeM": 0.43,
+    "pixelCamera": true,
+    "blankUntilS": 0,
+    "seed": 11736024,
+    "light": 0.85,
+    "pillars": [
+      {
+        "id": "right_60_50",
+        "color": "RED"
+      },
+      {
+        "id": "top_60_0",
+        "color": "RED"
+      },
+      {
+        "id": "left_40_50",
+        "color": "RED"
+      }
+    ],
+    "sensorCourse": true,
+    "observer": "competition-ring",
+    "odometryScale": 1.01,
+    "gyroBiasDegS": 0.5,
+    "lidarLatencyS": 0.04,
+    "scanNoiseM": 0.003,
+    "dropBeamFraction": 0.015,
+    "stopAtContact": true
+  },
+  {
+    "id": "holdout-11736025",
+    "direction": "CLOCK",
+    "slot": "left_60_50",
+    "color": "GREEN",
+    "speed": 0.7,
+    "silence": [
+      0,
+      0
+    ],
+    "dynamics": [
+      3.0,
+      2.4,
+      1.0,
+      0.01,
+      0.109576,
+      0.107861
+    ],
+    "guard": [
+      1,
+      0.1968,
+      0.03535533905932738,
+      0.01,
+      0.25,
+      2.1
+    ],
+    "visibilityM": 0.56,
+    "cameraLagS": 0.15,
+    "rawRangeM": 0.43,
+    "pixelCamera": true,
+    "blankUntilS": 0,
+    "seed": 11736025,
+    "light": 1.0,
+    "pillars": [
+      {
+        "id": "left_60_50",
+        "color": "GREEN"
+      },
+      {
+        "id": "top_60_50",
+        "color": "GREEN"
+      },
+      {
+        "id": "right_60_50",
+        "color": "RED"
+      }
+    ],
+    "sensorCourse": true,
+    "observer": "competition-ring",
+    "odometryScale": 1.01,
+    "gyroBiasDegS": -0.8,
+    "lidarLatencyS": 0.04,
+    "scanNoiseM": 0.003,
+    "dropBeamFraction": 0.015,
+    "stopAtContact": true
+  },
+  {
+    "id": "holdout-11736026",
+    "direction": "COUNTER",
+    "slot": "right_60_50",
+    "color": "GREEN",
+    "speed": 0.7,
+    "silence": [
+      0,
+      0
+    ],
+    "dynamics": [
+      3.0,
+      2.4,
+      1.0,
+      0.01,
+      0.109576,
+      0.107861
+    ],
+    "guard": [
+      1,
+      0.1968,
+      0.03535533905932738,
+      0.01,
+      0.25,
+      2.1
+    ],
+    "visibilityM": 0.78,
+    "cameraLagS": 0.15,
+    "rawRangeM": 0.43,
+    "pixelCamera": true,
+    "blankUntilS": 0,
+    "seed": 11736026,
+    "light": 0.85,
+    "pillars": [
+      {
+        "id": "right_60_50",
+        "color": "GREEN"
+      },
+      {
+        "id": "top_60_0",
+        "color": "GREEN"
+      },
+      {
+        "id": "top_40_100",
+        "color": "GREEN"
+      },
+      {
+        "id": "left_60_0",
+        "color": "GREEN"
+      }
+    ],
+    "sensorCourse": true,
+    "observer": "competition-ring",
+    "odometryScale": 1.01,
+    "gyroBiasDegS": -0.8,
+    "lidarLatencyS": 0.05,
+    "scanNoiseM": 0.003,
+    "dropBeamFraction": 0.015,
+    "stopAtContact": true
+  },
+  {
+    "id": "holdout-11736027",
+    "direction": "CLOCK",
+    "slot": "left_60_50",
+    "color": "GREEN",
+    "speed": 0.7,
+    "silence": [
+      0,
+      0
+    ],
+    "dynamics": [
+      3.0,
+      2.4,
+      1.0,
+      0.01,
+      0.109576,
+      0.107861
+    ],
+    "guard": [
+      1,
+      0.1968,
+      0.03535533905932738,
+      0.01,
+      0.25,
+      2.1
+    ],
+    "visibilityM": 0.78,
+    "cameraLagS": 0.05,
+    "rawRangeM": 0.43,
+    "pixelCamera": true,
+    "blankUntilS": 0,
+    "seed": 11736027,
+    "light": 0.85,
+    "pillars": [
+      {
+        "id": "left_60_50",
+        "color": "GREEN"
+      },
+      {
+        "id": "top_60_0",
+        "color": "GREEN"
+      },
+      {
+        "id": "top_60_100",
+        "color": "GREEN"
+      },
+      {
+        "id": "right_60_0",
+        "color": "RED"
+      },
+      {
+        "id": "right_60_100",
+        "color": "RED"
+      }
+    ],
+    "sensorCourse": true,
+    "observer": "competition-ring",
+    "odometryScale": 1.02,
+    "gyroBiasDegS": 0.8,
+    "lidarLatencyS": 0.07,
+    "scanNoiseM": 0.003,
+    "dropBeamFraction": 0.015,
+    "stopAtContact": true
+  },
+  {
+    "id": "holdout-11736028",
+    "direction": "COUNTER",
+    "slot": "right_60_50",
+    "color": "RED",
+    "speed": 0.7,
+    "silence": [
+      0,
+      0
+    ],
+    "dynamics": [
+      3.0,
+      2.4,
+      1.0,
+      0.01,
+      0.109576,
+      0.107861
+    ],
+    "guard": [
+      1,
+      0.1968,
+      0.03535533905932738,
+      0.01,
+      0.25,
+      2.1
+    ],
+    "visibilityM": 0.56,
+    "cameraLagS": 0.1,
+    "rawRangeM": 0.43,
+    "pixelCamera": true,
+    "blankUntilS": 0,
+    "seed": 11736028,
+    "light": 0.68,
+    "pillars": [
+      {
+        "id": "right_60_50",
+        "color": "RED"
+      },
+      {
+        "id": "top_40_50",
+        "color": "GREEN"
+      },
+      {
+        "id": "left_40_0",
+        "color": "GREEN"
+      },
+      {
+        "id": "left_60_100",
+        "color": "GREEN"
+      }
+    ],
+    "sensorCourse": true,
+    "observer": "competition-ring",
+    "odometryScale": 1.02,
+    "gyroBiasDegS": 0.8,
+    "lidarLatencyS": 0.05,
+    "scanNoiseM": 0.003,
+    "dropBeamFraction": 0.015,
+    "stopAtContact": true
+  },
+  {
+    "id": "holdout-11736029",
+    "direction": "CLOCK",
+    "slot": "left_60_50",
+    "color": "RED",
+    "speed": 0.7,
+    "silence": [
+      0,
+      0
+    ],
+    "dynamics": [
+      3.0,
+      2.4,
+      1.0,
+      0.01,
+      0.109576,
+      0.107861
+    ],
+    "guard": [
+      1,
+      0.1968,
+      0.03535533905932738,
+      0.01,
+      0.25,
+      2.1
+    ],
+    "visibilityM": 0.68,
+    "cameraLagS": 0.15,
+    "rawRangeM": 0.43,
+    "pixelCamera": true,
+    "blankUntilS": 0,
+    "seed": 11736029,
+    "light": 1.0,
+    "pillars": [
+      {
+        "id": "left_60_50",
+        "color": "RED"
+      },
+      {
+        "id": "top_40_0",
+        "color": "RED"
+      },
+      {
+        "id": "right_60_0",
+        "color": "RED"
+      },
+      {
+        "id": "right_40_100",
+        "color": "GREEN"
+      }
+    ],
+    "sensorCourse": true,
+    "observer": "competition-ring",
+    "odometryScale": 1.01,
+    "gyroBiasDegS": 0.5,
+    "lidarLatencyS": 0.07,
+    "scanNoiseM": 0.003,
+    "dropBeamFraction": 0.015,
+    "stopAtContact": true
+  },
+  {
+    "id": "holdout-11736030",
+    "direction": "COUNTER",
+    "slot": "right_60_50",
+    "color": "GREEN",
+    "speed": 0.7,
+    "silence": [
+      0,
+      0
+    ],
+    "dynamics": [
+      3.0,
+      2.4,
+      1.0,
+      0.01,
+      0.109576,
+      0.107861
+    ],
+    "guard": [
+      1,
+      0.1968,
+      0.03535533905932738,
+      0.01,
+      0.25,
+      2.1
+    ],
+    "visibilityM": 0.68,
+    "cameraLagS": 0.05,
+    "rawRangeM": 0.43,
+    "pixelCamera": true,
+    "blankUntilS": 0,
+    "seed": 11736030,
+    "light": 0.68,
+    "pillars": [
+      {
+        "id": "right_60_50",
+        "color": "GREEN"
+      },
+      {
+        "id": "top_40_50",
+        "color": "GREEN"
+      },
+      {
+        "id": "left_40_50",
+        "color": "RED"
+      }
+    ],
+    "sensorCourse": true,
+    "observer": "competition-ring",
+    "odometryScale": 0.99,
+    "gyroBiasDegS": 0.8,
+    "lidarLatencyS": 0.05,
+    "scanNoiseM": 0.003,
+    "dropBeamFraction": 0.015,
+    "stopAtContact": true
+  },
+  {
+    "id": "holdout-11736031",
+    "direction": "CLOCK",
+    "slot": "left_60_50",
+    "color": "RED",
+    "speed": 0.7,
+    "silence": [
+      0,
+      0
+    ],
+    "dynamics": [
+      3.0,
+      2.4,
+      1.0,
+      0.01,
+      0.109576,
+      0.107861
+    ],
+    "guard": [
+      1,
+      0.1968,
+      0.03535533905932738,
+      0.01,
+      0.25,
+      2.1
+    ],
+    "visibilityM": 0.78,
+    "cameraLagS": 0.05,
+    "rawRangeM": 0.43,
+    "pixelCamera": true,
+    "blankUntilS": 0,
+    "seed": 11736031,
+    "light": 0.85,
+    "pillars": [
+      {
+        "id": "left_60_50",
+        "color": "RED"
+      },
+      {
+        "id": "top_40_0",
+        "color": "RED"
+      },
+      {
+        "id": "top_40_100",
+        "color": "RED"
+      },
+      {
+        "id": "right_40_0",
+        "color": "RED"
+      }
+    ],
+    "sensorCourse": true,
+    "observer": "competition-ring",
+    "odometryScale": 1.02,
+    "gyroBiasDegS": 0.8,
+    "lidarLatencyS": 0.04,
+    "scanNoiseM": 0.003,
+    "dropBeamFraction": 0.015,
+    "stopAtContact": true
+  }
+]

@@ -1,0 +1,1123 @@
+{
+  "schema": "carltron-reverse-arc-geometry-v1",
+  "geometry": {
+    "nominalRadiusM": 0.1099,
+    "fixedCommand": 0.8,
+    "commandMagnitudes": [
+      0.75,
+      0.775,
+      0.8,
+      0.825,
+      0.85
+    ],
+    "negative": {
+      "radiiM": [
+        0.115773,
+        0.11283649999999999,
+        0.10989999999999998,
+        0.107674,
+        0.105448
+      ],
+      "biasM": [
+        -0.002539,
+        -0.008418
+      ]
+    },
+    "positive": {
+      "radiiM": [
+        0.12110499999999999,
+        0.11550250000000001,
+        0.1099,
+        0.1048915,
+        0.099883
+      ],
+      "biasM": [
+        -0.005176,
+        0.006218
+      ]
+    }
+  },
+  "campaigns": [
+    {
+      "version": "v38",
+      "campaign": "parking-precision-4624660d3481",
+      "attempts": 16,
+      "qualifiedEndpoints": 16,
+      "campaignSha256": "762552e12752530f8cc5b136ddc24d3b1fe51d6001f5dd8abdaac13ec428eae0",
+      "summarySha256": "885d167d8b293d295295a132340ffd6e335fb0ce25f97c1812adb95e6bfb660c",
+      "runtimeSha256": "4e5dceb1275e096262e8a512373b54b5b6b0a6f760ac456454d6b09af0fd6675"
+    },
+    {
+      "version": "v39",
+      "campaign": "parking-precision-ec66447c5e87",
+      "attempts": 13,
+      "qualifiedEndpoints": 12,
+      "campaignSha256": "fa6f91406d41f665c729247c68722be9e2dc7471530295811f407bdaa580dde3",
+      "summarySha256": "2bc504d10ce65c8eba5b2e5013526d9e0d04cc0ad99d13106000c84d46e5177a",
+      "runtimeSha256": "818ad11d2679c1219eb589f7c8bc8ec6b4b04e74d006438af70e4d36d6c9755a"
+    }
+  ],
+  "productionGeometry": {
+    "sourceSha256": "22fe59dba1fa94ad4fb5cc8a12a9c56d9b52bfc2720b8ca2cec2df8df4539863",
+    "fixedRadiiM": {
+      "1": 0.109576,
+      "-1": 0.107861
+    },
+    "endpointBiasM": {
+      "1": [
+        -0.005176,
+        0.006218
+      ],
+      "-1": [
+        -0.002539,
+        -0.008418
+      ]
+    }
+  },
+  "observations": [
+    {
+      "campaign": "v38",
+      "trial": "arc-target-01",
+      "attempt": 1,
+      "scenario": "wide",
+      "policy": "fixed",
+      "repeat": 1,
+      "steering": -0.8,
+      "turnRad": -1.6580627893946125,
+      "physicalRadiusM": 0.10989999999999998,
+      "goalM": [
+        -0.11225678612666148,
+        0.12172903931894438
+      ],
+      "measuredEndpointM": [
+        -0.11236452239224758,
+        0.11208463157124719
+      ],
+      "measuredYawRad": -1.6372775294734148,
+      "loggedForecastM": [
+        -0.11202079732028254,
+        0.11106041612796759
+      ],
+      "loggedCostsM": [
+        0.0070622245201093364,
+        0.007945184408126511,
+        0.010671232895396112,
+        0.013316607522968869,
+        0.016196808872441584
+      ],
+      "startFrameId": "2:106287716253900:106288094103600",
+      "endFrameId": "2:106292740221900:106293107410000",
+      "calibrationId": "4d944bd02b58a79e5bbc8465549a58c2af4d447153dc177ba3cd0fe21244f269",
+      "fixedHoldoutRmsMm": 7.1933449953046225,
+      "endpointSpreadMm": 1.7849513774497106,
+      "termination": "measurement_complete"
+    },
+    {
+      "campaign": "v38",
+      "trial": "arc-target-02",
+      "attempt": 1,
+      "scenario": "wide",
+      "policy": "select",
+      "repeat": 1,
+      "steering": -0.75,
+      "turnRad": -1.658062789394613,
+      "physicalRadiusM": 0.115773,
+      "goalM": [
+        -0.11225678612666071,
+        0.1217290393189445
+      ],
+      "measuredEndpointM": [
+        -0.10976397917873962,
+        0.11355325161217221
+      ],
+      "measuredYawRad": -1.6363866103683211,
+      "loggedForecastM": [
+        -0.1178714487821757,
+        0.11744528180512465
+      ],
+      "loggedCostsM": [
+        0.007062224520110004,
+        0.007945184408127021,
+        0.010671232895396225,
+        0.0133166075229688,
+        0.01619680887244145
+      ],
+      "startFrameId": "2:106299204201200:106299560730900",
+      "endFrameId": "2:106304196188100:106304538129300",
+      "calibrationId": "4d944bd02b58a79e5bbc8465549a58c2af4d447153dc177ba3cd0fe21244f269",
+      "fixedHoldoutRmsMm": 7.1933449953046225,
+      "endpointSpreadMm": 0.7948171181384396,
+      "termination": "measurement_complete"
+    },
+    {
+      "campaign": "v38",
+      "trial": "arc-target-03",
+      "attempt": 1,
+      "scenario": "wide",
+      "policy": "select",
+      "repeat": 1,
+      "steering": 0.775,
+      "turnRad": 1.658062789394613,
+      "physicalRadiusM": 0.11550250000000001,
+      "goalM": [
+        -0.11469200891148397,
+        -0.12415049734837187
+      ],
+      "measuredEndpointM": [
+        -0.12201704174859385,
+        -0.11580410510302197
+      ],
+      "measuredYawRad": 1.6356562711589717,
+      "loggedForecastM": [
+        -0.12023897811634184,
+        -0.11935120617671141
+      ],
+      "loggedCostsM": [
+        0.011202843022751794,
+        0.007334988964546542,
+        0.010890134958758485,
+        0.017090131760476742,
+        0.023971560007147025
+      ],
+      "startFrameId": "2:106327284126600:106327650382000",
+      "endFrameId": "2:106332516119700:106332858822100",
+      "calibrationId": "4d944bd02b58a79e5bbc8465549a58c2af4d447153dc177ba3cd0fe21244f269",
+      "fixedHoldoutRmsMm": 7.1933449953046225,
+      "endpointSpreadMm": 2.6098999243609406,
+      "termination": "measurement_complete"
+    },
+    {
+      "campaign": "v38",
+      "trial": "arc-target-04",
+      "attempt": 1,
+      "scenario": "wide",
+      "policy": "fixed",
+      "repeat": 1,
+      "steering": 0.8,
+      "turnRad": 1.658062789394613,
+      "physicalRadiusM": 0.1099,
+      "goalM": [
+        -0.11469200891148416,
+        -0.12415049734837187
+      ],
+      "measuredEndpointM": [
+        -0.11648180491655284,
+        -0.11477008576501618
+      ],
+      "measuredYawRad": 1.6489454435333837,
+      "loggedForecastM": [
+        -0.11465779732028299,
+        -0.11326041612796772
+      ],
+      "loggedCostsM": [
+        0.011202843022751194,
+        0.0073349889645463965,
+        0.010890134958758381,
+        0.017090131760476714,
+        0.023971560007147008
+      ],
+      "startFrameId": "2:106353812055400:106354168581300",
+      "endFrameId": "2:106359108035800:106359451534300",
+      "calibrationId": "4d944bd02b58a79e5bbc8465549a58c2af4d447153dc177ba3cd0fe21244f269",
+      "fixedHoldoutRmsMm": 7.1933449953046225,
+      "endpointSpreadMm": 2.3010841325635196,
+      "termination": "measurement_complete"
+    },
+    {
+      "campaign": "v38",
+      "trial": "arc-target-05",
+      "attempt": 1,
+      "scenario": "midpoint",
+      "policy": "fixed",
+      "repeat": 1,
+      "steering": -0.775,
+      "turnRad": -1.5707963267948961,
+      "physicalRadiusM": 0.11283649999999999,
+      "goalM": [
+        -0.11537550000000046,
+        0.10441849999999991
+      ],
+      "measuredEndpointM": [
+        -0.11619155695556349,
+        0.10394207046430116
+      ],
+      "measuredYawRad": -1.5457292148446096,
+      "loggedForecastM": [
+        -0.11537550000000046,
+        0.10441849999999991
+      ],
+      "loggedCostsM": [
+        0.004152838125908548,
+        0.0,
+        0.004152838125908816,
+        0.007300877515751193,
+        0.010448916905593571
+      ],
+      "startFrameId": "2:106383395950900:106383743755100",
+      "endFrameId": "2:106388547942500:106388919665400",
+      "calibrationId": "4d944bd02b58a79e5bbc8465549a58c2af4d447153dc177ba3cd0fe21244f269",
+      "fixedHoldoutRmsMm": 7.1933449953046225,
+      "endpointSpreadMm": 2.0902193332751855,
+      "termination": "measurement_complete"
+    },
+    {
+      "campaign": "v38",
+      "trial": "arc-target-06",
+      "attempt": 1,
+      "scenario": "midpoint",
+      "policy": "fixed",
+      "repeat": 1,
+      "steering": 0.825,
+      "turnRad": 1.5707963267948966,
+      "physicalRadiusM": 0.1048915,
+      "goalM": [
+        -0.11006750000000037,
+        -0.09867350000000007
+      ],
+      "measuredEndpointM": [
+        -0.11259493740383023,
+        -0.09957009832063722
+      ],
+      "measuredYawRad": 1.5520797465755072,
+      "loggedForecastM": [
+        -0.11006750000000037,
+        -0.09867350000000007
+      ],
+      "loggedCostsM": [
+        0.022929351593536013,
+        0.015006220110340923,
+        0.007083088627145421,
+        0.0,
+        0.007083088627145562
+      ],
+      "startFrameId": "2:106394611918400:106394959726500",
+      "endFrameId": "2:106399795938100:106400171007300",
+      "calibrationId": "4d944bd02b58a79e5bbc8465549a58c2af4d447153dc177ba3cd0fe21244f269",
+      "fixedHoldoutRmsMm": 7.1933449953046225,
+      "endpointSpreadMm": 1.7807754066703383,
+      "termination": "measurement_complete"
+    },
+    {
+      "campaign": "v38",
+      "trial": "arc-target-07",
+      "attempt": 1,
+      "scenario": "midpoint",
+      "policy": "fixed",
+      "repeat": 1,
+      "steering": -0.825,
+      "turnRad": -1.5707963267948966,
+      "physicalRadiusM": 0.107674,
+      "goalM": [
+        -0.11021299999999991,
+        0.09925600000000001
+      ],
+      "measuredEndpointM": [
+        -0.10974815884974302,
+        0.09850113238842771
+      ],
+      "measuredYawRad": -1.5423368114937421,
+      "loggedForecastM": [
+        -0.11021299999999991,
+        0.09925600000000001
+      ],
+      "loggedCostsM": [
+        0.011453715641659902,
+        0.007300877515751287,
+        0.003148039389842672,
+        0.0,
+        0.003148039389842343
+      ],
+      "startFrameId": "2:106406083900500:106406452252000",
+      "endFrameId": "2:106411779899400:106412154797400",
+      "calibrationId": "4d944bd02b58a79e5bbc8465549a58c2af4d447153dc177ba3cd0fe21244f269",
+      "fixedHoldoutRmsMm": 7.1933449953046225,
+      "endpointSpreadMm": 3.2750368886900105,
+      "termination": "measurement_complete"
+    },
+    {
+      "campaign": "v38",
+      "trial": "arc-target-08",
+      "attempt": 1,
+      "scenario": "midpoint",
+      "policy": "fixed",
+      "repeat": 1,
+      "steering": 0.775,
+      "turnRad": 1.5707963267948966,
+      "physicalRadiusM": 0.11550250000000001,
+      "goalM": [
+        -0.12067850000000054,
+        -0.10928450000000009
+      ],
+      "measuredEndpointM": [
+        -0.12133603807900548,
+        -0.1075075090226043
+      ],
+      "measuredYawRad": 1.5505794910911668,
+      "loggedForecastM": [
+        -0.12067850000000054,
+        -0.10928450000000009
+      ],
+      "loggedCostsM": [
+        0.007923131483195012,
+        0.0,
+        0.007923131483195412,
+        0.015006220110341171,
+        0.02208930873748668
+      ],
+      "startFrameId": "2:106419827888400:106420188226100",
+      "endFrameId": "2:106424963871800:106425324883500",
+      "calibrationId": "4d944bd02b58a79e5bbc8465549a58c2af4d447153dc177ba3cd0fe21244f269",
+      "fixedHoldoutRmsMm": 7.1933449953046225,
+      "endpointSpreadMm": 0.9682247730594327,
+      "termination": "measurement_complete"
+    },
+    {
+      "campaign": "v38",
+      "trial": "arc-target-09",
+      "attempt": 1,
+      "scenario": "tight",
+      "policy": "fixed",
+      "repeat": 1,
+      "steering": 0.8,
+      "turnRad": 1.48352986419518,
+      "physicalRadiusM": 0.1099,
+      "goalM": [
+        -0.11284107838877461,
+        -0.08416753488167793
+      ],
+      "measuredEndpointM": [
+        -0.11313290649332369,
+        -0.09172168921490113
+      ],
+      "measuredYawRad": 1.4599387874851604,
+      "loggedForecastM": [
+        -0.11465779732028256,
+        -0.09410358387203244
+      ],
+      "loggedCostsM": [
+        0.02398045739701746,
+        0.016770188269326993,
+        0.010100769139764765,
+        0.006232126235767998,
+        0.008200506948168798
+      ],
+      "startFrameId": "2:106431411839800:106431782272400",
+      "endFrameId": "2:106436499809800:106436874272900",
+      "calibrationId": "4d944bd02b58a79e5bbc8465549a58c2af4d447153dc177ba3cd0fe21244f269",
+      "fixedHoldoutRmsMm": 7.1933449953046225,
+      "endpointSpreadMm": 2.738939571617122,
+      "termination": "measurement_complete"
+    },
+    {
+      "campaign": "v38",
+      "trial": "arc-target-10",
+      "attempt": 1,
+      "scenario": "tight",
+      "policy": "select",
+      "repeat": 1,
+      "steering": 0.825,
+      "turnRad": 1.4835298641951802,
+      "physicalRadiusM": 0.1048915,
+      "goalM": [
+        -0.11284107838877432,
+        -0.08416753488167801
+      ],
+      "measuredEndpointM": [
+        -0.11254870858952744,
+        -0.0873801518775499
+      ],
+      "measuredYawRad": 1.4726802288093213,
+      "loggedForecastM": [
+        -0.10966835617489028,
+        -0.0895316034095841
+      ],
+      "loggedCostsM": [
+        0.023980457397017634,
+        0.01677018826932718,
+        0.010100769139764789,
+        0.006232126235767843,
+        0.008200506948167964
+      ],
+      "startFrameId": "2:106457203789500:106457574317900",
+      "endFrameId": "2:106462355742900:106462731086700",
+      "calibrationId": "4d944bd02b58a79e5bbc8465549a58c2af4d447153dc177ba3cd0fe21244f269",
+      "fixedHoldoutRmsMm": 7.1933449953046225,
+      "endpointSpreadMm": 1.9420148245103512,
+      "termination": "measurement_complete"
+    },
+    {
+      "campaign": "v38",
+      "trial": "arc-target-11",
+      "attempt": 1,
+      "scenario": "tight",
+      "policy": "select",
+      "repeat": 1,
+      "steering": -0.85,
+      "turnRad": -1.4835298641951802,
+      "physicalRadiusM": 0.105448,
+      "goalM": [
+        -0.11002237033586153,
+        0.08220573623950167
+      ],
+      "measuredEndpointM": [
+        -0.10833486941310581,
+        0.08758282818344401
+      ],
+      "measuredYawRad": -1.459632288366583,
+      "loggedForecastM": [
+        -0.1075857385243784,
+        0.08783960123874496
+      ],
+      "loggedCostsM": [
+        0.016981783474908096,
+        0.013321730128373928,
+        0.009901613965199977,
+        0.007668986825092335,
+        0.006138208974483531
+      ],
+      "startFrameId": "2:106468451736800:106468826722500",
+      "endFrameId": "2:106473411704800:106473771594400",
+      "calibrationId": "4d944bd02b58a79e5bbc8465549a58c2af4d447153dc177ba3cd0fe21244f269",
+      "fixedHoldoutRmsMm": 7.1933449953046225,
+      "endpointSpreadMm": 2.8862136430143477,
+      "termination": "measurement_complete"
+    },
+    {
+      "campaign": "v38",
+      "trial": "arc-target-12",
+      "attempt": 1,
+      "scenario": "tight",
+      "policy": "fixed",
+      "repeat": 1,
+      "steering": -0.8,
+      "turnRad": -1.4835298641951802,
+      "physicalRadiusM": 0.10989999999999998,
+      "goalM": [
+        -0.11002237033586236,
+        0.08220573623950166
+      ],
+      "measuredEndpointM": [
+        -0.10597607257669923,
+        0.08789117774831239
+      ],
+      "measuredYawRad": -1.453154475289213,
+      "loggedForecastM": [
+        -0.11202079732028318,
+        0.09190358387203246
+      ],
+      "loggedCostsM": [
+        0.016981783474907895,
+        0.01332173012837377,
+        0.009901613965200052,
+        0.007668986825092457,
+        0.006138208974483837
+      ],
+      "startFrameId": "2:106479235706400:106479601668400",
+      "endFrameId": "2:106484099665800:106484448998500",
+      "calibrationId": "4d944bd02b58a79e5bbc8465549a58c2af4d447153dc177ba3cd0fe21244f269",
+      "fixedHoldoutRmsMm": 7.1933449953046225,
+      "endpointSpreadMm": 3.086416788484169,
+      "termination": "measurement_complete"
+    },
+    {
+      "campaign": "v38",
+      "trial": "arc-target-13",
+      "attempt": 1,
+      "scenario": "midpoint",
+      "policy": "fixed",
+      "repeat": 1,
+      "steering": 0.775,
+      "turnRad": 1.5707963267948966,
+      "physicalRadiusM": 0.11550250000000001,
+      "goalM": [
+        -0.12067849999999965,
+        -0.10928449999999991
+      ],
+      "measuredEndpointM": [
+        -0.12237076949137445,
+        -0.10627731099937228
+      ],
+      "measuredYawRad": 1.5513566651728103,
+      "loggedForecastM": [
+        -0.12067849999999965,
+        -0.10928449999999991
+      ],
+      "loggedCostsM": [
+        0.0079231314831954,
+        0.0,
+        0.00792313148319506,
+        0.0150062201103406,
+        0.022089308737486355
+      ],
+      "startFrameId": "2:106576467436500:106576833836800",
+      "endFrameId": "2:106581699404600:106582077194700",
+      "calibrationId": "4d944bd02b58a79e5bbc8465549a58c2af4d447153dc177ba3cd0fe21244f269",
+      "fixedHoldoutRmsMm": 7.1933449953046225,
+      "endpointSpreadMm": 1.0355873885447622,
+      "termination": "measurement_complete"
+    },
+    {
+      "campaign": "v38",
+      "trial": "arc-target-14",
+      "attempt": 1,
+      "scenario": "midpoint",
+      "policy": "fixed",
+      "repeat": 1,
+      "steering": -0.825,
+      "turnRad": -1.5707963267948966,
+      "physicalRadiusM": 0.107674,
+      "goalM": [
+        -0.11021300000000012,
+        0.09925599999999994
+      ],
+      "measuredEndpointM": [
+        -0.11028169336026798,
+        0.09955804857006396
+      ],
+      "measuredYawRad": -1.5547776915840679,
+      "loggedForecastM": [
+        -0.11021300000000012,
+        0.09925599999999994
+      ],
+      "loggedCostsM": [
+        0.01145371564165972,
+        0.007300877515751013,
+        0.003148039389842674,
+        0.0,
+        0.003148039389842344
+      ],
+      "startFrameId": "2:106589923378300:106590280004100",
+      "endFrameId": "2:106595139367100:106595513746200",
+      "calibrationId": "4d944bd02b58a79e5bbc8465549a58c2af4d447153dc177ba3cd0fe21244f269",
+      "fixedHoldoutRmsMm": 7.1933449953046225,
+      "endpointSpreadMm": 1.5123664800580559,
+      "termination": "measurement_complete"
+    },
+    {
+      "campaign": "v38",
+      "trial": "arc-target-15",
+      "attempt": 1,
+      "scenario": "midpoint",
+      "policy": "fixed",
+      "repeat": 1,
+      "steering": 0.825,
+      "turnRad": 1.5707963267948966,
+      "physicalRadiusM": 0.1048915,
+      "goalM": [
+        -0.11006750000000005,
+        -0.0986735
+      ],
+      "measuredEndpointM": [
+        -0.11271828505549172,
+        -0.0961781077073142
+      ],
+      "measuredYawRad": 1.5422262100869322,
+      "loggedForecastM": [
+        -0.11006750000000005,
+        -0.0986735
+      ],
+      "loggedCostsM": [
+        0.022929351593536405,
+        0.015006220110341082,
+        0.00708308862714576,
+        0.0,
+        0.007083088627145434
+      ],
+      "startFrameId": "2:106600803359700:106601153706700",
+      "endFrameId": "2:106605955341000:106606324365500",
+      "calibrationId": "4d944bd02b58a79e5bbc8465549a58c2af4d447153dc177ba3cd0fe21244f269",
+      "fixedHoldoutRmsMm": 7.1933449953046225,
+      "endpointSpreadMm": 1.2140508930238247,
+      "termination": "measurement_complete"
+    },
+    {
+      "campaign": "v38",
+      "trial": "arc-target-16",
+      "attempt": 1,
+      "scenario": "midpoint",
+      "policy": "fixed",
+      "repeat": 1,
+      "steering": -0.775,
+      "turnRad": -1.5707963267948961,
+      "physicalRadiusM": 0.11283649999999999,
+      "goalM": [
+        -0.11537550000000046,
+        0.10441849999999996
+      ],
+      "measuredEndpointM": [
+        -0.11708672498150222,
+        0.10361402028979143
+      ],
+      "measuredYawRad": -1.5467696700133151,
+      "loggedForecastM": [
+        -0.11537550000000046,
+        0.10441849999999996
+      ],
+      "loggedCostsM": [
+        0.004152838125908336,
+        0.0,
+        0.004152838125908643,
+        0.007300877515751273,
+        0.010448916905593597
+      ],
+      "startFrameId": "2:106629555284500:106629921228700",
+      "endFrameId": "2:106634771253900:106635139194600",
+      "calibrationId": "4d944bd02b58a79e5bbc8465549a58c2af4d447153dc177ba3cd0fe21244f269",
+      "fixedHoldoutRmsMm": 7.1933449953046225,
+      "endpointSpreadMm": 2.101708957870951,
+      "termination": "measurement_complete"
+    },
+    {
+      "campaign": "v39",
+      "trial": "arc-target-01",
+      "attempt": 1,
+      "scenario": "wide",
+      "policy": "fixed",
+      "repeat": 1,
+      "steering": -0.8,
+      "turnRad": -1.658062789394613,
+      "physicalRadiusM": 0.10989999999999998,
+      "goalM": [
+        -0.11225678612666105,
+        0.12172903931894444
+      ],
+      "measuredEndpointM": [
+        -0.11520120050537927,
+        0.11237261353654654
+      ],
+      "measuredYawRad": -1.6442376924969546,
+      "loggedForecastM": [
+        -0.11202079732028267,
+        0.11106041612796765
+      ],
+      "loggedCostsM": [
+        0.007062224520109305,
+        0.007945184408126716,
+        0.010671232895396078,
+        0.013316607522968813,
+        0.016196808872441515
+      ],
+      "startFrameId": "2:107184305693700:107184668625300",
+      "endFrameId": "2:107189633707400:107189979440500",
+      "calibrationId": "4d944bd02b58a79e5bbc8465549a58c2af4d447153dc177ba3cd0fe21244f269",
+      "fixedHoldoutRmsMm": 7.1933449953046225,
+      "endpointSpreadMm": 1.63301234885002,
+      "termination": "measurement_complete"
+    },
+    {
+      "campaign": "v39",
+      "trial": "arc-target-03",
+      "attempt": 1,
+      "scenario": "wide",
+      "policy": "select",
+      "repeat": 1,
+      "steering": 0.775,
+      "turnRad": 1.658062789394613,
+      "physicalRadiusM": 0.11550250000000001,
+      "goalM": [
+        -0.11469200891148384,
+        -0.1241504973483719
+      ],
+      "measuredEndpointM": [
+        -0.1211839192108757,
+        -0.11823877168759019
+      ],
+      "measuredYawRad": 1.629951410014531,
+      "loggedForecastM": [
+        -0.1202389781163416,
+        -0.11935120617671136
+      ],
+      "loggedCostsM": [
+        0.011202843022751499,
+        0.0073349889645465205,
+        0.010890134958758558,
+        0.017090131760476905,
+        0.023971560007146998
+      ],
+      "startFrameId": "2:107226305589800:107226658963400",
+      "endFrameId": "2:107231697617300:107232047601400",
+      "calibrationId": "4d944bd02b58a79e5bbc8465549a58c2af4d447153dc177ba3cd0fe21244f269",
+      "fixedHoldoutRmsMm": 7.1933449953046225,
+      "endpointSpreadMm": 1.326376317463583,
+      "termination": "measurement_complete"
+    },
+    {
+      "campaign": "v39",
+      "trial": "arc-target-04",
+      "attempt": 1,
+      "scenario": "wide",
+      "policy": "fixed",
+      "repeat": 1,
+      "steering": 0.8,
+      "turnRad": 1.6580627893946127,
+      "physicalRadiusM": 0.1099,
+      "goalM": [
+        -0.1146920089114836,
+        -0.124150497348372
+      ],
+      "measuredEndpointM": [
+        -0.11394165250792657,
+        -0.11434925630599252
+      ],
+      "measuredYawRad": 1.6297545290484223,
+      "loggedForecastM": [
+        -0.11465779732028292,
+        -0.11326041612796756
+      ],
+      "loggedCostsM": [
+        0.011202843022752084,
+        0.007334988964546997,
+        0.010890134958758676,
+        0.017090131760476714,
+        0.023971560007146907
+      ],
+      "startFrameId": "2:107238177548500:107238544734000",
+      "endFrameId": "2:107243377540700:107243731743100",
+      "calibrationId": "4d944bd02b58a79e5bbc8465549a58c2af4d447153dc177ba3cd0fe21244f269",
+      "fixedHoldoutRmsMm": 7.1933449953046225,
+      "endpointSpreadMm": 3.379767224407506,
+      "termination": "measurement_complete"
+    },
+    {
+      "campaign": "v39",
+      "trial": "arc-target-05",
+      "attempt": 1,
+      "scenario": "tight",
+      "policy": "fixed",
+      "repeat": 1,
+      "steering": 0.8,
+      "turnRad": 1.4835298641951802,
+      "physicalRadiusM": 0.1099,
+      "goalM": [
+        -0.11284107838877416,
+        -0.08416753488167797
+      ],
+      "measuredEndpointM": [
+        -0.11526721513114443,
+        -0.09518300779235139
+      ],
+      "measuredYawRad": 1.494837998246128,
+      "loggedForecastM": [
+        -0.11465779732028293,
+        -0.09410358387203242
+      ],
+      "loggedCostsM": [
+        0.023980457397017832,
+        0.016770188269327267,
+        0.010100769139764862,
+        0.006232126235767616,
+        0.008200506948167732
+      ],
+      "startFrameId": "2:107265601499600:107265959690000",
+      "endFrameId": "2:107270689468100:107271054891200",
+      "calibrationId": "4d944bd02b58a79e5bbc8465549a58c2af4d447153dc177ba3cd0fe21244f269",
+      "fixedHoldoutRmsMm": 7.1933449953046225,
+      "endpointSpreadMm": 2.760543344293548,
+      "termination": "measurement_complete"
+    },
+    {
+      "campaign": "v39",
+      "trial": "arc-target-06",
+      "attempt": 1,
+      "scenario": "tight",
+      "policy": "select",
+      "repeat": 1,
+      "steering": 0.825,
+      "turnRad": 1.4835298641951797,
+      "physicalRadiusM": 0.1048915,
+      "goalM": [
+        -0.11284107838877445,
+        -0.08416753488167775
+      ],
+      "measuredEndpointM": [
+        -0.10718277090944742,
+        -0.09130701883766906
+      ],
+      "measuredYawRad": 1.4971758312921444,
+      "loggedForecastM": [
+        -0.10966835617489032,
+        -0.08953160340958409
+      ],
+      "loggedCostsM": [
+        0.02398045739701784,
+        0.016770188269327253,
+        0.010100769139765016,
+        0.006232126235768098,
+        0.008200506948168188
+      ],
+      "startFrameId": "2:107277009452000:107277373733000",
+      "endFrameId": "2:107282273433000:107282633205800",
+      "calibrationId": "4d944bd02b58a79e5bbc8465549a58c2af4d447153dc177ba3cd0fe21244f269",
+      "fixedHoldoutRmsMm": 7.1933449953046225,
+      "endpointSpreadMm": 0.7323093655548039,
+      "termination": "endpoint_overshoot"
+    },
+    {
+      "campaign": "v39",
+      "trial": "arc-target-07",
+      "attempt": 1,
+      "scenario": "wide",
+      "policy": "fixed",
+      "repeat": 2,
+      "steering": 0.8,
+      "turnRad": 1.658062789394613,
+      "physicalRadiusM": 0.1099,
+      "goalM": [
+        -0.11469200891148369,
+        -0.12415049734837187
+      ],
+      "measuredEndpointM": [
+        -0.11408963097906552,
+        -0.10996466471902906
+      ],
+      "measuredYawRad": 1.6412651331856534,
+      "loggedForecastM": [
+        -0.1146577973202827,
+        -0.11326041612796761
+      ],
+      "loggedCostsM": [
+        0.011202843022751905,
+        0.007334988964546774,
+        0.010890134958758515,
+        0.01709013176047662,
+        0.023971560007146814
+      ],
+      "startFrameId": "2:107304961366900:107305319727000",
+      "endFrameId": "2:107312257335400:107312618707900",
+      "calibrationId": "4d944bd02b58a79e5bbc8465549a58c2af4d447153dc177ba3cd0fe21244f269",
+      "fixedHoldoutRmsMm": 7.1933449953046225,
+      "endpointSpreadMm": 4.541705567260559,
+      "termination": "measurement_complete"
+    },
+    {
+      "campaign": "v39",
+      "trial": "arc-target-08",
+      "attempt": 1,
+      "scenario": "wide",
+      "policy": "select",
+      "repeat": 2,
+      "steering": 0.775,
+      "turnRad": 1.658062789394613,
+      "physicalRadiusM": 0.11550250000000001,
+      "goalM": [
+        -0.11469200891148373,
+        -0.12415049734837176
+      ],
+      "measuredEndpointM": [
+        -0.11973893830619096,
+        -0.11475137991980217
+      ],
+      "measuredYawRad": 1.6262574678372559,
+      "loggedForecastM": [
+        -0.12023897811634192,
+        -0.11935120617671148
+      ],
+      "loggedCostsM": [
+        0.01120284302275208,
+        0.007334988964546668,
+        0.0108901349587583,
+        0.017090131760476406,
+        0.023971560007146623
+      ],
+      "startFrameId": "2:107333153275500:107333534636100",
+      "endFrameId": "2:107338385253200:107338734069100",
+      "calibrationId": "4d944bd02b58a79e5bbc8465549a58c2af4d447153dc177ba3cd0fe21244f269",
+      "fixedHoldoutRmsMm": 7.1933449953046225,
+      "endpointSpreadMm": 0.8707006884899329,
+      "termination": "measurement_complete"
+    },
+    {
+      "campaign": "v39",
+      "trial": "arc-target-09",
+      "attempt": 1,
+      "scenario": "tight",
+      "policy": "select",
+      "repeat": 1,
+      "steering": -0.85,
+      "turnRad": -1.4835298641951802,
+      "physicalRadiusM": 0.105448,
+      "goalM": [
+        -0.1100223703358618,
+        0.08220573623950163
+      ],
+      "measuredEndpointM": [
+        -0.10684851899974512,
+        0.08912019875413385
+      ],
+      "measuredYawRad": -1.471278070032536,
+      "loggedForecastM": [
+        -0.10758573852437843,
+        0.08783960123874499
+      ],
+      "loggedCostsM": [
+        0.016981783474908002,
+        0.013321730128373828,
+        0.009901613965199979,
+        0.00766898682509241,
+        0.0061382089744837
+      ],
+      "startFrameId": "2:107344833264900:107345197057900",
+      "endFrameId": "2:107349857238500:107350231283100",
+      "calibrationId": "4d944bd02b58a79e5bbc8465549a58c2af4d447153dc177ba3cd0fe21244f269",
+      "fixedHoldoutRmsMm": 7.1933449953046225,
+      "endpointSpreadMm": 1.77061535439394,
+      "termination": "measurement_complete"
+    },
+    {
+      "campaign": "v39",
+      "trial": "arc-target-10",
+      "attempt": 1,
+      "scenario": "tight",
+      "policy": "fixed",
+      "repeat": 1,
+      "steering": -0.8,
+      "turnRad": -1.4835298641951802,
+      "physicalRadiusM": 0.10989999999999998,
+      "goalM": [
+        -0.11002237033586172,
+        0.0822057362395017
+      ],
+      "measuredEndpointM": [
+        -0.10647419176580693,
+        0.0884237406353009
+      ],
+      "measuredYawRad": -1.4439806345831734,
+      "loggedForecastM": [
+        -0.11202079732028282,
+        0.09190358387203232
+      ],
+      "loggedCostsM": [
+        0.016981783474908016,
+        0.013321730128373684,
+        0.009901613965199927,
+        0.007668986825092243,
+        0.006138208974483654
+      ],
+      "startFrameId": "2:107355953238900:107356310228500",
+      "endFrameId": "2:107361009221600:107361373329400",
+      "calibrationId": "4d944bd02b58a79e5bbc8465549a58c2af4d447153dc177ba3cd0fe21244f269",
+      "fixedHoldoutRmsMm": 7.1933449953046225,
+      "endpointSpreadMm": 0.8274577529861287,
+      "termination": "measurement_complete"
+    },
+    {
+      "campaign": "v39",
+      "trial": "arc-target-11",
+      "attempt": 1,
+      "scenario": "wide",
+      "policy": "select",
+      "repeat": 3,
+      "steering": 0.775,
+      "turnRad": 1.658062789394613,
+      "physicalRadiusM": 0.11550250000000001,
+      "goalM": [
+        -0.11469200891148373,
+        -0.12415049734837182
+      ],
+      "measuredEndpointM": [
+        -0.12215476176265452,
+        -0.11628490708822992
+      ],
+      "measuredYawRad": 1.625968117059461,
+      "loggedForecastM": [
+        -0.12023897811634213,
+        -0.11935120617671133
+      ],
+      "loggedCostsM": [
+        0.011202843022751744,
+        0.007334988964546948,
+        0.010890134958758398,
+        0.017090131760476645,
+        0.023971560007146956
+      ],
+      "startFrameId": "2:107366737185400:107367088611900",
+      "endFrameId": "2:107371921166300:107372282239600",
+      "calibrationId": "4d944bd02b58a79e5bbc8465549a58c2af4d447153dc177ba3cd0fe21244f269",
+      "fixedHoldoutRmsMm": 7.1933449953046225,
+      "endpointSpreadMm": 1.173521208352361,
+      "termination": "measurement_complete"
+    },
+    {
+      "campaign": "v39",
+      "trial": "arc-target-12",
+      "attempt": 1,
+      "scenario": "wide",
+      "policy": "fixed",
+      "repeat": 3,
+      "steering": 0.8,
+      "turnRad": 1.6580627893946127,
+      "physicalRadiusM": 0.1099,
+      "goalM": [
+        -0.11469200891148357,
+        -0.12415049734837197
+      ],
+      "measuredEndpointM": [
+        -0.11523096957093415,
+        -0.11145370299243593
+      ],
+      "measuredYawRad": 1.6247650125879287,
+      "loggedForecastM": [
+        -0.11465779732028253,
+        -0.11326041612796765
+      ],
+      "loggedCostsM": [
+        0.011202843022751815,
+        0.007334988964546894,
+        0.010890134958758563,
+        0.017090131760476752,
+        0.023971560007146887
+      ],
+      "startFrameId": "2:107460816896800:107461162386300",
+      "endFrameId": "2:107466096891700:107466467894700",
+      "calibrationId": "4d944bd02b58a79e5bbc8465549a58c2af4d447153dc177ba3cd0fe21244f269",
+      "fixedHoldoutRmsMm": 7.1933449953046225,
+      "endpointSpreadMm": 1.5722133112653864,
+      "termination": "measurement_complete"
+    },
+    {
+      "campaign": "v39",
+      "trial": "arc-target-02",
+      "attempt": 2,
+      "scenario": "wide",
+      "policy": "select",
+      "repeat": 1,
+      "steering": -0.75,
+      "turnRad": -1.6580627893946134,
+      "physicalRadiusM": 0.115773,
+      "goalM": [
+        -0.1122567861266607,
+        0.12172903931894448
+      ],
+      "measuredEndpointM": [
+        -0.1180252122143729,
+        0.11712648349012175
+      ],
+      "measuredYawRad": -1.6264704760567832,
+      "loggedForecastM": [
+        -0.11787144878217566,
+        0.11744528180512467
+      ],
+      "loggedCostsM": [
+        0.007062224520109943,
+        0.007945184408126848,
+        0.010671232895396116,
+        0.0133166075229687,
+        0.016196808872441314
+      ],
+      "startFrameId": "2:107487328840200:107487694089100",
+      "endFrameId": "2:107492464810500:107492809395200",
+      "calibrationId": "4d944bd02b58a79e5bbc8465549a58c2af4d447153dc177ba3cd0fe21244f269",
+      "fixedHoldoutRmsMm": 7.1933449953046225,
+      "endpointSpreadMm": 1.1433134232072797,
+      "termination": "measurement_complete"
+    }
+  ],
+  "interrupted": [
+    {
+      "campaign": "v39",
+      "trial": "arc-target-02",
+      "attempt": 1,
+      "reason": "tracking_stale"
+    }
+  ]
+}

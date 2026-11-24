@@ -35,10 +35,27 @@ jobs:
           node-version: "22"
       - name: Check source and documentation
         run: python tools/check_repository.py
+      - name: Verify the journal release files
+        run: python tools/check_release.py
+      - name: Check the printable journal against its sources
+        run: node tools/journal/build.cjs --check
+      - name: Run the desktop reproduction check
+        run: python -S tools/experiments/reproduce.py
+      - name: Recalculate the Obstacle film measurements and passing rule
+        run: python video/check_obstacle.py
+      - name: Recalculate the floor-sensor height comparison
+        run: python docs/testing/field-2225a/check.py
+      - name: Test the west-bay launcher with simulated stationary and terminal inputs
+        run: python -m unittest discover -s competition -p test_run_west_bay.py
+
       - name: Test repository checker
         run: python -m unittest discover -s tools -p "test_check_repository.py"
       - name: Install offline analysis dependencies
         run: python -m pip install -r tools/tracking/requirements.txt -r tools/experiments/requirements.txt
+      - name: Resolve the live-field profiles with the packaged parser
+        run: |
+          python competition/commission.py check
+          python -m unittest discover -s competition -p test_commission.py
       - name: Test tracking geometry and replay data
         run: python -m unittest discover -s tools/tracking -p "test_*.py"
       - name: Test camera controller with fake devices
@@ -49,6 +66,8 @@ jobs:
         run: python -m unittest discover -s tools/experiments -p "test_*.py"
       - name: Verify experiment data hashes
         run: python tools/experiments/render_figures.py --verify-only
+      - name: Recalculate journal results
+        run: python tools/experiments/journal_results.py
       - name: Render experiment figures
         run: python tools/experiments/render_figures.py --output "${{ runner.temp }}/carltron-figures"
       - name: Test Windows PTZ payload without a camera

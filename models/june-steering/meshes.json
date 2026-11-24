@@ -1,0 +1,45 @@
+{
+  "document": "Das Auto 2026",
+  "version": "De_Final",
+  "element": "Assembly 3",
+  "source_archive_sha256": "b60f97fae073b10dfcf965ebc4521c9f7dbb45a446a2990e777fbec334d01fa6",
+  "units": "millimetres",
+  "meshes": [
+    {
+      "file": "knuckle-side-a.stl",
+      "original": "Part_224.stl",
+      "triangles": 2966,
+      "bounding_size_mm": [
+        12.183,
+        22.826,
+        22.0
+      ],
+      "source_sha256": "066f3208433ffb3c7e39091bc6b8205553be5f90d7ef1c334e37feee6317cc25",
+      "sha256": "2b48f7942f165d7adaefce7689fca594566f6b42fe96b0be00e28768f40b1b83"
+    },
+    {
+      "file": "tie-rod.stl",
+      "original": "Part_227.stl",
+      "triangles": 1268,
+      "bounding_size_mm": [
+        96.534,
+        17.347,
+        7.0
+      ],
+      "source_sha256": "fe7b025d1c59374a5e25c5fc95ab3e4808473d5562c427c9e8f690732cb3a77e",
+      "sha256": "0ea85e0e902102a30b146ffa717cabe8e1e950c18ac0641a35b34bbfda88d59e"
+    },
+    {
+      "file": "knuckle-side-b.stl",
+      "original": "Part_230.stl",
+      "triangles": 2942,
+      "bounding_size_mm": [
+        12.183,
+        22.826,
+        22.0
+      ],
+      "source_sha256": "ed3e52e5b958dc49e137170b59b4e99687d3e9a7e7d1ee751c165dc3648f42e3",
+      "sha256": "a09d66bd478f6e32cd588e3a57f954c8cc9fde79fd34be0fa12072225393441f"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Parking launch measurements | Carltron</title>
+<style>
+  * { box-sizing: border-box; }
+  :root { background: #f2f5f2; color: #223630; font: 16px/1.55 'Instrument Sans', 'Segoe UI', system-ui, sans-serif; }
+  body { margin: 0; }
+  main { max-width: 1150px; margin: auto; padding: 22px clamp(16px, 4vw, 48px) 52px; }
+  header { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 20px; padding-bottom: 14px; border-bottom: 1px solid #c5d2ca; }
+  a { color: #006048; text-underline-offset: .19em; }
+  a:focus-visible, select:focus-visible, input:focus-visible { outline: 2px solid #00745c; outline-offset: 3px; }
+  h1 { max-width: 22ch; font-size: clamp(2.1rem, 5vw, 3.75rem); line-height: 1.08; letter-spacing: -.045em; margin: 26px 0 11px; }
+  p { margin: 0 0 12px; }
+  .intro { max-width: 72ch; }
+  .comparison { padding: 16px clamp(11px, 2vw, 23px) 18px; background: #fff; border: 1px solid #c5d2ca; border-radius: 10px; }
+  .controls, .links { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; }
+  .controls label { font-weight: 650; }
+  select { font: inherit; color: inherit; background: #fff; border: 1px solid #809a8d; border-radius: 4px; padding: 6px 9px; }
+  #outcome { font-weight: 650; color: #005947; margin: 0; }
+  .charts { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 8px 18px; }
+  figure { margin: 12px 0 0; }
+  figcaption { font-weight: 650; }
+  canvas { display: block; width: 100%; height: 232px; }
+  .legend { display: flex; flex-wrap: wrap; gap: 2px 22px; color: #425950; font-size: .9rem; margin: 3px 0 13px; }
+  .legend span::before { content: ''; display: inline-block; width: 16px; vertical-align: .24em; margin-right: 5px; border-top: 3px solid; }
+  .legend .base::before { color: #416581; }
+  .legend .preload::before { color: #08735f; }
+  .legend .model::before { color: #866126; border-top-style: dashed; }
+  .timeline { display: grid; grid-template-columns: auto minmax(100px, 1fr) auto; gap: 8px 13px; align-items: center; padding: 9px 0; }
+  .timeline input { width: 100%; margin: 0; accent-color: #006048; }
+  #clock { min-width: 51px; text-align: right; }
+  table { width: 100%; border-collapse: collapse; margin: 8px 0 12px; }
+  caption { text-align: left; font-weight: 650; padding-bottom: 3px; }
+  th, td { text-align: right; border-bottom: 1px solid #d7e0db; padding: 6px 0 6px 5px; font-variant-numeric: tabular-nums; }
+  th:first-child { text-align: left; padding-left: 0; }
+  .note { color: #425950; font-size: .91rem; }
+  .links { margin-top: 19px; }
+  @media (max-width: 740px) { .charts { grid-template-columns: minmax(0,1fr); } }
+  @media (max-width: 480px) {
+    .timeline { grid-template-columns: minmax(0,1fr) auto; }
+    .timeline label { grid-column: 1/-1; }
+    th, td { font-size: .88rem; }
+  }
+</style>
+<main>
+  <header><strong>Carltron</strong><a href="../../index.html">All model studies</a></header>
+  <h1>Moving off to park</h1>
+  <p class="intro">We compared two ways to start the parking approach on the same geometry. The preload controller started the duty ramp near 10.3%. The camera measured when the robot travelled its first 5 mm.</p>
+  <section class="comparison" aria-label="Measured launch pairs">
+    <div class="controls">
+      <label for="pair">Matched pair</label>
+      <select id="pair">
+        <option value="0">Pair 1 · baseline first</option>
+        <option value="1">Pair 2 · preload first</option>
+      </select>
+      <p id="outcome" aria-live="polite"></p>
+    </div>
+    <div class="charts">
+      <figure>
+        <figcaption>Applied forward duty (%)</figcaption>
+        <canvas id="duty" role="img" aria-label="Applied motor duty over time, with the fitted threshold"></canvas>
+      </figure>
+      <figure>
+        <figcaption>Optical forward travel (mm)</figcaption>
+        <canvas id="optical" role="img" aria-label="Recorded optical travel and the time each run first reached 5 millimetres"></canvas>
+      </figure>
+    </div>
+    <div class="legend"><span class="base">Baseline</span><span class="preload">With preload</span><span class="model">Threshold or model prediction</span></div>
+    <div class="timeline">
+      <label for="time">Time from first approach command</label>
+      <input id="time" type="range" min="0" max="750" value="240" step="5">
+      <output id="clock" for="time"></output>
+    </div>
+    <table>
+      <caption>Measured and predicted launch</caption>
+      <thead><tr><th scope="col">Series</th><th scope="col">Baseline</th><th scope="col">With preload</th></tr></thead>
+      <tbody id="values"></tbody>
+    </table>
+    <p class="note">Dots show recorded camera frames. Cursor readouts use the latest available sample. The duty-threshold model was fitted on the two baseline runs. Each preload prediction uses only the first applied PWM write.</p>
+  </section>
+  <p class="links"><a href="README.md">Measurement method and results</a><a href="../launch-simulink/README.md">Editable Simulink launch study</a><a href="data/launch-fixture.json">Recorded samples</a><a href="launch-results.json">MATLAB results</a></p>
+</main>
+<script src="launch-evidence.js"></script>
+<script src="launch-replay.js"></script>
+</html>

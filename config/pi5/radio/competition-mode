@@ -1,0 +1,19 @@
+#!/bin/bash
+set -e
+
+echo "Enabling persistent competition radio-off service..."
+systemctl enable competition-radio-off.service >/dev/null 2>&1 || true
+
+echo "Disabling Wi-Fi and Bluetooth..."
+
+# Tell NetworkManager that Wi-Fi should be off.
+nmcli radio wifi off 2>/dev/null || true
+
+# Also block at rfkill level.
+rfkill block wifi
+rfkill block bluetooth
+
+echo
+echo "Competition mode active and persistent across reboot."
+echo
+rfkill list

@@ -1,0 +1,46 @@
+{
+  "run": "fdd7e",
+  "configuration": {
+    "mode": "Open",
+    "direction": "clockwise",
+    "mode_and_direction_source": "Rehearsal launch settings",
+    "route": "Preset reference path for the physical island",
+    "adaptive_inner_route": false,
+    "requested_speed_mps": 1.24,
+    "island_bounds_mm": {
+      "min_x": 600,
+      "max_x": 2000,
+      "min_y": 600,
+      "max_y": 2000
+    }
+  },
+  "startup_pose": {
+    "source": "Stationary onboard LiDAR fits to the outer walls",
+    "reference": "Rear axle midpoint in mat coordinates",
+    "sweeps": 8,
+    "position_mm": [2475.03, 1219.65],
+    "heading_deg": -90.21
+  },
+  "timing": {
+    "reference": "Elapsed time from the first authorised positive drive command",
+    "lap_gates_s": [6.291392, 12.071474, 17.951478],
+    "confirmed_finish_s": 18.303114,
+    "terminal_state": "free_race_done"
+  },
+  "wall_observations": {
+    "method": "Recorded LiDAR scans registered to the field for the film overlay",
+    "nominal_barrier_edge_length_mm": 1000,
+    "sweep_point_pairs": [
+      {"side": "right", "evidence": "Starting face beside the car", "points": [204, 207]},
+      {"side": "bottom", "evidence": "Returns beyond the nominal corner along the starting face", "points": [75, 71]},
+      {"side": "top", "evidence": "Outer-wall returns through the potential extension", "points": [17, 17]},
+      {"side": "left", "evidence": "Returns beyond the nominal corner as the car advances", "points": [9, 11]}
+    ]
+  },
+  "sha256": {
+    "session.json": "df9b85e8932a0982e8e52ce0a2131ef4cf0a5697da6cb98e71e1ae532ce8b0dd",
+    "run_manifest.json": "b46ea5738a6a7ce2af80c5df081c2efe9993d3e5acddd0e5af86132cfa35402f",
+    "drive_debug_commands.csv": "fe871d8df130b24be66f487d91c0cac2490431e0df4f69a3ca35a15701131093",
+    "wall-reveals.json": "a4cbd75996ebb832217fde2f99229d1d07a6a727b82de29dd1bbf527dc8b87d8"
+  }
+}

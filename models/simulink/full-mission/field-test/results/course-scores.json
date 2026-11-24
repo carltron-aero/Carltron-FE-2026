@@ -1,0 +1,1088 @@
+[
+  {
+    "id": "course-26112300",
+    "expected": 12,
+    "correct": 12,
+    "park": true,
+    "gap": 85.14,
+    "wall": 40.82,
+    "bayWall": 23.81,
+    "bayMargin": 7.87,
+    "success": true,
+    "votes": {
+      "correct": 268
+    },
+    "pillars": [
+      {
+        "id": "right_60_50",
+        "color": "RED",
+        "correct": 3,
+        "offsetMm": [
+          196.28,
+          199.96,
+          199.96
+        ],
+        "gapMm": 106.05
+      },
+      {
+        "id": "top_40_0",
+        "color": "GREEN",
+        "correct": 3,
+        "offsetMm": [
+          -208.06,
+          -244.21,
+          -244.98
+        ],
+        "gapMm": 104.39
+      },
+      {
+        "id": "top_60_100",
+        "color": "RED",
+        "correct": 3,
+        "offsetMm": [
+          179.61,
+          176.4,
+          176.3
+        ],
+        "gapMm": 85.14
+      },
+      {
+        "id": "left_60_100",
+        "color": "GREEN",
+        "correct": 3,
+        "offsetMm": [
+          -187.37,
+          -208.21,
+          -208.3
+        ],
+        "gapMm": 90.97
+      }
+    ],
+    "fixtureVerified": true,
+    "fixtureMessage": ""
+  },
+  {
+    "id": "course-26112301",
+    "expected": 9,
+    "correct": 9,
+    "park": true,
+    "gap": 94.64,
+    "wall": 40.78,
+    "bayWall": 29.4,
+    "bayMargin": 6.52,
+    "success": true,
+    "votes": {
+      "correct": 198
+    },
+    "pillars": [
+      {
+        "id": "left_60_50",
+        "color": "GREEN",
+        "correct": 3,
+        "offsetMm": [
+          -196.19,
+          -199.95,
+          -199.95
+        ],
+        "gapMm": 105.95
+      },
+      {
+        "id": "top_60_100",
+        "color": "GREEN",
+        "correct": 3,
+        "offsetMm": [
+          -191.57,
+          -188.36,
+          -188.53
+        ],
+        "gapMm": 94.64
+      },
+      {
+        "id": "right_40_50",
+        "color": "RED",
+        "correct": 3,
+        "offsetMm": [
+          193.01,
+          199.98,
+          199.99
+        ],
+        "gapMm": 102.03
+      }
+    ],
+    "fixtureVerified": true,
+    "fixtureMessage": ""
+  },
+  {
+    "id": "course-26112302",
+    "expected": 9,
+    "correct": 9,
+    "park": true,
+    "gap": 62.25,
+    "wall": 40.82,
+    "bayWall": 23.75,
+    "bayMargin": 7.9,
+    "success": true,
+    "votes": {
+      "correct": 250
+    },
+    "pillars": [
+      {
+        "id": "right_60_50",
+        "color": "RED",
+        "correct": 3,
+        "offsetMm": [
+          201.7,
+          199.94,
+          199.95
+        ],
+        "gapMm": 110.9
+      },
+      {
+        "id": "top_60_50",
+        "color": "RED",
+        "correct": 3,
+        "offsetMm": [
+          200.31,
+          199.79,
+          199.78
+        ],
+        "gapMm": 110.71
+      },
+      {
+        "id": "left_40_50",
+        "color": "RED",
+        "correct": 3,
+        "offsetMm": [
+          164.74,
+          200.03,
+          200.04
+        ],
+        "gapMm": 62.25
+      }
+    ],
+    "fixtureVerified": true,
+    "fixtureMessage": ""
+  },
+  {
+    "id": "course-26112303",
+    "expected": 9,
+    "correct": 9,
+    "park": true,
+    "gap": 48.04,
+    "wall": 40.78,
+    "bayWall": 29.38,
+    "bayMargin": 5.56,
+    "success": true,
+    "votes": {
+      "correct": 265
+    },
+    "pillars": [
+      {
+        "id": "left_60_50",
+        "color": "RED",
+        "correct": 3,
+        "offsetMm": [
+          155.91,
+          199.92,
+          199.94
+        ],
+        "gapMm": 48.04
+      },
+      {
+        "id": "top_40_0",
+        "color": "GREEN",
+        "correct": 3,
+        "offsetMm": [
+          -155.84,
+          -155.7,
+          -155.57
+        ],
+        "gapMm": 48.08
+      },
+      {
+        "id": "right_60_0",
+        "color": "GREEN",
+        "correct": 3,
+        "offsetMm": [
+          -193.08,
+          -183.31,
+          -189.73
+        ],
+        "gapMm": 89.04
+      }
+    ],
+    "fixtureVerified": true,
+    "fixtureMessage": ""
+  },
+  {
+    "id": "course-26112304",
+    "expected": 12,
+    "correct": 12,
+    "park": true,
+    "gap": 53.55,
+    "wall": 40.82,
+    "bayWall": 29.0,
+    "bayMargin": 7.39,
+    "success": true,
+    "votes": {
+      "correct": 298
+    },
+    "pillars": [
+      {
+        "id": "right_60_50",
+        "color": "GREEN",
+        "correct": 3,
+        "offsetMm": [
+          -158.84,
+          -199.93,
+          -199.93
+        ],
+        "gapMm": 53.55
+      },
+      {
+        "id": "top_40_0",
+        "color": "GREEN",
+        "correct": 3,
+        "offsetMm": [
+          -201.85,
+          -207.57,
+          -207.49
+        ],
+        "gapMm": 110.89
+      },
+      {
+        "id": "top_40_100",
+        "color": "GREEN",
+        "correct": 3,
+        "offsetMm": [
+          -246.26,
+          -256.13,
+          -255.6
+        ],
+        "gapMm": 119.48
+      },
+      {
+        "id": "left_60_0",
+        "color": "GREEN",
+        "correct": 3,
+        "offsetMm": [
+          -186.95,
+          -184.16,
+          -184.17
+        ],
+        "gapMm": 87.27
+      }
+    ],
+    "fixtureVerified": true,
+    "fixtureMessage": ""
+  },
+  {
+    "id": "course-26112305",
+    "expected": 9,
+    "correct": 9,
+    "park": true,
+    "gap": 84.5,
+    "wall": 40.78,
+    "bayWall": 29.38,
+    "bayMargin": 5.59,
+    "success": true,
+    "votes": {
+      "correct": 243
+    },
+    "pillars": [
+      {
+        "id": "left_60_50",
+        "color": "GREEN",
+        "correct": 3,
+        "offsetMm": [
+          -201.64,
+          -199.96,
+          -199.95
+        ],
+        "gapMm": 110.91
+      },
+      {
+        "id": "top_40_100",
+        "color": "GREEN",
+        "correct": 3,
+        "offsetMm": [
+          -185.27,
+          -179.72,
+          -179.73
+        ],
+        "gapMm": 84.5
+      },
+      {
+        "id": "right_40_100",
+        "color": "GREEN",
+        "correct": 3,
+        "offsetMm": [
+          -182.13,
+          -181.72,
+          -181.79
+        ],
+        "gapMm": 92.07
+      }
+    ],
+    "fixtureVerified": true,
+    "fixtureMessage": ""
+  },
+  {
+    "id": "course-26112306",
+    "expected": 12,
+    "correct": 12,
+    "park": true,
+    "gap": 85.21,
+    "wall": 40.82,
+    "bayWall": 29.02,
+    "bayMargin": 7.39,
+    "success": true,
+    "votes": {
+      "correct": 274
+    },
+    "pillars": [
+      {
+        "id": "right_60_50",
+        "color": "RED",
+        "correct": 3,
+        "offsetMm": [
+          198.75,
+          199.94,
+          199.96
+        ],
+        "gapMm": 109.19
+      },
+      {
+        "id": "top_60_0",
+        "color": "RED",
+        "correct": 3,
+        "offsetMm": [
+          200.77,
+          199.04,
+          198.91
+        ],
+        "gapMm": 100.32
+      },
+      {
+        "id": "top_40_100",
+        "color": "RED",
+        "correct": 3,
+        "offsetMm": [
+          184.38,
+          183.48,
+          183.46
+        ],
+        "gapMm": 93.79
+      },
+      {
+        "id": "left_60_100",
+        "color": "RED",
+        "correct": 3,
+        "offsetMm": [
+          177.45,
+          176.38,
+          176.37
+        ],
+        "gapMm": 85.21
+      }
+    ],
+    "fixtureVerified": true,
+    "fixtureMessage": ""
+  },
+  {
+    "id": "course-26112307",
+    "expected": 9,
+    "correct": 9,
+    "park": true,
+    "gap": 68.82,
+    "wall": 40.78,
+    "bayWall": 29.32,
+    "bayMargin": 5.67,
+    "success": true,
+    "votes": {
+      "correct": 218
+    },
+    "pillars": [
+      {
+        "id": "left_60_50",
+        "color": "GREEN",
+        "correct": 3,
+        "offsetMm": [
+          -198.69,
+          -199.96,
+          -199.95
+        ],
+        "gapMm": 109.12
+      },
+      {
+        "id": "top_60_0",
+        "color": "RED",
+        "correct": 3,
+        "offsetMm": [
+          161.69,
+          176.14,
+          176.27
+        ],
+        "gapMm": 68.82
+      },
+      {
+        "id": "right_60_0",
+        "color": "RED",
+        "correct": 3,
+        "offsetMm": [
+          187.06,
+          184.25,
+          189.28
+        ],
+        "gapMm": 87.45
+      }
+    ],
+    "fixtureVerified": true,
+    "fixtureMessage": ""
+  },
+  {
+    "id": "course-26112308",
+    "expected": 9,
+    "correct": 9,
+    "park": true,
+    "gap": 105.09,
+    "wall": 40.82,
+    "bayWall": 23.73,
+    "bayMargin": 7.87,
+    "success": true,
+    "votes": {
+      "correct": 216
+    },
+    "pillars": [
+      {
+        "id": "right_60_50",
+        "color": "RED",
+        "correct": 3,
+        "offsetMm": [
+          198.75,
+          199.95,
+          199.96
+        ],
+        "gapMm": 109.19
+      },
+      {
+        "id": "top_40_50",
+        "color": "GREEN",
+        "correct": 3,
+        "offsetMm": [
+          -195.4,
+          -199.98,
+          -199.98
+        ],
+        "gapMm": 105.09
+      },
+      {
+        "id": "left_40_100",
+        "color": "GREEN",
+        "correct": 3,
+        "offsetMm": [
+          -209.28,
+          -225.49,
+          -225.51
+        ],
+        "gapMm": 108.43
+      }
+    ],
+    "fixtureVerified": true,
+    "fixtureMessage": ""
+  },
+  {
+    "id": "course-26112309",
+    "expected": 12,
+    "correct": 12,
+    "park": true,
+    "gap": 77.37,
+    "wall": 40.78,
+    "bayWall": 29.4,
+    "bayMargin": 4.16,
+    "success": true,
+    "votes": {
+      "correct": 340
+    },
+    "pillars": [
+      {
+        "id": "left_60_50",
+        "color": "GREEN",
+        "correct": 3,
+        "offsetMm": [
+          -201.64,
+          -199.96,
+          -199.96
+        ],
+        "gapMm": 110.92
+      },
+      {
+        "id": "top_40_100",
+        "color": "RED",
+        "correct": 3,
+        "offsetMm": [
+          199.01,
+          199.06,
+          199.11
+        ],
+        "gapMm": 107.62
+      },
+      {
+        "id": "right_60_0",
+        "color": "GREEN",
+        "correct": 3,
+        "offsetMm": [
+          -200.82,
+          -198.54,
+          -200.31
+        ],
+        "gapMm": 98.99
+      },
+      {
+        "id": "right_40_100",
+        "color": "GREEN",
+        "correct": 3,
+        "offsetMm": [
+          -171.99,
+          -175.07,
+          -175.42
+        ],
+        "gapMm": 77.37
+      }
+    ],
+    "fixtureVerified": true,
+    "fixtureMessage": ""
+  },
+  {
+    "id": "course-26112310",
+    "expected": 12,
+    "correct": 12,
+    "park": true,
+    "gap": 56.54,
+    "wall": 40.82,
+    "bayWall": 29.01,
+    "bayMargin": 7.43,
+    "success": true,
+    "votes": {
+      "correct": 293
+    },
+    "pillars": [
+      {
+        "id": "right_60_50",
+        "color": "RED",
+        "correct": 3,
+        "offsetMm": [
+          198.75,
+          199.94,
+          199.95
+        ],
+        "gapMm": 109.19
+      },
+      {
+        "id": "top_60_50",
+        "color": "GREEN",
+        "correct": 3,
+        "offsetMm": [
+          -160.75,
+          -199.38,
+          -199.38
+        ],
+        "gapMm": 56.54
+      },
+      {
+        "id": "left_40_0",
+        "color": "RED",
+        "correct": 3,
+        "offsetMm": [
+          187.35,
+          177.99,
+          178.01
+        ],
+        "gapMm": 86.68
+      },
+      {
+        "id": "left_40_100",
+        "color": "GREEN",
+        "correct": 3,
+        "offsetMm": [
+          -245.84,
+          -249.01,
+          -249.11
+        ],
+        "gapMm": 113.82
+      }
+    ],
+    "fixtureVerified": true,
+    "fixtureMessage": ""
+  },
+  {
+    "id": "course-26112311",
+    "expected": 9,
+    "correct": 9,
+    "park": true,
+    "gap": 89.15,
+    "wall": 40.78,
+    "bayWall": 29.4,
+    "bayMargin": 6.57,
+    "success": true,
+    "votes": {
+      "correct": 192
+    },
+    "pillars": [
+      {
+        "id": "left_60_50",
+        "color": "GREEN",
+        "correct": 3,
+        "offsetMm": [
+          -196.19,
+          -199.96,
+          -199.97
+        ],
+        "gapMm": 105.95
+      },
+      {
+        "id": "top_60_100",
+        "color": "GREEN",
+        "correct": 3,
+        "offsetMm": [
+          -191.57,
+          -183.5,
+          -183.47
+        ],
+        "gapMm": 89.15
+      },
+      {
+        "id": "right_40_0",
+        "color": "RED",
+        "correct": 3,
+        "offsetMm": [
+          197.72,
+          202.45,
+          199.94
+        ],
+        "gapMm": 105.07
+      }
+    ],
+    "fixtureVerified": true,
+    "fixtureMessage": ""
+  },
+  {
+    "id": "course-26112312",
+    "expected": 9,
+    "correct": 9,
+    "park": true,
+    "gap": 51.61,
+    "wall": 40.82,
+    "bayWall": 29.01,
+    "bayMargin": 7.39,
+    "success": true,
+    "votes": {
+      "correct": 259
+    },
+    "pillars": [
+      {
+        "id": "right_60_50",
+        "color": "RED",
+        "correct": 3,
+        "offsetMm": [
+          201.7,
+          199.95,
+          199.95
+        ],
+        "gapMm": 110.91
+      },
+      {
+        "id": "top_60_50",
+        "color": "RED",
+        "correct": 3,
+        "offsetMm": [
+          200.31,
+          199.78,
+          199.78
+        ],
+        "gapMm": 110.71
+      },
+      {
+        "id": "left_60_50",
+        "color": "GREEN",
+        "correct": 3,
+        "offsetMm": [
+          -157.99,
+          -199.38,
+          -199.37
+        ],
+        "gapMm": 51.61
+      }
+    ],
+    "fixtureVerified": true,
+    "fixtureMessage": ""
+  },
+  {
+    "id": "course-26112313",
+    "expected": 9,
+    "correct": 9,
+    "park": true,
+    "gap": 54.0,
+    "wall": 40.78,
+    "bayWall": 29.4,
+    "bayMargin": 4.72,
+    "success": true,
+    "votes": {
+      "correct": 214
+    },
+    "pillars": [
+      {
+        "id": "left_60_50",
+        "color": "RED",
+        "correct": 3,
+        "offsetMm": [
+          159.15,
+          199.92,
+          199.93
+        ],
+        "gapMm": 54.0
+      },
+      {
+        "id": "top_60_50",
+        "color": "GREEN",
+        "correct": 3,
+        "offsetMm": [
+          -200.63,
+          -202.87,
+          -202.84
+        ],
+        "gapMm": 111.45
+      },
+      {
+        "id": "right_40_0",
+        "color": "GREEN",
+        "correct": 3,
+        "offsetMm": [
+          -186.56,
+          -181.77,
+          -189.19
+        ],
+        "gapMm": 87.07
+      }
+    ],
+    "fixtureVerified": true,
+    "fixtureMessage": ""
+  },
+  {
+    "id": "course-26112314",
+    "expected": 9,
+    "correct": 9,
+    "park": true,
+    "gap": 47.59,
+    "wall": 40.82,
+    "bayWall": 23.74,
+    "bayMargin": 7.87,
+    "success": true,
+    "votes": {
+      "correct": 253
+    },
+    "pillars": [
+      {
+        "id": "right_60_50",
+        "color": "GREEN",
+        "correct": 3,
+        "offsetMm": [
+          -155.59,
+          -199.94,
+          -199.92
+        ],
+        "gapMm": 47.59
+      },
+      {
+        "id": "top_40_0",
+        "color": "GREEN",
+        "correct": 3,
+        "offsetMm": [
+          -211.87,
+          -248.83,
+          -249.24
+        ],
+        "gapMm": 109.46
+      },
+      {
+        "id": "left_60_100",
+        "color": "GREEN",
+        "correct": 3,
+        "offsetMm": [
+          -185.54,
+          -207.36,
+          -207.65
+        ],
+        "gapMm": 89.13
+      }
+    ],
+    "fixtureVerified": true,
+    "fixtureMessage": ""
+  },
+  {
+    "id": "course-26112315",
+    "expected": 12,
+    "correct": 12,
+    "park": true,
+    "gap": 59.78,
+    "wall": 40.78,
+    "bayWall": 29.4,
+    "bayMargin": 4.14,
+    "success": true,
+    "votes": {
+      "correct": 250
+    },
+    "pillars": [
+      {
+        "id": "left_60_50",
+        "color": "RED",
+        "correct": 3,
+        "offsetMm": [
+          162.62,
+          199.92,
+          199.94
+        ],
+        "gapMm": 59.78
+      },
+      {
+        "id": "top_40_100",
+        "color": "RED",
+        "correct": 3,
+        "offsetMm": [
+          197.82,
+          198.96,
+          198.97
+        ],
+        "gapMm": 105.16
+      },
+      {
+        "id": "right_60_0",
+        "color": "GREEN",
+        "correct": 3,
+        "offsetMm": [
+          -200.7,
+          -198.8,
+          -200.28
+        ],
+        "gapMm": 99.22
+      },
+      {
+        "id": "right_40_100",
+        "color": "GREEN",
+        "correct": 3,
+        "offsetMm": [
+          -171.1,
+          -175.08,
+          -175.35
+        ],
+        "gapMm": 76.17
+      }
+    ],
+    "fixtureVerified": true,
+    "fixtureMessage": ""
+  },
+  {
+    "id": "course-26112316",
+    "expected": 9,
+    "correct": 9,
+    "park": true,
+    "gap": 104.95,
+    "wall": 40.82,
+    "bayWall": 23.93,
+    "bayMargin": 7.88,
+    "success": true,
+    "votes": {
+      "correct": 198
+    },
+    "pillars": [
+      {
+        "id": "right_60_50",
+        "color": "RED",
+        "correct": 3,
+        "offsetMm": [
+          196.28,
+          199.94,
+          199.95
+        ],
+        "gapMm": 106.05
+      },
+      {
+        "id": "top_40_0",
+        "color": "GREEN",
+        "correct": 3,
+        "offsetMm": [
+          -197.65,
+          -204.08,
+          -204.08
+        ],
+        "gapMm": 104.95
+      },
+      {
+        "id": "left_60_50",
+        "color": "RED",
+        "correct": 3,
+        "offsetMm": [
+          196.73,
+          200.16,
+          200.15
+        ],
+        "gapMm": 106.62
+      }
+    ],
+    "fixtureVerified": true,
+    "fixtureMessage": ""
+  },
+  {
+    "id": "course-26112317",
+    "expected": 9,
+    "correct": 9,
+    "park": true,
+    "gap": 93.8,
+    "wall": 40.78,
+    "bayWall": 29.4,
+    "bayMargin": 6.57,
+    "success": true,
+    "votes": {
+      "correct": 214
+    },
+    "pillars": [
+      {
+        "id": "left_60_50",
+        "color": "GREEN",
+        "correct": 3,
+        "offsetMm": [
+          -198.69,
+          -199.96,
+          -199.94
+        ],
+        "gapMm": 109.12
+      },
+      {
+        "id": "top_40_0",
+        "color": "GREEN",
+        "correct": 3,
+        "offsetMm": [
+          -184.35,
+          -183.51,
+          -183.47
+        ],
+        "gapMm": 93.8
+      },
+      {
+        "id": "right_40_0",
+        "color": "RED",
+        "correct": 3,
+        "offsetMm": [
+          198.7,
+          202.53,
+          199.97
+        ],
+        "gapMm": 106.6
+      }
+    ],
+    "fixtureVerified": true,
+    "fixtureMessage": ""
+  },
+  {
+    "id": "course-26112318",
+    "expected": 9,
+    "correct": 9,
+    "park": true,
+    "gap": 53.55,
+    "wall": 40.82,
+    "bayWall": 29.01,
+    "bayMargin": 7.39,
+    "success": true,
+    "votes": {
+      "correct": 217
+    },
+    "pillars": [
+      {
+        "id": "right_60_50",
+        "color": "GREEN",
+        "correct": 3,
+        "offsetMm": [
+          -158.84,
+          -199.93,
+          -199.92
+        ],
+        "gapMm": 53.55
+      },
+      {
+        "id": "top_60_0",
+        "color": "GREEN",
+        "correct": 3,
+        "offsetMm": [
+          -189.99,
+          -191.65,
+          -191.72
+        ],
+        "gapMm": 87.78
+      },
+      {
+        "id": "left_40_100",
+        "color": "GREEN",
+        "correct": 3,
+        "offsetMm": [
+          -251.86,
+          -257.29,
+          -257.03
+        ],
+        "gapMm": 123.15
+      }
+    ],
+    "fixtureVerified": true,
+    "fixtureMessage": ""
+  },
+  {
+    "id": "course-26112319",
+    "expected": 9,
+    "correct": 9,
+    "park": true,
+    "gap": 84.4,
+    "wall": 40.78,
+    "bayWall": 29.4,
+    "bayMargin": 4.17,
+    "success": true,
+    "votes": {
+      "correct": 267
+    },
+    "pillars": [
+      {
+        "id": "left_60_50",
+        "color": "GREEN",
+        "correct": 3,
+        "offsetMm": [
+          -201.64,
+          -199.97,
+          -199.93
+        ],
+        "gapMm": 110.89
+      },
+      {
+        "id": "top_60_100",
+        "color": "RED",
+        "correct": 3,
+        "offsetMm": [
+          185.52,
+          184.17,
+          184.2
+        ],
+        "gapMm": 84.4
+      },
+      {
+        "id": "right_60_0",
+        "color": "GREEN",
+        "correct": 3,
+        "offsetMm": [
+          -193.01,
+          -183.66,
+          -189.95
+        ],
+        "gapMm": 89.37
+      }
+    ],
+    "fixtureVerified": true,
+    "fixtureMessage": ""
+  }
+]

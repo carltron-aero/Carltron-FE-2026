@@ -1,0 +1,7 @@
+[Unit]
+Description=Prepare Carltron PWM channels
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/libexec/carltron-setup-pwm
+RemainAfterExit=yes

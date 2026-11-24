@@ -1,0 +1,13 @@
+{
+  "source": "simulated-passages-before.json",
+  "sourceSha256": "2aa80680c4f6f7ffb0683da26b43f7a272cfb9c9214b0c1d943fda5e5d55942b",
+  "scope": "Extract from an earlier closed-loop Python vehicle test, before the late-sign recovery changes",
+  "direction": "COUNTER",
+  "slot": "right_60_50",
+  "colour": "GREEN",
+  "lateDiscovery": true,
+  "passingOffsetsM": [0.048296195856176394, -0.09565145156560173, -0.09550544035135344],
+  "requiredOffsetSign": -1,
+  "minSignClearanceM": 0.0,
+  "parked": true
+}

@@ -1,0 +1,942 @@
+[
+  {
+    "id": "rules-26112400",
+    "direction": "COUNTER",
+    "slot": "bottom_60_50",
+    "color": "GREEN",
+    "speed": 0.7,
+    "silence": [
+      0,
+      0
+    ],
+    "dynamics": [
+      3.0,
+      2.4,
+      1.0,
+      0.01,
+      0.109576,
+      0.107861
+    ],
+    "guard": [
+      1,
+      0.1968,
+      0.03535533905932738,
+      0.01,
+      0.25,
+      2.1
+    ],
+    "visibilityM": 0.58,
+    "cameraLagS": 0.15,
+    "rawRangeM": 0.43,
+    "pixelCamera": true,
+    "blankUntilS": 0,
+    "seed": 26112400,
+    "light": 0.85,
+    "pillars": [
+      {
+        "id": "bottom_60_50",
+        "color": "GREEN"
+      },
+      {
+        "id": "left_60_100",
+        "color": "RED"
+      },
+      {
+        "id": "left_60_0",
+        "color": "GREEN"
+      },
+      {
+        "id": "top_40_50",
+        "color": "RED"
+      },
+      {
+        "id": "right_60_100",
+        "color": "GREEN"
+      }
+    ],
+    "sensorCourse": true,
+    "observer": "competition-ring",
+    "odometryScale": 1.012,
+    "gyroBiasDegS": 0.6,
+    "lidarLatencyS": 0.05,
+    "scanNoiseM": 0.003,
+    "dropBeamFraction": 0.015,
+    "layoutDraw": {
+      "loneSignSection": "top",
+      "loneSignColour": "GREEN",
+      "excludedCard": 9,
+      "cardsClockwise": [
+        27,
+        10,
+        5
+      ],
+      "parkingSection": "top"
+    },
+    "stopAtContact": true
+  },
+  {
+    "id": "rules-26112401",
+    "direction": "CLOCK",
+    "slot": "left_40_50",
+    "color": "GREEN",
+    "speed": 0.7,
+    "silence": [
+      0,
+      0
+    ],
+    "dynamics": [
+      3.0,
+      2.4,
+      1.0,
+      0.01,
+      0.109576,
+      0.107861
+    ],
+    "guard": [
+      1,
+      0.1968,
+      0.03535533905932738,
+      0.01,
+      0.25,
+      2.1
+    ],
+    "visibilityM": 0.58,
+    "cameraLagS": 0.15,
+    "rawRangeM": 0.43,
+    "pixelCamera": true,
+    "blankUntilS": 0,
+    "seed": 26112401,
+    "light": 0.85,
+    "pillars": [
+      {
+        "id": "left_40_50",
+        "color": "GREEN"
+      },
+      {
+        "id": "top_60_0",
+        "color": "GREEN"
+      },
+      {
+        "id": "right_40_0",
+        "color": "GREEN"
+      },
+      {
+        "id": "bottom_60_0",
+        "color": "GREEN"
+      }
+    ],
+    "sensorCourse": true,
+    "observer": "competition-ring",
+    "odometryScale": 1.012,
+    "gyroBiasDegS": 0.6,
+    "lidarLatencyS": 0.05,
+    "scanNoiseM": 0.003,
+    "dropBeamFraction": 0.015,
+    "layoutDraw": {
+      "loneSignSection": "bottom",
+      "loneSignColour": "GREEN",
+      "excludedCard": 9,
+      "cardsClockwise": [
+        11,
+        7,
+        1
+      ],
+      "parkingSection": "right"
+    },
+    "stopAtContact": true
+  },
+  {
+    "id": "rules-26112402",
+    "direction": "CLOCK",
+    "slot": "right_40_50",
+    "color": "GREEN",
+    "speed": 0.7,
+    "silence": [
+      0,
+      0
+    ],
+    "dynamics": [
+      3.0,
+      2.4,
+      1.0,
+      0.01,
+      0.109576,
+      0.107861
+    ],
+    "guard": [
+      1,
+      0.1968,
+      0.03535533905932738,
+      0.01,
+      0.25,
+      2.1
+    ],
+    "visibilityM": 0.58,
+    "cameraLagS": 0.15,
+    "rawRangeM": 0.43,
+    "pixelCamera": true,
+    "blankUntilS": 0,
+    "seed": 26112402,
+    "light": 0.85,
+    "pillars": [
+      {
+        "id": "right_40_50",
+        "color": "GREEN"
+      },
+      {
+        "id": "bottom_60_0",
+        "color": "GREEN"
+      },
+      {
+        "id": "left_60_100",
+        "color": "RED"
+      },
+      {
+        "id": "left_60_0",
+        "color": "GREEN"
+      },
+      {
+        "id": "top_60_0",
+        "color": "RED"
+      }
+    ],
+    "sensorCourse": true,
+    "observer": "competition-ring",
+    "odometryScale": 1.012,
+    "gyroBiasDegS": 0.6,
+    "lidarLatencyS": 0.05,
+    "scanNoiseM": 0.003,
+    "dropBeamFraction": 0.015,
+    "layoutDraw": {
+      "loneSignSection": "bottom",
+      "loneSignColour": "GREEN",
+      "excludedCard": 9,
+      "cardsClockwise": [
+        1,
+        29,
+        6
+      ],
+      "parkingSection": "left"
+    },
+    "stopAtContact": true
+  },
+  {
+    "id": "rules-26112403",
+    "direction": "CLOCK",
+    "slot": "right_40_50",
+    "color": "RED",
+    "speed": 0.7,
+    "silence": [
+      0,
+      0
+    ],
+    "dynamics": [
+      3.0,
+      2.4,
+      1.0,
+      0.01,
+      0.109576,
+      0.107861
+    ],
+    "guard": [
+      1,
+      0.1968,
+      0.03535533905932738,
+      0.01,
+      0.25,
+      2.1
+    ],
+    "visibilityM": 0.58,
+    "cameraLagS": 0.15,
+    "rawRangeM": 0.43,
+    "pixelCamera": true,
+    "blankUntilS": 0,
+    "seed": 26112403,
+    "light": 0.85,
+    "pillars": [
+      {
+        "id": "right_40_50",
+        "color": "RED"
+      },
+      {
+        "id": "bottom_60_0",
+        "color": "GREEN"
+      },
+      {
+        "id": "left_40_100",
+        "color": "GREEN"
+      },
+      {
+        "id": "left_60_0",
+        "color": "RED"
+      },
+      {
+        "id": "top_40_100",
+        "color": "GREEN"
+      },
+      {
+        "id": "top_40_0",
+        "color": "RED"
+      }
+    ],
+    "sensorCourse": true,
+    "observer": "competition-ring",
+    "odometryScale": 1.012,
+    "gyroBiasDegS": 0.6,
+    "lidarLatencyS": 0.05,
+    "scanNoiseM": 0.003,
+    "dropBeamFraction": 0.015,
+    "layoutDraw": {
+      "loneSignSection": "bottom",
+      "loneSignColour": "RED",
+      "excludedCard": 10,
+      "cardsClockwise": [
+        7,
+        14,
+        34
+      ],
+      "parkingSection": "left"
+    },
+    "stopAtContact": true
+  },
+  {
+    "id": "rules-26112404",
+    "direction": "COUNTER",
+    "slot": "bottom_60_50",
+    "color": "RED",
+    "speed": 0.7,
+    "silence": [
+      0,
+      0
+    ],
+    "dynamics": [
+      3.0,
+      2.4,
+      1.0,
+      0.01,
+      0.109576,
+      0.107861
+    ],
+    "guard": [
+      1,
+      0.1968,
+      0.03535533905932738,
+      0.01,
+      0.25,
+      2.1
+    ],
+    "visibilityM": 0.58,
+    "cameraLagS": 0.15,
+    "rawRangeM": 0.43,
+    "pixelCamera": true,
+    "blankUntilS": 0,
+    "seed": 26112404,
+    "light": 0.85,
+    "pillars": [
+      {
+        "id": "bottom_60_50",
+        "color": "RED"
+      },
+      {
+        "id": "left_60_100",
+        "color": "GREEN"
+      },
+      {
+        "id": "left_60_0",
+        "color": "GREEN"
+      },
+      {
+        "id": "top_40_100",
+        "color": "GREEN"
+      },
+      {
+        "id": "top_60_0",
+        "color": "RED"
+      },
+      {
+        "id": "right_40_0",
+        "color": "RED"
+      },
+      {
+        "id": "right_60_100",
+        "color": "RED"
+      }
+    ],
+    "sensorCourse": true,
+    "observer": "competition-ring",
+    "odometryScale": 1.012,
+    "gyroBiasDegS": 0.6,
+    "lidarLatencyS": 0.05,
+    "scanNoiseM": 0.003,
+    "dropBeamFraction": 0.015,
+    "layoutDraw": {
+      "loneSignSection": "right",
+      "loneSignColour": "RED",
+      "excludedCard": 10,
+      "cardsClockwise": [
+        25,
+        14,
+        18
+      ],
+      "parkingSection": "right"
+    },
+    "stopAtContact": true
+  },
+  {
+    "id": "rules-26112405",
+    "direction": "COUNTER",
+    "slot": "right_40_50",
+    "color": "RED",
+    "speed": 0.7,
+    "silence": [
+      0,
+      0
+    ],
+    "dynamics": [
+      3.0,
+      2.4,
+      1.0,
+      0.01,
+      0.109576,
+      0.107861
+    ],
+    "guard": [
+      1,
+      0.1968,
+      0.03535533905932738,
+      0.01,
+      0.25,
+      2.1
+    ],
+    "visibilityM": 0.58,
+    "cameraLagS": 0.15,
+    "rawRangeM": 0.43,
+    "pixelCamera": true,
+    "blankUntilS": 0,
+    "seed": 26112405,
+    "light": 0.85,
+    "pillars": [
+      {
+        "id": "right_40_50",
+        "color": "RED"
+      },
+      {
+        "id": "bottom_60_0",
+        "color": "GREEN"
+      },
+      {
+        "id": "bottom_60_100",
+        "color": "GREEN"
+      },
+      {
+        "id": "left_40_100",
+        "color": "GREEN"
+      },
+      {
+        "id": "left_60_0",
+        "color": "GREEN"
+      },
+      {
+        "id": "top_40_100",
+        "color": "RED"
+      }
+    ],
+    "sensorCourse": true,
+    "observer": "competition-ring",
+    "odometryScale": 1.012,
+    "gyroBiasDegS": 0.6,
+    "lidarLatencyS": 0.05,
+    "scanNoiseM": 0.003,
+    "dropBeamFraction": 0.015,
+    "layoutDraw": {
+      "loneSignSection": "right",
+      "loneSignColour": "RED",
+      "excludedCard": 10,
+      "cardsClockwise": [
+        25,
+        13,
+        8
+      ],
+      "parkingSection": "bottom"
+    },
+    "stopAtContact": true
+  },
+  {
+    "id": "rules-26112406",
+    "direction": "COUNTER",
+    "slot": "right_40_50",
+    "color": "GREEN",
+    "speed": 0.7,
+    "silence": [
+      0,
+      0
+    ],
+    "dynamics": [
+      3.0,
+      2.4,
+      1.0,
+      0.01,
+      0.109576,
+      0.107861
+    ],
+    "guard": [
+      1,
+      0.1968,
+      0.03535533905932738,
+      0.01,
+      0.25,
+      2.1
+    ],
+    "visibilityM": 0.58,
+    "cameraLagS": 0.15,
+    "rawRangeM": 0.43,
+    "pixelCamera": true,
+    "blankUntilS": 0,
+    "seed": 26112406,
+    "light": 0.85,
+    "pillars": [
+      {
+        "id": "right_40_50",
+        "color": "GREEN"
+      },
+      {
+        "id": "bottom_60_0",
+        "color": "GREEN"
+      },
+      {
+        "id": "bottom_60_100",
+        "color": "RED"
+      },
+      {
+        "id": "left_40_100",
+        "color": "RED"
+      },
+      {
+        "id": "left_40_0",
+        "color": "GREEN"
+      },
+      {
+        "id": "top_40_100",
+        "color": "RED"
+      },
+      {
+        "id": "top_60_0",
+        "color": "GREEN"
+      }
+    ],
+    "sensorCourse": true,
+    "observer": "competition-ring",
+    "odometryScale": 1.012,
+    "gyroBiasDegS": 0.6,
+    "lidarLatencyS": 0.05,
+    "scanNoiseM": 0.003,
+    "dropBeamFraction": 0.015,
+    "layoutDraw": {
+      "loneSignSection": "right",
+      "loneSignColour": "GREEN",
+      "excludedCard": 9,
+      "cardsClockwise": [
+        20,
+        33,
+        17
+      ],
+      "parkingSection": "bottom"
+    },
+    "stopAtContact": true
+  },
+  {
+    "id": "rules-26112407",
+    "direction": "CLOCK",
+    "slot": "right_40_50",
+    "color": "GREEN",
+    "speed": 0.7,
+    "silence": [
+      0,
+      0
+    ],
+    "dynamics": [
+      3.0,
+      2.4,
+      1.0,
+      0.01,
+      0.109576,
+      0.107861
+    ],
+    "guard": [
+      1,
+      0.1968,
+      0.03535533905932738,
+      0.01,
+      0.25,
+      2.1
+    ],
+    "visibilityM": 0.58,
+    "cameraLagS": 0.15,
+    "rawRangeM": 0.43,
+    "pixelCamera": true,
+    "blankUntilS": 0,
+    "seed": 26112407,
+    "light": 0.85,
+    "pillars": [
+      {
+        "id": "right_40_50",
+        "color": "GREEN"
+      },
+      {
+        "id": "bottom_60_0",
+        "color": "GREEN"
+      },
+      {
+        "id": "bottom_60_100",
+        "color": "RED"
+      },
+      {
+        "id": "left_40_100",
+        "color": "RED"
+      },
+      {
+        "id": "left_40_0",
+        "color": "GREEN"
+      },
+      {
+        "id": "top_40_100",
+        "color": "RED"
+      },
+      {
+        "id": "top_40_0",
+        "color": "RED"
+      }
+    ],
+    "sensorCourse": true,
+    "observer": "competition-ring",
+    "odometryScale": 1.012,
+    "gyroBiasDegS": 0.6,
+    "lidarLatencyS": 0.05,
+    "scanNoiseM": 0.003,
+    "dropBeamFraction": 0.015,
+    "layoutDraw": {
+      "loneSignSection": "right",
+      "loneSignColour": "GREEN",
+      "excludedCard": 9,
+      "cardsClockwise": [
+        26,
+        33,
+        36
+      ],
+      "parkingSection": "bottom"
+    },
+    "stopAtContact": true
+  },
+  {
+    "id": "rules-26112408",
+    "direction": "CLOCK",
+    "slot": "bottom_60_50",
+    "color": "GREEN",
+    "speed": 0.7,
+    "silence": [
+      0,
+      0
+    ],
+    "dynamics": [
+      3.0,
+      2.4,
+      1.0,
+      0.01,
+      0.109576,
+      0.107861
+    ],
+    "guard": [
+      1,
+      0.1968,
+      0.03535533905932738,
+      0.01,
+      0.25,
+      2.1
+    ],
+    "visibilityM": 0.58,
+    "cameraLagS": 0.15,
+    "rawRangeM": 0.43,
+    "pixelCamera": true,
+    "blankUntilS": 0,
+    "seed": 26112408,
+    "light": 0.85,
+    "pillars": [
+      {
+        "id": "bottom_60_50",
+        "color": "GREEN"
+      },
+      {
+        "id": "left_60_100",
+        "color": "GREEN"
+      },
+      {
+        "id": "left_60_0",
+        "color": "RED"
+      },
+      {
+        "id": "top_40_100",
+        "color": "GREEN"
+      },
+      {
+        "id": "top_60_0",
+        "color": "GREEN"
+      },
+      {
+        "id": "right_60_0",
+        "color": "RED"
+      }
+    ],
+    "sensorCourse": true,
+    "observer": "competition-ring",
+    "odometryScale": 1.012,
+    "gyroBiasDegS": 0.6,
+    "lidarLatencyS": 0.05,
+    "scanNoiseM": 0.003,
+    "dropBeamFraction": 0.015,
+    "layoutDraw": {
+      "loneSignSection": "top",
+      "loneSignColour": "GREEN",
+      "excludedCard": 9,
+      "cardsClockwise": [
+        26,
+        13,
+        2
+      ],
+      "parkingSection": "top"
+    },
+    "stopAtContact": true
+  },
+  {
+    "id": "rules-26112409",
+    "direction": "CLOCK",
+    "slot": "bottom_60_50",
+    "color": "GREEN",
+    "speed": 0.7,
+    "silence": [
+      0,
+      0
+    ],
+    "dynamics": [
+      3.0,
+      2.4,
+      1.0,
+      0.01,
+      0.109576,
+      0.107861
+    ],
+    "guard": [
+      1,
+      0.1968,
+      0.03535533905932738,
+      0.01,
+      0.25,
+      2.1
+    ],
+    "visibilityM": 0.58,
+    "cameraLagS": 0.15,
+    "rawRangeM": 0.43,
+    "pixelCamera": true,
+    "blankUntilS": 0,
+    "seed": 26112409,
+    "light": 0.85,
+    "pillars": [
+      {
+        "id": "bottom_60_50",
+        "color": "GREEN"
+      },
+      {
+        "id": "left_40_100",
+        "color": "RED"
+      },
+      {
+        "id": "left_60_0",
+        "color": "RED"
+      },
+      {
+        "id": "top_60_100",
+        "color": "RED"
+      },
+      {
+        "id": "right_60_0",
+        "color": "GREEN"
+      },
+      {
+        "id": "right_60_100",
+        "color": "RED"
+      }
+    ],
+    "sensorCourse": true,
+    "observer": "competition-ring",
+    "odometryScale": 1.012,
+    "gyroBiasDegS": 0.6,
+    "lidarLatencyS": 0.05,
+    "scanNoiseM": 0.003,
+    "dropBeamFraction": 0.015,
+    "layoutDraw": {
+      "loneSignSection": "left",
+      "loneSignColour": "GREEN",
+      "excludedCard": 9,
+      "cardsClockwise": [
+        18,
+        2,
+        26
+      ],
+      "parkingSection": "left"
+    },
+    "stopAtContact": true
+  },
+  {
+    "id": "rules-26112410",
+    "direction": "COUNTER",
+    "slot": "right_40_50",
+    "color": "RED",
+    "speed": 0.7,
+    "silence": [
+      0,
+      0
+    ],
+    "dynamics": [
+      3.0,
+      2.4,
+      1.0,
+      0.01,
+      0.109576,
+      0.107861
+    ],
+    "guard": [
+      1,
+      0.1968,
+      0.03535533905932738,
+      0.01,
+      0.25,
+      2.1
+    ],
+    "visibilityM": 0.58,
+    "cameraLagS": 0.15,
+    "rawRangeM": 0.43,
+    "pixelCamera": true,
+    "blankUntilS": 0,
+    "seed": 26112410,
+    "light": 0.85,
+    "pillars": [
+      {
+        "id": "right_40_50",
+        "color": "RED"
+      },
+      {
+        "id": "bottom_60_0",
+        "color": "GREEN"
+      },
+      {
+        "id": "bottom_60_100",
+        "color": "RED"
+      },
+      {
+        "id": "left_60_100",
+        "color": "GREEN"
+      },
+      {
+        "id": "top_60_0",
+        "color": "RED"
+      }
+    ],
+    "sensorCourse": true,
+    "observer": "competition-ring",
+    "odometryScale": 1.012,
+    "gyroBiasDegS": 0.6,
+    "lidarLatencyS": 0.05,
+    "scanNoiseM": 0.003,
+    "dropBeamFraction": 0.015,
+    "layoutDraw": {
+      "loneSignSection": "bottom",
+      "loneSignColour": "RED",
+      "excludedCard": 10,
+      "cardsClockwise": [
+        32,
+        1,
+        12
+      ],
+      "parkingSection": "left"
+    },
+    "stopAtContact": true
+  },
+  {
+    "id": "rules-26112411",
+    "direction": "CLOCK",
+    "slot": "right_40_50",
+    "color": "RED",
+    "speed": 0.7,
+    "silence": [
+      0,
+      0
+    ],
+    "dynamics": [
+      3.0,
+      2.4,
+      1.0,
+      0.01,
+      0.109576,
+      0.107861
+    ],
+    "guard": [
+      1,
+      0.1968,
+      0.03535533905932738,
+      0.01,
+      0.25,
+      2.1
+    ],
+    "visibilityM": 0.58,
+    "cameraLagS": 0.15,
+    "rawRangeM": 0.43,
+    "pixelCamera": true,
+    "blankUntilS": 0,
+    "seed": 26112411,
+    "light": 0.85,
+    "pillars": [
+      {
+        "id": "right_40_50",
+        "color": "RED"
+      },
+      {
+        "id": "bottom_60_100",
+        "color": "RED"
+      },
+      {
+        "id": "left_60_100",
+        "color": "RED"
+      },
+      {
+        "id": "left_40_0",
+        "color": "GREEN"
+      },
+      {
+        "id": "top_60_100",
+        "color": "GREEN"
+      },
+      {
+        "id": "top_60_0",
+        "color": "RED"
+      }
+    ],
+    "sensorCourse": true,
+    "observer": "competition-ring",
+    "odometryScale": 1.012,
+    "gyroBiasDegS": 0.6,
+    "lidarLatencyS": 0.05,
+    "scanNoiseM": 0.003,
+    "dropBeamFraction": 0.015,
+    "layoutDraw": {
+      "loneSignSection": "right",
+      "loneSignColour": "RED",
+      "excludedCard": 10,
+      "cardsClockwise": [
+        6,
+        23,
+        26
+      ],
+      "parkingSection": "bottom"
+    },
+    "stopAtContact": true
+  }
+]

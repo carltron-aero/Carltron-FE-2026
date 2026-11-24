@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="570" viewBox="0 0 1400 570" role="img" aria-labelledby="title desc">
+  <title id="title">Mainboard power distribution</title>
+  <desc id="desc">Two series-connected LP-E6-format packs feed all three power branches through one main power switch. Battery voltage feeds the drive bridge. The 5.1 V converter powers the Raspberry Pi and LiDAR. The Pi supplies the camera, USB depth modules and 3.3 V sensors. The 8.4 V converter powers the steering servo and two fans.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0l9 4.5L0 9z" fill="#344c55"/>
+    </marker>
+  </defs>
+  <rect width="1400" height="570" fill="#fff"/>
+
+  <g stroke-width="2">
+    <rect x="22" y="158" width="323" height="371" rx="9" fill="#fbf6ed" stroke="#dcc9ac"/>
+    <rect x="362" y="158" width="676" height="371" rx="9" fill="#f0f6f9" stroke="#c2d6df"/>
+    <rect x="1055" y="158" width="323" height="371" rx="9" fill="#f0f6f2" stroke="#c9d9ce"/>
+  </g>
+
+  <g fill="none" stroke="#344c55" stroke-width="3" stroke-linejoin="round">
+    <path d="M372 60h77" marker-end="url(#arrow)"/>
+    <path d="M774 60h77" marker-end="url(#arrow)"/>
+    <path d="M1114 94v32M310 126h1031"/>
+    <path d="M310 126v76" marker-end="url(#arrow)"/>
+    <path d="M1000 126v76" marker-end="url(#arrow)"/>
+    <path d="M1341 126v76" marker-end="url(#arrow)"/>
+    <path d="M184 272v41" marker-end="url(#arrow)"/>
+    <path d="M1216 272v19H1131v22" marker-end="url(#arrow)"/>
+    <path d="M1216 291h84v22" marker-end="url(#arrow)"/>
+    <path d="M700 272v20H535v21" marker-end="url(#arrow)"/>
+    <path d="M700 292h179v21" marker-end="url(#arrow)"/>
+    <path d="M535 401v23H478v23" marker-end="url(#arrow)"/>
+    <path d="M535 424h367v23" marker-end="url(#arrow)"/>
+    <path d="M683 424v23" marker-end="url(#arrow)"/>
+  </g>
+  <g fill="#344c55">
+    <circle cx="1000" cy="126" r="4.5"/>
+    <circle cx="1114" cy="126" r="4.5"/>
+    <circle cx="700" cy="292" r="4.5"/>
+    <circle cx="535" cy="424" r="4.5"/>
+    <circle cx="683" cy="424" r="4.5"/>
+    <circle cx="1216" cy="291" r="4.5"/>
+  </g>
+
+  <g stroke-width="2">
+    <rect x="48" y="26" width="324" height="68" rx="6" fill="#eef2f3" stroke="#78909a"/>
+    <rect x="449" y="26" width="325" height="68" rx="6" fill="#142f3a" stroke="#142f3a"/>
+    <rect x="851" y="26" width="501" height="68" rx="6" fill="#eef2f3" stroke="#78909a"/>
+    <rect x="38" y="202" width="292" height="70" rx="6" fill="#f3e6d0" stroke="#b78f53"/>
+    <rect x="380" y="202" width="640" height="70" rx="6" fill="#dcecf4" stroke="#6895a9"/>
+    <rect x="1070" y="202" width="293" height="70" rx="6" fill="#dcece1" stroke="#799783"/>
+    <rect x="38" y="313" width="292" height="88" rx="6" fill="#fff" stroke="#b78f53"/>
+    <rect x="392" y="313" width="286" height="88" rx="6" fill="#fff" stroke="#6895a9"/>
+    <rect x="747" y="313" width="264" height="88" rx="6" fill="#fff" stroke="#6895a9"/>
+    <rect x="1070" y="313" width="122" height="88" rx="6" fill="#fff" stroke="#799783"/>
+    <rect x="1237" y="313" width="126" height="88" rx="6" fill="#fff" stroke="#799783"/>
+    <rect x="380" y="447" width="196" height="65" rx="6" fill="#fff" stroke="#6895a9"/>
+    <rect x="585" y="447" width="196" height="65" rx="6" fill="#fff" stroke="#6895a9"/>
+    <rect x="790" y="447" width="224" height="65" rx="6" fill="#fff" stroke="#6895a9"/>
+  </g>
+
+  <g fill="#142f3a" font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <g font-size="20" font-weight="700" text-anchor="start">
+      <text x="40" y="185" fill="#745427">DRIVE</text>
+      <text x="382" y="185" fill="#285c73">COMPUTE AND SENSORS</text>
+      <text x="1072" y="185" fill="#3d6750">STEERING AND COOLING</text>
+    </g>
+    <g font-size="25" font-weight="700">
+      <text x="210" y="53">Two LP-E6-format packs</text>
+      <text x="611" y="53" fill="#fff">Main power switch</text>
+      <text x="1101" y="53">Mainboard battery input</text>
+      <text x="184" y="230">DRV8871 motor bridge</text>
+      <text x="700" y="230">5.1 V step-down converter</text>
+      <text x="1216" y="230">8.4 V step-down</text>
+      <text x="184" y="343">Pololu 25D HP</text>
+      <text x="535" y="340">Raspberry Pi 5</text>
+      <text x="879" y="344">RPLIDAR S3</text>
+    </g>
+    <g font-size="21">
+      <text x="210" y="79">In series · up to 16.8 V</text>
+      <text x="611" y="79" fill="#dce9ed">In series with battery positive</text>
+      <text x="1101" y="79">Battery voltage · net 16VBAT</text>
+      <text x="184" y="255">Battery voltage at input</text>
+      <text x="700" y="255">5 A rating · schematic net 5VP</text>
+      <text x="1216" y="255">3 A rating · net 6VSRV</text>
+      <text x="184" y="372">12 V motor · PWM drive</text>
+      <text x="535" y="364">5.1 V through GPIO header</text>
+      <text x="535" y="387">Physical power pins 2 and 4</text>
+      <text x="879" y="372">5.1 V to LiDAR connector</text>
+      <text x="1131" y="349" font-weight="700">Steering</text>
+      <text x="1131" y="375">servo</text>
+      <text x="1300" y="349" font-weight="700">Cooling</text>
+      <text x="1300" y="375">two fans</text>
+    </g>
+    <g font-size="22" font-weight="700">
+      <text x="478" y="475">IMX219 camera</text>
+      <text x="683" y="475">SEN0581 depth</text>
+      <text x="902" y="475">3.3 V rail</text>
+    </g>
+    <g font-size="20">
+      <text x="478" y="500">CSI ribbon</text>
+      <text x="683" y="500">Pi USB · 2 modules</text>
+      <text x="902" y="500">OTOS, IMU and I/O</text>
+    </g>
+    <text x="700" y="557" font-size="19" fill="#3e5763">The branches share battery return. See the board schematic for return and signal wiring.</text>
+  </g>
+</svg>

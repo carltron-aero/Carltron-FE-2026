@@ -1,0 +1,55 @@
+{
+  "old_table_with_replacement_motor": {
+    "run": "2026-11-18_20-48-56",
+    "build": "438abb15",
+    "mode": "Drive/Coast",
+    "time_from_run_start_s": 6.800635,
+    "requested_mps": 0.38,
+    "peak_otos_mps": 0.9406580608085054,
+    "filtered_otos_feedback_mps": 0.9177982622423312,
+    "feedback_age_ms": 14.077420999910828,
+    "feedforward_duty_fraction": 0.7341353243982748,
+    "feedback_trim_duty_fraction": -0.08,
+    "applied_duty_fraction": 0.6541353243982748,
+    "reference": "Onboard OTOS. No synchronized optical motion reference for the moving samples."
+  },
+  "rolling_drive_brake_fit": {
+    "campaign_count": 27,
+    "segment_count": 124,
+    "held_out_campaign_count": 6,
+    "prediction_horizon_ms": 240,
+    "persistence_error_mps": {
+      "n": 756,
+      "median": 0.05986438435842824,
+      "p90": 0.18298549576015127,
+      "p95": 0.20116407162539518,
+      "maximum": 0.29628230849874515
+    },
+    "candidate_errors_mps": {
+      "affine": {
+        "n": 756,
+        "median": 0.017324628475267223,
+        "p90": 0.05512702878729053,
+        "p95": 0.07600905145753196,
+        "maximum": 0.09980772687715189
+      },
+      "speed-dependent": {
+        "n": 756,
+        "median": 0.022488987182859466,
+        "p90": 0.051919985971036614,
+        "p95": 0.06595876462425965,
+        "maximum": 0.11433410077898165
+      }
+    },
+    "production_feedforward_acceleration_equation": "a = offset + duty_gain * duty + speed_gain * v",
+    "production_feedforward_coefficients": {
+      "offset": -0.23580170742807047,
+      "duty_gain": 12.439016355185405,
+      "speed_gain": -6.357872852719466
+    }
+  },
+  "source_sha256": {
+    "run-analysis.json": "9531e8cf7084b5935a49da356789a1b943097820b48aaad9a046883c3ce701cb",
+    "parking-speed-plant-audit.json": "e1b2d875f4d5a70906d576fce92179ef7df9fc12ddffa03adc1981af14a23325"
+  }
+}

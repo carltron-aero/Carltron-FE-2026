@@ -1,0 +1,45 @@
+{
+  "verified": false,
+  "parked": false,
+  "witness": {},
+  "error": "AssertionError: (Position(x=-1.0307328633670774, y=-0.1698438981167847, yaw=1.4614661442695995), {'idle'}, {'state': 'done', 'direction': 'CLOCK', 'decision': 'PARK_CLOCK', 'start_mode': 'forward_first', 'retry_count': 1, 'started_t': 100.50000000000026, 'state_t': 102.98000000000152, 'start_h': -180.0, 'heading_progress_deg': 57.40447683324646, 'exit_heading_reached': True, 'reverse_start_x': 0.37201228933132935, 'reverse_start_y': -1.3755738277351526, 'reverse_start_h': 163.4186392930994, 'reverse_target_m': 0.04, 'reverse_progress_m': 0.038986161204724944, 'reverse_last_progress_m': 0.03742317319132098, 'reverse_last_progress_t': 102.29000000000117, 'reverse_steering_mode': 'opposite', 'reverse_commit_s': 3.0, 'reverse_commit_until_t': 104.81000000000093, 'reverse_commit_remaining_s': 2.499999999999744, 'reverse_entry_rear_clearance_m': 0.07761669066400895, 'reverse_first_initialized': False, 'reverse_first_active': False, 'reverse_first_target_m': 0.0, 'reverse_first_progress_m': 0.0, 'reverse_first_stop_reason': '', 'reverse_arm_last_count': None, 'reverse_arm_last_change_t': 100.81000000000041, 'reverse_arm_stable_s': 0.0, 'reverse_arm_speed_mps': 999.0, 'reverse_arm_ready': False, 'anchor_phase': 'reverse_settle', 'anchor_cause': 'front_emergency', 'anchor_arm_timed_out': True, 'reverse_direct_duty': -0.58, 'reverse_commit_active': False, 'reverse_stop_reason': 'rear_wall_guard', 'clearance_m': 0.07987371338648318, 'rear_clearance_m': 0.08172732547180628, 'reverse_room_m': 0.04972732547180628, 'reverse_stop_clearance_m': 0.032, 'reason': 'exit_heading_reached', 'passive_color_confirmation': {'enabled': True, 'active': False, 'reason': 'unpark_inactive', 'state': 'done', 'state_age_s': 107.00999999993823, 'stationary': True, 'stationary_speed_mps': 0.0, 'stationary_yaw_rate_dps': 0.0, 'candidate_count': 0, 'last_slot': '', 'last_measurement_id': '', 'last_sample_label': '', 'last_skip_reason': '', 'committed_slot': '', 'committed_color': '', 'committed_confidence': 0.0, 'sample_count': 0, 'red_count': 0, 'green_count': 0, 'other_count': 0, 'measurement_events_available': 0, 'measurement_events_added': 0, 'measurement_events_duplicate': 0, 'measurement_events_not_real': 0, 'measurement_events_stale': 0, 'measurement_events_before_window': 0, 'measurement_events_outside_stationary': 0, 'measurement_events_missing_id': 0, 'stationary_window_start_t': 0.0, 'stationary_epoch_count': 0, 'stationary_epoch_active': False, 'stationary_epoch_last_start_t': 0.0, 'stationary_epoch_last_end_t': 0.0, 'stationary_epoch_grace_active': False}, 'forward_direct_duty': 0.58, 'precision_reverse': False, 'forward_direct_age_s': 0.5100000000002609, 'anchor_rebrake_count': 17, 'anchor_release_age_s': 0.0, 'anchor_release_brake_level': 0.0, 'anchor_brake_order': 'forward_first', 'anchor_otos_speed_mps': 0.0, 'anchor_release_started_t': 101.79000000000092, 'forward_direct_started_t': 102.46000000000126}, 'close_color_recovery_safety_suppressed')",
+  "config": {
+    "id": "mirror-reference",
+    "direction": "CLOCK",
+    "slot": "left_60_50",
+    "color": "RED",
+    "speed": 0.7,
+    "silence": [
+      0,
+      0
+    ],
+    "dynamics": [
+      3,
+      2,
+      1,
+      0.01,
+      0.109576,
+      0.107861
+    ],
+    "guard": [
+      0,
+      0.1968,
+      0.035355339059327383,
+      0.01,
+      0.25,
+      2.1
+    ],
+    "visibilityM": 0.285,
+    "cameraLagS": 0.18,
+    "rawRangeM": 0.43
+  },
+  "harness_sha256": "4ec602babf1ef930c5cb7277703fa125069ff307a7fe6e603a378243e0fde66c",
+  "firstDetectionS": 9.3500000000047834,
+  "firstClassificationS": 9.4500000000048345,
+  "firstCommitS": 10.050000000005141,
+  "firstRawReturnS": 8.8500000000045276,
+  "elapsedS": 109.99999999993976,
+  "expiredTicks": 0,
+  "cappedTicks": 0,
+  "resumedAfterExpiry": false
+}

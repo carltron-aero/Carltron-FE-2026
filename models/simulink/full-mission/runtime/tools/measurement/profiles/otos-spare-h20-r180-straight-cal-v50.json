@@ -1,0 +1,24 @@
+{
+  "format": "carltron-otos-mount-v1",
+  "id": "otos-spare-h20-r180-straight-cal-v50",
+  "sensor_label": "replacement-otos-20261026",
+  "reference": "rear_axle_midpoint",
+  "height_reference": "optical_window_to_floor",
+  "height_mm": 20.0,
+  "offset_x_m": 0.1577,
+  "offset_y_m": -0.0161,
+  "offset_h_deg": 0.9,
+  "linear_scalar": 0.993,
+  "angular_scalar": 1.0,
+  "geometry_confirmed": true,
+  "provenance": {
+    "base_profile": "otos-spare-h20-standard-rotated180.json",
+    "calibration_receipt": "calibration.json",
+    "training_report_sha256": "c3e526f4371d6a56679eafffa333bc9c5d06a076e26a0f32be49c2d12a7204a6",
+    "fitted_parameters": [
+      "linear_scalar"
+    ],
+    "scope": "Experimental forward straight target-speed pilot <=1.3 m/s; not a curve or general high-speed calibration",
+    "physical_validation_pending": true
+  }
+}

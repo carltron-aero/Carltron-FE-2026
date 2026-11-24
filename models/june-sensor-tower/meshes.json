@@ -1,0 +1,76 @@
+{
+  "units": "millimetres",
+  "onshape_version": "De_Final",
+  "onshape_assembly": "Assembly 3",
+  "assembly_archive_sha256": "b60f97fae073b10dfcf965ebc4521c9f7dbb45a446a2990e777fbec334d01fa6",
+  "parts": {
+    "scanner-support.stl": {
+      "onshape_part": "Part 3",
+      "source_member": "assembly_3/meshes/Part_3.stl",
+      "source_sha256": "302a0c1cfe59494adbd7537746df9cf0db623a6eeac78ebc433e7d0cf82596c4",
+      "sha256": "2520e5db8dc1ba78c0dc7f19d51776c499d04dace54bc00abf500a00d769557a",
+      "operation": "Scale original vertices from metres to millimetres. Triangle order and winding retained.",
+      "edge_check_vertex_rounding_mm": 0.0001,
+      "size_mm": [
+        55.6,
+        55.6,
+        21.7
+      ],
+      "triangles": 4140,
+      "connected_surfaces": 1,
+      "edges_with_two_oppositely_oriented_faces": 6210
+    },
+    "lower-tower-surround.stl": {
+      "onshape_part": "Part 8",
+      "source_member": "assembly_3/meshes/Part_8.stl",
+      "source_sha256": "be24b345dd275794cf9f22bc76df5cc49b8442b4d27675aa7f480b2ad5c28a7b",
+      "sha256": "4f3464bbff15e01be780bd5dd4eca643b5dfae1981057b85e8ad2de5dde659b2",
+      "operation": "Scale original vertices from metres to millimetres. Triangle order and winding retained.",
+      "edge_check_vertex_rounding_mm": 0.0001,
+      "size_mm": [
+        66.901,
+        150.523,
+        47.1
+      ],
+      "triangles": 9342,
+      "connected_surfaces": 1,
+      "edges_with_two_oppositely_oriented_faces": 14013
+    },
+    "camera-cover.3mf": {
+      "source_stl": "Main Chassus (79).stl",
+      "source_sha256": "01b8fef3e799b302b0f931b7e2604bfd8b4ba8655be18887ee10e6a2f2fe6e3c",
+      "slicer_project": "camera housing.3mf",
+      "project_sha256": "7ecef4597ff2d6a628bcad1b0c6a61260e5b9ec44ba2acd4d6b4624b14dc1ffe",
+      "project_mesh": "3D/Objects/object_1.model",
+      "max_coordinate_residual_after_translation_mm": 1.9573658178728692e-06,
+      "sha256": "1a88a2a27bbff32b1a6304ffd5d47e9cf75c13c47c8d97782859f9dfb87513ed",
+      "operation": "Preserve the indexed slicer mesh as a geometry-only 3MF in the slicer object coordinates.",
+      "size_mm": [
+        56.1,
+        117.466,
+        19.679
+      ],
+      "triangles": 64902,
+      "connected_surfaces": 7,
+      "edges_with_two_oppositely_oriented_faces": 97353
+    },
+    "lens-centre-shield.stl": {
+      "source_stl": "Lens Cap - Part 1 (3).stl",
+      "source_sha256": "405f40aa99054e79e02bf839fe82623696e8bc19da6a4ada3275ef5c47a3dc9e",
+      "slicer_project": "Lens Caps.3mf",
+      "project_sha256": "144e2598d91141ee1d2ae0e303f8c5ddc4b2008db50b74dfdf7feb90e591f24b",
+      "project_mesh": "3D/Objects/object_1.model",
+      "max_coordinate_residual_after_translation_mm": 2.434194554812308e-07,
+      "sha256": "405f40aa99054e79e02bf839fe82623696e8bc19da6a4ada3275ef5c47a3dc9e",
+      "operation": "Preserve the original millimetre STL byte-for-byte.",
+      "size_mm": [
+        11.2,
+        11.608,
+        2.79
+      ],
+      "triangles": 15478,
+      "connected_surfaces": 1,
+      "edges_with_two_oppositely_oriented_faces": 23217
+    }
+  }
+}

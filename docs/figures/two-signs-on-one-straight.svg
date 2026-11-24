@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 770 410" role="img" aria-labelledby="title desc">
+  <title id="title">Axle targets for two signs on the same clockwise straight</title>
+  <desc id="desc">The car travels from left to right one metre between the two occupied gates. The first gate puts a red sign 0.40 metres from the outer wall and uses the 0.60 metre axle lane. The last gate puts a green sign at 0.60 metres and uses a 0.40 metre axle lane. An illustrative path connects the two targets.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="#245774"/>
+    </marker>
+    <style>
+      text{font:16px Arial,sans-serif;fill:#17394b}
+      .guide{stroke:#b3c5cb;stroke-width:1;stroke-dasharray:4 5}
+      .lane{fill:none;stroke:#245774;stroke-width:3}
+      .point{fill:#fff;stroke:#245774;stroke-width:2}
+      .bold{font-weight:bold}
+    </style>
+  </defs>
+  <path d="M60 66H655" stroke="#344c59" stroke-width="3"/>
+  <text x="61" y="48" class="bold">Outer wall</text>
+  <path d="M490 42H648" class="lane" marker-end="url(#arrow)"/>
+  <text x="490" y="24">Clockwise travel</text>
+  <path d="M111 86V373M361 86V373M611 86V373" class="guide"/>
+  <path d="M60 266H653M60 366H653" class="guide"/>
+  <text x="669" y="271">0.40 m</text>
+  <text x="669" y="371">0.60 m</text>
+  <text x="111" y="106" text-anchor="middle">First gate</text>
+  <text x="361" y="106" text-anchor="middle">Empty middle gate</text>
+  <text x="611" y="106" text-anchor="middle">Last gate</text>
+  <path d="M111 134V149M611 134V149M111 142H611" stroke="#8ca7b5" fill="none"/>
+  <text x="361" y="134" text-anchor="middle">1.00 m between occupied gates</text>
+  <path d="M66 366H111C277 366 445 266 611 266H651" class="lane" marker-end="url(#arrow)"/>
+  <circle cx="111" cy="366" r="6" class="point"/>
+  <circle cx="611" cy="266" r="6" class="point"/>
+  <rect x="103" y="258" width="16" height="16" rx="1" fill="#a5423a"/>
+  <rect x="603" y="358" width="16" height="16" rx="1" fill="#337559"/>
+  <text x="127" y="256">Red sign</text>
+  <text x="585" y="348" text-anchor="end">Green sign</text>
+  <text x="130" y="393">Inside axle target</text>
+  <text x="598" y="245" text-anchor="end">Outside axle target</text>
+</svg>

@@ -1,16 +1,18 @@
 # Competition Runbook
 
-These are the commands we use on the installed robot for field testing: starting and stopping the program, switching radio modes, selecting a diagnostic view and retrieving logs. The service and helper names refer to that installation; their source files are not included in this revision. Initial dependencies and manual startup are covered in the [setup guide](../setup.md).
+These are the commands we use on the installed robot for field testing, radio modes and log retrieval. The names refer to the installed services. The [setup guide](../setup.md) covers dependencies and manual startup. The [systemd examples](../../config/pi5/#optional-systemd-setup-on-a-separate-pi) use separate service names for rebuilding.
 
-## Current Default Run
+## Manual startup
 
-The normal competition program is:
+The original-motor application starts with:
 
 ```bash
 python3 src/tests/perception_web_test.py
 ```
 
-We keep the normal LiDAR, OTOS, navigation, departure, parking and actuator settings in the program defaults. The command above uses those settings; additional flags override them for a particular test. The run manifest records the effective configuration, so a long command repeating every default is unnecessary.
+The manual command uses the validation-build defaults. To reproduce a run, read the additional flags from `argv` in its manifest and apply them to the matching source revision. That revision supplies the defaults for omitted flags.
+
+The [west-bay field launcher](../../competition/run_clean_pair.py) starts the replacement-motor build with the tested bay configuration. Its [setup and run modes](../setup.md#competition-configuration) are documented separately from the earlier service below.
 
 ## Systemd Service
 
@@ -54,62 +56,43 @@ Disable autostart:
 sudo systemctl disable midcmbfol.service
 ```
 
-The installed service currently uses:
+The recorded service used these paths.
 
 ```text
 WorkingDirectory=/home/carl/fe-26
 ExecStart=/usr/local/bin/run_midcmbfol.sh
 ```
 
-The wrapper script activates the robot venv, sources ROS Jazzy, and executes:
+The wrapper activated the robot virtual environment, sourced ROS Jazzy, selected the local camera libraries and passed the following arguments to the runner.
 
 ```bash
-python3 src/tests/perception_web_test.py
+python3 src/tests/perception_web_test.py --navigation-party-mode
 ```
 
-## Competition And Development Radio Modes
+Party Mode changes obstacle confirmation and corner holds. Check the unit and wrapper on the robot before comparing a service run with a manual run. The [flag guide](main-script-flags.md#startup-mode-and-deadman) covers the physical start input.
 
-These are radio modes only. They do not enable or disable `midcmbfol.service`.
+## Competition and development radio modes
 
-Competition mode:
+The radio controls are independent of `midcmbfol.service`. Use a local console or wired connection when switching to competition mode, because the command cuts a Wi-Fi connection. The [platform files](../../config/pi5/#restoring-the-radio-controls) include the two helpers and their boot service.
 
 ```bash
 sudo competition-mode
+rfkill list
+systemctl is-enabled competition-radio-off.service
 ```
 
-What it does:
+Check for both Wi-Fi and Bluetooth in the blocked state and for `enabled` on the boot service. The helper continues when `systemctl enable` or the NetworkManager command fails, so its final message cannot confirm both settings. If the radios are blocked but the unit is disabled, enable `competition-radio-off.service` explicitly and check again. Check both states after the next boot before starting an autonomous run.
 
-- enables `competition-radio-off.service`
-- runs `nmcli radio wifi off`
-- runs `rfkill block wifi`
-- runs `rfkill block bluetooth`
-- prints `rfkill list`
-
-Use this before competition if radios must stay off across reboot.
-
-Development mode:
+To restore the development state, run the reverse helper and check the corresponding state.
 
 ```bash
 sudo dev-mode
-```
-
-What it does:
-
-- disables `competition-radio-off.service`
-- runs `nmcli radio wifi on`
-- runs `rfkill unblock wifi`
-- runs `rfkill unblock bluetooth`
-- prints `rfkill list` and `nmcli radio`
-
-Check current radio state:
-
-```bash
 rfkill list
 nmcli radio
 systemctl is-enabled competition-radio-off.service
 ```
 
-Warning: if you are connected over Wi-Fi, `sudo competition-mode` can cut your connection.
+The development state has the boot service disabled and both radio blocks cleared. A hardware block reported by `rfkill` must be resolved separately on the device.
 
 ## Web UI Modes
 
@@ -166,11 +149,7 @@ Before a competition run:
    sudo systemctl enable midcmbfol.service
    ```
 
-3. Switch radios off if required:
-
-   ```bash
-   sudo competition-mode
-   ```
+3. Select competition radio mode and verify both states using the [local-console procedure](#competition-and-development-radio-modes).
 
 4. Reboot or start service:
 
@@ -207,7 +186,7 @@ Each run has a timestamped directory:
 logs/YYYY-MM-DD_HH-MM-SS/
 ```
 
-Find the exact command/flags used:
+Find the supplied arguments and the emitted log paths:
 
 ```bash
 cat logs/latest/run_manifest.json

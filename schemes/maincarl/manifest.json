@@ -1,0 +1,30 @@
+{
+  "export_date": "2026-11-15",
+  "design": "Maincarl test",
+  "files": {
+    "schematic.easyeda.json": {
+      "original_name": "SCH_Maincarl-test_2026-11-15.json",
+      "sha256": "c9f5b8c67cf9776bae0cb9b0ba43aa1b84ce27fc5ba111ecc8cafb088fbe21f8"
+    },
+    "pcb.easyeda.json": {
+      "original_name": "PCB_PCB_Maincarl-copy-copy_2026-11-15.json",
+      "sha256": "810533f9d269d9f6fcc8df13839177d8d97809f2a3c4251a21315f96204dc8e3"
+    },
+    "gerbers.zip": {
+      "original_name": "Gerber_Maincarl-test_PCB_Maincarl-copy-copy_2026-11-15.zip",
+      "sha256": "ebc7ebcf5ebaa3bfcd784d71c4cbb7457d9ffe8459e53990123df00b287e4bdf"
+    },
+    "bom.csv": {
+      "original_name": "BOM_Maincarl-test_2026-11-15.csv",
+      "original_sha256": "3d2e6b40a2669eeee007caa4706f6ae2c30d570c899d723f13319db0b3bdee21",
+      "sha256": "48e29fc6bba102cefbc6ee8185b02414d13f479613f7adc835c0af60b733aebd",
+      "conversion": "Grouped EasyEDA parts list, UTF-8 CSV with LF. Part names, footprints, quantities and supplier identifiers are preserved."
+    }
+  },
+  "gerber_copper_files": [
+    "Gerber_TopLayer.GTL",
+    "Gerber_InnerLayer1.G1",
+    "Gerber_InnerLayer2.G2",
+    "Gerber_BottomLayer.GBL"
+  ]
+}

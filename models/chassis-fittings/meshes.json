@@ -1,0 +1,86 @@
+{
+  "units": "millimetres",
+  "cad_references": {
+    "assembly_3_definal_sha256": "b60f97fae073b10dfcf965ebc4521c9f7dbb45a446a2990e777fbec334d01fa6",
+    "october_2026_glb_sha256": "3cc1f812b199ec4150f0e402442c3929ee463a20c3ede420d1374010639871b9"
+  },
+  "parts": {
+    "battery-mainboard-carrier.stl": {
+      "original": "Main Chassus - Part 1 (75).stl",
+      "source_sha256": "d741f5c213401d16367d8cb7eda99292ac22c60d2819ed411413d33055b1530f",
+      "sha256": "d741f5c213401d16367d8cb7eda99292ac22c60d2819ed411413d33055b1530f",
+      "bounding_dimensions_mm": [
+        125.0004,
+        79.2682,
+        26.0
+      ],
+      "triangles": 17216,
+      "oriented_two_face_edges": 25824,
+      "compared_to": "29 October assembly GLB, node 32, Part 1",
+      "maximum_sampled_surface_difference_mm": 0.001098305121996464,
+      "normalisation": "Original STL bytes retained"
+    },
+    "front-rim-a.stl": {
+      "original": "De_Final, Assembly 3",
+      "source_sha256": "51b4302ad3a48ff39f4d5e43bd00689212bfae546174425e074d0c59950c0706",
+      "sha256": "4a0e693a595c6d58c396945b0d0c7be6842f5d17fb1c18f9b4951fa4b53ffeea",
+      "bounding_dimensions_mm": [
+        14.0,
+        30.4,
+        30.3554
+      ],
+      "triangles": 2806,
+      "oriented_two_face_edges": 4209,
+      "compared_to": "29 October assembly GLB, node 114, Part 1",
+      "maximum_sampled_surface_difference_mm": 0.02230000000000132,
+      "normalisation": "Multiply vertex coordinates by 1000 into millimetres, retaining the triangle sequence and winding",
+      "archive_member": "assembly_3/meshes/Part_1_2.stl"
+    },
+    "front-rim-b.stl": {
+      "original": "Main Chassus - Part 1 (86).stl",
+      "source_sha256": "233347f2a02defdeabae1c2601a0cbfa1f62815102ce88f88e56304ea6a973f5",
+      "sha256": "233347f2a02defdeabae1c2601a0cbfa1f62815102ce88f88e56304ea6a973f5",
+      "bounding_dimensions_mm": [
+        14.0,
+        30.4,
+        30.4
+      ],
+      "triangles": 6748,
+      "oriented_two_face_edges": 10122,
+      "compared_to": "De_Final, Assembly 3, Part_1_1",
+      "maximum_sampled_surface_difference_mm": 0.02230000000000132,
+      "normalisation": "Original STL bytes retained"
+    },
+    "rear-rim-a.stl": {
+      "original": "Main Chassus - Part 1 (85).stl",
+      "source_sha256": "8fa6e514bf5b5482d5b442eba319b0d6901d10acffee97846ce1fa170c8505b4",
+      "sha256": "8fa6e514bf5b5482d5b442eba319b0d6901d10acffee97846ce1fa170c8505b4",
+      "bounding_dimensions_mm": [
+        15.5,
+        30.4,
+        30.4
+      ],
+      "triangles": 10074,
+      "oriented_two_face_edges": 15111,
+      "compared_to": "29 October assembly GLB, node 37, Part 1",
+      "maximum_sampled_surface_difference_mm": 0.0018005248496707523,
+      "normalisation": "Original STL bytes retained"
+    },
+    "rear-rim-b.stl": {
+      "original": "Main Chassus - Part 1 (87).stl",
+      "source_sha256": "08122329ac4868e303f7e04724789da939d60c07604a5fb43f15943f91002332",
+      "sha256": "08122329ac4868e303f7e04724789da939d60c07604a5fb43f15943f91002332",
+      "bounding_dimensions_mm": [
+        14.0,
+        30.4,
+        30.4
+      ],
+      "triangles": 9498,
+      "oriented_two_face_edges": 14247,
+      "compared_to": "29 October assembly GLB, node 67, Part 1",
+      "maximum_sampled_surface_difference_mm": 0.0018005248496707523,
+      "normalisation": "Original STL bytes retained"
+    }
+  },
+  "comparison_method": "Bidirectional nearest-surface distances at mesh vertices and triangle centroids. Edge checks used vertices rounded to 0.0001 mm. Sampled differences describe CAD files, not fitted part tolerances."
+}

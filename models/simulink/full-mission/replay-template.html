@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carltron | Mission Lab</title>
+<style>
+*{box-sizing:border-box} body{margin:0;background:#f6f8fa;color:#17313e;font:16px/1.5 system-ui,sans-serif} main{max-width:1080px;margin:auto;padding:32px 22px} h1{font-size:2.3rem;margin:0} p{margin:.4em 0 1em}
+.layout{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:20px} canvas{display:block;width:100%;height:auto;background:white;border:1px solid #d0dce3} button,select{font:inherit;padding:5px 10px;border:1px solid #a4b9c7;background:white;border-radius:4px;color:inherit} button{cursor:pointer} output{font-variant-numeric:tabular-nums}
+.controls{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:14px 0 16px} .playhead{display:flex;align-items:center;gap:12px} input[type=range]{width:100%} dl{display:grid;grid-template-columns:auto 1fr;gap:5px 17px;margin:0 0 15px} dd{margin:0;font-weight:600} small{color:#49626f} a{color:#145d91} strong{font-weight:650} @media(max-width:740px){.layout{grid-template-columns:1fr}}
+</style>
+<main>
+<h1>Carltron Mission Lab</h1>
+<p>A Simulink vehicle drives the archived competition controller from the starting bay through three laps and back into the bay. This replay shows simulated motion.</p>
+<div class="controls"><label for="scenario">Scenario</label><select id="scenario"></select><button id="play">Play</button><button id="fault">Jump to interruption</button></div>
+<div class="layout">
+ <section><canvas id="map" width="520" height="520" aria-label="Top-down trajectory, robot body, and sign"></canvas><small id="phase">Departure</small></section>
+ <section><dl id="metrics"></dl><canvas id="speed" width="490" height="205" aria-label="Measured-model and requested speeds versus simulation time"></canvas><small>Blue, simulated speed. Grey, authorized speed request. Red shading, aged command or authorization silence.</small></section>
+</div>
+<div class="playhead"><label for="scrub">Time</label><input type="range" id="scrub" min="0" value="0"><output id="clock"></output></div>
+<p><a href="README.md">Model and reproduction</a></p>
+</main>
+<script>
+const data=__MISSION_DATA__;
+const labels={"late-green":"Late green sign","mirrored-late-red":"Mirrored late red sign","authorization-gap":"160 ms authorization gap","slower-brake":"20% lower modeled braking rate","combined":"Gap and lower modeled braking rate"};
+const phases=["Departure or navigation","Laps","Final lane stop","Reverse entry","Staging","Final reverse arc","Parked"];
+const id=name=>document.getElementById(name);
+let current,index=0,playing=false,lastFrame=0;
+const selector=id("scenario"), slider=id("scrub");
+data.cases.forEach(caseData=>selector.add(new Option(labels[caseData.id],caseData.id)));
+function setCase(){
+ current=data.cases.find(item=>item.id===selector.value);
+ slider.max=current.trace.length-1; slider.value=0; index=0; playing=false; id("play").textContent="Play";
+ id("fault").disabled=!current.trace.some(p=>p[9]);
+ const cells=[["Completed",current.parked?"Parked":"Stopped before parking"],["Correct sign passes",current.correctPasses+" / 3"],
+ ["Minimum sign clearance",current.signGapMm.toFixed(1)+" mm"],["Mission time",current.elapsedS.toFixed(2)+" s"],
+ ["First expired command",current.expiryAfterInjectionMs===null?"None":current.expiryAfterInjectionMs+" ms after silence"]];
+ id("metrics").replaceChildren(...cells.flatMap(([a,b])=>{const dt=document.createElement("dt"),dd=document.createElement("dd");dt.textContent=a;dd.textContent=b;return[dt,dd]}));
+ draw();
+}
+function shape(ctx,points,fill,stroke){
+ ctx.beginPath(); points.forEach(([x,y],i)=>i?ctx.lineTo(x,y):ctx.moveTo(x,y)); if(fill){ctx.closePath();ctx.fillStyle=fill;ctx.fill()} if(stroke){ctx.strokeStyle=stroke;ctx.stroke()}
+}
+function draw(){
+ const traces=current.trace, frame=traces[index],[t,x,y,yaw]=frame;
+ const ctx=id("map").getContext("2d"), px=x=>260+150*x, py=y=>260-150*y;
+ ctx.clearRect(0,0,520,520);ctx.lineWidth=2;
+ ctx.strokeStyle="#7d929d";ctx.strokeRect(35,35,450,450);ctx.fillStyle="#e7edf0";ctx.fillRect(185,185,150,150);
+ ctx.setLineDash([4,4]);ctx.strokeStyle="#7897a2";ctx.strokeRect(px(.155),py(-1.3),.345*150,.2*150);ctx.setLineDash([]);
+ const [sx,sy]=current.sign;
+ ctx.fillStyle=current.id==="mirrored-late-red"?"#ba3931":"#168652";ctx.fillRect(px(sx-.025),py(sy+.025),7.5,7.5);
+ ctx.lineWidth=1;shape(ctx,traces.filter((_,i)=>i%4===0).map(p=>[px(p[1]),py(p[2])]),null,"#bdcdd5");
+ ctx.lineWidth=2;shape(ctx,traces.slice(0,index+1).filter((_,i)=>i%3===0).map(p=>[px(p[1]),py(p[2])]),null,"#146994");
+ ctx.lineWidth=1.3;shape(ctx,data.body.map(([a,b])=>[px(x+a*Math.cos(yaw)-b*Math.sin(yaw)),py(y+a*Math.sin(yaw)+b*Math.cos(yaw))]),frame[7]?"#fdcabd":"#c5e6f4",frame[7]?"#9d2d1a":"#144d69");
+ ctx.fillStyle="#17313e";ctx.beginPath();ctx.arc(px(x),py(y),2.4,0,2*Math.PI);ctx.fill();
+ const stage=frame[6]===0&&frame[11]?1:frame[6];
+ id("phase").textContent=phases[stage]+" · "+frame[10]+" laps counted"+(frame[7]?" · expired command":frame[8]?" · sign retreat":"");
+ id("clock").value=t.toFixed(2)+" s"; slider.value=index;
+ drawSpeed(traces,t);
+}
+function drawSpeed(trace,time){
+ const canvas=id("speed"),g=canvas.getContext("2d"), a=36,b=474,top=16,bottom=168;
+ const tx=t=>a+(b-a)*t/current.elapsedS, sy=v=>bottom-(bottom-top)*(v+.25)/1.05;
+ g.clearRect(0,0,490,205);g.font="12px system-ui";
+ for(const v of [-.2,0,.4,.8]){g.fillStyle="#315263";g.fillText(v.toFixed(1),4,sy(v)+4);g.strokeStyle="#e1e8ec";g.beginPath();g.moveTo(a,sy(v));g.lineTo(b,sy(v));g.stroke()}
+ for(const p of trace){if(p[7]||p[9]){g.fillStyle=p[7]?"#cc6149":"#f7ded8";g.fillRect(tx(p[0]),top,Math.max(.6,tx(.01)-tx(0)),bottom-top)}}
+ const points=trace.filter((p,i)=>i%4===0||p[7]);
+ g.lineWidth=1;shape(g,points.map(p=>[tx(p[0]),sy(p[5])]),null,"#868f95");
+ g.lineWidth=1.6;shape(g,points.map(p=>[tx(p[0]),sy(p[4])]),null,"#146994");
+ g.lineWidth=1;shape(g,[[tx(time),top],[tx(time),bottom]],null,"#153041");
+ g.fillStyle="#315263";g.fillText("Time (s)",226,194);g.fillText("0",a,184);g.fillText(current.elapsedS.toFixed(1),b-22,184);
+}
+slider.oninput=()=>{index=Number(slider.value);draw()};
+selector.onchange=setCase;
+id("fault").onclick=()=>{index=current.trace.findIndex(p=>p[9]);draw()};
+id("play").onclick=()=>{playing=!playing; if(playing&&index>=current.trace.length-1){index=0;draw()}id("play").textContent=playing?"Pause":"Play";lastFrame=performance.now();if(playing)requestAnimationFrame(animate)};
+function animate(now){if(!playing)return; const steps=Math.floor((now-lastFrame)/10);if(steps){index=Math.min(index+steps,current.trace.length-1);lastFrame+=10*steps;draw()} if(index<current.trace.length-1)requestAnimationFrame(animate);else{playing=false;id("play").textContent="Play"}}
+setCase();
+</script>
+</html>

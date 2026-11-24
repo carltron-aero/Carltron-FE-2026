@@ -1,0 +1,64 @@
+[
+  {
+    "file": "docs/engineering-approach.md",
+    "description": "The principles we use to make design decisions and test them on the car.",
+    "unnumbered": true
+  },
+  {
+    "file": "docs/mobility.md",
+    "description": "Why we built an adjustable limited-slip ball differential and how we tested the drivetrain, gearing and steering."
+  },
+  {
+    "file": "docs/hardware.md",
+    "description": "Power budgets, mainboard construction and the alignment of the LiDAR, camera and floor sensor."
+  },
+  {
+    "file": "docs/architecture.md",
+    "description": "How pose, route and command authority are separated, from sensor readings to motor output."
+  },
+  {
+    "file": "docs/driving-strategy.md",
+    "description": "How Open wall observations and Obstacle signs determine the line, how the corner editor shapes it, and how Pure Pursuit follows it."
+  },
+  {
+    "file": "docs/tracking/README.md",
+    "description": "Measuring the rear-axle trajectory with two cameras and checking the spatial and timing errors."
+  },
+  {
+    "file": "docs/testing/german-final.md",
+    "description": "Timing 103 parked finishes, diagnosing the two timeouts and measuring which layouts we covered."
+  },
+  {
+    "file": "docs/testing/localisation-development.md",
+    "description": "Separating steering error from odometry drift on physically measured laps."
+  },
+  {
+    "file": "docs/testing/parallel-parking.md",
+    "description": "Working back from the bay to a staging pose, then measuring the clearance of the whole car."
+  },
+  {
+    "file": "models/simulink/README.md",
+    "description": "Recreating a false colour reading and checking the correction in Simulink and on the moving car."
+  },
+  {
+    "file": "docs/testing/international-integration.md",
+    "description": "Following a physical drive from departure to parallel parking, with the command deadline and two camera measurements of the finish."
+  },
+  {
+    "file": "docs/operations/chassis-assembly.md",
+    "description": "Installing the axles, steering, sensor tower and mainboard, then checking them on the bench."
+  },
+  {
+    "file": "docs/setup.md",
+    "description": "Preparing the Pi, testing the sensors and reproducing the application configuration of a recorded run."
+  },
+  {
+    "file": "docs/components.md",
+    "description": "The fitted parts and quantities, with links to fabrication files and the mainboard parts list.",
+    "unnumbered": true
+  },
+  {
+    "file": "docs/control-source.md",
+    "description": "Fifteen source listings for six control decisions, from the beam timestamps to a protective stop."
+  }
+]

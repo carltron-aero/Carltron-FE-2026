@@ -1,0 +1,24 @@
+{
+  "run": "parking-precision-7cc83c696321",
+  "sourceReceiptSha256": "d0fe285b8db152e3172258cfd1cfeaa287d93d45d320e19e430b832a0434280b",
+  "stationaryOnly": true,
+  "completed": true,
+  "drivePolicies": [
+    {
+      "cycle": 1,
+      "lane_cm": 60,
+      "approach": "preload_launch",
+      "slow_legs": "calibrated_duty",
+      "recovery_retrace": "legacy",
+      "partial_arc_resume": "legacy"
+    },
+    {
+      "cycle": 2,
+      "lane_cm": 50,
+      "approach": "preload_launch",
+      "slow_legs": "calibrated_duty",
+      "recovery_retrace": "legacy",
+      "partial_arc_resume": "legacy"
+    }
+  ]
+}

@@ -30,7 +30,7 @@ It opens Microsoft Edge at `http://127.0.0.1:8765`. The camera selector connects
 
 For a measurement, we set the framing, zoom and focus, then leave them fixed during the recording. Exposure is kept short enough to retain marker edges while still giving a usable image. More light is preferable to compensating with excessive gain or brightness. Read-back of an exposure control is not proof of the actual exposure time of every frame.
 
-The normal web preview is displayed at 15 fps while native capture is nominally 30 fps. It is a framing aid, not the measurement recording. The controller's usage file explains the image controls, bounded pan/tilt pulses, presets and programmatic access. Logical PTZ feedback does not establish a mechanically repeatable camera position.
+The normal web preview is displayed at 15 fps while native capture is nominally 30 fps. Use it to frame the scene before recording the native stream. The controller's usage file explains the image controls, bounded pan/tilt pulses, presets and programmatic access. Use the fixed field references to check the registration after a camera move.
 
 We keep both capture streams open between measurements because closing and reopening them can cause standby or driver resets. To capture simultaneously, we also had to separate the cameras across USB connections. After a reset, we check the framing and settings again. The tools below work on saved clips. The persistent paired-capture service used locally isn't included here.
 
@@ -64,6 +64,8 @@ Speed is a backward least-squares fit over a 0.15 s window of detected centres. 
 
 ## Annotating a saved frame
 
+The [Camera 1 detection record](images/camera-1-detections.json) and [Camera 2 detection record](images/camera-2-detections.json) give the decoded corners and source image hashes for the two illustrated frames.
+
 For a detection-only image, use:
 
 ```powershell
@@ -72,7 +74,7 @@ python tools/tracking/render_marker_frame.py --image "recordings/frame.jpg" --ou
 
 The image shows every uniquely decoded marker, its corners, centre and ID. Duplicate IDs are reported as ambiguous instead of accepted as measurements. The u/v arrows on ID9 follow its coded image directions and don't show a calibrated 3D pose.
 
-Optional `--mappings` and `--mounts` arguments enable marker-centre XY for that exact recorded view. Both are required together. The mappings in `profiles/` belong to the saved October 5 views and won't apply to arbitrary new images. `--time-seconds` labels a known run time, since the program can't determine clock alignment from one frame. A JSON report beside the image records decoded corners, image hashes and the assumptions used for its coordinates.
+Optional `--mappings` and `--mounts` arguments enable marker-centre XY for that exact recorded view. Both are required together. The mappings in `profiles/` belong to the recorded views listed in the mapping profiles and won't apply to arbitrary new images. `--time-seconds` labels a known run time, since the program can't determine clock alignment from one frame. A JSON report beside the image records decoded corners, image hashes and the assumptions used for its coordinates.
 
 ## Registering a changed view
 
@@ -107,7 +109,7 @@ These assumptions describe our saved first-run analysis, not a calibration for a
 
 The second camera's X assumes the nominal 3000 mm inside-field width plus approximately 50 mm of blue border. The mat edge and optical centres have not been surveyed. These coordinates are used for approximate height correction, not to fit the floor homography.
 
-The [robot marker profile](../../tools/tracking/profiles/robot-marker-85mm.json) defines the printed 85 mm black square on a 100 mm plate. The mounting offset is measured separately. For the first-run comparison, its centre was 100.72 mm behind the rear axle midpoint with no reported lateral offset. The near plate edge is about 4.5 mm above the floor and the far edge about 5.0–5.3 mm. We used 4.825 mm as a constant centre height. A visually established -90 degree offset converts the coded marker orientation into the robot's forward direction. This wasn't an independently surveyed heading calibration.
+The [robot marker profile](../../tools/tracking/profiles/robot-marker-85mm.json) defines the printed 85 mm black square on a 100 mm plate. The mounting offset is measured separately. For the first-run comparison, its centre was 100.72 mm behind the rear axle midpoint with no reported lateral offset. The near plate edge is about 4.5 mm above the floor and the far edge about 5.0–5.3 mm. We used 4.825 mm as a constant centre height. A visually established -90 degree offset converts the coded marker orientation into the robot's forward direction.
 
 For each detected pose, we preserve both the marker centre and the rear axle midpoint. Apply the offset in the estimated heading direction, not as a fixed global X/Y displacement. Marker height, heading and camera-mount uncertainty therefore also affect the axle estimate. The current implementation does not fit a complete tilted-plate model.
 
@@ -117,7 +119,7 @@ The [nominal coordinate file](markers/Carltron-Side-View-Tracking-Coordinates-v3
 
 The two PC cameras and the robot do not share an exposure clock. For the first run, we estimated their clock relationship from recorded LED changes and robot LED event logs. The front LED changed at startup, while repeated rear LED pulses supplied more comparisons. Camera 2 had 14 matched edges over 10 pulse cycles. Per-edge scatter remained in the tens of milliseconds.
 
-We did not choose a time offset or spatial transformation to make the camera trajectory agree with the robot. Robot log positions were shifted by (1500, 1500) mm from their assumed centred map into the field-corner frame. A different robot map needs an explicitly documented transformation.
+We established the clock offset from the LED events and the spatial alignment from the coordinate definitions, independently of the paths being compared. The (1500, 1500) mm translation takes the robot’s centred map into the field-corner frame. Use the corresponding transformation when working with another map origin.
 
 Timing matters even when stationary results look good: at 1 m/s, a 30 ms timing error corresponds to 30 mm of travel. We therefore separate static placement error, stationary repeatability and moving disagreement.
 

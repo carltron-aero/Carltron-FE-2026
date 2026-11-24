@@ -1,0 +1,1937 @@
+{
+  "timeReference": "first LiDAR target hit in each run",
+  "opticalClock": "host receipt with robot offset from four shortest clock exchanges",
+  "pillarXYmm": [
+    600,
+    1980
+  ],
+  "sideThresholdMm": 30,
+  "maximumBracketS": 0.35,
+  "runs": [
+    {
+      "run": "green-39d3a",
+      "case": "matched_green",
+      "recipe": {
+        "colour": "GREEN",
+        "profile": {
+          "brightness": 1,
+          "chroma": 1,
+          "glare": 0,
+          "seed": 261123
+        },
+        "lidar_onset_m": 0.95,
+        "camera_onset_m": 0.95
+      },
+      "optical": "green-39d3a-optical.csv",
+      "registeredReader": false,
+      "journalComplete": true,
+      "archiveSha256": "8325ff44da8c866ec5371cb25673d3c5bfcbea985df906af7c96f8711b9aa29d",
+      "commitS": 1.6042897164788883,
+      "committedColour": "GREEN",
+      "decisionSource": "initial_window",
+      "voteIDs": [
+        "left_60_100:7:8979503159000:8979545144094",
+        "left_60_100:8:8979603140000:8979612189687",
+        "left_60_100:9:8979669794000:8979678595344",
+        "left_60_100:10:8979703122000:8979745695218",
+        "left_60_100:11:8979803106000:8979812497862",
+        "left_60_100:12:8979836433000:8979878932737",
+        "left_60_100:13:8979903089000:8979945540099",
+        "left_60_100:14:8979969737000:8980012266572",
+        "left_60_100:15:8980069719000:8980078559037",
+        "left_60_100:16:8980136371000:8980144789143"
+      ],
+      "camera": [
+        {
+          "id": "left_60_100:1:8978636658000:8978675957562",
+          "exposureS": -0.0071337035224132705,
+          "availableS": 0.6794775324779039,
+          "colour": "GREEN",
+          "injected": true,
+          "qualified": true
+        },
+        {
+          "id": "left_60_100:2:8979203217000:8979209494023",
+          "exposureS": 0.5594252964783664,
+          "availableS": 0.7538017074784875,
+          "colour": "GREEN",
+          "injected": true,
+          "qualified": true
+        },
+        {
+          "id": "left_60_100:3:8979269929000:8979276976990",
+          "exposureS": 0.6261372964781913,
+          "availableS": 0.7538633914773527,
+          "colour": "GREEN",
+          "injected": true,
+          "qualified": true
+        },
+        {
+          "id": "left_60_100:4:8979336522000:8979344252751",
+          "exposureS": 0.6927302964777482,
+          "availableS": 0.8170116494784452,
+          "colour": "GREEN",
+          "injected": true,
+          "qualified": true
+        },
+        {
+          "id": "left_60_100:5:8979403177000:8979411050062",
+          "exposureS": 0.7593852964782855,
+          "availableS": 0.853907350478039,
+          "colour": "GREEN",
+          "injected": true,
+          "qualified": true
+        },
+        {
+          "id": "left_60_100:6:8979436507000:8979477779075",
+          "exposureS": 0.7927152964784909,
+          "availableS": 0.9159031744784443,
+          "colour": "GREEN",
+          "injected": true,
+          "qualified": true
+        },
+        {
+          "id": "left_60_100:7:8979503159000:8979545144094",
+          "exposureS": 0.8593672964780126,
+          "availableS": 0.9961286284778907,
+          "colour": "GREEN",
+          "injected": true,
+          "qualified": true
+        },
+        {
+          "id": "left_60_100:8:8979603140000:8979612189687",
+          "exposureS": 0.9593482964774012,
+          "availableS": 1.0757866244784964,
+          "colour": "GREEN",
+          "injected": true,
+          "qualified": true
+        },
+        {
+          "id": "left_60_100:9:8979669794000:8979678595344",
+          "exposureS": 1.0260022964775999,
+          "availableS": 1.1127126584779035,
+          "colour": "GREEN",
+          "injected": true,
+          "qualified": true
+        },
+        {
+          "id": "left_60_100:10:8979703122000:8979745695218",
+          "exposureS": 1.0593302964789473,
+          "availableS": 1.1973294434774289,
+          "colour": "GREEN",
+          "injected": true,
+          "qualified": true
+        },
+        {
+          "id": "left_60_100:11:8979803106000:8979812497862",
+          "exposureS": 1.1593142964775325,
+          "availableS": 1.2495082824789279,
+          "colour": "GREEN",
+          "injected": true,
+          "qualified": true
+        },
+        {
+          "id": "left_60_100:12:8979836433000:8979878932737",
+          "exposureS": 1.1926412964785413,
+          "availableS": 1.3128300574790046,
+          "colour": "GREEN",
+          "injected": true,
+          "qualified": true
+        },
+        {
+          "id": "left_60_100:13:8979903089000:8979945540099",
+          "exposureS": 1.2592972964775981,
+          "availableS": 1.3793557664776017,
+          "colour": "GREEN",
+          "injected": true,
+          "qualified": true
+        },
+        {
+          "id": "left_60_100:14:8979969737000:8980012266572",
+          "exposureS": 1.3259452964775846,
+          "availableS": 1.486772842477876,
+          "colour": "GREEN",
+          "injected": true,
+          "qualified": true
+        },
+        {
+          "id": "left_60_100:15:8980069719000:8980078559037",
+          "exposureS": 1.4259272964773118,
+          "availableS": 1.5248939764787792,
+          "colour": "GREEN",
+          "injected": true,
+          "qualified": true
+        },
+        {
+          "id": "left_60_100:16:8980136371000:8980144789143",
+          "exposureS": 1.4925792964786524,
+          "availableS": 1.581321907478923,
+          "colour": "GREEN",
+          "injected": true,
+          "qualified": true
+        }
+      ],
+      "parked": true,
+      "returnCode": 0,
+      "referenceOffsetsMm": [
+        -197.92311057010116,
+        -97.58957345871133,
+        -94.39440625561978
+      ]
+    },
+    {
+      "run": "red-3a871",
+      "case": "matched_red",
+      "recipe": {
+        "colour": "RED",
+        "profile": {
+          "brightness": 1,
+          "chroma": 1,
+          "glare": 0,
+          "seed": 261123
+        },
+        "lidar_onset_m": 0.95,
+        "camera_onset_m": 0.95
+      },
+      "optical": "red-3a871-optical.csv",
+      "registeredReader": false,
+      "journalComplete": true,
+      "archiveSha256": "cbf3eae3f7e6d0cf4fad5c8274c9f6e26dcf35cc7bffdc5d9eb6601fa255c53a",
+      "commitS": 1.4630485092529852,
+      "committedColour": "RED",
+      "decisionSource": "initial_window",
+      "voteIDs": [
+        "left_60_100:6:9361218919000:9361237786579",
+        "left_60_100:7:9361285542000:9361304866498",
+        "left_60_100:8:9361352194000:9361371980437",
+        "left_60_100:9:9361418847000:9361438728149",
+        "left_60_100:10:9361518829000:9361504945479",
+        "left_60_100:11:9361552173000:9361571344006",
+        "left_60_100:12:9361618808000:9361638369957",
+        "left_60_100:13:9361685474000:9361705030104",
+        "left_60_100:14:9361752138000:9361771369295",
+        "left_60_100:15:9361785450000:9361838022514"
+      ],
+      "camera": [
+        {
+          "id": "left_60_100:1:9360485692000:9360503136627",
+          "exposureS": 0.014820188252997468,
+          "availableS": 0.5864417222528573,
+          "colour": "RED",
+          "injected": true,
+          "qualified": true
+        },
+        {
+          "id": "left_60_100:2:9360985595000:9360969390894",
+          "exposureS": 0.5147231882529013,
+          "availableS": 0.6716204042531899,
+          "colour": "RED",
+          "injected": true,
+          "qualified": true
+        },
+        {
+          "id": "left_60_100:3:9361018935000:9361036509583",
+          "exposureS": 0.5480631882528542,
+          "availableS": 0.6716530712528765,
+          "colour": "RED",
+          "injected": true,
+          "qualified": true
+        },
+        {
+          "id": "left_60_100:4:9361085579000:9361103716944",
+          "exposureS": 0.6147071882533055,
+          "availableS": 0.7294335912520182,
+          "colour": "RED",
+          "injected": true,
+          "qualified": true
+        },
+        {
+          "id": "left_60_100:5:9361152232000:9361170533957",
+          "exposureS": 0.6813601882531657,
+          "availableS": 0.797692591253508,
+          "colour": "RED",
+          "injected": true,
+          "qualified": true
+        },
+        {
+          "id": "left_60_100:6:9361218919000:9361237786579",
+          "exposureS": 0.7480471882536222,
+          "availableS": 0.8565453612536658,
+          "colour": "RED",
+          "injected": true,
+          "qualified": true
+        },
+        {
+          "id": "left_60_100:7:9361285542000:9361304866498",
+          "exposureS": 0.8146701882524212,
+          "availableS": 0.9137524972520623,
+          "colour": "RED",
+          "injected": true,
+          "qualified": true
+        },
+        {
+          "id": "left_60_100:8:9361352194000:9361371980437",
+          "exposureS": 0.8813221882519429,
+          "availableS": 0.9874036902529042,
+          "colour": "RED",
+          "injected": true,
+          "qualified": true
+        },
+        {
+          "id": "left_60_100:9:9361418847000:9361438728149",
+          "exposureS": 0.947975188253622,
+          "availableS": 1.1056069842525176,
+          "colour": "RED",
+          "injected": true,
+          "qualified": true
+        },
+        {
+          "id": "left_60_100:10:9361518829000:9361504945479",
+          "exposureS": 1.0479571882533492,
+          "availableS": 1.1308483332522883,
+          "colour": "RED",
+          "injected": true,
+          "qualified": true
+        },
+        {
+          "id": "left_60_100:11:9361552173000:9361571344006",
+          "exposureS": 1.0813011882528372,
+          "availableS": 1.1910698312531167,
+          "colour": "RED",
+          "injected": true,
+          "qualified": true
+        },
+        {
+          "id": "left_60_100:12:9361618808000:9361638369957",
+          "exposureS": 1.1479361882520607,
+          "availableS": 1.27947352125193,
+          "colour": "RED",
+          "injected": true,
+          "qualified": true
+        },
+        {
+          "id": "left_60_100:13:9361685474000:9361705030104",
+          "exposureS": 1.2146021882526838,
+          "availableS": 1.3803411932531162,
+          "colour": "RED",
+          "injected": true,
+          "qualified": true
+        },
+        {
+          "id": "left_60_100:14:9361752138000:9361771369295",
+          "exposureS": 1.28126618825263,
+          "availableS": 1.3803691372522735,
+          "colour": "RED",
+          "injected": true,
+          "qualified": true
+        },
+        {
+          "id": "left_60_100:15:9361785450000:9361838022514",
+          "exposureS": 1.3145781882521987,
+          "availableS": 1.4479904952531797,
+          "colour": "RED",
+          "injected": true,
+          "qualified": true
+        }
+      ],
+      "parked": true,
+      "returnCode": 0,
+      "referenceOffsetsMm": [
+        -15.577309103621207,
+        -95.24475792071763,
+        -96.78212986564627
+      ]
+    },
+    {
+      "run": "red-e8b02",
+      "case": "matched_red",
+      "recipe": {
+        "colour": "RED",
+        "profile": {
+          "brightness": 1,
+          "chroma": 1,
+          "glare": 0,
+          "seed": 261123
+        },
+        "lidar_onset_m": 0.95,
+        "camera_onset_m": 0.95,
+        "lidar_through_crossing": true
+      },
+      "optical": "red-e8b02-optical.csv",
+      "registeredReader": false,
+      "journalComplete": true,
+      "archiveSha256": "5ff30536393bba6942864fe0548cba377a2c1056d91346e02c15d9ee75f4a1a9",
+      "commitS": 1.5449731944991072,
+      "committedColour": "RED",
+      "decisionSource": "initial_window",
+      "voteIDs": [
+        "left_60_100:7:10097028213000:10097041830965",
+        "left_60_100:8:10097061540000:10097108370792",
+        "left_60_100:9:10097161520000:10097174646772",
+        "left_60_100:10:10097194851000:10097240946113",
+        "left_60_100:11:10097294830000:10097308051388",
+        "left_60_100:12:10097328157000:10097374620996",
+        "left_60_100:13:10097428136000:10097440904266",
+        "left_60_100:14:10097461463000:10097507351490",
+        "left_60_100:15:10097561446000:10097573646290",
+        "left_60_100:16:10097594770000:10097639852552"
+      ],
+      "camera": [
+        {
+          "id": "left_60_100:1:10096195037000:10096238589052",
+          "exposureS": -0.011131571502119186,
+          "availableS": 0.5976020814978256,
+          "colour": "OTHER",
+          "injected": false,
+          "qualified": true
+        },
+        {
+          "id": "left_60_100:2:10096694941000:10096706615162",
+          "exposureS": 0.4887724284981232,
+          "availableS": 0.5976493214984657,
+          "colour": "RED",
+          "injected": true,
+          "qualified": true
+        },
+        {
+          "id": "left_60_100:3:10096761599000:10096773217103",
+          "exposureS": 0.5554304284978571,
+          "availableS": 0.6701208664981095,
+          "colour": "RED",
+          "injected": true,
+          "qualified": true
+        },
+        {
+          "id": "left_60_100:4:10096828252000:10096840416871",
+          "exposureS": 0.6220834284977173,
+          "availableS": 0.7384747814976436,
+          "colour": "RED",
+          "injected": true,
+          "qualified": true
+        },
+        {
+          "id": "left_60_100:5:10096894903000:10096907659418",
+          "exposureS": 0.6887344284987194,
+          "availableS": 0.7957245904981392,
+          "colour": "RED",
+          "injected": true,
+          "qualified": true
+        },
+        {
+          "id": "left_60_100:6:10096961558000:10096974443071",
+          "exposureS": 0.7553894284992566,
+          "availableS": 0.8670462014979421,
+          "colour": "RED",
+          "injected": true,
+          "qualified": true
+        },
+        {
+          "id": "left_60_100:7:10097028213000:10097041830965",
+          "exposureS": 0.8220444284979749,
+          "availableS": 0.9170493334986531,
+          "colour": "RED",
+          "injected": true,
+          "qualified": true
+        },
+        {
+          "id": "left_60_100:8:10097061540000:10097108370792",
+          "exposureS": 0.8553714284989837,
+          "availableS": 1.0100100684976496,
+          "colour": "RED",
+          "injected": true,
+          "qualified": true
+        },
+        {
+          "id": "left_60_100:9:10097161520000:10097174646772",
+          "exposureS": 0.9553514284980338,
+          "availableS": 1.0558431074987311,
+          "colour": "RED",
+          "injected": true,
+          "qualified": true
+        },
+        {
+          "id": "left_60_100:10:10097194851000:10097240946113",
+          "exposureS": 0.9886824284985778,
+          "availableS": 1.1252771424988168,
+          "colour": "RED",
+          "injected": true,
+          "qualified": true
+        },
+        {
+          "id": "left_60_100:11:10097294830000:10097308051388",
+          "exposureS": 1.0886614284991083,
+          "availableS": 1.1783682294990285,
+          "colour": "RED",
+          "injected": true,
+          "qualified": true
+        },
+        {
+          "id": "left_60_100:12:10097328157000:10097374620996",
+          "exposureS": 1.1219884284982982,
+          "availableS": 1.2630629074992612,
+          "colour": "RED",
+          "injected": true,
+          "qualified": true
+        },
+        {
+          "id": "left_60_100:13:10097428136000:10097440904266",
+          "exposureS": 1.2219674284988287,
+          "availableS": 1.3190567454985285,
+          "colour": "RED",
+          "injected": true,
+          "qualified": true
+        },
+        {
+          "id": "left_60_100:14:10097461463000:10097507351490",
+          "exposureS": 1.2552944284980185,
+          "availableS": 1.39849793349822,
+          "colour": "RED",
+          "injected": true,
+          "qualified": true
+        },
+        {
+          "id": "left_60_100:15:10097561446000:10097573646290",
+          "exposureS": 1.3552774284980842,
+          "availableS": 1.4532013204989198,
+          "colour": "RED",
+          "injected": true,
+          "qualified": true
+        },
+        {
+          "id": "left_60_100:16:10097594770000:10097639852552",
+          "exposureS": 1.3886014284980774,
+          "availableS": 1.5269586684989918,
+          "colour": "RED",
+          "injected": true,
+          "qualified": true
+        }
+      ],
+      "parked": true,
+      "returnCode": 0,
+      "referenceOffsetsMm": [
+        189.5038837895685,
+        188.36583151837394,
+        188.47624695620192
+      ]
+    },
+    {
+      "run": "late-red-c9c3a",
+      "case": "late_red",
+      "recipe": {
+        "colour": "RED",
+        "profile": {
+          "brightness": 1,
+          "chroma": 1,
+          "glare": 0,
+          "seed": 261123
+        },
+        "lidar_onset_m": 0.95,
+        "camera_onset_m": 0.62,
+        "lidar_through_crossing": true
+      },
+      "optical": "late-red-c9c3a-optical.csv",
+      "registeredReader": false,
+      "journalComplete": true,
+      "archiveSha256": "181e0baafb67e2afdcb01ea18af53d36d50efc181233a8d7a9b11bd5536a1cb7",
+      "commitS": 1.7013267721031298,
+      "committedColour": "RED",
+      "decisionSource": "initial_window",
+      "voteIDs": [
+        "left_60_100:8:10855962328000:10855953936755",
+        "left_60_100:9:10855995660000:10856020684395",
+        "left_60_100:10:10856062311000:10856087759150",
+        "left_60_100:11:10856128966000:10856154496811",
+        "left_60_100:12:10856195616000:10856221264246",
+        "left_60_100:13:10856262273000:10856288072823",
+        "left_60_100:14:10856328932000:10856355699190",
+        "left_60_100:15:10856395577000:10856422407440",
+        "left_60_100:16:10856495561000:10856488594344",
+        "left_60_100:17:10856528892000:10856554489302"
+      ],
+      "camera": [
+        {
+          "id": "left_60_100:1:10854995846000:10855018262295",
+          "exposureS": 0.009823358102948987,
+          "availableS": 0.6637260861025425,
+          "colour": "OTHER",
+          "injected": false,
+          "qualified": true
+        },
+        {
+          "id": "left_60_100:2:10855562407000:10855551778831",
+          "exposureS": 0.5763843581025867,
+          "availableS": 0.6637610851030331,
+          "colour": "OTHER",
+          "injected": false,
+          "qualified": true
+        },
+        {
+          "id": "left_60_100:3:10855595733000:10855618804498",
+          "exposureS": 0.609710358103257,
+          "availableS": 0.7206792331035103,
+          "colour": "OTHER",
+          "injected": false,
+          "qualified": true
+        },
+        {
+          "id": "left_60_100:4:10855662384000:10855685878246",
+          "exposureS": 0.6763613581024401,
+          "availableS": 0.8002319291026652,
+          "colour": "OTHER",
+          "injected": false,
+          "qualified": true
+        },
+        {
+          "id": "left_60_100:5:10855729095000:10855752989857",
+          "exposureS": 0.7430723581037455,
+          "availableS": 0.8913437671035354,
+          "colour": "OTHER",
+          "injected": false,
+          "qualified": true
+        },
+        {
+          "id": "left_60_100:6:10855829020000:10855819873538",
+          "exposureS": 0.842997358102366,
+          "availableS": 0.926348489103475,
+          "colour": "OTHER",
+          "injected": false,
+          "qualified": true
+        },
+        {
+          "id": "left_60_100:7:10855862347000:10855886819614",
+          "exposureS": 0.8763243581033748,
+          "availableS": 1.013967339104056,
+          "colour": "RED",
+          "injected": true,
+          "qualified": true
+        },
+        {
+          "id": "left_60_100:8:10855962328000:10855953936755",
+          "exposureS": 0.9763053581027634,
+          "availableS": 1.056018242103164,
+          "colour": "RED",
+          "injected": true,
+          "qualified": true
+        },
+        {
+          "id": "left_60_100:9:10855995660000:10856020684395",
+          "exposureS": 1.009637358103646,
+          "availableS": 1.1282296301033057,
+          "colour": "RED",
+          "injected": true,
+          "qualified": true
+        },
+        {
+          "id": "left_60_100:10:10856062311000:10856087759150",
+          "exposureS": 1.076288358102829,
+          "availableS": 1.186065992103977,
+          "colour": "RED",
+          "injected": true,
+          "qualified": true
+        },
+        {
+          "id": "left_60_100:11:10856128966000:10856154496811",
+          "exposureS": 1.1429433581033663,
+          "availableS": 1.2597192381035711,
+          "colour": "RED",
+          "injected": true,
+          "qualified": true
+        },
+        {
+          "id": "left_60_100:12:10856195616000:10856221264246",
+          "exposureS": 1.20959335810403,
+          "availableS": 1.3272805721026089,
+          "colour": "RED",
+          "injected": true,
+          "qualified": true
+        },
+        {
+          "id": "left_60_100:13:10856262273000:10856288072823",
+          "exposureS": 1.2762503581034252,
+          "availableS": 1.3991616301027534,
+          "colour": "RED",
+          "injected": true,
+          "qualified": true
+        },
+        {
+          "id": "left_60_100:14:10856328932000:10856355699190",
+          "exposureS": 1.3429093581034977,
+          "availableS": 1.4594631191030203,
+          "colour": "RED",
+          "injected": true,
+          "qualified": true
+        },
+        {
+          "id": "left_60_100:15:10856395577000:10856422407440",
+          "exposureS": 1.4095543581024685,
+          "availableS": 1.5591689031025453,
+          "colour": "RED",
+          "injected": true,
+          "qualified": true
+        },
+        {
+          "id": "left_60_100:16:10856495561000:10856488594344",
+          "exposureS": 1.5095383581028727,
+          "availableS": 1.689896351103016,
+          "colour": "RED",
+          "injected": true,
+          "qualified": true
+        },
+        {
+          "id": "left_60_100:17:10856528892000:10856554489302",
+          "exposureS": 1.5428693581034167,
+          "availableS": 1.6899327761038876,
+          "colour": "RED",
+          "injected": true,
+          "qualified": true
+        }
+      ],
+      "parked": true,
+      "returnCode": 0,
+      "referenceOffsetsMm": [
+        179.14776114873422,
+        188.37353490444576,
+        188.7294006476943
+      ]
+    },
+    {
+      "run": "association-b-eed5f",
+      "case": "association_registered",
+      "recipe": {
+        "colour": "GREEN",
+        "profile": {
+          "brightness": 1,
+          "chroma": 1,
+          "glare": 0,
+          "seed": 261123
+        },
+        "lidar_onset_m": 0.95,
+        "camera_onset_m": 0.62,
+        "lidar_through_crossing": true,
+        "colour_delay_s": 3.0,
+        "decoy_m": [
+          0.155,
+          0.42,
+          0.05,
+          0.1
+        ],
+        "association": "registered"
+      },
+      "optical": "association-b-eed5f-optical.csv",
+      "registeredReader": true,
+      "journalComplete": true,
+      "archiveSha256": "fb7935c66602fc24039b3d63997834a5741a6cf38687df0f37f39065d37e130a",
+      "commitS": 3.954030930146928,
+      "committedColour": "GREEN",
+      "decisionSource": "rolling_window",
+      "voteIDs": [
+        "left_60_100:34:2328475192000:2328507188216",
+        "left_60_100:35:2328541847000:2328574290173",
+        "left_60_100:36:2328641827000:2328641172851",
+        "left_60_100:37:2328675155000:2328707215037",
+        "left_60_100:38:2328741809000:2328773336581",
+        "left_60_100:39:2328808503000:2328840550299",
+        "left_60_100:40:2328875117000:2328907695542",
+        "left_60_100:41:2328941772000:2328973693746",
+        "left_60_100:42:2329008429000:2329039680836",
+        "left_60_100:43:2329075081000:2329106993338",
+        "left_60_100:44:2329141748000:2329173507120",
+        "left_60_100:45:2329241716000:2329239594539",
+        "left_60_100:46:2329308370000:2329306806688",
+        "left_60_100:47:2329375021000:2329373583939",
+        "left_60_100:48:2329441673000:2329439646890",
+        "left_60_100:49:2329508328000:2329507220182",
+        "left_60_100:50:2329574982000:2329573649709",
+        "left_60_100:51:2329641635000:2329639625773",
+        "left_60_100:52:2329708291000:2329706023658",
+        "left_60_100:53:2329774950000:2329773720104"
+      ],
+      "camera": [
+        {
+          "id": "left_60_100:1:2325975671000:2325974039504",
+          "exposureS": 0.03392884614686409,
+          "availableS": 0.5348919161465346,
+          "colour": "OTHER",
+          "injected": false,
+          "qualified": true,
+          "bearing": "OTHER",
+          "registered": "OTHER",
+          "revealed": false
+        },
+        {
+          "id": "left_60_100:2:2326375593000:2326372835662",
+          "exposureS": 0.4338508461469246,
+          "availableS": 0.5913642081468424,
+          "colour": "OTHER",
+          "injected": false,
+          "qualified": true,
+          "bearing": "OTHER",
+          "registered": "OTHER",
+          "revealed": false
+        },
+        {
+          "id": "left_60_100:3:2326442272000:2326439777249",
+          "exposureS": 0.5005298461464918,
+          "availableS": 0.5914075591467736,
+          "colour": "OTHER",
+          "injected": false,
+          "qualified": true,
+          "bearing": "OTHER",
+          "registered": "OTHER",
+          "revealed": false
+        },
+        {
+          "id": "left_60_100:4:2326475576000:2326506081210",
+          "exposureS": 0.5338338461465355,
+          "availableS": 0.6545893431466538,
+          "colour": "OTHER",
+          "injected": true,
+          "qualified": true,
+          "bearing": "OTHER",
+          "registered": "OTHER",
+          "revealed": false
+        },
+        {
+          "id": "left_60_100:5:2326542245000:2326573179577",
+          "exposureS": 0.60050284614681,
+          "availableS": 0.715027801146789,
+          "colour": "OTHER",
+          "injected": true,
+          "qualified": true,
+          "bearing": "OTHER",
+          "registered": "OTHER",
+          "revealed": false
+        },
+        {
+          "id": "left_60_100:6:2326608890000:2326640742747",
+          "exposureS": 0.6671478461466904,
+          "availableS": 0.7997497851465596,
+          "colour": "OTHER",
+          "injected": true,
+          "qualified": true,
+          "bearing": "OTHER",
+          "registered": "OTHER",
+          "revealed": false
+        },
+        {
+          "id": "left_60_100:7:2326675537000:2326707592068",
+          "exposureS": 0.7337948461467931,
+          "availableS": 0.8496827141466383,
+          "colour": "OTHER",
+          "injected": true,
+          "qualified": true,
+          "bearing": "OTHER",
+          "registered": "OTHER",
+          "revealed": false
+        },
+        {
+          "id": "left_60_100:8:2326742249000:2326774788806",
+          "exposureS": 0.800506846146618,
+          "availableS": 0.9063592641468858,
+          "colour": "OTHER",
+          "injected": true,
+          "qualified": true,
+          "bearing": "OTHER",
+          "registered": "OTHER",
+          "revealed": false
+        },
+        {
+          "id": "left_60_100:9:2326808843000:2326842104928",
+          "exposureS": 0.8671008461465135,
+          "availableS": 0.9868126971468882,
+          "colour": "OTHER",
+          "injected": true,
+          "qualified": true,
+          "bearing": "RED",
+          "registered": "OTHER",
+          "revealed": false
+        },
+        {
+          "id": "left_60_100:10:2326875499000:2326909680120",
+          "exposureS": 0.9337568461469345,
+          "availableS": 1.0408089391467001,
+          "colour": "OTHER",
+          "injected": true,
+          "qualified": true,
+          "bearing": "RED",
+          "registered": "OTHER",
+          "revealed": false
+        },
+        {
+          "id": "left_60_100:11:2326942155000:2326976648784",
+          "exposureS": 1.0004128461469008,
+          "availableS": 1.1081204241468186,
+          "colour": "OTHER",
+          "injected": true,
+          "qualified": true,
+          "bearing": "RED",
+          "registered": "OTHER",
+          "revealed": false
+        },
+        {
+          "id": "left_60_100:12:2327008807000:2327043194421",
+          "exposureS": 1.0670648461468772,
+          "availableS": 1.1861299351467096,
+          "colour": "OTHER",
+          "injected": true,
+          "qualified": true,
+          "bearing": "RED",
+          "registered": "OTHER",
+          "revealed": false
+        },
+        {
+          "id": "left_60_100:13:2327075461000:2327110403446",
+          "exposureS": 1.1337188461466212,
+          "availableS": 1.2541556361466064,
+          "colour": "OTHER",
+          "injected": true,
+          "qualified": true,
+          "bearing": "RED",
+          "registered": "OTHER",
+          "revealed": false
+        },
+        {
+          "id": "left_60_100:14:2327142114000:2327176397473",
+          "exposureS": 1.2003718461469362,
+          "availableS": 1.3246861641468968,
+          "colour": "OTHER",
+          "injected": true,
+          "qualified": true,
+          "bearing": "RED",
+          "registered": "OTHER",
+          "revealed": false
+        },
+        {
+          "id": "left_60_100:15:2327208767000:2327243031932",
+          "exposureS": 1.2670248461467963,
+          "availableS": 1.3831610301467663,
+          "colour": "OTHER",
+          "injected": true,
+          "qualified": true,
+          "bearing": "RED",
+          "registered": "OTHER",
+          "revealed": false
+        },
+        {
+          "id": "left_60_100:16:2327275422000:2327309753985",
+          "exposureS": 1.3336798461468788,
+          "availableS": 1.4497713361465685,
+          "colour": "OTHER",
+          "injected": true,
+          "qualified": true,
+          "bearing": "RED",
+          "registered": "OTHER",
+          "revealed": false
+        },
+        {
+          "id": "left_60_100:17:2327342076000:2327376012326",
+          "exposureS": 1.4003338461466228,
+          "availableS": 1.5145499571467553,
+          "colour": "OTHER",
+          "injected": true,
+          "qualified": true,
+          "bearing": "RED",
+          "registered": "OTHER",
+          "revealed": false
+        },
+        {
+          "id": "left_60_100:18:2327408730000:2327442453626",
+          "exposureS": 1.4669878461468215,
+          "availableS": 1.5718950561467864,
+          "colour": "OTHER",
+          "injected": true,
+          "qualified": true,
+          "bearing": "RED",
+          "registered": "OTHER",
+          "revealed": false
+        },
+        {
+          "id": "left_60_100:19:2327475383000:2327509502709",
+          "exposureS": 1.5336408461466817,
+          "availableS": 1.6417124061467803,
+          "colour": "OTHER",
+          "injected": true,
+          "qualified": true,
+          "bearing": "RED",
+          "registered": "OTHER",
+          "revealed": false
+        },
+        {
+          "id": "left_60_100:20:2327542037000:2327574864596",
+          "exposureS": 1.6002948461468804,
+          "availableS": 1.7239312671467815,
+          "colour": "OTHER",
+          "injected": true,
+          "qualified": true,
+          "bearing": "RED",
+          "registered": "OTHER",
+          "revealed": false
+        },
+        {
+          "id": "left_60_100:21:2327608692000:2327641423133",
+          "exposureS": 1.6669498461465082,
+          "availableS": 1.7890933471467179,
+          "colour": "OTHER",
+          "injected": true,
+          "qualified": true,
+          "bearing": "RED",
+          "registered": "OTHER",
+          "revealed": false
+        },
+        {
+          "id": "left_60_100:22:2327675347000:2327708609121",
+          "exposureS": 1.7336048461465907,
+          "availableS": 1.846521797146579,
+          "colour": "OTHER",
+          "injected": true,
+          "qualified": true,
+          "bearing": "RED",
+          "registered": "OTHER",
+          "revealed": false
+        },
+        {
+          "id": "left_60_100:23:2327742002000:2327775400683",
+          "exposureS": 1.8002598461466732,
+          "availableS": 1.9480729731467363,
+          "colour": "OTHER",
+          "injected": true,
+          "qualified": true,
+          "bearing": "RED",
+          "registered": "OTHER",
+          "revealed": false
+        },
+        {
+          "id": "left_60_100:24:2327841980000:2327841548902",
+          "exposureS": 1.9002378461468652,
+          "availableS": 1.9884564571466399,
+          "colour": "OTHER",
+          "injected": true,
+          "qualified": true,
+          "bearing": "RED",
+          "registered": "OTHER",
+          "revealed": false
+        },
+        {
+          "id": "left_60_100:25:2327875317000:2327908142493",
+          "exposureS": 1.933574846146712,
+          "availableS": 2.0509325811467534,
+          "colour": "OTHER",
+          "injected": true,
+          "qualified": true,
+          "bearing": "RED",
+          "registered": "OTHER",
+          "revealed": false
+        },
+        {
+          "id": "left_60_100:26:2327941961000:2327974904004",
+          "exposureS": 2.0002188461467085,
+          "availableS": 2.1028806391468606,
+          "colour": "OTHER",
+          "injected": true,
+          "qualified": true,
+          "bearing": "RED",
+          "registered": "OTHER",
+          "revealed": false
+        },
+        {
+          "id": "left_60_100:27:2328008615000:2328041017497",
+          "exposureS": 2.0668728461469072,
+          "availableS": 2.186993945146696,
+          "colour": "OTHER",
+          "injected": true,
+          "qualified": true,
+          "bearing": "RED",
+          "registered": "OTHER",
+          "revealed": false
+        },
+        {
+          "id": "left_60_100:28:2328075271000:2328108505199",
+          "exposureS": 2.1335288461468735,
+          "availableS": 2.2599338571467342,
+          "colour": "OTHER",
+          "injected": true,
+          "qualified": true,
+          "bearing": "RED",
+          "registered": "OTHER",
+          "revealed": false
+        },
+        {
+          "id": "left_60_100:29:2328141923000:2328175151948",
+          "exposureS": 2.20018084614685,
+          "availableS": 2.316813961146636,
+          "colour": "OTHER",
+          "injected": true,
+          "qualified": true,
+          "bearing": "RED",
+          "registered": "OTHER",
+          "revealed": false
+        },
+        {
+          "id": "left_60_100:30:2328208576000:2328241314325",
+          "exposureS": 2.26683384614671,
+          "availableS": 2.3768591831467347,
+          "colour": "OTHER",
+          "injected": true,
+          "qualified": true,
+          "bearing": "RED",
+          "registered": "OTHER",
+          "revealed": false
+        },
+        {
+          "id": "left_60_100:31:2328275231000:2328308285550",
+          "exposureS": 2.3334888461467926,
+          "availableS": 2.448279536146856,
+          "colour": "OTHER",
+          "injected": true,
+          "qualified": true,
+          "bearing": "RED",
+          "registered": "OTHER",
+          "revealed": false
+        },
+        {
+          "id": "left_60_100:32:2328341886000:2328374712960",
+          "exposureS": 2.400143846146875,
+          "availableS": 2.5095985051466414,
+          "colour": "OTHER",
+          "injected": true,
+          "qualified": true,
+          "bearing": "RED",
+          "registered": "OTHER",
+          "revealed": false
+        },
+        {
+          "id": "left_60_100:33:2328408541000:2328441032327",
+          "exposureS": 2.466798846146503,
+          "availableS": 2.579830648146526,
+          "colour": "OTHER",
+          "injected": true,
+          "qualified": true,
+          "bearing": "RED",
+          "registered": "OTHER",
+          "revealed": false
+        },
+        {
+          "id": "left_60_100:34:2328475192000:2328507188216",
+          "exposureS": 2.5334498461465955,
+          "availableS": 2.6424482161469314,
+          "colour": "OTHER",
+          "injected": true,
+          "qualified": true,
+          "bearing": "RED",
+          "registered": "OTHER",
+          "revealed": false
+        },
+        {
+          "id": "left_60_100:35:2328541847000:2328574290173",
+          "exposureS": 2.600104846146678,
+          "availableS": 2.7288754261467147,
+          "colour": "OTHER",
+          "injected": true,
+          "qualified": true,
+          "bearing": "RED",
+          "registered": "OTHER",
+          "revealed": false
+        },
+        {
+          "id": "left_60_100:36:2328641827000:2328641172851",
+          "exposureS": 2.7000848461466376,
+          "availableS": 2.775496128146642,
+          "colour": "OTHER",
+          "injected": true,
+          "qualified": true,
+          "bearing": "RED",
+          "registered": "OTHER",
+          "revealed": false
+        },
+        {
+          "id": "left_60_100:37:2328675155000:2328707215037",
+          "exposureS": 2.7334128461466207,
+          "availableS": 2.8413761461465583,
+          "colour": "OTHER",
+          "injected": true,
+          "qualified": true,
+          "bearing": "RED",
+          "registered": "OTHER",
+          "revealed": false
+        },
+        {
+          "id": "left_60_100:38:2328741809000:2328773336581",
+          "exposureS": 2.8000668461468194,
+          "availableS": 2.907168831146919,
+          "colour": "OTHER",
+          "injected": true,
+          "qualified": true,
+          "bearing": "RED",
+          "registered": "OTHER",
+          "revealed": false
+        },
+        {
+          "id": "left_60_100:39:2328808503000:2328840550299",
+          "exposureS": 2.866760846146917,
+          "availableS": 2.990245536146631,
+          "colour": "OTHER",
+          "injected": true,
+          "qualified": true,
+          "bearing": "RED",
+          "registered": "OTHER",
+          "revealed": false
+        },
+        {
+          "id": "left_60_100:40:2328875117000:2328907695542",
+          "exposureS": 2.933374846146762,
+          "availableS": 3.056413236146909,
+          "colour": "OTHER",
+          "injected": true,
+          "qualified": true,
+          "bearing": "RED",
+          "registered": "OTHER",
+          "revealed": false
+        },
+        {
+          "id": "left_60_100:41:2328941772000:2328973693746",
+          "exposureS": 3.0000298461468446,
+          "availableS": 3.112725475146817,
+          "colour": "OTHER",
+          "injected": true,
+          "qualified": true,
+          "bearing": "RED",
+          "registered": "OTHER",
+          "revealed": false
+        },
+        {
+          "id": "left_60_100:42:2329008429000:2329039680836",
+          "exposureS": 3.0666868461466947,
+          "availableS": 3.1843011801465764,
+          "colour": "GREEN",
+          "injected": true,
+          "qualified": true,
+          "bearing": "GREEN",
+          "registered": "GREEN",
+          "revealed": true
+        },
+        {
+          "id": "left_60_100:43:2329075081000:2329106993338",
+          "exposureS": 3.133338846146671,
+          "availableS": 3.2539881611469355,
+          "colour": "GREEN",
+          "injected": true,
+          "qualified": true,
+          "bearing": "GREEN",
+          "registered": "GREEN",
+          "revealed": true
+        },
+        {
+          "id": "left_60_100:44:2329141748000:2329173507120",
+          "exposureS": 3.2000058461467233,
+          "availableS": 3.3686672681465097,
+          "colour": "GREEN",
+          "injected": true,
+          "qualified": true,
+          "bearing": "GREEN",
+          "registered": "GREEN",
+          "revealed": true
+        },
+        {
+          "id": "left_60_100:45:2329241716000:2329239594539",
+          "exposureS": 3.299973846146713,
+          "availableS": 3.5038354941466423,
+          "colour": "GREEN",
+          "injected": true,
+          "qualified": true,
+          "bearing": "GREEN",
+          "registered": "GREEN",
+          "revealed": true
+        },
+        {
+          "id": "left_60_100:46:2329308370000:2329306806688",
+          "exposureS": 3.366627846146912,
+          "availableS": 3.562705561146686,
+          "colour": "GREEN",
+          "injected": true,
+          "qualified": true,
+          "bearing": "GREEN",
+          "registered": "GREEN",
+          "revealed": true
+        },
+        {
+          "id": "left_60_100:47:2329375021000:2329373583939",
+          "exposureS": 3.4332788461465498,
+          "availableS": 3.6073491521465257,
+          "colour": "GREEN",
+          "injected": true,
+          "qualified": true,
+          "bearing": "GREEN",
+          "registered": "GREEN",
+          "revealed": true
+        },
+        {
+          "id": "left_60_100:48:2329441673000:2329439646890",
+          "exposureS": 3.499930846146526,
+          "availableS": 3.697288737146664,
+          "colour": "GREEN",
+          "injected": true,
+          "qualified": true,
+          "bearing": "GREEN",
+          "registered": "GREEN",
+          "revealed": true
+        },
+        {
+          "id": "left_60_100:49:2329508328000:2329507220182",
+          "exposureS": 3.5665858461466087,
+          "availableS": 3.697440717146492,
+          "colour": "GREEN",
+          "injected": true,
+          "qualified": true,
+          "bearing": "GREEN",
+          "registered": "GREEN",
+          "revealed": true
+        },
+        {
+          "id": "left_60_100:50:2329574982000:2329573649709",
+          "exposureS": 3.6332398461468074,
+          "availableS": 3.805598868146717,
+          "colour": "GREEN",
+          "injected": true,
+          "qualified": true,
+          "bearing": "GREEN",
+          "registered": "GREEN",
+          "revealed": true
+        },
+        {
+          "id": "left_60_100:51:2329641635000:2329639625773",
+          "exposureS": 3.6998928461466676,
+          "availableS": 3.8510618221466757,
+          "colour": "GREEN",
+          "injected": true,
+          "qualified": true,
+          "bearing": "GREEN",
+          "registered": "GREEN",
+          "revealed": true
+        },
+        {
+          "id": "left_60_100:52:2329708291000:2329706023658",
+          "exposureS": 3.766548846146634,
+          "availableS": 3.92532452014666,
+          "colour": "GREEN",
+          "injected": true,
+          "qualified": true,
+          "bearing": "GREEN",
+          "registered": "GREEN",
+          "revealed": true
+        },
+        {
+          "id": "left_60_100:53:2329774950000:2329773720104",
+          "exposureS": 3.8332078461467063,
+          "availableS": 3.9253956121465308,
+          "colour": "GREEN",
+          "injected": true,
+          "qualified": true,
+          "bearing": "GREEN",
+          "registered": "GREEN",
+          "revealed": true
+        },
+        {
+          "id": "left_60_100:54:2329808271000:2329839997634",
+          "exposureS": 3.8665288461465934,
+          "availableS": 3.993343425146577,
+          "colour": "GREEN",
+          "injected": true,
+          "qualified": true,
+          "bearing": "GREEN",
+          "registered": "GREEN",
+          "revealed": true
+        },
+        {
+          "id": "left_60_100:55:2329874926000:2329905913340",
+          "exposureS": 3.933183846146676,
+          "availableS": 4.143057605146623,
+          "colour": "GREEN",
+          "injected": true,
+          "qualified": true,
+          "bearing": "GREEN",
+          "registered": "GREEN",
+          "revealed": true
+        },
+        {
+          "id": "left_60_100:56:2329974904000:2329972853247",
+          "exposureS": 4.033161846146868,
+          "availableS": 4.143099363146575,
+          "colour": "GREEN",
+          "injected": true,
+          "qualified": true,
+          "bearing": "GREEN",
+          "registered": "GREEN",
+          "revealed": true
+        },
+        {
+          "id": "left_60_100:57:2330041561000:2330039566982",
+          "exposureS": 4.099818846146718,
+          "availableS": 4.207339083146508,
+          "colour": "GREEN",
+          "injected": true,
+          "qualified": true,
+          "bearing": "GREEN",
+          "registered": "GREEN",
+          "revealed": true
+        },
+        {
+          "id": "left_60_100:58:2330108214000:2330105908223",
+          "exposureS": 4.166471846146578,
+          "availableS": 4.273409803146933,
+          "colour": "GREEN",
+          "injected": true,
+          "qualified": true,
+          "bearing": "GREEN",
+          "registered": "GREEN",
+          "revealed": true
+        },
+        {
+          "id": "left_60_100:59:2330174867000:2330173048867",
+          "exposureS": 4.233124846146893,
+          "availableS": 4.323390103146721,
+          "colour": "GREEN",
+          "injected": true,
+          "qualified": true,
+          "bearing": "GREEN",
+          "registered": "GREEN",
+          "revealed": true
+        },
+        {
+          "id": "left_60_100:60:2330208198000:2330239738994",
+          "exposureS": 4.266455846146528,
+          "availableS": 4.410888359146611,
+          "colour": "GREEN",
+          "injected": true,
+          "qualified": true,
+          "bearing": "GREEN",
+          "registered": "GREEN",
+          "revealed": true
+        },
+        {
+          "id": "left_60_100:61:2330308175000:2330305977621",
+          "exposureS": 4.366432846146836,
+          "availableS": 4.451932597146879,
+          "colour": "GREEN",
+          "injected": true,
+          "qualified": true,
+          "bearing": "GREEN",
+          "registered": "GREEN",
+          "revealed": true
+        },
+        {
+          "id": "left_60_100:62:2330341502000:2330373012501",
+          "exposureS": 4.399759846146935,
+          "availableS": 4.523312433146657,
+          "colour": "GREEN",
+          "injected": true,
+          "qualified": true,
+          "bearing": "GREEN",
+          "registered": "GREEN",
+          "revealed": true
+        },
+        {
+          "id": "left_60_100:63:2330408159000:2330440302706",
+          "exposureS": 4.466416846146785,
+          "availableS": 4.584343646146863,
+          "colour": "GREEN",
+          "injected": true,
+          "qualified": true,
+          "bearing": "GREEN",
+          "registered": "GREEN",
+          "revealed": true
+        },
+        {
+          "id": "left_60_100:64:2330474810000:2330503178390",
+          "exposureS": 4.533067846146878,
+          "availableS": 4.682999593146633,
+          "colour": "GREEN",
+          "injected": true,
+          "qualified": true,
+          "bearing": "GREEN",
+          "registered": "GREEN",
+          "revealed": true
+        },
+        {
+          "id": "left_60_100:65:2330574790000:2330574197698",
+          "exposureS": 4.633047846146837,
+          "availableS": 4.743830919146603,
+          "colour": "GREEN",
+          "injected": true,
+          "qualified": true,
+          "bearing": "GREEN",
+          "registered": "GREEN",
+          "revealed": true
+        },
+        {
+          "id": "left_60_100:66:2330641446000:2330641307427",
+          "exposureS": 4.699703846146804,
+          "availableS": 4.787642685146693,
+          "colour": "GREEN",
+          "injected": true,
+          "qualified": true,
+          "bearing": "GREEN",
+          "registered": "GREEN",
+          "revealed": true
+        },
+        {
+          "id": "left_60_100:67:2330674773000:2330707852765",
+          "exposureS": 4.733030846146903,
+          "availableS": 4.868861224146713,
+          "colour": "GREEN",
+          "injected": true,
+          "qualified": true,
+          "bearing": "GREEN",
+          "registered": "GREEN",
+          "revealed": true
+        },
+        {
+          "id": "left_60_100:68:2330774758000:2330775280243",
+          "exposureS": 4.833015846146736,
+          "availableS": 4.926619376146846,
+          "colour": "GREEN",
+          "injected": true,
+          "qualified": true,
+          "bearing": "GREEN",
+          "registered": "GREEN",
+          "revealed": true
+        },
+        {
+          "id": "left_60_100:69:2330808079000:2330842658423",
+          "exposureS": 4.866336846146623,
+          "availableS": 4.9846298221468714,
+          "colour": "GREEN",
+          "injected": true,
+          "qualified": true,
+          "bearing": "GREEN",
+          "registered": "GREEN",
+          "revealed": true
+        },
+        {
+          "id": "left_60_100:70:2330874755000:2330909233857",
+          "exposureS": 4.933012846146539,
+          "availableS": 5.082854606146611,
+          "colour": "GREEN",
+          "injected": true,
+          "qualified": true,
+          "bearing": "GREEN",
+          "registered": "GREEN",
+          "revealed": true
+        },
+        {
+          "id": "left_60_100:71:2330974749000:2330976831701",
+          "exposureS": 5.033006846146691,
+          "availableS": 5.147723708146714,
+          "colour": "GREEN",
+          "injected": true,
+          "qualified": true,
+          "bearing": "GREEN",
+          "registered": "GREEN",
+          "revealed": true
+        },
+        {
+          "id": "left_60_100:72:2331041367000:2331044378843",
+          "exposureS": 5.099624846146526,
+          "availableS": 5.184283488146775,
+          "colour": "GREEN",
+          "injected": true,
+          "qualified": true,
+          "bearing": "GREEN",
+          "registered": "GREEN",
+          "revealed": true
+        },
+        {
+          "id": "left_60_100:73:2331074739000:2331111046280",
+          "exposureS": 5.1329968461468525,
+          "availableS": 5.244836391146691,
+          "colour": "GREEN",
+          "injected": true,
+          "qualified": true,
+          "bearing": "GREEN",
+          "registered": "GREEN",
+          "revealed": true
+        },
+        {
+          "id": "left_60_100:74:2331141349000:2331177913696",
+          "exposureS": 5.1996068461467075,
+          "availableS": 5.313797121146763,
+          "colour": "GREEN",
+          "injected": true,
+          "qualified": true,
+          "bearing": "GREEN",
+          "registered": "GREEN",
+          "revealed": true
+        },
+        {
+          "id": "left_60_100:75:2331208003000:2331245969506",
+          "exposureS": 5.266260846146906,
+          "availableS": 5.392300020146649,
+          "colour": "GREEN",
+          "injected": true,
+          "qualified": true,
+          "bearing": "GREEN",
+          "registered": "GREEN",
+          "revealed": true
+        },
+        {
+          "id": "left_60_100:76:2331274658000:2331313542770",
+          "exposureS": 5.332915846146534,
+          "availableS": 5.4589636981468175,
+          "colour": "GREEN",
+          "injected": true,
+          "qualified": true,
+          "bearing": "GREEN",
+          "registered": "GREEN",
+          "revealed": true
+        },
+        {
+          "id": "left_60_100:77:2331341312000:2331381567402",
+          "exposureS": 5.399569846146733,
+          "availableS": 5.521664211146799,
+          "colour": "GREEN",
+          "injected": true,
+          "qualified": true,
+          "bearing": "GREEN",
+          "registered": "GREEN",
+          "revealed": true
+        },
+        {
+          "id": "left_60_100:78:2331407965000:2331449639569",
+          "exposureS": 5.466222846146593,
+          "availableS": 5.611087968146876,
+          "colour": "GREEN",
+          "injected": true,
+          "qualified": true,
+          "bearing": "GREEN",
+          "registered": "GREEN",
+          "revealed": true
+        },
+        {
+          "id": "left_60_100:79:2331507946000:2331517358194",
+          "exposureS": 5.566203846146891,
+          "availableS": 5.657769745146652,
+          "colour": "GREEN",
+          "injected": true,
+          "qualified": true,
+          "bearing": "GREEN",
+          "registered": "GREEN",
+          "revealed": true
+        },
+        {
+          "id": "left_60_100:80:2331541271000:2331584889104",
+          "exposureS": 5.599528846146768,
+          "availableS": 5.7199802431468925,
+          "colour": "OTHER",
+          "injected": false,
+          "qualified": true,
+          "bearing": "OTHER",
+          "registered": "OTHER",
+          "revealed": false
+        },
+        {
+          "id": "left_60_100:81:2331607928000:2331654434472",
+          "exposureS": 5.666185846146618,
+          "availableS": 5.7894822281468805,
+          "colour": "OTHER",
+          "injected": false,
+          "qualified": true,
+          "bearing": "OTHER",
+          "registered": "OTHER",
+          "revealed": false
+        },
+        {
+          "id": "left_60_100:82:2331674584000:2331720646404",
+          "exposureS": 5.732841846146584,
+          "availableS": 5.845335898146914,
+          "colour": "OTHER",
+          "injected": false,
+          "qualified": true,
+          "bearing": "OTHER",
+          "registered": "OTHER",
+          "revealed": false
+        },
+        {
+          "id": "left_60_100:83:2331741234000:2331787099563",
+          "exposureS": 5.799491846146793,
+          "availableS": 5.909103345146832,
+          "colour": "OTHER",
+          "injected": false,
+          "qualified": true,
+          "bearing": "OTHER",
+          "registered": "OTHER",
+          "revealed": false
+        },
+        {
+          "id": "left_60_100:84:2331807888000:2331854046142",
+          "exposureS": 5.866145846146537,
+          "availableS": 5.969648156146832,
+          "colour": "OTHER",
+          "injected": false,
+          "qualified": true,
+          "bearing": "OTHER",
+          "registered": "OTHER",
+          "revealed": false
+        },
+        {
+          "id": "left_60_100:85:2331874544000:2331920595806",
+          "exposureS": 5.9328018461465035,
+          "availableS": 6.056030720146737,
+          "colour": "OTHER",
+          "injected": false,
+          "qualified": true,
+          "bearing": "OTHER",
+          "registered": "OTHER",
+          "revealed": false
+        },
+        {
+          "id": "left_60_100:86:2331941198000:2331986920382",
+          "exposureS": 5.999455846146702,
+          "availableS": 6.172733531146605,
+          "colour": "OTHER",
+          "injected": false,
+          "qualified": true,
+          "bearing": "OTHER",
+          "registered": "OTHER",
+          "revealed": false
+        },
+        {
+          "id": "left_60_100:87:2332007852000:2332053317425",
+          "exposureS": 6.066109846146901,
+          "availableS": 6.172760642146841,
+          "colour": "OTHER",
+          "injected": false,
+          "qualified": true,
+          "bearing": "OTHER",
+          "registered": "OTHER",
+          "revealed": false
+        },
+        {
+          "id": "left_60_100:88:2332074505000:2332119416489",
+          "exposureS": 6.132762846146761,
+          "availableS": 6.237880428146582,
+          "colour": "OTHER",
+          "injected": false,
+          "qualified": true,
+          "bearing": "OTHER",
+          "registered": "OTHER",
+          "revealed": false
+        },
+        {
+          "id": "left_60_100:89:2332141157000:2332185804145",
+          "exposureS": 6.1994148461467375,
+          "availableS": 6.320498954146842,
+          "colour": "OTHER",
+          "injected": false,
+          "qualified": true,
+          "bearing": "OTHER",
+          "registered": "OTHER",
+          "revealed": false
+        },
+        {
+          "id": "left_60_100:90:2332207814000:2332253015490",
+          "exposureS": 6.266071846146588,
+          "availableS": 6.384960172146748,
+          "colour": "OTHER",
+          "injected": false,
+          "qualified": true,
+          "bearing": "OTHER",
+          "registered": "OTHER",
+          "revealed": false
+        },
+        {
+          "id": "left_60_100:91:2332274469000:2332319488193",
+          "exposureS": 6.33272684614667,
+          "availableS": 6.455090003146779,
+          "colour": "OTHER",
+          "injected": false,
+          "qualified": true,
+          "bearing": "OTHER",
+          "registered": "OTHER",
+          "revealed": false
+        },
+        {
+          "id": "left_60_100:92:2332341120000:2332385977814",
+          "exposureS": 6.399377846146763,
+          "availableS": 6.523830588146666,
+          "colour": "OTHER",
+          "injected": false,
+          "qualified": true,
+          "bearing": "OTHER",
+          "registered": "OTHER",
+          "revealed": false
+        },
+        {
+          "id": "left_60_100:93:2332407778000:2332453033981",
+          "exposureS": 6.466035846146497,
+          "availableS": 6.643558409146863,
+          "colour": "OTHER",
+          "injected": false,
+          "qualified": true,
+          "bearing": "OTHER",
+          "registered": "OTHER",
+          "revealed": false
+        },
+        {
+          "id": "left_60_100:94:2332474429000:2332519457428",
+          "exposureS": 6.532686846146589,
+          "availableS": 6.643592705146602,
+          "colour": "OTHER",
+          "injected": false,
+          "qualified": true,
+          "bearing": "OTHER",
+          "registered": "OTHER",
+          "revealed": false
+        },
+        {
+          "id": "left_60_100:95:2332541088000:2332586732901",
+          "exposureS": 6.599345846146662,
+          "availableS": 6.720929430146498,
+          "colour": "OTHER",
+          "injected": false,
+          "qualified": true,
+          "bearing": "OTHER",
+          "registered": "OTHER",
+          "revealed": false
+        },
+        {
+          "id": "left_60_100:96:2332607739000:2332653286593",
+          "exposureS": 6.665996846146754,
+          "availableS": 6.7757898691465925,
+          "colour": "OTHER",
+          "injected": false,
+          "qualified": true,
+          "bearing": "OTHER",
+          "registered": "OTHER",
+          "revealed": false
+        },
+        {
+          "id": "left_60_100:97:2332674392000:2332720401424",
+          "exposureS": 6.732649846146614,
+          "availableS": 6.849132410146922,
+          "colour": "OTHER",
+          "injected": false,
+          "qualified": true,
+          "bearing": "OTHER",
+          "registered": "OTHER",
+          "revealed": false
+        },
+        {
+          "id": "left_60_100:98:2332741044000:2332787050425",
+          "exposureS": 6.799301846146591,
+          "availableS": 6.925512422146767,
+          "colour": "OTHER",
+          "injected": false,
+          "qualified": true,
+          "bearing": "OTHER",
+          "registered": "OTHER",
+          "revealed": false
+        },
+        {
+          "id": "left_60_100:99:2332841025000:2332853922439",
+          "exposureS": 6.899282846146889,
+          "availableS": 7.012927107146879,
+          "colour": "OTHER",
+          "injected": false,
+          "qualified": true,
+          "bearing": "OTHER",
+          "registered": "OTHER",
+          "revealed": false
+        },
+        {
+          "id": "left_60_100:100:2332907679000:2332922009750",
+          "exposureS": 6.965936846146633,
+          "availableS": 7.075520491146563,
+          "colour": "OTHER",
+          "injected": false,
+          "qualified": true,
+          "bearing": "OTHER",
+          "registered": "OTHER",
+          "revealed": false
+        },
+        {
+          "id": "left_60_100:101:2332974332000:2332989587845",
+          "exposureS": 7.032589846146493,
+          "availableS": 7.126230174146713,
+          "colour": "OTHER",
+          "injected": false,
+          "qualified": true,
+          "bearing": "OTHER",
+          "registered": "OTHER",
+          "revealed": false
+        },
+        {
+          "id": "left_60_100:102:2333041003000:2333057197117",
+          "exposureS": 7.099260846146535,
+          "availableS": 7.210684609146938,
+          "colour": "OTHER",
+          "injected": false,
+          "qualified": true,
+          "bearing": "OTHER",
+          "registered": "OTHER",
+          "revealed": false
+        },
+        {
+          "id": "left_60_100:103:2333107640000:2333124269530",
+          "exposureS": 7.1658978461468905,
+          "availableS": 7.2655930291466575,
+          "colour": "OTHER",
+          "injected": false,
+          "qualified": true,
+          "bearing": "OTHER",
+          "registered": "OTHER",
+          "revealed": false
+        },
+        {
+          "id": "left_60_100:104:2333140999000:2333191936560",
+          "exposureS": 7.199256846146909,
+          "availableS": 7.381900735146701,
+          "colour": "OTHER",
+          "injected": false,
+          "qualified": true,
+          "bearing": "OTHER",
+          "registered": "OTHER",
+          "revealed": false
+        },
+        {
+          "id": "left_60_100:105:2333207624000:2333258576054",
+          "exposureS": 7.26588184614684,
+          "availableS": 7.3819253831466085,
+          "colour": "OTHER",
+          "injected": false,
+          "qualified": true,
+          "bearing": "OTHER",
+          "registered": "OTHER",
+          "revealed": false
+        },
+        {
+          "id": "left_60_100:106:2333274275000:2333325237797",
+          "exposureS": 7.332532846146933,
+          "availableS": 7.454566801146939,
+          "colour": "OTHER",
+          "injected": false,
+          "qualified": true,
+          "bearing": "OTHER",
+          "registered": "OTHER",
+          "revealed": false
+        },
+        {
+          "id": "left_60_100:107:2333340929000:2333391657943",
+          "exposureS": 7.3991868461466765,
+          "availableS": 7.52104392714682,
+          "colour": "OTHER",
+          "injected": false,
+          "qualified": true,
+          "bearing": "OTHER",
+          "registered": "OTHER",
+          "revealed": false
+        }
+      ],
+      "parked": true,
+      "returnCode": 0,
+      "referenceOffsetsMm": [
+        -198.2134327104242,
+        -202.18760318823635,
+        -202.47010555708462
+      ]
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1144 512" role="img" aria-labelledby="title desc">
+  <title id="title">Onboard software data flow and actuator ownership</title>
+  <desc id="desc">Timestamped LiDAR sweeps supply a wall fit and candidate sign bearings. The wall fit and floor motion maintain the field pose of the rear axle. Camera colour and LiDAR sign candidates update the field map. The mission uses the map and pose to plan a route. A separate safety check authorises the proposed action. The motion process uses the current pose and authorised plan to control motor and steering PWM.</desc>
+  <defs>
+    <marker id="data-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0l10 5-10 5z" fill="#42677a"/></marker>
+    <marker id="authority-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0l10 5-10 5z" fill="#8b6128"/></marker>
+    <style>
+      text{font-family:Arial,sans-serif;fill:#16384a}
+      .head{font-size:17px;font-weight:bold;letter-spacing:1px}
+      .name{font-size:22px;font-weight:bold}
+      .detail{font-size:18px;fill:#365564}
+      .data{fill:none;stroke:#42677a;stroke-width:2.4;marker-end:url(#data-arrow)}
+      .authority{fill:none;stroke:#8b6128;stroke-width:2.4;stroke-dasharray:6 4;marker-end:url(#authority-arrow)}
+      .box{fill:#fff;stroke:#8ca7b5;stroke-width:1.4}
+      .state{fill:#eaf4f6;stroke:#6691a3;stroke-width:1.5}
+      .safety{fill:#fff6e7;stroke:#ac8350;stroke-width:1.5}
+    </style>
+  </defs>
+  <path d="M0 0h1144v512H0z" fill="#f8fbfc"/>
+  <path d="M32 61h1080" stroke="#b5c8d1"/>
+  <text x="32" y="44" class="head">SENSOR INPUTS</text>
+  <text x="252" y="44" class="head">OBSERVATIONS</text>
+  <text x="536" y="44" class="head">FIELD STATE AND MISSION</text>
+  <text x="864" y="44" class="head">OUTPUTS</text>
+
+  <rect x="32" y="80" width="173" height="65" class="box"/>
+  <text x="46" y="107" class="name">Floor sensor</text>
+  <text x="46" y="131" class="detail">Motion and gyro</text>
+
+  <rect x="32" y="175" width="173" height="65" class="box"/>
+  <text x="46" y="202" class="name">360° LiDAR</text>
+  <text x="46" y="226" class="detail">Timed sweeps</text>
+
+  <rect x="32" y="288" width="173" height="65" class="box"/>
+  <text x="46" y="315" class="name" style="font-size:20px">Fisheye camera</text>
+  <text x="46" y="339" class="detail">Buffered frames</text>
+
+  <rect x="252" y="142" width="218" height="65" class="box"/>
+  <text x="268" y="169" class="name">Wall fitting</text>
+  <text x="268" y="193" class="detail">Deskewed sweep</text>
+
+  <rect x="252" y="254" width="218" height="99" class="state"/>
+  <text x="268" y="284" class="name">Sign map</text>
+  <text x="268" y="310" class="detail">Field position</text>
+  <text x="268" y="334" class="detail">and confirmed colour</text>
+
+  <path class="data" d="M205 112h331"/>
+  <path class="data" d="M358 112v30"/>
+  <path class="data" d="M205 207h15v-34h32"/>
+  <path class="data" d="M220 207v63h32"/>
+  <path class="data" d="M205 321h47"/>
+  <path class="data" d="M470 176h66"/>
+
+  <rect x="536" y="80" width="235" height="120" class="state"/>
+  <text x="552" y="112" class="name">Rear-axle pose</text>
+  <text x="552" y="141" class="detail">Wall correction carried</text>
+  <text x="552" y="165" class="detail">forward with floor motion</text>
+
+  <rect x="536" y="254" width="235" height="99" class="state"/>
+  <text x="552" y="284" class="name">Mission and route</text>
+  <text x="552" y="310" class="detail">Lanes, gates and speed</text>
+  <text x="552" y="334" class="detail">targets by mission state</text>
+
+  <path class="data" d="M654 200v54"/>
+  <path class="data" d="M470 303h66"/>
+
+  <rect x="252" y="403" width="218" height="68" class="safety"/>
+  <text x="268" y="431" class="name">Field supervisor</text>
+  <text x="268" y="456" class="detail">Run and stop permission</text>
+
+  <rect x="536" y="403" width="235" height="68" class="safety"/>
+  <text x="552" y="431" class="name">Command authority</text>
+  <text x="552" y="456" class="detail">Safety checks and expiry</text>
+
+  <path class="authority" d="M470 437h66"/>
+  <path class="authority" d="M654 353v50"/>
+  <path class="authority" d="M771 437h48V178h45"/>
+
+  <rect x="864" y="80" width="248" height="120" class="state"/>
+  <text x="880" y="112" class="name">Motion process</text>
+  <text x="880" y="141" class="detail">Follow the route at 100 Hz</text>
+  <text x="880" y="165" class="detail">Check expiry and stops</text>
+  <path class="data" d="M771 137h93"/>
+
+  <rect x="864" y="254" width="248" height="66" class="box"/>
+  <text x="988" y="295" class="name" text-anchor="middle" style="font-size:19px">Motor and steering PWM</text>
+  <path class="data" d="M988 200v54"/>
+</svg>

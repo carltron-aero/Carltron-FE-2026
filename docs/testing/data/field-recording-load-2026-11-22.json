@@ -1,0 +1,94 @@
+{
+  "physical_run": {
+    "run": "international-west50-20261122T054102-a0f5a",
+    "mission_s": 50.39001930700033,
+    "lap_s": 34.61503542799983,
+    "final_park_attempt": 1,
+    "plan_age_ms": {
+      "summary_ms": {
+        "median": 112.6689930001703,
+        "p95": 282.649598250009,
+        "p99": 441.63645529995773,
+        "maximum": 567.5521810007922
+      },
+      "samples": 368,
+      "at_least_40": 355,
+      "at_least_80": 269
+    },
+    "lap_map_age_ms": {
+      "median": 140.44999609723163,
+      "p95": 227.56100696733483,
+      "p99": 263.42511861548695,
+      "maximum": 297.323434282589
+    },
+    "lap_brakes": [
+      {
+        "onset_s": 7.2109831950001535,
+        "duration_s": 0.4892504570004894,
+        "min_speed_mps": 0.011047616186461152,
+        "reason": "localisation"
+      },
+      {
+        "onset_s": 10.940545430000384,
+        "duration_s": 0.5294627569999284,
+        "min_speed_mps": 0.013249495821526415,
+        "reason": "localisation"
+      },
+      {
+        "onset_s": 14.270052943000337,
+        "duration_s": 0.6499341209998966,
+        "min_speed_mps": 0.015447592908956753,
+        "reason": "localisation"
+      },
+      {
+        "onset_s": 16.070418835000055,
+        "duration_s": 0.6912431100006506,
+        "min_speed_mps": 0.010546240964128097,
+        "reason": "localisation"
+      },
+      {
+        "onset_s": 19.950275672000316,
+        "duration_s": 0.8507341590000215,
+        "min_speed_mps": 0.016021728515625,
+        "reason": "localisation"
+      },
+      {
+        "onset_s": 36.09996314300042,
+        "duration_s": 0.2913252719997763,
+        "min_speed_mps": 0.041207771722047794,
+        "reason": "command watchdog"
+      }
+    ]
+  },
+  "motor_inhibited_same_tape_replay": {
+    "parked": true,
+    "plan_age_ms": {
+      "n": 385,
+      "median": 24.87823999945249,
+      "p95": 47.557054599928954,
+      "p99": 68.19673428028177,
+      "maximum": 77.10703199973068,
+      "at_least_30": 133,
+      "at_least_40": 49,
+      "at_least_80": 0
+    },
+    "lap_map_age_ms": {
+      "n": 3461,
+      "median": 105.90113008584012,
+      "p95": 139.6805165668411,
+      "p99": 155.4078110779301,
+      "maximum": 224.26467553668772,
+      "at_least_30": 3461,
+      "at_least_40": 3461,
+      "at_least_80": 3006
+    },
+    "lap_coast_ticks": 3,
+    "lap_brake_episodes": 0,
+    "command_expiry_ticks": 0,
+    "scope": "Replayed field sensor tape and processing load. Stationary camera scene. External optical service and field timing observer were absent."
+  },
+  "source_sha256": {
+    "field-analysis.json": "69b0890dc6fe4ccd2da596383b353aaadef3007f816aa9676ea6b4ad7d15dc67",
+    "matched-replay-analysis.json": "e4ba90f237019a420e17bdbd1257b0ae4528d491d47a95e568c8be4e6237cdc4"
+  }
+}

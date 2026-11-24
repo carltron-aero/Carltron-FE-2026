@@ -1,0 +1,383 @@
+{
+  "schema": "carltron-parking-launch-sensitivity-v1",
+  "matchedPairs": 5,
+  "thresholdsMm": [
+    3,
+    5,
+    8,
+    10
+  ],
+  "consecutiveFrames": [
+    1,
+    2
+  ],
+  "timestampPerturbationPerArmMs": [
+    -35,
+    0,
+    35
+  ],
+  "comparisons": 360,
+  "minimumSavingAcrossTestedSettingsMs": 229.32183300024917,
+  "pairs": [
+    {
+      "capture": "v59",
+      "pair": 1,
+      "baselineCycleOrSlot": 1,
+      "preloadCycleOrSlot": 2,
+      "nominalBaselineMs": 631.59086650011886,
+      "nominalPreloadMs": 161.173213499751,
+      "nominalSavingMs": 470.41765300036786,
+      "unshiftedMinimumSavingMs": 406.43625299981068,
+      "perturbedMinimumSavingMs": 336.43625299981068,
+      "perturbedMaximumSavingMs": 540.41765300036786,
+      "baselineCompleted": true,
+      "preloadCompleted": true,
+      "criteria": [
+        {
+          "thresholdMm": 3,
+          "consecutiveFrames": 1,
+          "baselineMs": 631.59086650011886,
+          "preloadMs": 161.173213499751,
+          "savingMs": 470.41765300036786
+        },
+        {
+          "thresholdMm": 3,
+          "consecutiveFrames": 2,
+          "baselineMs": 631.59086650011886,
+          "preloadMs": 161.173213499751,
+          "savingMs": 470.41765300036786
+        },
+        {
+          "thresholdMm": 5,
+          "consecutiveFrames": 1,
+          "baselineMs": 631.59086650011886,
+          "preloadMs": 161.173213499751,
+          "savingMs": 470.41765300036786
+        },
+        {
+          "thresholdMm": 5,
+          "consecutiveFrames": 2,
+          "baselineMs": 631.59086650011886,
+          "preloadMs": 161.173213499751,
+          "savingMs": 470.41765300036786
+        },
+        {
+          "thresholdMm": 8,
+          "consecutiveFrames": 1,
+          "baselineMs": 631.59086650011886,
+          "preloadMs": 161.173213499751,
+          "savingMs": 470.41765300036786
+        },
+        {
+          "thresholdMm": 8,
+          "consecutiveFrames": 2,
+          "baselineMs": 631.59086650011886,
+          "preloadMs": 161.173213499751,
+          "savingMs": 470.41765300036786
+        },
+        {
+          "thresholdMm": 10,
+          "consecutiveFrames": 1,
+          "baselineMs": 631.59086650011886,
+          "preloadMs": 225.15461350030819,
+          "savingMs": 406.43625299981068
+        },
+        {
+          "thresholdMm": 10,
+          "consecutiveFrames": 2,
+          "baselineMs": 631.59086650011886,
+          "preloadMs": 225.15461350030819,
+          "savingMs": 406.43625299981068
+        }
+      ]
+    },
+    {
+      "capture": "v59",
+      "pair": 2,
+      "baselineCycleOrSlot": 6,
+      "preloadCycleOrSlot": 5,
+      "nominalBaselineMs": 531.09367350043613,
+      "nominalPreloadMs": 167.80174050018104,
+      "nominalSavingMs": 363.29193300025509,
+      "unshiftedMinimumSavingMs": 299.32183300024917,
+      "perturbedMinimumSavingMs": 229.32183300024917,
+      "perturbedMaximumSavingMs": 465.30393300083233,
+      "baselineCompleted": true,
+      "preloadCompleted": true,
+      "criteria": [
+        {
+          "thresholdMm": 3,
+          "consecutiveFrames": 1,
+          "baselineMs": 531.09367350043613,
+          "preloadMs": 167.80174050018104,
+          "savingMs": 363.29193300025509
+        },
+        {
+          "thresholdMm": 3,
+          "consecutiveFrames": 2,
+          "baselineMs": 531.09367350043613,
+          "preloadMs": 167.80174050018104,
+          "savingMs": 363.29193300025509
+        },
+        {
+          "thresholdMm": 5,
+          "consecutiveFrames": 1,
+          "baselineMs": 531.09367350043613,
+          "preloadMs": 167.80174050018104,
+          "savingMs": 363.29193300025509
+        },
+        {
+          "thresholdMm": 5,
+          "consecutiveFrames": 2,
+          "baselineMs": 531.09367350043613,
+          "preloadMs": 167.80174050018104,
+          "savingMs": 363.29193300025509
+        },
+        {
+          "thresholdMm": 8,
+          "consecutiveFrames": 1,
+          "baselineMs": 595.11647350063868,
+          "preloadMs": 199.81254049980635,
+          "savingMs": 395.30393300083233
+        },
+        {
+          "thresholdMm": 8,
+          "consecutiveFrames": 2,
+          "baselineMs": 595.11647350063868,
+          "preloadMs": 199.81254049980635,
+          "savingMs": 395.30393300083233
+        },
+        {
+          "thresholdMm": 10,
+          "consecutiveFrames": 1,
+          "baselineMs": 595.11647350063868,
+          "preloadMs": 295.79464050038951,
+          "savingMs": 299.32183300024917
+        },
+        {
+          "thresholdMm": 10,
+          "consecutiveFrames": 2,
+          "baselineMs": 595.11647350063868,
+          "preloadMs": 295.79464050038951,
+          "savingMs": 299.32183300024917
+        }
+      ]
+    },
+    {
+      "capture": "v73-v76",
+      "pair": 1,
+      "baselineCycleOrSlot": 1,
+      "preloadCycleOrSlot": 2,
+      "nominalBaselineMs": 591.74259750579949,
+      "nominalPreloadMs": 188.55521849582146,
+      "nominalSavingMs": 403.18737900997803,
+      "unshiftedMinimumSavingMs": 403.18737900997803,
+      "perturbedMinimumSavingMs": 333.18737900997803,
+      "perturbedMaximumSavingMs": 505.19027900947549,
+      "baselineCompleted": true,
+      "preloadCompleted": true,
+      "criteria": [
+        {
+          "thresholdMm": 3,
+          "consecutiveFrames": 1,
+          "baselineMs": 591.74259750579949,
+          "preloadMs": 156.552318496324,
+          "savingMs": 435.19027900947549
+        },
+        {
+          "thresholdMm": 3,
+          "consecutiveFrames": 2,
+          "baselineMs": 591.74259750579949,
+          "preloadMs": 156.552318496324,
+          "savingMs": 435.19027900947549
+        },
+        {
+          "thresholdMm": 5,
+          "consecutiveFrames": 1,
+          "baselineMs": 591.74259750579949,
+          "preloadMs": 188.55521849582146,
+          "savingMs": 403.18737900997803
+        },
+        {
+          "thresholdMm": 5,
+          "consecutiveFrames": 2,
+          "baselineMs": 591.74259750579949,
+          "preloadMs": 188.55521849582146,
+          "savingMs": 403.18737900997803
+        },
+        {
+          "thresholdMm": 8,
+          "consecutiveFrames": 1,
+          "baselineMs": 623.75739750859793,
+          "preloadMs": 220.52791849819187,
+          "savingMs": 403.22947901040607
+        },
+        {
+          "thresholdMm": 8,
+          "consecutiveFrames": 2,
+          "baselineMs": 623.75739750859793,
+          "preloadMs": 220.52791849819187,
+          "savingMs": 403.22947901040607
+        },
+        {
+          "thresholdMm": 10,
+          "consecutiveFrames": 1,
+          "baselineMs": 623.75739750859793,
+          "preloadMs": 220.52791849819187,
+          "savingMs": 403.22947901040607
+        },
+        {
+          "thresholdMm": 10,
+          "consecutiveFrames": 2,
+          "baselineMs": 623.75739750859793,
+          "preloadMs": 220.52791849819187,
+          "savingMs": 403.22947901040607
+        }
+      ]
+    },
+    {
+      "capture": "v73-v76",
+      "pair": 2,
+      "baselineCycleOrSlot": 4,
+      "preloadCycleOrSlot": 3,
+      "nominalBaselineMs": 1352.4856365011146,
+      "nominalPreloadMs": 299.3297435086788,
+      "nominalSavingMs": 1053.1558929924358,
+      "unshiftedMinimumSavingMs": 1053.1558929924358,
+      "perturbedMinimumSavingMs": 983.15589299243584,
+      "perturbedMaximumSavingMs": 1155.1890929898218,
+      "baselineCompleted": false,
+      "preloadCompleted": true,
+      "criteria": [
+        {
+          "thresholdMm": 3,
+          "consecutiveFrames": 1,
+          "baselineMs": 1352.4856365011146,
+          "preloadMs": 267.32104350867303,
+          "savingMs": 1085.1645929924416
+        },
+        {
+          "thresholdMm": 3,
+          "consecutiveFrames": 2,
+          "baselineMs": 1352.4856365011146,
+          "preloadMs": 267.32104350867303,
+          "savingMs": 1085.1645929924416
+        },
+        {
+          "thresholdMm": 5,
+          "consecutiveFrames": 1,
+          "baselineMs": 1352.4856365011146,
+          "preloadMs": 299.3297435086788,
+          "savingMs": 1053.1558929924358
+        },
+        {
+          "thresholdMm": 5,
+          "consecutiveFrames": 2,
+          "baselineMs": 1352.4856365011146,
+          "preloadMs": 299.3297435086788,
+          "savingMs": 1053.1558929924358
+        },
+        {
+          "thresholdMm": 8,
+          "consecutiveFrames": 1,
+          "baselineMs": 1384.5188364985006,
+          "preloadMs": 299.3297435086788,
+          "savingMs": 1085.1890929898218
+        },
+        {
+          "thresholdMm": 8,
+          "consecutiveFrames": 2,
+          "baselineMs": 1384.5188364985006,
+          "preloadMs": 299.3297435086788,
+          "savingMs": 1085.1890929898218
+        },
+        {
+          "thresholdMm": 10,
+          "consecutiveFrames": 1,
+          "baselineMs": 1416.4949364976565,
+          "preloadMs": 331.34884350056382,
+          "savingMs": 1085.1460929970926
+        },
+        {
+          "thresholdMm": 10,
+          "consecutiveFrames": 2,
+          "baselineMs": 1416.4949364976565,
+          "preloadMs": 331.34884350056382,
+          "savingMs": 1085.1460929970926
+        }
+      ]
+    },
+    {
+      "capture": "v73-v76",
+      "pair": 3,
+      "baselineCycleOrSlot": 6,
+      "preloadCycleOrSlot": 5,
+      "nominalBaselineMs": 1474.5526705091834,
+      "nominalPreloadMs": 186.17854349759,
+      "nominalSavingMs": 1288.3741270115934,
+      "unshiftedMinimumSavingMs": 1272.4621269944691,
+      "perturbedMinimumSavingMs": 1202.4621269944691,
+      "perturbedMaximumSavingMs": 1390.4273270011981,
+      "baselineCompleted": false,
+      "preloadCompleted": true,
+      "criteria": [
+        {
+          "thresholdMm": 3,
+          "consecutiveFrames": 1,
+          "baselineMs": 1474.5526705091834,
+          "preloadMs": 154.2509435039392,
+          "savingMs": 1320.3017270052442
+        },
+        {
+          "thresholdMm": 3,
+          "consecutiveFrames": 2,
+          "baselineMs": 1474.5526705091834,
+          "preloadMs": 154.2509435039392,
+          "savingMs": 1320.3017270052442
+        },
+        {
+          "thresholdMm": 5,
+          "consecutiveFrames": 1,
+          "baselineMs": 1474.5526705091834,
+          "preloadMs": 186.17854349759,
+          "savingMs": 1288.3741270115934
+        },
+        {
+          "thresholdMm": 5,
+          "consecutiveFrames": 2,
+          "baselineMs": 1474.5526705091834,
+          "preloadMs": 186.17854349759,
+          "savingMs": 1288.3741270115934
+        },
+        {
+          "thresholdMm": 8,
+          "consecutiveFrames": 1,
+          "baselineMs": 1506.6058704987881,
+          "preloadMs": 186.17854349759,
+          "savingMs": 1320.4273270011981
+        },
+        {
+          "thresholdMm": 8,
+          "consecutiveFrames": 2,
+          "baselineMs": 1506.6058704987881,
+          "preloadMs": 186.17854349759,
+          "savingMs": 1320.4273270011981
+        },
+        {
+          "thresholdMm": 10,
+          "consecutiveFrames": 1,
+          "baselineMs": 1506.6058704987881,
+          "preloadMs": 234.143743504319,
+          "savingMs": 1272.4621269944691
+        },
+        {
+          "thresholdMm": 10,
+          "consecutiveFrames": 2,
+          "baselineMs": 1506.6058704987881,
+          "preloadMs": 234.143743504319,
+          "savingMs": 1272.4621269944691
+        }
+      ]
+    }
+  ]
+}

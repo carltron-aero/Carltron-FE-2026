@@ -1,0 +1,23 @@
+#!/bin/bash
+set -e
+
+echo "Disabling persistent competition radio-off service..."
+systemctl disable competition-radio-off.service >/dev/null 2>&1 || true
+
+echo "Enabling Wi-Fi and Bluetooth for development..."
+
+# Tell NetworkManager that Wi-Fi should be on.
+nmcli radio wifi on 2>/dev/null || true
+
+# Also unblock at rfkill level.
+rfkill unblock wifi
+rfkill unblock bluetooth
+
+echo
+echo "Development mode active and persistent across reboot."
+echo
+rfkill list
+
+echo
+echo "NetworkManager radio state:"
+nmcli radio 2>/dev/null || true

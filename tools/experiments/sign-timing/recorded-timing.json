@@ -1,0 +1,3589 @@
+{
+  "scope": [
+    "The camera-result and drive-row timestamps use the historical robot's monotonic clock.",
+    "Camera-frame minus query uses two timestamps on the camera clock. No run-specific map to the monotonic clock was retained.",
+    "Scan evidence is raw_current for the same slot, with a matching processed worker scan ID and midpoint. The later of the two log-row timestamps is used.",
+    "The first drive sample is logged telemetry after a result. It does not prove when a particular planner tick consumed the result.",
+    "Scan pairs are retrospective same-slot witnesses using the Simulink age settings. The logs do not identify a camera measurement's generating scan or show that either witnessed scan was consumed with the image."
+  ],
+  "sourceCatalogue": {
+    "publishedSlots": 352,
+    "processedRuns": 88,
+    "reportSha256": "02760c181df6dad7aad466276198ce3772034dfbf6b5fcf559550dc1b6c730d6",
+    "fixtureSha256": "c51e5f50910526da5a200df03b3fa014a8c5dc602455a5d2ab4d3ddb87d1ffc3"
+  },
+  "matched": {
+    "decisions": 38,
+    "runs": 33,
+    "requestToResultMs": {
+      "n": 38,
+      "minimum": 8.866091000072629,
+      "median": 27.048128000004112,
+      "p95": 68.68337770005155,
+      "maximum": 92.0044859999507
+    },
+    "resultToConfirmationMs": {
+      "n": 38,
+      "minimum": 71.37462599985156,
+      "median": 109.4891774999951,
+      "p95": 191.31455235001908,
+      "maximum": 275.1408260000403
+    },
+    "resultToFirstDriveSampleMs": {
+      "n": 38,
+      "minimum": 0.6106649998400826,
+      "median": 9.245178499895701,
+      "p95": 24.814785400110395,
+      "maximum": 39.970826000001125
+    },
+    "cameraFrameMinusQueryMs": {
+      "n": 38,
+      "minimum": -15.977883,
+      "median": -0.9467555,
+      "p95": 12.2732834,
+      "maximum": 15.859372
+    },
+    "exactCameraIdInSlotLog": 0,
+    "hasAnyRawSlotScanWitness": 38,
+    "pairedAtFirstSample": 12,
+    "pairedAtBoth": 7,
+    "pairedOnlyAtFirstSample": 5,
+    "pairedOnly50msLater": 7,
+    "pairedOnly50msLaterBeforeRecordedConfirmation": 7,
+    "pairedAtConfirmationSample": 14
+  },
+  "scanProxySettings": {
+    "recheckS": 0.05,
+    "maxAgeS": 0.18,
+    "historyS": 0.32
+  },
+  "delaySensitivity": [
+    {
+      "waitMs": 0,
+      "gain": 0,
+      "loss": 0
+    },
+    {
+      "waitMs": 5,
+      "gain": 1,
+      "loss": 1
+    },
+    {
+      "waitMs": 10,
+      "gain": 4,
+      "loss": 2
+    },
+    {
+      "waitMs": 15,
+      "gain": 4,
+      "loss": 4
+    },
+    {
+      "waitMs": 20,
+      "gain": 4,
+      "loss": 4
+    },
+    {
+      "waitMs": 25,
+      "gain": 3,
+      "loss": 6
+    },
+    {
+      "waitMs": 30,
+      "gain": 3,
+      "loss": 7
+    },
+    {
+      "waitMs": 35,
+      "gain": 3,
+      "loss": 7
+    },
+    {
+      "waitMs": 40,
+      "gain": 4,
+      "loss": 7
+    },
+    {
+      "waitMs": 45,
+      "gain": 4,
+      "loss": 5
+    },
+    {
+      "waitMs": 50,
+      "gain": 7,
+      "loss": 5
+    },
+    {
+      "waitMs": 55,
+      "gain": 6,
+      "loss": 5
+    },
+    {
+      "waitMs": 60,
+      "gain": 5,
+      "loss": 5
+    },
+    {
+      "waitMs": 65,
+      "gain": 5,
+      "loss": 5
+    },
+    {
+      "waitMs": 70,
+      "gain": 5,
+      "loss": 4
+    },
+    {
+      "waitMs": 75,
+      "gain": 6,
+      "loss": 4
+    },
+    {
+      "waitMs": 80,
+      "gain": 7,
+      "loss": 6
+    },
+    {
+      "waitMs": 85,
+      "gain": 5,
+      "loss": 6
+    },
+    {
+      "waitMs": 90,
+      "gain": 5,
+      "loss": 6
+    },
+    {
+      "waitMs": 95,
+      "gain": 7,
+      "loss": 7
+    },
+    {
+      "waitMs": 100,
+      "gain": 6,
+      "loss": 7
+    }
+  ],
+  "sourcesByRunSha256": {
+    "2026-06-14_18-03-41": {
+      "camera_color_debug.csv": "b46f6285770dfb89db895a264f3269c937ec2b95af2cbe99867fbb012f0a7fc6",
+      "drive_debug.csv": "e2947f794540bbefa865bbe5100e77b110d2aac0ab847da47eb420ddc13926fa",
+      "obstacle_slot_debug.csv": "657278a481b427c5047e73a2c471726d8df20d3e9ff2b4ee3476d2883cbffca7",
+      "lidar_scan_debug.csv": "188561b03fe95a2843083b7b94fe3ca118ae8f03a3b48803c003a4b1fe20c92a"
+    },
+    "2026-06-14_18-16-13": {
+      "camera_color_debug.csv": "b74e1bb37e2040ef069ef69fdf3b23aa7818233db12b0c6ec036e6dfe28f2990",
+      "drive_debug.csv": "dd63dd0804ae0f90426d347352a8b4ced869146d045016828387c006ba55168a",
+      "obstacle_slot_debug.csv": "8808a67d579e7bb1e1a53b77a1292a7c44d5f72839f0ec923b90ba3c83208625",
+      "lidar_scan_debug.csv": "96930781e6283cddea2858b4b51897ba0af26a40b8e820ebe401a81dba17b2db"
+    },
+    "2026-06-14_18-29-57": {
+      "camera_color_debug.csv": "138e0de6f99fa898c8d0ab1d8301a270970252c6abbad14c84db2300a1ffa0a1",
+      "drive_debug.csv": "6d04341071db002f095958259553c8cf63a1eab4848192faa43c33386bbf9123",
+      "obstacle_slot_debug.csv": "5d78486ba5468db1b4693807ddcc2967c8c017c51eb9dd4e444e04fe798028f2",
+      "lidar_scan_debug.csv": "e442106aa3add10fa1973d853cc4c223e77ffbe9d41feaf7ca2afdf3a2c6d4d5"
+    },
+    "2026-06-14_18-36-02": {
+      "camera_color_debug.csv": "c69894ff521df09de1ca11654ee52c063a5ed2e5b818bc9a5e1e9e893229fb1d",
+      "drive_debug.csv": "7e0f90fe2b11686a69c6df35010e05e6c9e7cfc7014bcbba7e64b171803e5099",
+      "obstacle_slot_debug.csv": "80e8aebeeb68faf3acb30804ed40d67df0fc8b17569d544661b0eb7cb448c62f",
+      "lidar_scan_debug.csv": "d68b38ad432897ff1f7355f74a6d4309ea782b76f5998bf3d858ea7a0a9315ce"
+    },
+    "2026-06-15_13-26-10": {
+      "camera_color_debug.csv": "882a7901fc8d9761372444ba33dc7bb514fcee3241d80e5820eefb4c8d421f92",
+      "drive_debug.csv": "2bc31e125d8ae7d133bcc34503131dab561406dc9f5fa29fa596d39f2bd9e1c2",
+      "obstacle_slot_debug.csv": "7c7fd2c89f943cfd415050c297cd6ec8fccd99bcec49124fe59f959daa71d395",
+      "lidar_scan_debug.csv": "6a31d3ce2cec75ca53323af89c058a9d714c2e5d0e5cdadf2cd4b76fe5ccee17"
+    },
+    "2026-06-15_13-28-46": {
+      "camera_color_debug.csv": "d8a9ad22775f5acc21539cbf70004066f139f2e62f56e8fcf671f4438bf7c743",
+      "drive_debug.csv": "e95e6528ca1e2445258546cc4da91a6be37693e21b6b2f5b351f5b1d9ef3b7f3",
+      "obstacle_slot_debug.csv": "a11178d2e6a3934fc658e7130daaad3f3a702fcc0f00bc3484c1926aa3df1481",
+      "lidar_scan_debug.csv": "f6cac7e551fd1ea28c0c1287f66aa668421177bc148e0aa55cae2a600241538d"
+    },
+    "2026-06-15_13-31-49": {
+      "camera_color_debug.csv": "25494a97bec97d5443db7bcb9532f3f9c791faa313098e55ecb7e2e154a0e0ef",
+      "drive_debug.csv": "0870cbcaaba549d0081f8c4a5b67114580fe3a318af4563c295a385fa022c490",
+      "obstacle_slot_debug.csv": "595909fb89a2314348c9ea5a27d2a96a33ee1a8797fcfb2af4aed05672ea48d4",
+      "lidar_scan_debug.csv": "9d6ddce100d8a894e1a088edbe97427dc8b7e93f0cb7c72c72ead9a77e3ac629"
+    },
+    "2026-06-15_13-33-20": {
+      "camera_color_debug.csv": "6118101dbbe1f1172e9d399f4e63310ff54c591546edf56f306fd95cce66b3aa",
+      "drive_debug.csv": "4693e250a322eeb21fd43de2008e6500014f62fa8c6e98f18342473a4d1d1f0a",
+      "obstacle_slot_debug.csv": "c849ab1ce865853ab29857bc828013c20522cbe2132a4bec6ac2d8dfc1b4b4c0",
+      "lidar_scan_debug.csv": "47de276cc24f7557c5e390860dc678bba0e7cdcb62eafe78179a3a8dccc0b5bf"
+    },
+    "2026-06-15_13-40-11": {
+      "camera_color_debug.csv": "eda8f69f9df555d23871fc4eeabd1e21cde9fd2702f8622cb6ba050fcd8100f9",
+      "drive_debug.csv": "102985eacf946cd8ec6d5cfbe85286589977ff6fb67afc6776355600bb9e50bf",
+      "obstacle_slot_debug.csv": "0347d07c3c1f16791821c61cdaf47b974b15a062fe7e8e2946ef629f8ff1d4f8",
+      "lidar_scan_debug.csv": "1ee023b3468b475febebf3cda8cc9d65650365ea527f995e7245c6fe5ac2d751"
+    },
+    "2026-06-15_13-41-29": {
+      "camera_color_debug.csv": "7789989b5cdbec42219772a67b9d005cf51b34b32749baee9ff17f25be1e625f",
+      "drive_debug.csv": "e0ad21c9d774df4fec5a502682c493206f4f8d0c5ab6a569e963210deffbdc19",
+      "obstacle_slot_debug.csv": "bca7d74ad75a2b6ef2cd01b6282fffbdfa94ad17ecf6f66801ebd9aad138573b",
+      "lidar_scan_debug.csv": "d5527e858d5542191336c5fd67bd508c4d60222b113d7973f1fe4a50ff53e2f0"
+    },
+    "2026-06-15_13-43-08": {
+      "camera_color_debug.csv": "078693b63973adb9a15269dc1a654565bdb0c8250422a68dadfb81d9fba2b88d",
+      "drive_debug.csv": "843f5fb00e1e379a8286253fd2ce9ba11a3647b40422538e953d892c16730134",
+      "obstacle_slot_debug.csv": "e828a319252773f535a1f5a434504a1a08ee47e3288377af51a7602f7c7f2206",
+      "lidar_scan_debug.csv": "d52a820d28d0e767f93861f9a5b52d5e0d78d188d5052345424da55fb3263dee"
+    },
+    "2026-06-15_13-44-39": {
+      "camera_color_debug.csv": "1ef0bda55f4cf20c966840b12dad5b366f13abe9b466c5285d3e1a73ef45a102",
+      "drive_debug.csv": "f11165b316ee9263b13a77620caab63eb899c73aad20f8da130e8c120770e71f",
+      "obstacle_slot_debug.csv": "1ded4b00514b49c98ec25f64613fbacbd3f7578af0dc2ef1235df08a128e3a77",
+      "lidar_scan_debug.csv": "6607212f3a5a5f8375de4be9cbe79b4ece8e2c1def5c4eef18f384ecad9fbe6b"
+    },
+    "2026-06-15_13-46-26": {
+      "camera_color_debug.csv": "ee800a60553455f07bca8119cc38aa8894deecf0d205c011fd0a7d98d161f7ba",
+      "drive_debug.csv": "690ee87e41b322174eb01e2fea87b96c72905f5f62c3ec8930a46d48322fd998",
+      "obstacle_slot_debug.csv": "5f2abcd756bf32f26f785c6c8276b2140b650f9adb41e6d0345add2c525a1fb6",
+      "lidar_scan_debug.csv": "cc9a312f837becbd9d234398cfb0302fcfca36b0d51f97b207df20ba3d86b20e"
+    },
+    "2026-06-15_13-52-41": {
+      "camera_color_debug.csv": "13da9502240e51a96b1dc7c0647a192156f7c63cdcf51f49fd72e7aaeee05588",
+      "drive_debug.csv": "67b6ab4060d92fdac3b10505606c63ed609e6e7ae112fe172961c1cc258aecdc",
+      "obstacle_slot_debug.csv": "f365db776ba7dd8cfacf02ad683d840fb598fdc5580876df038bc3c602925acd",
+      "lidar_scan_debug.csv": "796d4d769eb7391ae594fec66269a7b76784094e6cfe3bb52c917f92f5a7d3ec"
+    },
+    "2026-06-15_13-55-13": {
+      "camera_color_debug.csv": "5b8cc0f076957b8d49bef6e95df331b749213848c6c263201900a7a6235aa380",
+      "drive_debug.csv": "030417c17d85dd6e5d06d653fbd4a1e48426979102267d7aeef0349edca98aa4",
+      "obstacle_slot_debug.csv": "cea70f57813d01c1bb868b0488e972c2fd51b30726f21cad109f4736ac847eec",
+      "lidar_scan_debug.csv": "b7f78872a9e19d60727b7894e0c69eef7041e5a19aaa39ac2bae6e119a0502e4"
+    },
+    "2026-06-15_13-59-20": {
+      "camera_color_debug.csv": "31d7bbf5c346483053ce6d7e774a858fe2fb6d95356bf318f3a5d1eda7cc0faa",
+      "drive_debug.csv": "029d85e5b70c230806ca31d71269613921b77866ad3b291eea6c2ea9b219ff3a",
+      "obstacle_slot_debug.csv": "06e378329cb050f5e69caae9ddfe10eacebf56deaf8e44a3a5ee821b1c099af7",
+      "lidar_scan_debug.csv": "74f320bfaddd2e07ffdd48e2a7848ea0110b6dec9e80288374c81b167e72ebaa"
+    },
+    "2026-06-15_14-00-43": {
+      "camera_color_debug.csv": "40a6b939abcd574d46aa62f118eb54dd99f14ec8208c80ecfe25bd6c83187ff7",
+      "drive_debug.csv": "bd3bdbc7e504f2de533b9d980bbe2f4dfe3294039b520df3bc8154e049c7aef3",
+      "obstacle_slot_debug.csv": "989aee4d7153f053347d2bbf120f64dc5ee2fae339a236b05fa780b6248fc80b",
+      "lidar_scan_debug.csv": "b93090dd126ad8e8e3e3d904df91d4f45c8f21ec26ad2ad4f737a48890d48d82"
+    },
+    "2026-06-15_14-02-11": {
+      "camera_color_debug.csv": "8ef8af5df7762e6c3996de96fdc14e3cf37f99e5460a60b1f31da727622a7a33",
+      "drive_debug.csv": "3d72c7580c09b0ab4788d8f0990f4bf2b8e05d37c6f7df5931b44aaee017dad5",
+      "obstacle_slot_debug.csv": "b2e024037b44dc84fdd402c9eec0282eea5ff84c14052d29e6babe8e2dc52971",
+      "lidar_scan_debug.csv": "341646c343c06d54862a4ccb4654b4a1c077c7044c5c5d67c4139ba63a0960ea"
+    },
+    "2026-06-15_14-06-11": {
+      "camera_color_debug.csv": "61b8bc3db67818184224051ac25a60d6367f376f99028674d77673c2e1e5962a",
+      "drive_debug.csv": "57d4cbb88b55113838ac4165f6d1f303feddb69d08defa0c8561607ab58a5839",
+      "obstacle_slot_debug.csv": "71ee8f167a636029a409cf7cc251d1607f8cf24277afd8fe2dc0938c9402307c",
+      "lidar_scan_debug.csv": "6b6f7319f40d8a9814832db5b5181f4b15cbc70ba7721c29ca6a7c0dc5882b9c"
+    },
+    "2026-06-15_14-08-52": {
+      "camera_color_debug.csv": "a645e165be2a4c6e83191878533b46e80b5014bd1b3757ec383e3fe9a9e1fab1",
+      "drive_debug.csv": "5849312833e95a768a9347092844b871a8171545e078ad2a8b553472e477a772",
+      "obstacle_slot_debug.csv": "8856f14e6ca263fe8d70290fb7ba75e24d1d601b777f233f1804322971bd002e",
+      "lidar_scan_debug.csv": "00262caa4e22ed3a191c08db18a42dc3f1c26fcbcc36dc69eb28c3f885322273"
+    },
+    "2026-06-15_14-13-16": {
+      "camera_color_debug.csv": "1654934f9157023b74b3d078ab6c435beb5bbdcb3143e069153ee8b1437cc176",
+      "drive_debug.csv": "7f6fa7c020f9e17d67abf20f7bd8399b0c66da7a66c53025bac55d622661bc13",
+      "obstacle_slot_debug.csv": "4f785a4f0748efcbe007e0d9f6c497ab8388822246015ddd788f5b9b51e6a6f7",
+      "lidar_scan_debug.csv": "36f2d9231aa10ffa92f1e6458a0efc64c7353bf48cda9eea593575225c577838"
+    },
+    "2026-06-15_15-59-11": {
+      "camera_color_debug.csv": "be3e02e0794fa2db21429d7ca4cceeb6b43c84ed4787d580d66e7516c0784bee",
+      "drive_debug.csv": "5a82429d797e05c2e6b32e452a81a2dbe0945cbf15e2a47cf0302d304fe9275b",
+      "obstacle_slot_debug.csv": "6e55daa4746929511cd313bb5558412bb701175fc03c74f85576dc6c241557fb",
+      "lidar_scan_debug.csv": "4843c2d83321de715bfa6ac9c9b87805abdd9b0de3f3e2008fca4ed1b7460224"
+    },
+    "2026-06-15_16-00-27": {
+      "camera_color_debug.csv": "dec78b32b12c8d4551d964360d5c5c8e2185755ec8c2eb3fb0be5a556fd7739b",
+      "drive_debug.csv": "364d867c781bd1eca7cddf999c6157a27fe43c80ca366e3ddd005016935e2c18",
+      "obstacle_slot_debug.csv": "facd0f705ec5d3d8516522f3e1549e8c6aa8dddc2795970a53d676ddc3238547",
+      "lidar_scan_debug.csv": "84905ff8db1b8e6cc2fcb164352670ae1f06747bab511cd919e8980c0d145d2e"
+    },
+    "2026-06-15_16-01-59": {
+      "camera_color_debug.csv": "4b6c13a4dc18432b4288ec77f8efc5b691d760b151ec229da220b7706352fe9e",
+      "drive_debug.csv": "073667223b0d9e37de1302482e742f99724b720a8441f4ebbbc588fbab60ec9f",
+      "obstacle_slot_debug.csv": "4b96cc884cabb0c4926751b6122bd801c29089096899bfcfbb0f15283faf7963",
+      "lidar_scan_debug.csv": "ff3bb69f62e061281eaba2f8f93818ae118dcedeedf9212b6d4dd905a9f03f11"
+    },
+    "2026-06-15_16-10-07": {
+      "camera_color_debug.csv": "7a0edb5a6cdd01a3b9ed18f750e46777873e3e0985292235771df356739b270e",
+      "drive_debug.csv": "910432a46f5cb6813cf1865603b511c816877d5c35d70b3c3b29854ad89314a6",
+      "obstacle_slot_debug.csv": "0ec4273f55c5102fc83a68e766930ed97eb2206817074a734c9a84c3d99e6f84",
+      "lidar_scan_debug.csv": "eedc2268c30a75c70183d703d0cf6f05adbc3f6cce998e28dad4b0e598f31790"
+    },
+    "2026-06-15_16-17-26": {
+      "camera_color_debug.csv": "03952c0d2debc1f9e2293b15292c0284052d568c0e6ad5d3cf91808d620a4e3c",
+      "drive_debug.csv": "ed50cfc7ea4e8d1c0fd4c37aeff7fd414fb807b4862746df1f5b4a6ddc63a6ae",
+      "obstacle_slot_debug.csv": "93335e789d61a78e2c9dcd37dec293930d19abe8f26ec34dc60cc5b3214d1a39",
+      "lidar_scan_debug.csv": "21f80f162decde8047dd3e206ee6a949409b4ec52b52e8a35adacd7316788f27"
+    },
+    "2026-06-15_16-41-37": {
+      "camera_color_debug.csv": "0855ebb4a770ad25bd8c1de33b09fb2930297d2cdc599d0b2b2195e68cad5cd7",
+      "drive_debug.csv": "66841fb54e8ffdf9a9097418eccbf7efe1a377db35f1ad44a3319e92ad3092e2",
+      "obstacle_slot_debug.csv": "85de4cc618e55808d25d2e70688ae8b161974b403b5c3aaf1f64f34a434977a7",
+      "lidar_scan_debug.csv": "9971c1b9d817cee81b109512b5531d3b5dcad5877421f457b30094a41d3ae3fa"
+    },
+    "2026-06-15_16-43-19": {
+      "camera_color_debug.csv": "5263991dfc832ee51d15e35890fcc742421d580932f22bfe9be2d231f9bb8978",
+      "drive_debug.csv": "b88c6b6caeb0cea0d299e7c40affbfaa1b6a03a17de5514e4d076f8cb62c467f",
+      "obstacle_slot_debug.csv": "ddf6802171d64a313e4b4e7764bf737912f6cd516d45c21756234213b282d973",
+      "lidar_scan_debug.csv": "42d9b685f3d4e9bdd7fdea8f2f2701362237b650f89159b3646124ffff1ffe9a"
+    },
+    "2026-06-15_16-45-18": {
+      "camera_color_debug.csv": "113f83f5475c4d37472493ad01d526d1e52763dde91a6844a8b088c57488f413",
+      "drive_debug.csv": "cc857ce7599272e4e95a1fcc6278d1ffd23603be3235f8453bea12bd31639cbb",
+      "obstacle_slot_debug.csv": "ed0dbf2f5a4b154fd52582a5a725d81daa57354d054cbc95d238f3a47cc96999",
+      "lidar_scan_debug.csv": "e3c6072ece7bfc56af771663a4d9b3d652b854e215689ff8c1d59e2974e88698"
+    },
+    "2026-06-15_16-46-48": {
+      "camera_color_debug.csv": "fd00b21293d5e8a24a4e20f5fda3c42725805249649d56fdde8f92fd6506a4fb",
+      "drive_debug.csv": "6326313227c80e6c03d84a0a7383d4319ce45f61713e58b995c0e276c066d5f6",
+      "obstacle_slot_debug.csv": "a34778a3551a24c170aeb853470e3426fd77d0e65f2385798ed0f3b30a9b3d6f",
+      "lidar_scan_debug.csv": "f84b62a31082dc22f3d1ad1a6f0b78a54f03720b550900a414048c8be5a94992"
+    },
+    "2026-06-15_16-50-50": {
+      "camera_color_debug.csv": "b1ff3614270cf85e2b15f076f4c1d1bc68bd68eaebc6fe5dbcc3c08a0eae03b8",
+      "drive_debug.csv": "3ae0726abae00e9319275681b50d6f5ae79a716c2f52d58ff431c66f5c03601b",
+      "obstacle_slot_debug.csv": "b76cb6375c9bdbd150b1856fce0f4c74e425b4fd5187156bf8d6bb1d0482fb8e",
+      "lidar_scan_debug.csv": "9e79ad4b77a2d313ebd4badc6e024eb01faa9df9ab898c822575a003090ca981"
+    },
+    "2026-06-15_23-16-29": {
+      "camera_color_debug.csv": "cb970bf642930dc8a2beeaf8b93a3223921751fcc36754588717608757502a9f",
+      "drive_debug.csv": "1b2cca5b69c66aef4ed666bb5d3ee6b5e832b3b379cb502f73b9a3c82540f3ba",
+      "obstacle_slot_debug.csv": "21b58c10289b82b7c46a1cf9f60df0b67d294fe73a86f0e09edbdf5c916cd3d2",
+      "lidar_scan_debug.csv": "c6b5e9c271e4d49e5d19c26a309613c7577adfa67966d678b7b766a00ce186c4"
+    },
+    "2026-06-15_23-21-57": {
+      "camera_color_debug.csv": "143afb57bf6cd45a69242659da783e381e349b11c5e5e6b4f936d724f4ed2551",
+      "drive_debug.csv": "e380fd4f35e5f3cfca567db6e90720b09008a825ea9b7cbf96073220b863efb4",
+      "obstacle_slot_debug.csv": "3cd7f1d826b556ac472e9cafa79a98bcfe567038bc5775cb13fae98993b78edc",
+      "lidar_scan_debug.csv": "8f9c7a96c466c18d4b1299d05c5857aaf9507f47822d278780101c32a2cc0237"
+    }
+  },
+  "observations": [
+    {
+      "runId": "2026-06-14_18-03-41",
+      "slot": "top_40_0",
+      "colour": "RED",
+      "cameraMeasurementId": "top_40_0:330:843300837000:843295624213",
+      "requestT": 843.382660922,
+      "resultT": 843.410607759,
+      "firstDriveSampleAfterResultT": 843.422236,
+      "confirmationLoggedT": 843.615036,
+      "firstColourPublishedT": 843.615036,
+      "requestToResultMs": 27.946836999944935,
+      "resultToConfirmationMs": 204.42824100007329,
+      "resultToFirstDriveSampleMs": 11.628241000039452,
+      "cameraFrameMinusQueryMs": 5.212787,
+      "cameraExposureClockMappingQualified": false,
+      "exactCameraIdInSlotLog": false,
+      "recordedRawSlotScans": 125,
+      "matchingScansAtFirstSample": [
+        "184",
+        "185"
+      ],
+      "matchingScans50msAfterFirstSample": [],
+      "matchingScansAtConfirmationSample": [],
+      "scansAroundResult": [
+        {
+          "scanId": "180",
+          "scanMidT": 842.929595934242,
+          "slotRowT": 843.05202,
+          "workerApplyRowT": 843.056659,
+          "bothLogsT": 843.056659
+        },
+        {
+          "scanId": "181",
+          "scanMidT": 842.9964785073101,
+          "slotRowT": 843.122026,
+          "workerApplyRowT": 843.12608,
+          "bothLogsT": 843.12608
+        },
+        {
+          "scanId": "182",
+          "scanMidT": 843.0626734960973,
+          "slotRowT": 843.183167,
+          "workerApplyRowT": 843.186495,
+          "bothLogsT": 843.186495
+        },
+        {
+          "scanId": "183",
+          "scanMidT": 843.1290617492199,
+          "slotRowT": 843.283731,
+          "workerApplyRowT": 843.291915,
+          "bothLogsT": 843.291915
+        },
+        {
+          "scanId": "184",
+          "scanMidT": 843.195897867918,
+          "slotRowT": 843.34892,
+          "workerApplyRowT": 843.364921,
+          "bothLogsT": 843.364921
+        },
+        {
+          "scanId": "185",
+          "scanMidT": 843.2627808507681,
+          "slotRowT": 843.418156,
+          "workerApplyRowT": 843.421612,
+          "bothLogsT": 843.421612
+        },
+        {
+          "scanId": "186",
+          "scanMidT": 843.3289669025838,
+          "slotRowT": 843.550935,
+          "workerApplyRowT": 843.555963,
+          "bothLogsT": 843.555963
+        },
+        {
+          "scanId": "187",
+          "scanMidT": 843.3953386489451,
+          "slotRowT": 843.607773,
+          "workerApplyRowT": 843.612615,
+          "bothLogsT": 843.612615
+        },
+        {
+          "scanId": "188",
+          "scanMidT": 843.4620836470425,
+          "slotRowT": 843.673566,
+          "workerApplyRowT": 843.678512,
+          "bothLogsT": 843.678512
+        }
+      ]
+    },
+    {
+      "runId": "2026-06-14_18-16-13",
+      "slot": "top_40_0",
+      "colour": "RED",
+      "cameraMeasurementId": "top_40_0:270:1592720300000:1592736277883",
+      "requestT": 1592.907456221,
+      "resultT": 1592.947676922,
+      "firstDriveSampleAfterResultT": 1592.97437,
+      "confirmationLoggedT": 1593.082401,
+      "firstColourPublishedT": 1593.082401,
+      "requestToResultMs": 40.220700999952896,
+      "resultToConfirmationMs": 134.72407799986286,
+      "resultToFirstDriveSampleMs": 26.693077999880188,
+      "cameraFrameMinusQueryMs": -15.977883,
+      "cameraExposureClockMappingQualified": false,
+      "exactCameraIdInSlotLog": false,
+      "recordedRawSlotScans": 220,
+      "matchingScansAtFirstSample": [],
+      "matchingScans50msAfterFirstSample": [],
+      "matchingScansAtConfirmationSample": [],
+      "scansAroundResult": [
+        {
+          "scanId": "172",
+          "scanMidT": 1592.4369579646886,
+          "slotRowT": 1592.604334,
+          "workerApplyRowT": 1592.609231,
+          "bothLogsT": 1592.609231
+        },
+        {
+          "scanId": "173",
+          "scanMidT": 1592.5037870723904,
+          "slotRowT": 1592.679331,
+          "workerApplyRowT": 1592.684148,
+          "bothLogsT": 1592.684148
+        },
+        {
+          "scanId": "174",
+          "scanMidT": 1592.5700036604107,
+          "slotRowT": 1592.809772,
+          "workerApplyRowT": 1592.81465,
+          "bothLogsT": 1592.81465
+        },
+        {
+          "scanId": "175",
+          "scanMidT": 1592.6362602319718,
+          "slotRowT": 1592.892889,
+          "workerApplyRowT": 1592.898398,
+          "bothLogsT": 1592.898398
+        },
+        {
+          "scanId": "176",
+          "scanMidT": 1592.703129703194,
+          "slotRowT": 1592.948153,
+          "workerApplyRowT": 1592.953789,
+          "bothLogsT": 1592.953789
+        },
+        {
+          "scanId": "177",
+          "scanMidT": 1592.8361846301855,
+          "slotRowT": 1593.029516,
+          "workerApplyRowT": 1593.0329,
+          "bothLogsT": 1593.0329
+        },
+        {
+          "scanId": "178",
+          "scanMidT": 1592.902453320116,
+          "slotRowT": 1593.107592,
+          "workerApplyRowT": 1593.110415,
+          "bothLogsT": 1593.110415
+        },
+        {
+          "scanId": "179",
+          "scanMidT": 1592.9694673586787,
+          "slotRowT": 1593.164704,
+          "workerApplyRowT": 1593.181839,
+          "bothLogsT": 1593.181839
+        }
+      ]
+    },
+    {
+      "runId": "2026-06-14_18-16-13",
+      "slot": "left_60_0",
+      "colour": "GREEN",
+      "cameraMeasurementId": "left_60_0:482:1601318662000:1601323563696",
+      "requestT": 1601.423097277,
+      "resultT": 1601.468902044,
+      "firstDriveSampleAfterResultT": 1601.471099,
+      "confirmationLoggedT": 1601.602492,
+      "firstColourPublishedT": 1601.602492,
+      "requestToResultMs": 45.80476700016334,
+      "resultToConfirmationMs": 133.5899559999234,
+      "resultToFirstDriveSampleMs": 2.1969560000343336,
+      "cameraFrameMinusQueryMs": -4.901696,
+      "cameraExposureClockMappingQualified": false,
+      "exactCameraIdInSlotLog": false,
+      "recordedRawSlotScans": 164,
+      "matchingScansAtFirstSample": [
+        "271",
+        "272"
+      ],
+      "matchingScans50msAfterFirstSample": [],
+      "matchingScansAtConfirmationSample": [],
+      "scansAroundResult": [
+        {
+          "scanId": "267",
+          "scanMidT": 1600.89681029135,
+          "slotRowT": 1601.13483,
+          "workerApplyRowT": 1601.141568,
+          "bothLogsT": 1601.141568
+        },
+        {
+          "scanId": "268",
+          "scanMidT": 1601.0299996938706,
+          "slotRowT": 1601.19036,
+          "workerApplyRowT": 1601.196495,
+          "bothLogsT": 1601.196495
+        },
+        {
+          "scanId": "269",
+          "scanMidT": 1601.0962764602305,
+          "slotRowT": 1601.242773,
+          "workerApplyRowT": 1601.248941,
+          "bothLogsT": 1601.248941
+        },
+        {
+          "scanId": "270",
+          "scanMidT": 1601.163113804549,
+          "slotRowT": 1601.321668,
+          "workerApplyRowT": 1601.325224,
+          "bothLogsT": 1601.325224
+        },
+        {
+          "scanId": "271",
+          "scanMidT": 1601.229942297578,
+          "slotRowT": 1601.374074,
+          "workerApplyRowT": 1601.385632,
+          "bothLogsT": 1601.385632
+        },
+        {
+          "scanId": "272",
+          "scanMidT": 1601.2961815651656,
+          "slotRowT": 1601.461312,
+          "workerApplyRowT": 1601.469772,
+          "bothLogsT": 1601.469772
+        },
+        {
+          "scanId": "273",
+          "scanMidT": 1601.3629594948293,
+          "slotRowT": 1601.534361,
+          "workerApplyRowT": 1601.539435,
+          "bothLogsT": 1601.539435
+        },
+        {
+          "scanId": "274",
+          "scanMidT": 1601.4301111046375,
+          "slotRowT": 1601.595721,
+          "workerApplyRowT": 1601.604674,
+          "bothLogsT": 1601.604674
+        },
+        {
+          "scanId": "275",
+          "scanMidT": 1601.4962263535858,
+          "slotRowT": 1601.680428,
+          "workerApplyRowT": 1601.687933,
+          "bothLogsT": 1601.687933
+        }
+      ]
+    },
+    {
+      "runId": "2026-06-14_18-29-57",
+      "slot": "left_40_100",
+      "colour": "GREEN",
+      "cameraMeasurementId": "left_40_100:225:2417187210000:2417195785180",
+      "requestT": 2417.368656753,
+      "resultT": 2417.397644628,
+      "firstDriveSampleAfterResultT": 2417.402068,
+      "confirmationLoggedT": 2417.586645,
+      "firstColourPublishedT": 2417.586645,
+      "requestToResultMs": 28.987874999984342,
+      "resultToConfirmationMs": 189.00037200000952,
+      "resultToFirstDriveSampleMs": 4.423372000019299,
+      "cameraFrameMinusQueryMs": -8.57518,
+      "cameraExposureClockMappingQualified": false,
+      "exactCameraIdInSlotLog": false,
+      "recordedRawSlotScans": 165,
+      "matchingScansAtFirstSample": [],
+      "matchingScans50msAfterFirstSample": [],
+      "matchingScansAtConfirmationSample": [],
+      "scansAroundResult": [
+        {
+          "scanId": "185",
+          "scanMidT": 2416.9025250356794,
+          "slotRowT": 2417.033657,
+          "workerApplyRowT": 2417.04243,
+          "bothLogsT": 2417.04243
+        },
+        {
+          "scanId": "186",
+          "scanMidT": 2416.9688434880377,
+          "slotRowT": 2417.106482,
+          "workerApplyRowT": 2417.109072,
+          "bothLogsT": 2417.109072
+        },
+        {
+          "scanId": "187",
+          "scanMidT": 2417.035807406545,
+          "slotRowT": 2417.351547,
+          "workerApplyRowT": 2417.355035,
+          "bothLogsT": 2417.355035
+        },
+        {
+          "scanId": "188",
+          "scanMidT": 2417.1687304657103,
+          "slotRowT": 2417.404039,
+          "workerApplyRowT": 2417.408043,
+          "bothLogsT": 2417.408043
+        },
+        {
+          "scanId": "189",
+          "scanMidT": 2417.2355904299916,
+          "slotRowT": 2417.488172,
+          "workerApplyRowT": 2417.492271,
+          "bothLogsT": 2417.492271
+        },
+        {
+          "scanId": "190",
+          "scanMidT": 2417.3025852050782,
+          "slotRowT": 2417.539033,
+          "workerApplyRowT": 2417.545522,
+          "bothLogsT": 2417.545522
+        },
+        {
+          "scanId": "191",
+          "scanMidT": 2417.368710735828,
+          "slotRowT": 2417.596659,
+          "workerApplyRowT": 2417.601378,
+          "bothLogsT": 2417.601378
+        },
+        {
+          "scanId": "192",
+          "scanMidT": 2417.4356918092967,
+          "slotRowT": 2417.674751,
+          "workerApplyRowT": 2417.681619,
+          "bothLogsT": 2417.681619
+        }
+      ]
+    },
+    {
+      "runId": "2026-06-14_18-36-02",
+      "slot": "left_60_50",
+      "colour": "RED",
+      "cameraMeasurementId": "left_60_50:311:2781726800000:2781714869778",
+      "requestT": 2781.835942692,
+      "resultT": 2781.848367718,
+      "firstDriveSampleAfterResultT": 2781.871453,
+      "confirmationLoggedT": 2782.004502,
+      "firstColourPublishedT": 2782.004502,
+      "requestToResultMs": 12.425026000073558,
+      "resultToConfirmationMs": 156.13428199958435,
+      "resultToFirstDriveSampleMs": 23.08528200001092,
+      "cameraFrameMinusQueryMs": 11.930222,
+      "cameraExposureClockMappingQualified": false,
+      "exactCameraIdInSlotLog": false,
+      "recordedRawSlotScans": 140,
+      "matchingScansAtFirstSample": [],
+      "matchingScans50msAfterFirstSample": [],
+      "matchingScansAtConfirmationSample": [],
+      "scansAroundResult": [
+        {
+          "scanId": "164",
+          "scanMidT": 2781.279721463114,
+          "slotRowT": 2781.468045,
+          "workerApplyRowT": 2781.471719,
+          "bothLogsT": 2781.471719
+        },
+        {
+          "scanId": "165",
+          "scanMidT": 2781.345940584332,
+          "slotRowT": 2781.529399,
+          "workerApplyRowT": 2781.532135,
+          "bothLogsT": 2781.532135
+        },
+        {
+          "scanId": "166",
+          "scanMidT": 2781.4122088421286,
+          "slotRowT": 2781.593605,
+          "workerApplyRowT": 2781.597833,
+          "bothLogsT": 2781.597833
+        },
+        {
+          "scanId": "167",
+          "scanMidT": 2781.4784738551975,
+          "slotRowT": 2781.654836,
+          "workerApplyRowT": 2781.660618,
+          "bothLogsT": 2781.660618
+        },
+        {
+          "scanId": "168",
+          "scanMidT": 2781.5447871703805,
+          "slotRowT": 2781.729916,
+          "workerApplyRowT": 2781.735873,
+          "bothLogsT": 2781.735873
+        },
+        {
+          "scanId": "169",
+          "scanMidT": 2781.611664218843,
+          "slotRowT": 2781.797344,
+          "workerApplyRowT": 2781.80022,
+          "bothLogsT": 2781.80022
+        },
+        {
+          "scanId": "170",
+          "scanMidT": 2781.678456163049,
+          "slotRowT": 2781.873525,
+          "workerApplyRowT": 2781.876391,
+          "bothLogsT": 2781.876391
+        },
+        {
+          "scanId": "171",
+          "scanMidT": 2781.7453371156157,
+          "slotRowT": 2781.946621,
+          "workerApplyRowT": 2781.951855,
+          "bothLogsT": 2781.951855
+        },
+        {
+          "scanId": "172",
+          "scanMidT": 2781.8122407701017,
+          "slotRowT": 2782.003813,
+          "workerApplyRowT": 2782.024184,
+          "bothLogsT": 2782.024184
+        },
+        {
+          "scanId": "173",
+          "scanMidT": 2781.879110654831,
+          "slotRowT": 2782.081762,
+          "workerApplyRowT": 2782.08823,
+          "bothLogsT": 2782.08823
+        }
+      ]
+    },
+    {
+      "runId": "2026-06-15_13-26-10",
+      "slot": "left_60_50",
+      "colour": "RED",
+      "cameraMeasurementId": "left_60_50:252:1100507207000:1100510844890",
+      "requestT": 1100.602404063,
+      "resultT": 1100.629934678,
+      "firstDriveSampleAfterResultT": 1100.654418,
+      "confirmationLoggedT": 1100.733954,
+      "firstColourPublishedT": 1100.733954,
+      "requestToResultMs": 27.530614999932368,
+      "resultToConfirmationMs": 104.01932200011288,
+      "resultToFirstDriveSampleMs": 24.48332200015102,
+      "cameraFrameMinusQueryMs": -3.63789,
+      "cameraExposureClockMappingQualified": false,
+      "exactCameraIdInSlotLog": false,
+      "recordedRawSlotScans": 109,
+      "matchingScansAtFirstSample": [],
+      "matchingScans50msAfterFirstSample": [],
+      "matchingScansAtConfirmationSample": [],
+      "scansAroundResult": [
+        {
+          "scanId": "150",
+          "scanMidT": 1100.139901297182,
+          "slotRowT": 1100.275159,
+          "workerApplyRowT": 1100.292283,
+          "bothLogsT": 1100.292283
+        },
+        {
+          "scanId": "151",
+          "scanMidT": 1100.206228883952,
+          "slotRowT": 1100.375102,
+          "workerApplyRowT": 1100.378947,
+          "bothLogsT": 1100.378947
+        },
+        {
+          "scanId": "152",
+          "scanMidT": 1100.2725647781194,
+          "slotRowT": 1100.449277,
+          "workerApplyRowT": 1100.453417,
+          "bothLogsT": 1100.453417
+        },
+        {
+          "scanId": "153",
+          "scanMidT": 1100.3387477155925,
+          "slotRowT": 1100.515949,
+          "workerApplyRowT": 1100.521261,
+          "bothLogsT": 1100.521261
+        },
+        {
+          "scanId": "154",
+          "scanMidT": 1100.4049695227445,
+          "slotRowT": 1100.574061,
+          "workerApplyRowT": 1100.578393,
+          "bothLogsT": 1100.578393
+        },
+        {
+          "scanId": "155",
+          "scanMidT": 1100.4718133527936,
+          "slotRowT": 1100.625806,
+          "workerApplyRowT": 1100.632494,
+          "bothLogsT": 1100.632494
+        },
+        {
+          "scanId": "156",
+          "scanMidT": 1100.5388065409065,
+          "slotRowT": 1100.719184,
+          "workerApplyRowT": 1100.722756,
+          "bothLogsT": 1100.722756
+        },
+        {
+          "scanId": "157",
+          "scanMidT": 1100.6058523934485,
+          "slotRowT": 1100.779381,
+          "workerApplyRowT": 1100.782592,
+          "bothLogsT": 1100.782592
+        }
+      ]
+    },
+    {
+      "runId": "2026-06-15_13-28-46",
+      "slot": "right_40_0",
+      "colour": "RED",
+      "cameraMeasurementId": "right_40_0:572:1268861065000:1268860960598",
+      "requestT": 1268.928589071,
+      "resultT": 1268.966118142,
+      "firstDriveSampleAfterResultT": 1268.989319,
+      "confirmationLoggedT": 1269.058381,
+      "firstColourPublishedT": 1269.058381,
+      "requestToResultMs": 37.52907099988079,
+      "resultToConfirmationMs": 92.26285800014011,
+      "resultToFirstDriveSampleMs": 23.200858000109292,
+      "cameraFrameMinusQueryMs": 0.104402,
+      "cameraExposureClockMappingQualified": false,
+      "exactCameraIdInSlotLog": false,
+      "recordedRawSlotScans": 242,
+      "matchingScansAtFirstSample": [
+        "329",
+        "330"
+      ],
+      "matchingScans50msAfterFirstSample": [
+        "330",
+        "331"
+      ],
+      "matchingScansAtConfirmationSample": [
+        "330",
+        "331"
+      ],
+      "scansAroundResult": [
+        {
+          "scanId": "324",
+          "scanMidT": 1268.4339765478076,
+          "slotRowT": 1268.563483,
+          "workerApplyRowT": 1268.566993,
+          "bothLogsT": 1268.566993
+        },
+        {
+          "scanId": "325",
+          "scanMidT": 1268.5008704606594,
+          "slotRowT": 1268.611926,
+          "workerApplyRowT": 1268.618313,
+          "bothLogsT": 1268.618313
+        },
+        {
+          "scanId": "326",
+          "scanMidT": 1268.5677371975185,
+          "slotRowT": 1268.668324,
+          "workerApplyRowT": 1268.66995,
+          "bothLogsT": 1268.66995
+        },
+        {
+          "scanId": "327",
+          "scanMidT": 1268.633951107055,
+          "slotRowT": 1268.779814,
+          "workerApplyRowT": 1268.784202,
+          "bothLogsT": 1268.784202
+        },
+        {
+          "scanId": "328",
+          "scanMidT": 1268.7002335246802,
+          "slotRowT": 1268.846888,
+          "workerApplyRowT": 1268.855389,
+          "bothLogsT": 1268.855389
+        },
+        {
+          "scanId": "329",
+          "scanMidT": 1268.7671053540112,
+          "slotRowT": 1268.894205,
+          "workerApplyRowT": 1268.898031,
+          "bothLogsT": 1268.898031
+        },
+        {
+          "scanId": "330",
+          "scanMidT": 1268.8339673672021,
+          "slotRowT": 1268.955271,
+          "workerApplyRowT": 1268.963992,
+          "bothLogsT": 1268.963992
+        },
+        {
+          "scanId": "331",
+          "scanMidT": 1268.900269350052,
+          "slotRowT": 1269.023302,
+          "workerApplyRowT": 1269.028229,
+          "bothLogsT": 1269.028229
+        },
+        {
+          "scanId": "332",
+          "scanMidT": 1268.9670895505847,
+          "slotRowT": 1269.090586,
+          "workerApplyRowT": 1269.096818,
+          "bothLogsT": 1269.096818
+        }
+      ]
+    },
+    {
+      "runId": "2026-06-15_13-31-49",
+      "slot": "right_40_0",
+      "colour": "RED",
+      "cameraMeasurementId": "right_40_0:419:1448940058000:1448949218859",
+      "requestT": 1449.012763107,
+      "resultT": 1449.033742901,
+      "firstDriveSampleAfterResultT": 1449.044257,
+      "confirmationLoggedT": 1449.15797,
+      "firstColourPublishedT": 1449.15797,
+      "requestToResultMs": 20.979794000140828,
+      "resultToConfirmationMs": 124.22709899988149,
+      "resultToFirstDriveSampleMs": 10.514098999919952,
+      "cameraFrameMinusQueryMs": -9.160859,
+      "cameraExposureClockMappingQualified": false,
+      "exactCameraIdInSlotLog": false,
+      "recordedRawSlotScans": 196,
+      "matchingScansAtFirstSample": [
+        "281",
+        "282"
+      ],
+      "matchingScans50msAfterFirstSample": [
+        "281",
+        "282"
+      ],
+      "matchingScansAtConfirmationSample": [
+        "282",
+        "283"
+      ],
+      "scansAroundResult": [
+        {
+          "scanId": "276",
+          "scanMidT": 1448.523928893745,
+          "slotRowT": 1448.640211,
+          "workerApplyRowT": 1448.652477,
+          "bothLogsT": 1448.652477
+        },
+        {
+          "scanId": "277",
+          "scanMidT": 1448.5908277724088,
+          "slotRowT": 1448.703605,
+          "workerApplyRowT": 1448.707249,
+          "bothLogsT": 1448.707249
+        },
+        {
+          "scanId": "278",
+          "scanMidT": 1448.6577119808794,
+          "slotRowT": 1448.76277,
+          "workerApplyRowT": 1448.767438,
+          "bothLogsT": 1448.767438
+        },
+        {
+          "scanId": "279",
+          "scanMidT": 1448.7239192482234,
+          "slotRowT": 1448.814087,
+          "workerApplyRowT": 1448.827289,
+          "bothLogsT": 1448.827289
+        },
+        {
+          "scanId": "280",
+          "scanMidT": 1448.790802380085,
+          "slotRowT": 1448.912693,
+          "workerApplyRowT": 1448.91939,
+          "bothLogsT": 1448.91939
+        },
+        {
+          "scanId": "281",
+          "scanMidT": 1448.8577369023265,
+          "slotRowT": 1448.977545,
+          "workerApplyRowT": 1448.982727,
+          "bothLogsT": 1448.982727
+        },
+        {
+          "scanId": "282",
+          "scanMidT": 1448.923936234802,
+          "slotRowT": 1449.037266,
+          "workerApplyRowT": 1449.043772,
+          "bothLogsT": 1449.043772
+        },
+        {
+          "scanId": "283",
+          "scanMidT": 1448.9901480730773,
+          "slotRowT": 1449.111997,
+          "workerApplyRowT": 1449.118553,
+          "bothLogsT": 1449.118553
+        },
+        {
+          "scanId": "284",
+          "scanMidT": 1449.0564546827377,
+          "slotRowT": 1449.168389,
+          "workerApplyRowT": 1449.175158,
+          "bothLogsT": 1449.175158
+        },
+        {
+          "scanId": "285",
+          "scanMidT": 1449.1232609581352,
+          "slotRowT": 1449.245579,
+          "workerApplyRowT": 1449.253144,
+          "bothLogsT": 1449.253144
+        }
+      ]
+    },
+    {
+      "runId": "2026-06-15_13-33-20",
+      "slot": "right_40_0",
+      "colour": "RED",
+      "cameraMeasurementId": "right_40_0:146:1527443711000:1527429493702",
+      "requestT": 1527.543228889,
+      "resultT": 1527.563167294,
+      "firstDriveSampleAfterResultT": 1527.567484,
+      "confirmationLoggedT": 1527.637365,
+      "firstColourPublishedT": 1527.637365,
+      "requestToResultMs": 19.938405000175408,
+      "resultToConfirmationMs": 74.1977059999499,
+      "resultToFirstDriveSampleMs": 4.316705999826809,
+      "cameraFrameMinusQueryMs": 14.217298,
+      "cameraExposureClockMappingQualified": false,
+      "exactCameraIdInSlotLog": false,
+      "recordedRawSlotScans": 203,
+      "matchingScansAtFirstSample": [],
+      "matchingScans50msAfterFirstSample": [
+        "129",
+        "130"
+      ],
+      "matchingScansAtConfirmationSample": [
+        "129",
+        "130"
+      ],
+      "scansAroundResult": [
+        {
+          "scanId": "125",
+          "scanMidT": 1527.0088313762249,
+          "slotRowT": 1527.184025,
+          "workerApplyRowT": 1527.185251,
+          "bothLogsT": 1527.185251
+        },
+        {
+          "scanId": "126",
+          "scanMidT": 1527.1412876788677,
+          "slotRowT": 1527.290996,
+          "workerApplyRowT": 1527.29204,
+          "bothLogsT": 1527.29204
+        },
+        {
+          "scanId": "127",
+          "scanMidT": 1527.2081431094707,
+          "slotRowT": 1527.395481,
+          "workerApplyRowT": 1527.405189,
+          "bothLogsT": 1527.405189
+        },
+        {
+          "scanId": "128",
+          "scanMidT": 1527.3414368573726,
+          "slotRowT": 1527.51293,
+          "workerApplyRowT": 1527.516403,
+          "bothLogsT": 1527.516403
+        },
+        {
+          "scanId": "129",
+          "scanMidT": 1527.4081541430355,
+          "slotRowT": 1527.572126,
+          "workerApplyRowT": 1527.580036,
+          "bothLogsT": 1527.580036
+        },
+        {
+          "scanId": "130",
+          "scanMidT": 1527.4750582855345,
+          "slotRowT": 1527.611027,
+          "workerApplyRowT": 1527.614335,
+          "bothLogsT": 1527.614335
+        },
+        {
+          "scanId": "131",
+          "scanMidT": 1527.5414010938407,
+          "slotRowT": 1527.665687,
+          "workerApplyRowT": 1527.668936,
+          "bothLogsT": 1527.668936
+        },
+        {
+          "scanId": "132",
+          "scanMidT": 1527.607611110449,
+          "slotRowT": 1527.724856,
+          "workerApplyRowT": 1527.736281,
+          "bothLogsT": 1527.736281
+        }
+      ]
+    },
+    {
+      "runId": "2026-06-15_13-40-11",
+      "slot": "bottom_60_0",
+      "colour": "RED",
+      "cameraMeasurementId": "bottom_60_0:387:1941782039000:1941775616261",
+      "requestT": 1941.858902291,
+      "resultT": 1941.937565636,
+      "firstDriveSampleAfterResultT": 1941.946229,
+      "confirmationLoggedT": 1942.064591,
+      "firstColourPublishedT": 1942.064591,
+      "requestToResultMs": 78.66334499999539,
+      "resultToConfirmationMs": 127.02536400001918,
+      "resultToFirstDriveSampleMs": 8.66336399985812,
+      "cameraFrameMinusQueryMs": 6.422739,
+      "cameraExposureClockMappingQualified": false,
+      "exactCameraIdInSlotLog": false,
+      "recordedRawSlotScans": 207,
+      "matchingScansAtFirstSample": [],
+      "matchingScans50msAfterFirstSample": [],
+      "matchingScansAtConfirmationSample": [],
+      "scansAroundResult": [
+        {
+          "scanId": "165",
+          "scanMidT": 1941.3538225907982,
+          "slotRowT": 1941.575884,
+          "workerApplyRowT": 1941.583515,
+          "bothLogsT": 1941.583515
+        },
+        {
+          "scanId": "166",
+          "scanMidT": 1941.4212183971108,
+          "slotRowT": 1941.618883,
+          "workerApplyRowT": 1941.62932,
+          "bothLogsT": 1941.62932
+        },
+        {
+          "scanId": "167",
+          "scanMidT": 1941.4869841765762,
+          "slotRowT": 1941.648509,
+          "workerApplyRowT": 1941.652512,
+          "bothLogsT": 1941.652512
+        },
+        {
+          "scanId": "168",
+          "scanMidT": 1941.5532959979178,
+          "slotRowT": 1941.765378,
+          "workerApplyRowT": 1941.771793,
+          "bothLogsT": 1941.771793
+        },
+        {
+          "scanId": "169",
+          "scanMidT": 1941.620122378707,
+          "slotRowT": 1941.844914,
+          "workerApplyRowT": 1941.850513,
+          "bothLogsT": 1941.850513
+        },
+        {
+          "scanId": "170",
+          "scanMidT": 1941.7532174419762,
+          "slotRowT": 1941.900151,
+          "workerApplyRowT": 1941.922851,
+          "bothLogsT": 1941.922851
+        },
+        {
+          "scanId": "171",
+          "scanMidT": 1941.8200263548792,
+          "slotRowT": 1941.991166,
+          "workerApplyRowT": 1941.998009,
+          "bothLogsT": 1941.998009
+        },
+        {
+          "scanId": "172",
+          "scanMidT": 1941.886898631245,
+          "slotRowT": 1942.069595,
+          "workerApplyRowT": 1942.072699,
+          "bothLogsT": 1942.072699
+        },
+        {
+          "scanId": "173",
+          "scanMidT": 1941.9533282723428,
+          "slotRowT": 1942.118702,
+          "workerApplyRowT": 1942.123653,
+          "bothLogsT": 1942.123653
+        }
+      ]
+    },
+    {
+      "runId": "2026-06-15_13-41-29",
+      "slot": "bottom_60_0",
+      "colour": "RED",
+      "cameraMeasurementId": "bottom_60_0:512:2023177701000:2023180079680",
+      "requestT": 2023.395666897,
+      "resultT": 2023.441452317,
+      "firstDriveSampleAfterResultT": 2023.448839,
+      "confirmationLoggedT": 2023.595307,
+      "firstColourPublishedT": 2023.595307,
+      "requestToResultMs": 45.78542000012931,
+      "resultToConfirmationMs": 153.8546829999632,
+      "resultToFirstDriveSampleMs": 7.386682999822369,
+      "cameraFrameMinusQueryMs": -2.37868,
+      "cameraExposureClockMappingQualified": false,
+      "exactCameraIdInSlotLog": false,
+      "recordedRawSlotScans": 237,
+      "matchingScansAtFirstSample": [],
+      "matchingScans50msAfterFirstSample": [],
+      "matchingScansAtConfirmationSample": [],
+      "scansAroundResult": [
+        {
+          "scanId": "211",
+          "scanMidT": 2022.834920329988,
+          "slotRowT": 2023.040303,
+          "workerApplyRowT": 2023.044426,
+          "bothLogsT": 2023.044426
+        },
+        {
+          "scanId": "212",
+          "scanMidT": 2022.901810856551,
+          "slotRowT": 2023.125898,
+          "workerApplyRowT": 2023.137198,
+          "bothLogsT": 2023.137198
+        },
+        {
+          "scanId": "213",
+          "scanMidT": 2022.9680870417656,
+          "slotRowT": 2023.218441,
+          "workerApplyRowT": 2023.22644,
+          "bothLogsT": 2023.22644
+        },
+        {
+          "scanId": "214",
+          "scanMidT": 2023.0349905807675,
+          "slotRowT": 2023.285907,
+          "workerApplyRowT": 2023.290973,
+          "bothLogsT": 2023.290973
+        },
+        {
+          "scanId": "215",
+          "scanMidT": 2023.102071331829,
+          "slotRowT": 2023.359382,
+          "workerApplyRowT": 2023.366414,
+          "bothLogsT": 2023.366414
+        },
+        {
+          "scanId": "216",
+          "scanMidT": 2023.168066939354,
+          "slotRowT": 2023.458299,
+          "workerApplyRowT": 2023.466075,
+          "bothLogsT": 2023.466075
+        },
+        {
+          "scanId": "217",
+          "scanMidT": 2023.3018511179985,
+          "slotRowT": 2023.517307,
+          "workerApplyRowT": 2023.527284,
+          "bothLogsT": 2023.527284
+        },
+        {
+          "scanId": "218",
+          "scanMidT": 2023.3680004868806,
+          "slotRowT": 2023.58885,
+          "workerApplyRowT": 2023.593468,
+          "bothLogsT": 2023.593468
+        },
+        {
+          "scanId": "219",
+          "scanMidT": 2023.4342996757628,
+          "slotRowT": 2023.646631,
+          "workerApplyRowT": 2023.674438,
+          "bothLogsT": 2023.674438
+        }
+      ]
+    },
+    {
+      "runId": "2026-06-15_13-43-08",
+      "slot": "right_40_0",
+      "colour": "RED",
+      "cameraMeasurementId": "right_40_0:687:2134917341000:2134923283385",
+      "requestT": 2135.015043439,
+      "resultT": 2135.034184335,
+      "firstDriveSampleAfterResultT": 2135.034795,
+      "confirmationLoggedT": 2135.135728,
+      "firstColourPublishedT": 2135.135728,
+      "requestToResultMs": 19.140896000408247,
+      "resultToConfirmationMs": 101.54366500000833,
+      "resultToFirstDriveSampleMs": 0.6106649998400826,
+      "cameraFrameMinusQueryMs": -5.942385,
+      "cameraExposureClockMappingQualified": false,
+      "exactCameraIdInSlotLog": false,
+      "recordedRawSlotScans": 291,
+      "matchingScansAtFirstSample": [],
+      "matchingScans50msAfterFirstSample": [],
+      "matchingScansAtConfirmationSample": [
+        "400",
+        "401"
+      ],
+      "scansAroundResult": [
+        {
+          "scanId": "395",
+          "scanMidT": 2134.564139092356,
+          "slotRowT": 2134.668151,
+          "workerApplyRowT": 2134.673019,
+          "bothLogsT": 2134.673019
+        },
+        {
+          "scanId": "396",
+          "scanMidT": 2134.6309963856042,
+          "slotRowT": 2134.734031,
+          "workerApplyRowT": 2134.738518,
+          "bothLogsT": 2134.738518
+        },
+        {
+          "scanId": "397",
+          "scanMidT": 2134.697840752095,
+          "slotRowT": 2134.840987,
+          "workerApplyRowT": 2134.849813,
+          "bothLogsT": 2134.849813
+        },
+        {
+          "scanId": "398",
+          "scanMidT": 2134.7640810962916,
+          "slotRowT": 2134.907456,
+          "workerApplyRowT": 2134.932542,
+          "bothLogsT": 2134.932542
+        },
+        {
+          "scanId": "399",
+          "scanMidT": 2134.8309959750773,
+          "slotRowT": 2134.98987,
+          "workerApplyRowT": 2135.000814,
+          "bothLogsT": 2135.000814
+        },
+        {
+          "scanId": "400",
+          "scanMidT": 2134.8978582080604,
+          "slotRowT": 2135.038835,
+          "workerApplyRowT": 2135.04217,
+          "bothLogsT": 2135.04217
+        },
+        {
+          "scanId": "401",
+          "scanMidT": 2134.964062659085,
+          "slotRowT": 2135.085301,
+          "workerApplyRowT": 2135.09561,
+          "bothLogsT": 2135.09561
+        },
+        {
+          "scanId": "402",
+          "scanMidT": 2135.031026719153,
+          "slotRowT": 2135.1363,
+          "workerApplyRowT": 2135.139765,
+          "bothLogsT": 2135.139765
+        },
+        {
+          "scanId": "403",
+          "scanMidT": 2135.0979570616187,
+          "slotRowT": 2135.194027,
+          "workerApplyRowT": 2135.197537,
+          "bothLogsT": 2135.197537
+        }
+      ]
+    },
+    {
+      "runId": "2026-06-15_13-44-39",
+      "slot": "right_40_0",
+      "colour": "RED",
+      "cameraMeasurementId": "right_40_0:232:2206680576000:2206678809331",
+      "requestT": 2206.780036042,
+      "resultT": 2206.793515512,
+      "firstDriveSampleAfterResultT": 2206.814285,
+      "confirmationLoggedT": 2206.882948,
+      "firstColourPublishedT": 2206.882948,
+      "requestToResultMs": 13.47946999976557,
+      "resultToConfirmationMs": 89.43248800005676,
+      "resultToFirstDriveSampleMs": 20.769488000041747,
+      "cameraFrameMinusQueryMs": 1.766669,
+      "cameraExposureClockMappingQualified": false,
+      "exactCameraIdInSlotLog": false,
+      "recordedRawSlotScans": 204,
+      "matchingScansAtFirstSample": [],
+      "matchingScans50msAfterFirstSample": [
+        "126",
+        "127"
+      ],
+      "matchingScansAtConfirmationSample": [
+        "126",
+        "127"
+      ],
+      "scansAroundResult": [
+        {
+          "scanId": "123",
+          "scanMidT": 2206.3184789624215,
+          "slotRowT": 2206.432368,
+          "workerApplyRowT": 2206.438458,
+          "bothLogsT": 2206.438458
+        },
+        {
+          "scanId": "124",
+          "scanMidT": 2206.3853337858022,
+          "slotRowT": 2206.497169,
+          "workerApplyRowT": 2206.506886,
+          "bothLogsT": 2206.506886
+        },
+        {
+          "scanId": "125",
+          "scanMidT": 2206.451557410896,
+          "slotRowT": 2206.64668,
+          "workerApplyRowT": 2206.657426,
+          "bothLogsT": 2206.657426
+        },
+        {
+          "scanId": "126",
+          "scanMidT": 2206.6515999864937,
+          "slotRowT": 2206.797163,
+          "workerApplyRowT": 2206.802241,
+          "bothLogsT": 2206.802241
+        },
+        {
+          "scanId": "127",
+          "scanMidT": 2206.7184438239933,
+          "slotRowT": 2206.859478,
+          "workerApplyRowT": 2206.863574,
+          "bothLogsT": 2206.863574
+        },
+        {
+          "scanId": "128",
+          "scanMidT": 2206.785338891685,
+          "slotRowT": 2206.90628,
+          "workerApplyRowT": 2206.914737,
+          "bothLogsT": 2206.914737
+        },
+        {
+          "scanId": "129",
+          "scanMidT": 2206.851499611527,
+          "slotRowT": 2206.96072,
+          "workerApplyRowT": 2206.971936,
+          "bothLogsT": 2206.971936
+        }
+      ]
+    },
+    {
+      "runId": "2026-06-15_13-46-26",
+      "slot": "bottom_60_0",
+      "colour": "RED",
+      "cameraMeasurementId": "bottom_60_0:351:2314877609000:2314875479336",
+      "requestT": 2315.019878024,
+      "resultT": 2315.049857038,
+      "firstDriveSampleAfterResultT": 2315.05142,
+      "confirmationLoggedT": 2315.196492,
+      "firstColourPublishedT": 2315.196492,
+      "requestToResultMs": 29.97901400021874,
+      "resultToConfirmationMs": 146.63496200000736,
+      "resultToFirstDriveSampleMs": 1.5629619997525879,
+      "cameraFrameMinusQueryMs": 2.129664,
+      "cameraExposureClockMappingQualified": false,
+      "exactCameraIdInSlotLog": false,
+      "recordedRawSlotScans": 209,
+      "matchingScansAtFirstSample": [],
+      "matchingScans50msAfterFirstSample": [],
+      "matchingScansAtConfirmationSample": [],
+      "scansAroundResult": [
+        {
+          "scanId": "150",
+          "scanMidT": 2314.4520219732226,
+          "slotRowT": 2314.657304,
+          "workerApplyRowT": 2314.660755,
+          "bothLogsT": 2314.660755
+        },
+        {
+          "scanId": "151",
+          "scanMidT": 2314.5189836081267,
+          "slotRowT": 2314.741308,
+          "workerApplyRowT": 2314.747122,
+          "bothLogsT": 2314.747122
+        },
+        {
+          "scanId": "152",
+          "scanMidT": 2314.5852633882464,
+          "slotRowT": 2314.826374,
+          "workerApplyRowT": 2314.830496,
+          "bothLogsT": 2314.830496
+        },
+        {
+          "scanId": "153",
+          "scanMidT": 2314.719002718121,
+          "slotRowT": 2314.906494,
+          "workerApplyRowT": 2314.916618,
+          "bothLogsT": 2314.916618
+        },
+        {
+          "scanId": "154",
+          "scanMidT": 2314.785842688769,
+          "slotRowT": 2314.97797,
+          "workerApplyRowT": 2314.983701,
+          "bothLogsT": 2314.983701
+        },
+        {
+          "scanId": "155",
+          "scanMidT": 2314.8528816942276,
+          "slotRowT": 2315.046855,
+          "workerApplyRowT": 2315.05289,
+          "bothLogsT": 2315.05289
+        },
+        {
+          "scanId": "156",
+          "scanMidT": 2314.9190199356676,
+          "slotRowT": 2315.122802,
+          "workerApplyRowT": 2315.127831,
+          "bothLogsT": 2315.127831
+        },
+        {
+          "scanId": "157",
+          "scanMidT": 2314.9852853361667,
+          "slotRowT": 2315.180681,
+          "workerApplyRowT": 2315.192319,
+          "bothLogsT": 2315.192319
+        },
+        {
+          "scanId": "158",
+          "scanMidT": 2315.051558440566,
+          "slotRowT": 2315.250552,
+          "workerApplyRowT": 2315.255371,
+          "bothLogsT": 2315.255371
+        }
+      ]
+    },
+    {
+      "runId": "2026-06-15_13-52-41",
+      "slot": "top_60_100",
+      "colour": "GREEN",
+      "cameraMeasurementId": "top_60_100:440:2696489715000:2696504055423",
+      "requestT": 2696.61452477,
+      "resultT": 2696.629843007,
+      "firstDriveSampleAfterResultT": 2696.653102,
+      "confirmationLoggedT": 2696.728833,
+      "firstColourPublishedT": 2696.728833,
+      "requestToResultMs": 15.318236999974033,
+      "resultToConfirmationMs": 98.98999300003197,
+      "resultToFirstDriveSampleMs": 23.258993000126793,
+      "cameraFrameMinusQueryMs": -14.340423,
+      "cameraExposureClockMappingQualified": false,
+      "exactCameraIdInSlotLog": false,
+      "recordedRawSlotScans": 134,
+      "matchingScansAtFirstSample": [],
+      "matchingScans50msAfterFirstSample": [],
+      "matchingScansAtConfirmationSample": [],
+      "scansAroundResult": [
+        {
+          "scanId": "232",
+          "scanMidT": 2695.937301034123,
+          "slotRowT": 2696.295636,
+          "workerApplyRowT": 2696.307642,
+          "bothLogsT": 2696.307642
+        },
+        {
+          "scanId": "233",
+          "scanMidT": 2696.203546376914,
+          "slotRowT": 2696.444913,
+          "workerApplyRowT": 2696.44833,
+          "bothLogsT": 2696.44833
+        },
+        {
+          "scanId": "234",
+          "scanMidT": 2696.337360015154,
+          "slotRowT": 2696.510492,
+          "workerApplyRowT": 2696.52467,
+          "bothLogsT": 2696.52467
+        },
+        {
+          "scanId": "235",
+          "scanMidT": 2696.4042085465194,
+          "slotRowT": 2696.572476,
+          "workerApplyRowT": 2696.576292,
+          "bothLogsT": 2696.576292
+        },
+        {
+          "scanId": "236",
+          "scanMidT": 2696.471054589391,
+          "slotRowT": 2696.640582,
+          "workerApplyRowT": 2696.654584,
+          "bothLogsT": 2696.654584
+        },
+        {
+          "scanId": "237",
+          "scanMidT": 2696.5373451095224,
+          "slotRowT": 2696.706365,
+          "workerApplyRowT": 2696.718194,
+          "bothLogsT": 2696.718194
+        },
+        {
+          "scanId": "238",
+          "scanMidT": 2696.6041658017934,
+          "slotRowT": 2696.764214,
+          "workerApplyRowT": 2696.768044,
+          "bothLogsT": 2696.768044
+        }
+      ]
+    },
+    {
+      "runId": "2026-06-15_13-55-13",
+      "slot": "top_60_100",
+      "colour": "GREEN",
+      "cameraMeasurementId": "top_60_100:318:2844538883000:2844539719835",
+      "requestT": 2844.647375751,
+      "resultT": 2844.670258661,
+      "firstDriveSampleAfterResultT": 2844.672959,
+      "confirmationLoggedT": 2844.750781,
+      "firstColourPublishedT": 2844.750781,
+      "requestToResultMs": 22.88291000013487,
+      "resultToConfirmationMs": 80.52233900025385,
+      "resultToFirstDriveSampleMs": 2.7003390000572836,
+      "cameraFrameMinusQueryMs": -0.836835,
+      "cameraExposureClockMappingQualified": false,
+      "exactCameraIdInSlotLog": false,
+      "recordedRawSlotScans": 139,
+      "matchingScansAtFirstSample": [],
+      "matchingScans50msAfterFirstSample": [],
+      "matchingScansAtConfirmationSample": [
+        "166",
+        "167"
+      ],
+      "scansAroundResult": [
+        {
+          "scanId": "161",
+          "scanMidT": 2844.1060074400307,
+          "slotRowT": 2844.297899,
+          "workerApplyRowT": 2844.303696,
+          "bothLogsT": 2844.303696
+        },
+        {
+          "scanId": "162",
+          "scanMidT": 2844.1728044171036,
+          "slotRowT": 2844.347772,
+          "workerApplyRowT": 2844.350842,
+          "bothLogsT": 2844.350842
+        },
+        {
+          "scanId": "163",
+          "scanMidT": 2844.23970602268,
+          "slotRowT": 2844.444863,
+          "workerApplyRowT": 2844.461938,
+          "bothLogsT": 2844.461938
+        },
+        {
+          "scanId": "164",
+          "scanMidT": 2844.3058871422113,
+          "slotRowT": 2844.551324,
+          "workerApplyRowT": 2844.557527,
+          "bothLogsT": 2844.557527
+        },
+        {
+          "scanId": "165",
+          "scanMidT": 2844.372853567839,
+          "slotRowT": 2844.618373,
+          "workerApplyRowT": 2844.622382,
+          "bothLogsT": 2844.622382
+        },
+        {
+          "scanId": "166",
+          "scanMidT": 2844.506630504519,
+          "slotRowT": 2844.67614,
+          "workerApplyRowT": 2844.680058,
+          "bothLogsT": 2844.680058
+        },
+        {
+          "scanId": "167",
+          "scanMidT": 2844.5736793819965,
+          "slotRowT": 2844.725287,
+          "workerApplyRowT": 2844.739164,
+          "bothLogsT": 2844.739164
+        },
+        {
+          "scanId": "168",
+          "scanMidT": 2844.6396396625937,
+          "slotRowT": 2844.779103,
+          "workerApplyRowT": 2844.78205,
+          "bothLogsT": 2844.78205
+        },
+        {
+          "scanId": "169",
+          "scanMidT": 2844.706003235668,
+          "slotRowT": 2844.842292,
+          "workerApplyRowT": 2844.847864,
+          "bothLogsT": 2844.847864
+        }
+      ]
+    },
+    {
+      "runId": "2026-06-15_13-59-20",
+      "slot": "top_60_100",
+      "colour": "GREEN",
+      "cameraMeasurementId": "top_60_100:399:3098981462000:3098984271672",
+      "requestT": 3099.188709696,
+      "resultT": 3099.255631903,
+      "firstDriveSampleAfterResultT": 3099.276718,
+      "confirmationLoggedT": 3099.347074,
+      "firstColourPublishedT": 3099.347074,
+      "requestToResultMs": 66.92220700006146,
+      "resultToConfirmationMs": 91.4420969997991,
+      "resultToFirstDriveSampleMs": 21.086097000079462,
+      "cameraFrameMinusQueryMs": -2.809672,
+      "cameraExposureClockMappingQualified": false,
+      "exactCameraIdInSlotLog": false,
+      "recordedRawSlotScans": 115,
+      "matchingScansAtFirstSample": [],
+      "matchingScans50msAfterFirstSample": [],
+      "matchingScansAtConfirmationSample": [],
+      "scansAroundResult": [
+        {
+          "scanId": "252",
+          "scanMidT": 3098.751259902507,
+          "slotRowT": 3098.891292,
+          "workerApplyRowT": 3098.896879,
+          "bothLogsT": 3098.896879
+        },
+        {
+          "scanId": "253",
+          "scanMidT": 3098.818084316343,
+          "slotRowT": 3098.95726,
+          "workerApplyRowT": 3098.961329,
+          "bothLogsT": 3098.961329
+        },
+        {
+          "scanId": "254",
+          "scanMidT": 3098.884370656699,
+          "slotRowT": 3099.048008,
+          "workerApplyRowT": 3099.058026,
+          "bothLogsT": 3099.058026
+        },
+        {
+          "scanId": "255",
+          "scanMidT": 3098.9512117747367,
+          "slotRowT": 3099.213598,
+          "workerApplyRowT": 3099.224098,
+          "bothLogsT": 3099.224098
+        },
+        {
+          "scanId": "256",
+          "scanMidT": 3099.0843544025124,
+          "slotRowT": 3099.271866,
+          "workerApplyRowT": 3099.276964,
+          "bothLogsT": 3099.276964
+        },
+        {
+          "scanId": "257",
+          "scanMidT": 3099.1512495745123,
+          "slotRowT": 3099.326478,
+          "workerApplyRowT": 3099.330625,
+          "bothLogsT": 3099.330625
+        },
+        {
+          "scanId": "258",
+          "scanMidT": 3099.2181528303922,
+          "slotRowT": 3099.389807,
+          "workerApplyRowT": 3099.394012,
+          "bothLogsT": 3099.394012
+        }
+      ]
+    },
+    {
+      "runId": "2026-06-15_14-00-43",
+      "slot": "bottom_60_0",
+      "colour": "RED",
+      "cameraMeasurementId": "bottom_60_0:191:3173259414000:3173248903492",
+      "requestT": 3173.331095269,
+      "resultT": 3173.358495477,
+      "firstDriveSampleAfterResultT": 3173.366693,
+      "confirmationLoggedT": 3173.475995,
+      "firstColourPublishedT": 3173.475995,
+      "requestToResultMs": 27.4002080000173,
+      "resultToConfirmationMs": 117.49952299987854,
+      "resultToFirstDriveSampleMs": 8.19752300003529,
+      "cameraFrameMinusQueryMs": 10.510508,
+      "cameraExposureClockMappingQualified": false,
+      "exactCameraIdInSlotLog": false,
+      "recordedRawSlotScans": 208,
+      "matchingScansAtFirstSample": [],
+      "matchingScans50msAfterFirstSample": [
+        "163",
+        "164"
+      ],
+      "matchingScansAtConfirmationSample": [
+        "164",
+        "165"
+      ],
+      "scansAroundResult": [
+        {
+          "scanId": "158",
+          "scanMidT": 3172.7704374771715,
+          "slotRowT": 3172.977682,
+          "workerApplyRowT": 3172.984286,
+          "bothLogsT": 3172.984286
+        },
+        {
+          "scanId": "159",
+          "scanMidT": 3172.903570013136,
+          "slotRowT": 3173.030539,
+          "workerApplyRowT": 3173.034207,
+          "bothLogsT": 3173.034207
+        },
+        {
+          "scanId": "160",
+          "scanMidT": 3172.9704900551737,
+          "slotRowT": 3173.094362,
+          "workerApplyRowT": 3173.097087,
+          "bothLogsT": 3173.097087
+        },
+        {
+          "scanId": "161",
+          "scanMidT": 3173.0367092508973,
+          "slotRowT": 3173.144065,
+          "workerApplyRowT": 3173.155819,
+          "bothLogsT": 3173.155819
+        },
+        {
+          "scanId": "162",
+          "scanMidT": 3173.102990852684,
+          "slotRowT": 3173.188966,
+          "workerApplyRowT": 3173.202771,
+          "bothLogsT": 3173.202771
+        },
+        {
+          "scanId": "163",
+          "scanMidT": 3173.1698878426255,
+          "slotRowT": 3173.297277,
+          "workerApplyRowT": 3173.300708,
+          "bothLogsT": 3173.300708
+        },
+        {
+          "scanId": "164",
+          "scanMidT": 3173.2370065469445,
+          "slotRowT": 3173.363835,
+          "workerApplyRowT": 3173.369614,
+          "bothLogsT": 3173.369614
+        },
+        {
+          "scanId": "165",
+          "scanMidT": 3173.302972992897,
+          "slotRowT": 3173.428015,
+          "workerApplyRowT": 3173.431422,
+          "bothLogsT": 3173.431422
+        },
+        {
+          "scanId": "166",
+          "scanMidT": 3173.3692480866016,
+          "slotRowT": 3173.49598,
+          "workerApplyRowT": 3173.500694,
+          "bothLogsT": 3173.500694
+        },
+        {
+          "scanId": "167",
+          "scanMidT": 3173.4360785205067,
+          "slotRowT": 3173.556334,
+          "workerApplyRowT": 3173.558631,
+          "bothLogsT": 3173.558631
+        }
+      ]
+    },
+    {
+      "runId": "2026-06-15_14-00-43",
+      "slot": "left_40_100",
+      "colour": "GREEN",
+      "cameraMeasurementId": "left_40_100:426:3184923860000:3184919039978",
+      "requestT": 3184.998102033,
+      "resultT": 3185.019056389,
+      "firstDriveSampleAfterResultT": 3185.039916,
+      "confirmationLoggedT": 3185.107379,
+      "firstColourPublishedT": 3185.107379,
+      "requestToResultMs": 20.95435599994744,
+      "resultToConfirmationMs": 88.32261099996686,
+      "resultToFirstDriveSampleMs": 20.85961100010536,
+      "cameraFrameMinusQueryMs": 4.820022,
+      "cameraExposureClockMappingQualified": false,
+      "exactCameraIdInSlotLog": false,
+      "recordedRawSlotScans": 89,
+      "matchingScansAtFirstSample": [
+        "312",
+        "313"
+      ],
+      "matchingScans50msAfterFirstSample": [
+        "313",
+        "314"
+      ],
+      "matchingScansAtConfirmationSample": [
+        "313",
+        "314"
+      ],
+      "scansAroundResult": [
+        {
+          "scanId": "308",
+          "scanMidT": 3184.495521636695,
+          "slotRowT": 3184.676063,
+          "workerApplyRowT": 3184.684726,
+          "bothLogsT": 3184.684726
+        },
+        {
+          "scanId": "309",
+          "scanMidT": 3184.629365025103,
+          "slotRowT": 3184.799065,
+          "workerApplyRowT": 3184.803845,
+          "bothLogsT": 3184.803845
+        },
+        {
+          "scanId": "310",
+          "scanMidT": 3184.69569763729,
+          "slotRowT": 3184.83205,
+          "workerApplyRowT": 3184.84578,
+          "bothLogsT": 3184.84578
+        },
+        {
+          "scanId": "311",
+          "scanMidT": 3184.762397227824,
+          "slotRowT": 3184.870504,
+          "workerApplyRowT": 3184.880457,
+          "bothLogsT": 3184.880457
+        },
+        {
+          "scanId": "312",
+          "scanMidT": 3184.829365739614,
+          "slotRowT": 3184.968407,
+          "workerApplyRowT": 3184.97378,
+          "bothLogsT": 3184.97378
+        },
+        {
+          "scanId": "313",
+          "scanMidT": 3184.8955263588728,
+          "slotRowT": 3185.020976,
+          "workerApplyRowT": 3185.024032,
+          "bothLogsT": 3185.024032
+        },
+        {
+          "scanId": "314",
+          "scanMidT": 3184.96242585966,
+          "slotRowT": 3185.076211,
+          "workerApplyRowT": 3185.081116,
+          "bothLogsT": 3185.081116
+        },
+        {
+          "scanId": "315",
+          "scanMidT": 3185.029244521648,
+          "slotRowT": 3185.14311,
+          "workerApplyRowT": 3185.147666,
+          "bothLogsT": 3185.147666
+        },
+        {
+          "scanId": "316",
+          "scanMidT": 3185.0955267008544,
+          "slotRowT": 3185.198818,
+          "workerApplyRowT": 3185.201626,
+          "bothLogsT": 3185.201626
+        }
+      ]
+    },
+    {
+      "runId": "2026-06-15_14-02-11",
+      "slot": "bottom_60_0",
+      "colour": "RED",
+      "cameraMeasurementId": "bottom_60_0:39:3253619769000:3253620825676",
+      "requestT": 3253.688833062,
+      "resultT": 3253.698878188,
+      "firstDriveSampleAfterResultT": 3253.721027,
+      "confirmationLoggedT": 3253.781787,
+      "firstColourPublishedT": 3253.781787,
+      "requestToResultMs": 10.04512600002272,
+      "resultToConfirmationMs": 82.90881199991418,
+      "resultToFirstDriveSampleMs": 22.148812000068574,
+      "cameraFrameMinusQueryMs": -1.056676,
+      "cameraExposureClockMappingQualified": false,
+      "exactCameraIdInSlotLog": false,
+      "recordedRawSlotScans": 143,
+      "matchingScansAtFirstSample": [
+        "63",
+        "64"
+      ],
+      "matchingScans50msAfterFirstSample": [
+        "64",
+        "65"
+      ],
+      "matchingScansAtConfirmationSample": [
+        "64",
+        "65"
+      ],
+      "scansAroundResult": [
+        {
+          "scanId": "59",
+          "scanMidT": 3253.1879144292475,
+          "slotRowT": 3253.327537,
+          "workerApplyRowT": 3253.335987,
+          "bothLogsT": 3253.335987
+        },
+        {
+          "scanId": "60",
+          "scanMidT": 3253.2535300646127,
+          "slotRowT": 3253.451332,
+          "workerApplyRowT": 3253.455555,
+          "bothLogsT": 3253.455555
+        },
+        {
+          "scanId": "61",
+          "scanMidT": 3253.3853812460006,
+          "slotRowT": 3253.510671,
+          "workerApplyRowT": 3253.51465,
+          "bothLogsT": 3253.51465
+        },
+        {
+          "scanId": "62",
+          "scanMidT": 3253.451638666928,
+          "slotRowT": 3253.578297,
+          "workerApplyRowT": 3253.583788,
+          "bothLogsT": 3253.583788
+        },
+        {
+          "scanId": "63",
+          "scanMidT": 3253.5180398319067,
+          "slotRowT": 3253.659906,
+          "workerApplyRowT": 3253.662511,
+          "bothLogsT": 3253.662511
+        },
+        {
+          "scanId": "64",
+          "scanMidT": 3253.5843701865674,
+          "slotRowT": 3253.705914,
+          "workerApplyRowT": 3253.719848,
+          "bothLogsT": 3253.719848
+        },
+        {
+          "scanId": "65",
+          "scanMidT": 3253.651246054113,
+          "slotRowT": 3253.762269,
+          "workerApplyRowT": 3253.764778,
+          "bothLogsT": 3253.764778
+        },
+        {
+          "scanId": "66",
+          "scanMidT": 3253.717924652636,
+          "slotRowT": 3253.824276,
+          "workerApplyRowT": 3253.828262,
+          "bothLogsT": 3253.828262
+        }
+      ]
+    },
+    {
+      "runId": "2026-06-15_14-02-11",
+      "slot": "top_60_100",
+      "colour": "GREEN",
+      "cameraMeasurementId": "top_60_100:371:3266017398000:3266010821200",
+      "requestT": 3266.104854207,
+      "resultT": 3266.129045525,
+      "firstDriveSampleAfterResultT": 3266.149957,
+      "confirmationLoggedT": 3266.248454,
+      "firstColourPublishedT": 3266.248454,
+      "requestToResultMs": 24.19131800024843,
+      "resultToConfirmationMs": 119.40847500000018,
+      "resultToFirstDriveSampleMs": 20.911475000048085,
+      "cameraFrameMinusQueryMs": 6.5768,
+      "cameraExposureClockMappingQualified": false,
+      "exactCameraIdInSlotLog": false,
+      "recordedRawSlotScans": 123,
+      "matchingScansAtFirstSample": [
+        "224",
+        "225"
+      ],
+      "matchingScans50msAfterFirstSample": [],
+      "matchingScansAtConfirmationSample": [],
+      "scansAroundResult": [
+        {
+          "scanId": "219",
+          "scanMidT": 3265.577975174427,
+          "slotRowT": 3265.754437,
+          "workerApplyRowT": 3265.758097,
+          "bothLogsT": 3265.758097
+        },
+        {
+          "scanId": "220",
+          "scanMidT": 3265.6448708791436,
+          "slotRowT": 3265.822124,
+          "workerApplyRowT": 3265.826335,
+          "bothLogsT": 3265.826335
+        },
+        {
+          "scanId": "221",
+          "scanMidT": 3265.711766542882,
+          "slotRowT": 3265.893443,
+          "workerApplyRowT": 3265.89601,
+          "bothLogsT": 3265.89601
+        },
+        {
+          "scanId": "222",
+          "scanMidT": 3265.7779350672067,
+          "slotRowT": 3265.946199,
+          "workerApplyRowT": 3265.949863,
+          "bothLogsT": 3265.949863
+        },
+        {
+          "scanId": "223",
+          "scanMidT": 3265.8442373853327,
+          "slotRowT": 3266.007572,
+          "workerApplyRowT": 3266.023521,
+          "bothLogsT": 3266.023521
+        },
+        {
+          "scanId": "224",
+          "scanMidT": 3265.91056230852,
+          "slotRowT": 3266.074801,
+          "workerApplyRowT": 3266.085644,
+          "bothLogsT": 3266.085644
+        },
+        {
+          "scanId": "225",
+          "scanMidT": 3265.9774655979277,
+          "slotRowT": 3266.132444,
+          "workerApplyRowT": 3266.146351,
+          "bothLogsT": 3266.146351
+        },
+        {
+          "scanId": "226",
+          "scanMidT": 3266.0443672742845,
+          "slotRowT": 3266.219562,
+          "workerApplyRowT": 3266.223665,
+          "bothLogsT": 3266.223665
+        },
+        {
+          "scanId": "227",
+          "scanMidT": 3266.11059592852,
+          "slotRowT": 3266.26889,
+          "workerApplyRowT": 3266.282738,
+          "bothLogsT": 3266.282738
+        }
+      ]
+    },
+    {
+      "runId": "2026-06-15_14-06-11",
+      "slot": "left_60_50",
+      "colour": "RED",
+      "cameraMeasurementId": "left_60_50:261:3502477240000:3502476249951",
+      "requestT": 3502.542818194,
+      "resultT": 3502.608698258,
+      "firstDriveSampleAfterResultT": 3502.613087,
+      "confirmationLoggedT": 3502.680507,
+      "firstColourPublishedT": 3502.680507,
+      "requestToResultMs": 65.88006399988444,
+      "resultToConfirmationMs": 71.80874200003018,
+      "resultToFirstDriveSampleMs": 4.3887420001738064,
+      "cameraFrameMinusQueryMs": 0.990049,
+      "cameraExposureClockMappingQualified": false,
+      "exactCameraIdInSlotLog": false,
+      "recordedRawSlotScans": 103,
+      "matchingScansAtFirstSample": [],
+      "matchingScans50msAfterFirstSample": [
+        "165",
+        "166"
+      ],
+      "matchingScansAtConfirmationSample": [],
+      "scansAroundResult": [
+        {
+          "scanId": "160",
+          "scanMidT": 3502.0975748766364,
+          "slotRowT": 3502.213885,
+          "workerApplyRowT": 3502.216923,
+          "bothLogsT": 3502.216923
+        },
+        {
+          "scanId": "161",
+          "scanMidT": 3502.1639058757723,
+          "slotRowT": 3502.276821,
+          "workerApplyRowT": 3502.2797,
+          "bothLogsT": 3502.2797
+        },
+        {
+          "scanId": "162",
+          "scanMidT": 3502.230101550013,
+          "slotRowT": 3502.340656,
+          "workerApplyRowT": 3502.344228,
+          "bothLogsT": 3502.344228
+        },
+        {
+          "scanId": "163",
+          "scanMidT": 3502.2963520195485,
+          "slotRowT": 3502.404314,
+          "workerApplyRowT": 3502.4096,
+          "bothLogsT": 3502.4096
+        },
+        {
+          "scanId": "164",
+          "scanMidT": 3502.3632533494533,
+          "slotRowT": 3502.471888,
+          "workerApplyRowT": 3502.484896,
+          "bothLogsT": 3502.484896
+        },
+        {
+          "scanId": "165",
+          "scanMidT": 3502.430097801626,
+          "slotRowT": 3502.546223,
+          "workerApplyRowT": 3502.548988,
+          "bothLogsT": 3502.548988
+        },
+        {
+          "scanId": "166",
+          "scanMidT": 3502.4963642712833,
+          "slotRowT": 3502.647223,
+          "workerApplyRowT": 3502.651754,
+          "bothLogsT": 3502.651754
+        },
+        {
+          "scanId": "167",
+          "scanMidT": 3502.5632474105955,
+          "slotRowT": 3502.688756,
+          "workerApplyRowT": 3502.691637,
+          "bothLogsT": 3502.691637
+        }
+      ]
+    },
+    {
+      "runId": "2026-06-15_14-08-52",
+      "slot": "top_60_100",
+      "colour": "GREEN",
+      "cameraMeasurementId": "top_60_100:279:3664015327000:3664027690567",
+      "requestT": 3664.121475981,
+      "resultT": 3664.213480467,
+      "firstDriveSampleAfterResultT": 3664.214521,
+      "confirmationLoggedT": 3664.318324,
+      "firstColourPublishedT": 3664.318324,
+      "requestToResultMs": 92.0044859999507,
+      "resultToConfirmationMs": 104.8435329998938,
+      "resultToFirstDriveSampleMs": 1.0405329999230162,
+      "cameraFrameMinusQueryMs": -12.363567,
+      "cameraExposureClockMappingQualified": false,
+      "exactCameraIdInSlotLog": false,
+      "recordedRawSlotScans": 93,
+      "matchingScansAtFirstSample": [],
+      "matchingScans50msAfterFirstSample": [],
+      "matchingScansAtConfirmationSample": [],
+      "scansAroundResult": [
+        {
+          "scanId": "177",
+          "scanMidT": 3663.66246326828,
+          "slotRowT": 3663.956455,
+          "workerApplyRowT": 3663.962987,
+          "bothLogsT": 3663.962987
+        },
+        {
+          "scanId": "178",
+          "scanMidT": 3663.7948840204776,
+          "slotRowT": 3664.026684,
+          "workerApplyRowT": 3664.028654,
+          "bothLogsT": 3664.028654
+        },
+        {
+          "scanId": "179",
+          "scanMidT": 3663.9274558033944,
+          "slotRowT": 3664.098068,
+          "workerApplyRowT": 3664.108833,
+          "bothLogsT": 3664.108833
+        },
+        {
+          "scanId": "180",
+          "scanMidT": 3663.9944944810272,
+          "slotRowT": 3664.130207,
+          "workerApplyRowT": 3664.14145,
+          "bothLogsT": 3664.14145
+        },
+        {
+          "scanId": "181",
+          "scanMidT": 3664.0613414291442,
+          "slotRowT": 3664.28669,
+          "workerApplyRowT": 3664.290207,
+          "bothLogsT": 3664.290207
+        }
+      ]
+    },
+    {
+      "runId": "2026-06-15_14-13-16",
+      "slot": "top_60_0",
+      "colour": "GREEN",
+      "cameraMeasurementId": "top_60_0:286:3930867258000:3930851398628",
+      "requestT": 3930.987037419,
+      "resultT": 3931.01742646,
+      "firstDriveSampleAfterResultT": 3931.021234,
+      "confirmationLoggedT": 3931.132354,
+      "firstColourPublishedT": 3931.132354,
+      "requestToResultMs": 30.389041000034922,
+      "resultToConfirmationMs": 114.92753999982597,
+      "resultToFirstDriveSampleMs": 3.807539999797882,
+      "cameraFrameMinusQueryMs": 15.859372,
+      "cameraExposureClockMappingQualified": false,
+      "exactCameraIdInSlotLog": false,
+      "recordedRawSlotScans": 149,
+      "matchingScansAtFirstSample": [],
+      "matchingScans50msAfterFirstSample": [],
+      "matchingScansAtConfirmationSample": [],
+      "scansAroundResult": [
+        {
+          "scanId": "220",
+          "scanMidT": 3930.558516809732,
+          "slotRowT": 3930.626389,
+          "workerApplyRowT": 3930.636514,
+          "bothLogsT": 3930.636514
+        },
+        {
+          "scanId": "221",
+          "scanMidT": 3930.6247129347325,
+          "slotRowT": 3930.876944,
+          "workerApplyRowT": 3930.880665,
+          "bothLogsT": 3930.880665
+        },
+        {
+          "scanId": "222",
+          "scanMidT": 3930.7584766242803,
+          "slotRowT": 3930.951981,
+          "workerApplyRowT": 3930.954659,
+          "bothLogsT": 3930.954659
+        },
+        {
+          "scanId": "223",
+          "scanMidT": 3930.8246189896167,
+          "slotRowT": 3931.02211,
+          "workerApplyRowT": 3931.027418,
+          "bothLogsT": 3931.027418
+        },
+        {
+          "scanId": "224",
+          "scanMidT": 3930.891622474432,
+          "slotRowT": 3931.092135,
+          "workerApplyRowT": 3931.098141,
+          "bothLogsT": 3931.098141
+        },
+        {
+          "scanId": "225",
+          "scanMidT": 3931.0247168336214,
+          "slotRowT": 3931.175014,
+          "workerApplyRowT": 3931.178873,
+          "bothLogsT": 3931.178873
+        }
+      ]
+    },
+    {
+      "runId": "2026-06-15_15-59-11",
+      "slot": "bottom_60_0",
+      "colour": "RED",
+      "cameraMeasurementId": "bottom_60_0:63:86291810000:86294379920",
+      "requestT": 86.406968789,
+      "resultT": 86.433664837,
+      "firstDriveSampleAfterResultT": 86.451284,
+      "confirmationLoggedT": 86.544608,
+      "firstColourPublishedT": 86.544608,
+      "requestToResultMs": 26.696047999990924,
+      "resultToConfirmationMs": 110.94316300000173,
+      "resultToFirstDriveSampleMs": 17.61916300000621,
+      "cameraFrameMinusQueryMs": -2.56992,
+      "cameraExposureClockMappingQualified": false,
+      "exactCameraIdInSlotLog": false,
+      "recordedRawSlotScans": 85,
+      "matchingScansAtFirstSample": [],
+      "matchingScans50msAfterFirstSample": [],
+      "matchingScansAtConfirmationSample": [
+        "63",
+        "64"
+      ],
+      "scansAroundResult": [
+        {
+          "scanId": "58",
+          "scanMidT": 85.99191455730796,
+          "slotRowT": 86.093833,
+          "workerApplyRowT": 86.114236,
+          "bothLogsT": 86.114236
+        },
+        {
+          "scanId": "59",
+          "scanMidT": 86.05803696253896,
+          "slotRowT": 86.24138,
+          "workerApplyRowT": 86.246357,
+          "bothLogsT": 86.246357
+        },
+        {
+          "scanId": "60",
+          "scanMidT": 86.12445930206776,
+          "slotRowT": 86.284352,
+          "workerApplyRowT": 86.289705,
+          "bothLogsT": 86.289705
+        },
+        {
+          "scanId": "61",
+          "scanMidT": 86.19130421990157,
+          "slotRowT": 86.385965,
+          "workerApplyRowT": 86.396395,
+          "bothLogsT": 86.396395
+        },
+        {
+          "scanId": "62",
+          "scanMidT": 86.25816036203504,
+          "slotRowT": 86.436845,
+          "workerApplyRowT": 86.439648,
+          "bothLogsT": 86.439648
+        },
+        {
+          "scanId": "63",
+          "scanMidT": 86.32503634133936,
+          "slotRowT": 86.496929,
+          "workerApplyRowT": 86.50462,
+          "bothLogsT": 86.50462
+        },
+        {
+          "scanId": "64",
+          "scanMidT": 86.39204352164269,
+          "slotRowT": 86.539862,
+          "workerApplyRowT": 86.543579,
+          "bothLogsT": 86.543579
+        },
+        {
+          "scanId": "65",
+          "scanMidT": 86.4587405230999,
+          "slotRowT": 86.591239,
+          "workerApplyRowT": 86.598532,
+          "bothLogsT": 86.598532
+        }
+      ]
+    },
+    {
+      "runId": "2026-06-15_16-00-27",
+      "slot": "right_40_50",
+      "colour": "RED",
+      "cameraMeasurementId": "right_40_50:233:168760127000:168771707671",
+      "requestT": 168.867054888,
+      "resultT": 168.916616797,
+      "firstDriveSampleAfterResultT": 168.924989,
+      "confirmationLoggedT": 169.018939,
+      "firstColourPublishedT": 169.018939,
+      "requestToResultMs": 49.56190899997637,
+      "resultToConfirmationMs": 102.32220299999994,
+      "resultToFirstDriveSampleMs": 8.372203000021727,
+      "cameraFrameMinusQueryMs": -11.580671,
+      "cameraExposureClockMappingQualified": false,
+      "exactCameraIdInSlotLog": false,
+      "recordedRawSlotScans": 267,
+      "matchingScansAtFirstSample": [],
+      "matchingScans50msAfterFirstSample": [
+        "157",
+        "158"
+      ],
+      "matchingScansAtConfirmationSample": [],
+      "scansAroundResult": [
+        {
+          "scanId": "152",
+          "scanMidT": 168.4055763017535,
+          "slotRowT": 168.524638,
+          "workerApplyRowT": 168.528068,
+          "bothLogsT": 168.528068
+        },
+        {
+          "scanId": "153",
+          "scanMidT": 168.47184787133335,
+          "slotRowT": 168.646322,
+          "workerApplyRowT": 168.660915,
+          "bothLogsT": 168.660915
+        },
+        {
+          "scanId": "154",
+          "scanMidT": 168.53868755885958,
+          "slotRowT": 168.700548,
+          "workerApplyRowT": 168.704287,
+          "bothLogsT": 168.704287
+        },
+        {
+          "scanId": "155",
+          "scanMidT": 168.6055895667672,
+          "slotRowT": 168.75443,
+          "workerApplyRowT": 168.760076,
+          "bothLogsT": 168.760076
+        },
+        {
+          "scanId": "156",
+          "scanMidT": 168.67180970871448,
+          "slotRowT": 168.829279,
+          "workerApplyRowT": 168.835019,
+          "bothLogsT": 168.835019
+        },
+        {
+          "scanId": "157",
+          "scanMidT": 168.7381058987379,
+          "slotRowT": 168.914064,
+          "workerApplyRowT": 168.917396,
+          "bothLogsT": 168.917396
+        },
+        {
+          "scanId": "158",
+          "scanMidT": 168.804911693573,
+          "slotRowT": 168.96941,
+          "workerApplyRowT": 168.973442,
+          "bothLogsT": 168.973442
+        },
+        {
+          "scanId": "159",
+          "scanMidT": 168.87188667619228,
+          "slotRowT": 169.021036,
+          "workerApplyRowT": 169.028919,
+          "bothLogsT": 169.028919
+        },
+        {
+          "scanId": "160",
+          "scanMidT": 168.9382523689568,
+          "slotRowT": 169.087519,
+          "workerApplyRowT": 169.093376,
+          "bothLogsT": 169.093376
+        }
+      ]
+    },
+    {
+      "runId": "2026-06-15_16-00-27",
+      "slot": "top_60_0",
+      "colour": "GREEN",
+      "cameraMeasurementId": "top_60_0:440:178624915000:178626646859",
+      "requestT": 178.745342513,
+      "resultT": 178.771049802,
+      "firstDriveSampleAfterResultT": 178.774797,
+      "confirmationLoggedT": 178.906642,
+      "firstColourPublishedT": 178.906642,
+      "requestToResultMs": 25.70728899999608,
+      "resultToConfirmationMs": 135.59219800001188,
+      "resultToFirstDriveSampleMs": 3.747198000013441,
+      "cameraFrameMinusQueryMs": -1.731859,
+      "cameraExposureClockMappingQualified": false,
+      "exactCameraIdInSlotLog": false,
+      "recordedRawSlotScans": 140,
+      "matchingScansAtFirstSample": [],
+      "matchingScans50msAfterFirstSample": [],
+      "matchingScansAtConfirmationSample": [],
+      "scansAroundResult": [
+        {
+          "scanId": "283",
+          "scanMidT": 178.26679669880866,
+          "slotRowT": 178.404483,
+          "workerApplyRowT": 178.408131,
+          "bothLogsT": 178.408131
+        },
+        {
+          "scanId": "284",
+          "scanMidT": 178.3330677319467,
+          "slotRowT": 178.454148,
+          "workerApplyRowT": 178.459741,
+          "bothLogsT": 178.459741
+        },
+        {
+          "scanId": "285",
+          "scanMidT": 178.39994185233115,
+          "slotRowT": 178.540505,
+          "workerApplyRowT": 178.553063,
+          "bothLogsT": 178.553063
+        },
+        {
+          "scanId": "286",
+          "scanMidT": 178.4667851384878,
+          "slotRowT": 178.646387,
+          "workerApplyRowT": 178.651753,
+          "bothLogsT": 178.651753
+        },
+        {
+          "scanId": "287",
+          "scanMidT": 178.53297452071308,
+          "slotRowT": 178.706814,
+          "workerApplyRowT": 178.717018,
+          "bothLogsT": 178.717018
+        },
+        {
+          "scanId": "288",
+          "scanMidT": 178.5998688507974,
+          "slotRowT": 178.784073,
+          "workerApplyRowT": 178.78893,
+          "bothLogsT": 178.78893
+        },
+        {
+          "scanId": "289",
+          "scanMidT": 178.6667047124505,
+          "slotRowT": 178.869439,
+          "workerApplyRowT": 178.885039,
+          "bothLogsT": 178.885039
+        },
+        {
+          "scanId": "290",
+          "scanMidT": 178.73302754575013,
+          "slotRowT": 178.939359,
+          "workerApplyRowT": 178.943654,
+          "bothLogsT": 178.943654
+        }
+      ]
+    },
+    {
+      "runId": "2026-06-15_16-01-59",
+      "slot": "top_60_0",
+      "colour": "GREEN",
+      "cameraMeasurementId": "top_60_0:236:262956818000:262967375305",
+      "requestT": 263.121895956,
+      "resultT": 263.15377113,
+      "firstDriveSampleAfterResultT": 263.158296,
+      "confirmationLoggedT": 263.247779,
+      "firstColourPublishedT": 263.247779,
+      "requestToResultMs": 31.875173999992512,
+      "resultToConfirmationMs": 94.00786999998445,
+      "resultToFirstDriveSampleMs": 4.5248700000115605,
+      "cameraFrameMinusQueryMs": -10.557305,
+      "cameraExposureClockMappingQualified": false,
+      "exactCameraIdInSlotLog": false,
+      "recordedRawSlotScans": 139,
+      "matchingScansAtFirstSample": [],
+      "matchingScans50msAfterFirstSample": [],
+      "matchingScansAtConfirmationSample": [],
+      "scansAroundResult": [
+        {
+          "scanId": "164",
+          "scanMidT": 262.67425945961475,
+          "slotRowT": 262.777711,
+          "workerApplyRowT": 262.781853,
+          "bothLogsT": 262.781853
+        },
+        {
+          "scanId": "165",
+          "scanMidT": 262.74052989670633,
+          "slotRowT": 262.867997,
+          "workerApplyRowT": 262.878123,
+          "bothLogsT": 262.878123
+        },
+        {
+          "scanId": "166",
+          "scanMidT": 262.80679910072683,
+          "slotRowT": 263.003647,
+          "workerApplyRowT": 263.008245,
+          "bothLogsT": 263.008245
+        },
+        {
+          "scanId": "167",
+          "scanMidT": 262.873626327157,
+          "slotRowT": 263.082065,
+          "workerApplyRowT": 263.090834,
+          "bothLogsT": 263.090834
+        },
+        {
+          "scanId": "168",
+          "scanMidT": 262.94061906823515,
+          "slotRowT": 263.154964,
+          "workerApplyRowT": 263.159079,
+          "bothLogsT": 263.159079
+        },
+        {
+          "scanId": "169",
+          "scanMidT": 263.00677097404,
+          "slotRowT": 263.209313,
+          "workerApplyRowT": 263.213138,
+          "bothLogsT": 263.213138
+        },
+        {
+          "scanId": "170",
+          "scanMidT": 263.0730684790909,
+          "slotRowT": 263.295661,
+          "workerApplyRowT": 263.299148,
+          "bothLogsT": 263.299148
+        }
+      ]
+    },
+    {
+      "runId": "2026-06-15_16-10-07",
+      "slot": "left_60_100",
+      "colour": "GREEN",
+      "cameraMeasurementId": "left_60_100:153:747393938000:747390489282",
+      "requestT": 747.449787726,
+      "resultT": 747.458653817,
+      "firstDriveSampleAfterResultT": 747.47153,
+      "confirmationLoggedT": 747.572118,
+      "firstColourPublishedT": 747.572118,
+      "requestToResultMs": 8.866091000072629,
+      "resultToConfirmationMs": 113.46418300001915,
+      "resultToFirstDriveSampleMs": 12.876183000003039,
+      "cameraFrameMinusQueryMs": 3.448718,
+      "cameraExposureClockMappingQualified": false,
+      "exactCameraIdInSlotLog": false,
+      "recordedRawSlotScans": 134,
+      "matchingScansAtFirstSample": [],
+      "matchingScans50msAfterFirstSample": [
+        "129",
+        "130"
+      ],
+      "matchingScansAtConfirmationSample": [
+        "130",
+        "131"
+      ],
+      "scansAroundResult": [
+        {
+          "scanId": "123",
+          "scanMidT": 746.8899410274029,
+          "slotRowT": 747.04424,
+          "workerApplyRowT": 747.059386,
+          "bothLogsT": 747.059386
+        },
+        {
+          "scanId": "124",
+          "scanMidT": 746.9566893037558,
+          "slotRowT": 747.096099,
+          "workerApplyRowT": 747.099832,
+          "bothLogsT": 747.099832
+        },
+        {
+          "scanId": "125",
+          "scanMidT": 747.0236632879972,
+          "slotRowT": 747.151991,
+          "workerApplyRowT": 747.170421,
+          "bothLogsT": 747.170421
+        },
+        {
+          "scanId": "126",
+          "scanMidT": 747.0905602481365,
+          "slotRowT": 747.224143,
+          "workerApplyRowT": 747.229202,
+          "bothLogsT": 747.229202
+        },
+        {
+          "scanId": "127",
+          "scanMidT": 747.1568135973215,
+          "slotRowT": 747.306918,
+          "workerApplyRowT": 747.310744,
+          "bothLogsT": 747.310744
+        },
+        {
+          "scanId": "128",
+          "scanMidT": 747.2236638646722,
+          "slotRowT": 747.360553,
+          "workerApplyRowT": 747.366376,
+          "bothLogsT": 747.366376
+        },
+        {
+          "scanId": "129",
+          "scanMidT": 747.2909126561284,
+          "slotRowT": 747.421182,
+          "workerApplyRowT": 747.425965,
+          "bothLogsT": 747.425965
+        },
+        {
+          "scanId": "130",
+          "scanMidT": 747.3570998329818,
+          "slotRowT": 747.477698,
+          "workerApplyRowT": 747.480447,
+          "bothLogsT": 747.480447
+        },
+        {
+          "scanId": "131",
+          "scanMidT": 747.4236942995489,
+          "slotRowT": 747.542194,
+          "workerApplyRowT": 747.546141,
+          "bothLogsT": 747.546141
+        },
+        {
+          "scanId": "132",
+          "scanMidT": 747.4905193988383,
+          "slotRowT": 747.663172,
+          "workerApplyRowT": 747.667587,
+          "bothLogsT": 747.667587
+        }
+      ]
+    },
+    {
+      "runId": "2026-06-15_16-17-26",
+      "slot": "bottom_60_100",
+      "colour": "GREEN",
+      "cameraMeasurementId": "bottom_60_100:320:1195418253000:1195425439085",
+      "requestT": 1195.519701472,
+      "resultT": 1195.533697005,
+      "firstDriveSampleAfterResultT": 1195.558087,
+      "confirmationLoggedT": 1195.636834,
+      "firstColourPublishedT": 1195.68486,
+      "requestToResultMs": 13.995533000070282,
+      "resultToConfirmationMs": 103.13699499988616,
+      "resultToFirstDriveSampleMs": 24.38999499986494,
+      "cameraFrameMinusQueryMs": -7.186085,
+      "cameraExposureClockMappingQualified": false,
+      "exactCameraIdInSlotLog": false,
+      "recordedRawSlotScans": 125,
+      "matchingScansAtFirstSample": [
+        "219",
+        "220"
+      ],
+      "matchingScans50msAfterFirstSample": [
+        "220",
+        "221"
+      ],
+      "matchingScansAtConfirmationSample": [
+        "220",
+        "221"
+      ],
+      "scansAroundResult": [
+        {
+          "scanId": "214",
+          "scanMidT": 1194.9896438699366,
+          "slotRowT": 1195.133314,
+          "workerApplyRowT": 1195.139272,
+          "bothLogsT": 1195.139272
+        },
+        {
+          "scanId": "215",
+          "scanMidT": 1195.056515885532,
+          "slotRowT": 1195.19341,
+          "workerApplyRowT": 1195.202519,
+          "bothLogsT": 1195.202519
+        },
+        {
+          "scanId": "216",
+          "scanMidT": 1195.1233981978298,
+          "slotRowT": 1195.255867,
+          "workerApplyRowT": 1195.265814,
+          "bothLogsT": 1195.265814
+        },
+        {
+          "scanId": "217",
+          "scanMidT": 1195.1903335694374,
+          "slotRowT": 1195.356145,
+          "workerApplyRowT": 1195.370398,
+          "bothLogsT": 1195.370398
+        },
+        {
+          "scanId": "218",
+          "scanMidT": 1195.25724436903,
+          "slotRowT": 1195.438345,
+          "workerApplyRowT": 1195.444622,
+          "bothLogsT": 1195.444622
+        },
+        {
+          "scanId": "219",
+          "scanMidT": 1195.3233983386458,
+          "slotRowT": 1195.488609,
+          "workerApplyRowT": 1195.492978,
+          "bothLogsT": 1195.492978
+        },
+        {
+          "scanId": "220",
+          "scanMidT": 1195.3903278503717,
+          "slotRowT": 1195.545113,
+          "workerApplyRowT": 1195.557484,
+          "bothLogsT": 1195.557484
+        },
+        {
+          "scanId": "221",
+          "scanMidT": 1195.4571885671617,
+          "slotRowT": 1195.594691,
+          "workerApplyRowT": 1195.598837,
+          "bothLogsT": 1195.598837
+        },
+        {
+          "scanId": "222",
+          "scanMidT": 1195.5234962981344,
+          "slotRowT": 1195.664672,
+          "workerApplyRowT": 1195.668152,
+          "bothLogsT": 1195.668152
+        },
+        {
+          "scanId": "223",
+          "scanMidT": 1195.5903279539348,
+          "slotRowT": 1195.716622,
+          "workerApplyRowT": 1195.720173,
+          "bothLogsT": 1195.720173
+        }
+      ]
+    },
+    {
+      "runId": "2026-06-15_16-41-37",
+      "slot": "top_40_0",
+      "colour": "GREEN",
+      "cameraMeasurementId": "top_40_0:303:2641112784000:2641105316051",
+      "requestT": 2641.149474776,
+      "resultT": 2641.167630007,
+      "firstDriveSampleAfterResultT": 2641.177457,
+      "confirmationLoggedT": 2641.287952,
+      "firstColourPublishedT": 2641.287952,
+      "requestToResultMs": 18.15523100003702,
+      "resultToConfirmationMs": 120.32199300028878,
+      "resultToFirstDriveSampleMs": 9.826992999933282,
+      "cameraFrameMinusQueryMs": 7.467949,
+      "cameraExposureClockMappingQualified": false,
+      "exactCameraIdInSlotLog": false,
+      "recordedRawSlotScans": 137,
+      "matchingScansAtFirstSample": [
+        "170",
+        "171"
+      ],
+      "matchingScans50msAfterFirstSample": [
+        "171",
+        "172"
+      ],
+      "matchingScansAtConfirmationSample": [
+        "172",
+        "173"
+      ],
+      "scansAroundResult": [
+        {
+          "scanId": "166",
+          "scanMidT": 2640.667498929441,
+          "slotRowT": 2640.802919,
+          "workerApplyRowT": 2640.808705,
+          "bothLogsT": 2640.808705
+        },
+        {
+          "scanId": "167",
+          "scanMidT": 2640.7344289850594,
+          "slotRowT": 2640.872207,
+          "workerApplyRowT": 2640.876191,
+          "bothLogsT": 2640.876191
+        },
+        {
+          "scanId": "168",
+          "scanMidT": 2640.8013205286265,
+          "slotRowT": 2640.945234,
+          "workerApplyRowT": 2640.948965,
+          "bothLogsT": 2640.948965
+        },
+        {
+          "scanId": "169",
+          "scanMidT": 2640.867521336317,
+          "slotRowT": 2640.986609,
+          "workerApplyRowT": 2640.990656,
+          "bothLogsT": 2640.990656
+        },
+        {
+          "scanId": "170",
+          "scanMidT": 2640.9344298485817,
+          "slotRowT": 2641.054015,
+          "workerApplyRowT": 2641.057687,
+          "bothLogsT": 2641.057687
+        },
+        {
+          "scanId": "171",
+          "scanMidT": 2641.0011787172557,
+          "slotRowT": 2641.115084,
+          "workerApplyRowT": 2641.122596,
+          "bothLogsT": 2641.122596
+        },
+        {
+          "scanId": "172",
+          "scanMidT": 2641.0674805808962,
+          "slotRowT": 2641.180352,
+          "workerApplyRowT": 2641.184988,
+          "bothLogsT": 2641.184988
+        },
+        {
+          "scanId": "173",
+          "scanMidT": 2641.1344738993944,
+          "slotRowT": 2641.237402,
+          "workerApplyRowT": 2641.242336,
+          "bothLogsT": 2641.242336
+        },
+        {
+          "scanId": "174",
+          "scanMidT": 2641.2012543473543,
+          "slotRowT": 2641.30933,
+          "workerApplyRowT": 2641.312985,
+          "bothLogsT": 2641.312985
+        }
+      ]
+    },
+    {
+      "runId": "2026-06-15_16-43-19",
+      "slot": "bottom_60_100",
+      "colour": "RED",
+      "cameraMeasurementId": "bottom_60_100:673:2759632386000:2759631270655",
+      "requestT": 2759.673071159,
+      "resultT": 2759.692787348,
+      "firstDriveSampleAfterResultT": 2759.69719,
+      "confirmationLoggedT": 2759.787804,
+      "firstColourPublishedT": 2759.787804,
+      "requestToResultMs": 19.716189000064333,
+      "resultToConfirmationMs": 95.01665200014031,
+      "resultToFirstDriveSampleMs": 4.4026519999533775,
+      "cameraFrameMinusQueryMs": 1.115345,
+      "cameraExposureClockMappingQualified": false,
+      "exactCameraIdInSlotLog": false,
+      "recordedRawSlotScans": 195,
+      "matchingScansAtFirstSample": [
+        "362",
+        "363"
+      ],
+      "matchingScans50msAfterFirstSample": [
+        "363",
+        "364"
+      ],
+      "matchingScansAtConfirmationSample": [
+        "364",
+        "365"
+      ],
+      "scansAroundResult": [
+        {
+          "scanId": "358",
+          "scanMidT": 2759.1224540304543,
+          "slotRowT": 2759.293885,
+          "workerApplyRowT": 2759.297679,
+          "bothLogsT": 2759.297679
+        },
+        {
+          "scanId": "359",
+          "scanMidT": 2759.1891496870817,
+          "slotRowT": 2759.313642,
+          "workerApplyRowT": 2759.320633,
+          "bothLogsT": 2759.320633
+        },
+        {
+          "scanId": "360",
+          "scanMidT": 2759.256067836672,
+          "slotRowT": 2759.398136,
+          "workerApplyRowT": 2759.406797,
+          "bothLogsT": 2759.406797
+        },
+        {
+          "scanId": "361",
+          "scanMidT": 2759.3222597111167,
+          "slotRowT": 2759.540843,
+          "workerApplyRowT": 2759.546813,
+          "bothLogsT": 2759.546813
+        },
+        {
+          "scanId": "362",
+          "scanMidT": 2759.456013118863,
+          "slotRowT": 2759.578445,
+          "workerApplyRowT": 2759.581794,
+          "bothLogsT": 2759.581794
+        },
+        {
+          "scanId": "363",
+          "scanMidT": 2759.522896496594,
+          "slotRowT": 2759.639144,
+          "workerApplyRowT": 2759.642303,
+          "bothLogsT": 2759.642303
+        },
+        {
+          "scanId": "364",
+          "scanMidT": 2759.5898529756964,
+          "slotRowT": 2759.698526,
+          "workerApplyRowT": 2759.701563,
+          "bothLogsT": 2759.701563
+        },
+        {
+          "scanId": "365",
+          "scanMidT": 2759.656098889202,
+          "slotRowT": 2759.755466,
+          "workerApplyRowT": 2759.759279,
+          "bothLogsT": 2759.759279
+        },
+        {
+          "scanId": "366",
+          "scanMidT": 2759.722289858401,
+          "slotRowT": 2759.864415,
+          "workerApplyRowT": 2759.870852,
+          "bothLogsT": 2759.870852
+        }
+      ]
+    },
+    {
+      "runId": "2026-06-15_16-45-18",
+      "slot": "left_40_100",
+      "colour": "GREEN",
+      "cameraMeasurementId": "left_40_100:352:2861801464000:2861816645783",
+      "requestT": 2861.939314605,
+      "resultT": 2861.975619413,
+      "firstDriveSampleAfterResultT": 2861.986018,
+      "confirmationLoggedT": 2862.108713,
+      "firstColourPublishedT": 2862.108713,
+      "requestToResultMs": 36.304807999840705,
+      "resultToConfirmationMs": 133.0935870000758,
+      "resultToFirstDriveSampleMs": 10.398587000054249,
+      "cameraFrameMinusQueryMs": -15.181783,
+      "cameraExposureClockMappingQualified": false,
+      "exactCameraIdInSlotLog": false,
+      "recordedRawSlotScans": 121,
+      "matchingScansAtFirstSample": [],
+      "matchingScans50msAfterFirstSample": [],
+      "matchingScansAtConfirmationSample": [],
+      "scansAroundResult": [
+        {
+          "scanId": "182",
+          "scanMidT": 2861.45715961048,
+          "slotRowT": 2861.615234,
+          "workerApplyRowT": 2861.621524,
+          "bothLogsT": 2861.621524
+        },
+        {
+          "scanId": "183",
+          "scanMidT": 2861.5234195571543,
+          "slotRowT": 2861.688944,
+          "workerApplyRowT": 2861.695493,
+          "bothLogsT": 2861.695493
+        },
+        {
+          "scanId": "184",
+          "scanMidT": 2861.5896332059206,
+          "slotRowT": 2861.776701,
+          "workerApplyRowT": 2861.782353,
+          "bothLogsT": 2861.782353
+        },
+        {
+          "scanId": "185",
+          "scanMidT": 2861.6565258111955,
+          "slotRowT": 2861.83395,
+          "workerApplyRowT": 2861.837035,
+          "bothLogsT": 2861.837035
+        },
+        {
+          "scanId": "186",
+          "scanMidT": 2861.7233640197815,
+          "slotRowT": 2861.891673,
+          "workerApplyRowT": 2861.896914,
+          "bothLogsT": 2861.896914
+        },
+        {
+          "scanId": "187",
+          "scanMidT": 2861.789581252277,
+          "slotRowT": 2861.976941,
+          "workerApplyRowT": 2861.98078,
+          "bothLogsT": 2861.98078
+        },
+        {
+          "scanId": "188",
+          "scanMidT": 2861.8566565606893,
+          "slotRowT": 2862.05572,
+          "workerApplyRowT": 2862.061031,
+          "bothLogsT": 2862.061031
+        },
+        {
+          "scanId": "189",
+          "scanMidT": 2861.923295436442,
+          "slotRowT": 2862.143304,
+          "workerApplyRowT": 2862.149681,
+          "bothLogsT": 2862.149681
+        }
+      ]
+    },
+    {
+      "runId": "2026-06-15_16-46-48",
+      "slot": "left_40_100",
+      "colour": "GREEN",
+      "cameraMeasurementId": "left_40_100:225:2947303509000:2947298075058",
+      "requestT": 2947.37449871,
+      "resultT": 2947.419716489,
+      "firstDriveSampleAfterResultT": 2947.422957,
+      "confirmationLoggedT": 2947.524056,
+      "firstColourPublishedT": 2947.524056,
+      "requestToResultMs": 45.21777900026791,
+      "resultToConfirmationMs": 104.33951100003469,
+      "resultToFirstDriveSampleMs": 3.240511000058177,
+      "cameraFrameMinusQueryMs": 5.433942,
+      "cameraExposureClockMappingQualified": false,
+      "exactCameraIdInSlotLog": false,
+      "recordedRawSlotScans": 123,
+      "matchingScansAtFirstSample": [
+        "124",
+        "125"
+      ],
+      "matchingScans50msAfterFirstSample": [],
+      "matchingScansAtConfirmationSample": [],
+      "scansAroundResult": [
+        {
+          "scanId": "121",
+          "scanMidT": 2946.9371068496407,
+          "slotRowT": 2947.04928,
+          "workerApplyRowT": 2947.054319,
+          "bothLogsT": 2947.054319
+        },
+        {
+          "scanId": "122",
+          "scanMidT": 2947.003887342304,
+          "slotRowT": 2947.069266,
+          "workerApplyRowT": 2947.076603,
+          "bothLogsT": 2947.076603
+        },
+        {
+          "scanId": "123",
+          "scanMidT": 2947.0708094071747,
+          "slotRowT": 2947.227469,
+          "workerApplyRowT": 2947.241107,
+          "bothLogsT": 2947.241107
+        },
+        {
+          "scanId": "124",
+          "scanMidT": 2947.1370246131123,
+          "slotRowT": 2947.32345,
+          "workerApplyRowT": 2947.328696,
+          "bothLogsT": 2947.328696
+        },
+        {
+          "scanId": "125",
+          "scanMidT": 2947.270863836646,
+          "slotRowT": 2947.408784,
+          "workerApplyRowT": 2947.413634,
+          "bothLogsT": 2947.413634
+        },
+        {
+          "scanId": "126",
+          "scanMidT": 2947.3371428903342,
+          "slotRowT": 2947.494331,
+          "workerApplyRowT": 2947.516258,
+          "bothLogsT": 2947.516258
+        },
+        {
+          "scanId": "127",
+          "scanMidT": 2947.4039341639877,
+          "slotRowT": 2947.605224,
+          "workerApplyRowT": 2947.609469,
+          "bothLogsT": 2947.609469
+        }
+      ]
+    },
+    {
+      "runId": "2026-06-15_16-50-50",
+      "slot": "top_40_0",
+      "colour": "GREEN",
+      "cameraMeasurementId": "top_40_0:263:3192230372000:3192223273366",
+      "requestT": 3192.381097443,
+      "resultT": 3192.431466374,
+      "firstDriveSampleAfterResultT": 3192.435615,
+      "confirmationLoggedT": 3192.502841,
+      "firstColourPublishedT": 3192.502841,
+      "requestToResultMs": 50.36893100032103,
+      "resultToConfirmationMs": 71.37462599985156,
+      "resultToFirstDriveSampleMs": 4.148625999732758,
+      "cameraFrameMinusQueryMs": 7.098634,
+      "cameraExposureClockMappingQualified": false,
+      "exactCameraIdInSlotLog": false,
+      "recordedRawSlotScans": 155,
+      "matchingScansAtFirstSample": [],
+      "matchingScans50msAfterFirstSample": [
+        "147",
+        "148"
+      ],
+      "matchingScansAtConfirmationSample": [],
+      "scansAroundResult": [
+        {
+          "scanId": "145",
+          "scanMidT": 3191.853322705269,
+          "slotRowT": 3192.03325,
+          "workerApplyRowT": 3192.042925,
+          "bothLogsT": 3192.042925
+        },
+        {
+          "scanId": "146",
+          "scanMidT": 3191.986967707068,
+          "slotRowT": 3192.293531,
+          "workerApplyRowT": 3192.297737,
+          "bothLogsT": 3192.297737
+        },
+        {
+          "scanId": "147",
+          "scanMidT": 3192.1870565992,
+          "slotRowT": 3192.421731,
+          "workerApplyRowT": 3192.433744,
+          "bothLogsT": 3192.433744
+        },
+        {
+          "scanId": "148",
+          "scanMidT": 3192.320043010652,
+          "slotRowT": 3192.472775,
+          "workerApplyRowT": 3192.476615,
+          "bothLogsT": 3192.476615
+        },
+        {
+          "scanId": "149",
+          "scanMidT": 3192.38692763263,
+          "slotRowT": 3192.518191,
+          "workerApplyRowT": 3192.52452,
+          "bothLogsT": 3192.52452
+        },
+        {
+          "scanId": "150",
+          "scanMidT": 3192.4532389771343,
+          "slotRowT": 3192.562765,
+          "workerApplyRowT": 3192.566616,
+          "bothLogsT": 3192.566616
+        }
+      ]
+    },
+    {
+      "runId": "2026-06-15_16-50-50",
+      "slot": "right_40_0",
+      "colour": "RED",
+      "cameraMeasurementId": "right_40_0:470:3200995384000:3201010186285",
+      "requestT": 3201.117670078,
+      "resultT": 3201.136957808,
+      "firstDriveSampleAfterResultT": 3201.153166,
+      "confirmationLoggedT": 3201.244993,
+      "firstColourPublishedT": 3201.244993,
+      "requestToResultMs": 19.287729999632575,
+      "resultToConfirmationMs": 108.03519199998846,
+      "resultToFirstDriveSampleMs": 16.208192000249255,
+      "cameraFrameMinusQueryMs": -14.802285,
+      "cameraExposureClockMappingQualified": false,
+      "exactCameraIdInSlotLog": false,
+      "recordedRawSlotScans": 136,
+      "matchingScansAtFirstSample": [
+        "264",
+        "265"
+      ],
+      "matchingScans50msAfterFirstSample": [],
+      "matchingScansAtConfirmationSample": [],
+      "scansAroundResult": [
+        {
+          "scanId": "259",
+          "scanMidT": 3200.5827092211844,
+          "slotRowT": 3200.765227,
+          "workerApplyRowT": 3200.769681,
+          "bothLogsT": 3200.769681
+        },
+        {
+          "scanId": "260",
+          "scanMidT": 3200.6495049689115,
+          "slotRowT": 3200.827072,
+          "workerApplyRowT": 3200.834838,
+          "bothLogsT": 3200.834838
+        },
+        {
+          "scanId": "261",
+          "scanMidT": 3200.7166185025276,
+          "slotRowT": 3200.891144,
+          "workerApplyRowT": 3200.906735,
+          "bothLogsT": 3200.906735
+        },
+        {
+          "scanId": "262",
+          "scanMidT": 3200.7835148144663,
+          "slotRowT": 3200.95487,
+          "workerApplyRowT": 3200.959687,
+          "bothLogsT": 3200.959687
+        },
+        {
+          "scanId": "263",
+          "scanMidT": 3200.8494790364207,
+          "slotRowT": 3201.010547,
+          "workerApplyRowT": 3201.014122,
+          "bothLogsT": 3201.014122
+        },
+        {
+          "scanId": "264",
+          "scanMidT": 3200.916368709892,
+          "slotRowT": 3201.07493,
+          "workerApplyRowT": 3201.081632,
+          "bothLogsT": 3201.081632
+        },
+        {
+          "scanId": "265",
+          "scanMidT": 3200.9832225795985,
+          "slotRowT": 3201.148592,
+          "workerApplyRowT": 3201.152748,
+          "bothLogsT": 3201.152748
+        },
+        {
+          "scanId": "266",
+          "scanMidT": 3201.0500955265165,
+          "slotRowT": 3201.203318,
+          "workerApplyRowT": 3201.210662,
+          "bothLogsT": 3201.210662
+        },
+        {
+          "scanId": "267",
+          "scanMidT": 3201.1169867050053,
+          "slotRowT": 3201.247821,
+          "workerApplyRowT": 3201.253227,
+          "bothLogsT": 3201.253227
+        },
+        {
+          "scanId": "268",
+          "scanMidT": 3201.1832210775615,
+          "slotRowT": 3201.336378,
+          "workerApplyRowT": 3201.341223,
+          "bothLogsT": 3201.341223
+        }
+      ]
+    },
+    {
+      "runId": "2026-06-15_23-16-29",
+      "slot": "top_60_0",
+      "colour": "RED",
+      "cameraMeasurementId": "top_60_0:315:327040294000:327049225978",
+      "requestT": 327.223472084,
+      "resultT": 327.246328174,
+      "firstDriveSampleAfterResultT": 327.286299,
+      "confirmationLoggedT": 327.521469,
+      "firstColourPublishedT": 327.521469,
+      "requestToResultMs": 22.85609000000477,
+      "resultToConfirmationMs": 275.1408260000403,
+      "resultToFirstDriveSampleMs": 39.970826000001125,
+      "cameraFrameMinusQueryMs": -8.931978,
+      "cameraExposureClockMappingQualified": false,
+      "exactCameraIdInSlotLog": false,
+      "recordedRawSlotScans": 78,
+      "matchingScansAtFirstSample": [],
+      "matchingScans50msAfterFirstSample": [],
+      "matchingScansAtConfirmationSample": [],
+      "scansAroundResult": [
+        {
+          "scanId": "464",
+          "scanMidT": 326.6100952979326,
+          "slotRowT": 326.90936,
+          "workerApplyRowT": 326.915706,
+          "bothLogsT": 326.915706
+        },
+        {
+          "scanId": "465",
+          "scanMidT": 326.6767160874009,
+          "slotRowT": 326.960669,
+          "workerApplyRowT": 326.967253,
+          "bothLogsT": 326.967253
+        },
+        {
+          "scanId": "466",
+          "scanMidT": 326.80920820870995,
+          "slotRowT": 327.056958,
+          "workerApplyRowT": 327.061738,
+          "bothLogsT": 327.061738
+        },
+        {
+          "scanId": "467",
+          "scanMidT": 326.87616322004794,
+          "slotRowT": 327.176481,
+          "workerApplyRowT": 327.180449,
+          "bothLogsT": 327.180449
+        },
+        {
+          "scanId": "468",
+          "scanMidT": 327.0093589183092,
+          "slotRowT": 327.297454,
+          "workerApplyRowT": 327.305425,
+          "bothLogsT": 327.305425
+        },
+        {
+          "scanId": "469",
+          "scanMidT": 327.0760560091734,
+          "slotRowT": 327.387029,
+          "workerApplyRowT": 327.390784,
+          "bothLogsT": 327.390784
+        },
+        {
+          "scanId": "470",
+          "scanMidT": 327.14293343016504,
+          "slotRowT": 327.524977,
+          "workerApplyRowT": 327.529995,
+          "bothLogsT": 327.529995
+        },
+        {
+          "scanId": "471",
+          "scanMidT": 327.2770599704385,
+          "slotRowT": 327.592391,
+          "workerApplyRowT": 327.597495,
+          "bothLogsT": 327.597495
+        }
+      ]
+    },
+    {
+      "runId": "2026-06-15_23-21-57",
+      "slot": "top_60_0",
+      "colour": "RED",
+      "cameraMeasurementId": "top_60_0:348:639314285000:639311552570",
+      "requestT": 639.405997874,
+      "resultT": 639.419759429,
+      "firstDriveSampleAfterResultT": 639.421501,
+      "confirmationLoggedT": 639.531572,
+      "firstColourPublishedT": 639.531572,
+      "requestToResultMs": 13.761554999973669,
+      "resultToConfirmationMs": 111.8125709999731,
+      "resultToFirstDriveSampleMs": 1.7415710000250328,
+      "cameraFrameMinusQueryMs": 2.73243,
+      "cameraExposureClockMappingQualified": false,
+      "exactCameraIdInSlotLog": false,
+      "recordedRawSlotScans": 77,
+      "matchingScansAtFirstSample": [],
+      "matchingScans50msAfterFirstSample": [],
+      "matchingScansAtConfirmationSample": [],
+      "scansAroundResult": [
+        {
+          "scanId": "271",
+          "scanMidT": 638.8725069854557,
+          "slotRowT": 639.05812,
+          "workerApplyRowT": 639.063042,
+          "bothLogsT": 639.063042
+        },
+        {
+          "scanId": "272",
+          "scanMidT": 638.9392715189755,
+          "slotRowT": 639.112687,
+          "workerApplyRowT": 639.117629,
+          "bothLogsT": 639.117629
+        },
+        {
+          "scanId": "273",
+          "scanMidT": 639.0063004586995,
+          "slotRowT": 639.1864,
+          "workerApplyRowT": 639.18882,
+          "bothLogsT": 639.18882
+        },
+        {
+          "scanId": "274",
+          "scanMidT": 639.0726412218213,
+          "slotRowT": 639.255022,
+          "workerApplyRowT": 639.261785,
+          "bothLogsT": 639.261785
+        },
+        {
+          "scanId": "275",
+          "scanMidT": 639.1386104282141,
+          "slotRowT": 639.311259,
+          "workerApplyRowT": 639.315982,
+          "bothLogsT": 639.315982
+        },
+        {
+          "scanId": "276",
+          "scanMidT": 639.2055588346124,
+          "slotRowT": 639.372922,
+          "workerApplyRowT": 639.379458,
+          "bothLogsT": 639.379458
+        },
+        {
+          "scanId": "277",
+          "scanMidT": 639.2726033125222,
+          "slotRowT": 639.448786,
+          "workerApplyRowT": 639.453044,
+          "bothLogsT": 639.453044
+        },
+        {
+          "scanId": "278",
+          "scanMidT": 639.3386949505806,
+          "slotRowT": 639.50589,
+          "workerApplyRowT": 639.511569,
+          "bothLogsT": 639.511569
+        },
+        {
+          "scanId": "279",
+          "scanMidT": 639.4054679554105,
+          "slotRowT": 639.583479,
+          "workerApplyRowT": 639.58932,
+          "bothLogsT": 639.58932
+        }
+      ]
+    }
+  ]
+}

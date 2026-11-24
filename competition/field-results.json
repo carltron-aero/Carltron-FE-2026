@@ -1,0 +1,194 @@
+{
+  "batch": "clean-20261122T070553-d3f9f",
+  "analysis_sha256": "1b1a053f3969a12b897c1d99c606746c7c3a4bdce97e7cb477ed5ef82897a401",
+  "clean": {
+    "settings": {
+      "added_workload": false,
+      "image_hz": 0,
+      "dual_depth_hz": 0,
+      "lap_ceiling_mps": 0.9,
+      "physical_outputs": true,
+      "encoder": false,
+      "watchdog_ms": 60,
+      "navigation_source": "bay-green",
+      "onboard_perception": true,
+      "external_tracking": false,
+      "external_probes": false,
+      "camera_recording": false,
+      "raw_capture": false
+    },
+    "mission_s": 46.23965585199949,
+    "lap_s": 31.304864443000042,
+    "observed_gate_times_s": [
+      14.94055483199918,
+      25.740492535000158,
+      36.63056295199931
+    ],
+    "plan_age_ms": {
+      "n": 347,
+      "median": 10.015595000368194,
+      "p90": 17.657059600605862,
+      "p95": 20.106185999429727,
+      "p99": 23.62838018045295,
+      "maximum": 27.721194999685395,
+      "at_or_above": {
+        "30": 0,
+        "40": 0,
+        "80": 0
+      }
+    },
+    "fast_control_tick_interval_ms": {
+      "n": 3117,
+      "median": 9.999724999943282,
+      "p90": 10.340810399793554,
+      "p95": 10.683456000697333,
+      "p99": 11.338476120436098,
+      "maximum": 12.33435199901578,
+      "at_or_above": {
+        "20": 0,
+        "30": 0,
+        "40": 0
+      }
+    },
+    "lap_map_age_ms": {
+      "n": 3117,
+      "median": 88.77524510353396,
+      "p90": 115.55548209471453,
+      "p95": 119.01199097883364,
+      "p99": 122.7572947612498,
+      "maximum": 133.2066523937101,
+      "at_or_above": {
+        "180": 0,
+        "200": 0,
+        "300": 0
+      }
+    },
+    "scan_receipt_to_apply_ms": {
+      "n": 470,
+      "median": 21.055079000689148,
+      "p90": 24.772203099018952,
+      "p95": 25.72792160053723,
+      "p99": 27.010080640120577,
+      "maximum": 27.643732999422355,
+      "at_or_above": {}
+    },
+    "watchdog_expired_ticks": 0,
+    "lap_localization_coast_ticks": 0,
+    "lap_output_modes": {
+      "drive_brake": 3131
+    },
+    "full_target_onboard_speed_mps": {
+      "n": 410,
+      "median": 0.6448046277170424,
+      "p90": 0.6630045437715583,
+      "p95": 0.6694745137946657,
+      "p99": 0.6792562527433117,
+      "maximum": 0.693532378703168,
+      "at_or_above": {}
+    },
+    "full_target_at_duty_ceiling": {
+      "n": 1794,
+      "at_ceiling": 1770
+    },
+    "completion": {
+      "stationary_qualified": false,
+      "parked": true
+    },
+    "record_id": "2026-11-22_07-05-55"
+  },
+  "loaded": {
+    "settings": {
+      "added_workload": true,
+      "image_hz": 37.5,
+      "dual_depth_hz": 25,
+      "lap_ceiling_mps": 0.9,
+      "physical_outputs": true,
+      "encoder": false,
+      "watchdog_ms": 60,
+      "navigation_source": "bay-green",
+      "onboard_perception": true,
+      "external_tracking": false,
+      "external_probes": false,
+      "camera_recording": false,
+      "raw_capture": false
+    },
+    "mission_s": 47.01000039700011,
+    "lap_s": 31.365385314000378,
+    "observed_gate_times_s": [
+      15.120714618999045,
+      26.011094808000053,
+      36.81198909900013
+    ],
+    "plan_age_ms": {
+      "n": 348,
+      "median": 10.944883500087599,
+      "p90": 19.932167200022377,
+      "p95": 21.159388350224617,
+      "p99": 27.69082322009126,
+      "maximum": 30.070970999076962,
+      "at_or_above": {
+        "30": 1,
+        "40": 0,
+        "80": 0
+      }
+    },
+    "fast_control_tick_interval_ms": {
+      "n": 3132,
+      "median": 9.99928999954136,
+      "p90": 10.50480889971368,
+      "p95": 10.732077849388588,
+      "p99": 11.357909770158585,
+      "maximum": 16.68383099968196,
+      "at_or_above": {
+        "20": 0,
+        "30": 0,
+        "40": 0
+      }
+    },
+    "lap_map_age_ms": {
+      "n": 3132,
+      "median": 90.81244795925159,
+      "p90": 117.59058586103492,
+      "p95": 121.81292642189874,
+      "p99": 128.30016717955004,
+      "maximum": 138.2477187744371,
+      "at_or_above": {
+        "180": 0,
+        "200": 0,
+        "300": 0
+      }
+    },
+    "scan_receipt_to_apply_ms": {
+      "n": 471,
+      "median": 23.357530999419396,
+      "p90": 29.129071999705047,
+      "p95": 30.285116999948514,
+      "p99": 33.17208740008937,
+      "maximum": 40.05513999982213,
+      "at_or_above": {}
+    },
+    "watchdog_expired_ticks": 0,
+    "lap_localization_coast_ticks": 0,
+    "lap_output_modes": {
+      "drive_brake": 3137
+    },
+    "full_target_onboard_speed_mps": {
+      "n": 412,
+      "median": 0.639246372014609,
+      "p90": 0.6566187246529981,
+      "p95": 0.6632293925652698,
+      "p99": 0.6705777093311314,
+      "maximum": 0.6804947817398318,
+      "at_or_above": {}
+    },
+    "full_target_at_duty_ceiling": {
+      "n": 1803,
+      "at_ceiling": 1781
+    },
+    "completion": {
+      "stationary_qualified": false,
+      "parked": true
+    },
+    "record_id": "2026-11-22_07-06-55"
+  }
+}

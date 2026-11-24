@@ -1,0 +1,77 @@
+{
+  "clock_description": "Onboard monotonic seconds. Subtract moving_request from confirmed_rest for total driving time. This excludes stationary startup qualification.",
+  "optical_description": "Camera 2 estimated the minimum body gaps on settled laps using field landmarks measured in the image and the car's body outline.",
+  "runs": [
+    {
+      "run": "f0d92",
+      "drive_source": "gyro and LiDAR",
+      "physical_inner_wall_m": 1.4,
+      "target_speed_mps": 1.35,
+      "nominal_turn_radius_m": 0.5,
+      "clock": {
+        "moving_request": 703.17886378,
+        "lap_gates": [
+          709.018161165,
+          714.309496628,
+          719.758121301
+        ],
+        "finish_brake": 719.758121301,
+        "confirmed_rest": 720.15068184
+      },
+      "finish_confirmed": true,
+      "moving_lidar_fit_rejections": [],
+      "fast_steering_checks_using_floor_odometry_bridge": 0,
+      "peak_sweep_age_at_fast_steering_ms": 146.86963995018232,
+      "optical_settled_laps": {
+        "poses": 281,
+        "minimum_inner_gap_mm": 61.6,
+        "minimum_outer_gap_mm": 189.6,
+        "largest_fixed_tag_holdout_rms_mm": 12.368372702484562
+      },
+      "source_files": {
+        "completion.json": "ef1293fdbd916e855a3a72df4d67f06b38aa39641df267f4c77283c3ba9136b0",
+        "drive_debug_commands.csv": "a8adf6934c3d4c8ca129dcc68f9eae4c0e7cf7da059add6666ea977fc549662b",
+        "localization-owner.json": "637d9d8101e6c0ce849e0c824b63ad8f30bc8c331422104e117077b1bff70eb3",
+        "f0d92-corner-kinematics.json": "b7ecc3fa46c14e6588168a8d6768523a6507dbefa34f93657e0f2582506f3e0c"
+      }
+    },
+    {
+      "run": "ba288",
+      "drive_source": "floor odometry and LiDAR",
+      "physical_inner_wall_m": 1.4,
+      "target_speed_mps": 1.24,
+      "nominal_turn_radius_m": 0.5,
+      "clock": {
+        "moving_request": 3700.32130743,
+        "lap_gates": [
+          3706.815967572,
+          3712.50058099,
+          3718.277724971
+        ],
+        "finish_brake": 3718.277724971,
+        "confirmed_rest": 3718.634123532
+      },
+      "finish_confirmed": true,
+      "moving_lidar_fit_rejections": [
+        {
+          "timestamp_s": 3714.927819639,
+          "residual_mm": 18.122885213076323
+        }
+      ],
+      "fast_steering_checks_using_floor_odometry_bridge": 6,
+      "peak_sweep_age_at_fast_steering_ms": 195.5899790791591,
+      "optical_settled_laps": {
+        "poses": 310,
+        "minimum_inner_gap_mm": 46.5,
+        "minimum_outer_gap_mm": 215.0,
+        "largest_fixed_tag_holdout_rms_mm": 13.69035378576952
+      },
+      "source_files": {
+        "completion.json": "059b21d55e3e928ebddb687bc92b323f6346d911e6e9568ff2ec1924dfda26ff",
+        "drive_debug_commands.csv": "df996e16d875634a5f55d386fa950cb43a2ba25f3eb4bd511622abd458f9b9c1",
+        "localization-owner.json": "1295c65cdb333e200ee95709e48984c2a723d891fbfd107eeae414ec38dccd38",
+        "ba288-corner-kinematics.json": "d17d40cd5445fc330ef7acd312786fc3e8ee4716f84cbfd6bfeb18016da2957f"
+      }
+    }
+  ]
+}

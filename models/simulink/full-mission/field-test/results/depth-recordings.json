@@ -1,0 +1,100 @@
+{
+  "sessions": [
+    {
+      "id": "20261117T192240Z_7fbde4ce",
+      "role": "development",
+      "frames": 634,
+      "sha256": "ec7fd8e1fe55e7c30805a2d71f52f4d93e27a95b955642963d1eed61ab870612",
+      "fps": 15.321,
+      "medianIntervalMs": 65.251,
+      "p95IntervalMs": 66.594,
+      "maximumIntervalMs": 67.905,
+      "intervalsOver100ms": 0,
+      "medianFrameValid": 0.6265,
+      "p10FrameValid": 0.56625
+    },
+    {
+      "id": "20261117T193818Z_104be841",
+      "role": "development",
+      "frames": 712,
+      "sha256": "552b9bbd8cb716461e1b9131a52ddce43764a74f0d375395ec0b54208231341a",
+      "fps": 15.142,
+      "medianIntervalMs": 65.937,
+      "p95IntervalMs": 66.999,
+      "maximumIntervalMs": 207.12,
+      "intervalsOver100ms": 3,
+      "medianFrameValid": 0.3329,
+      "p10FrameValid": 0.26723
+    },
+    {
+      "id": "20261117T195832Z_0707d7b6",
+      "role": "development",
+      "frames": 610,
+      "sha256": "73484f5e1fe7a2cf6748a6ff567f21245025159d764cf1ab87e8e11ed6d4a249",
+      "fps": 15.201,
+      "medianIntervalMs": 65.874,
+      "p95IntervalMs": 66.895,
+      "maximumIntervalMs": 137.033,
+      "intervalsOver100ms": 1,
+      "medianFrameValid": 0.329,
+      "p10FrameValid": 0.28749
+    },
+    {
+      "id": "20261118T002043Z_fb9ddb8b",
+      "role": "held out",
+      "frames": 306,
+      "sha256": "d8900c5fd13fa6b68c2638f599e2d02db85a350a6cc4801badc7ad16e6672471",
+      "fps": 15.385,
+      "medianIntervalMs": 65.888,
+      "p95IntervalMs": 67.428,
+      "maximumIntervalMs": 138.602,
+      "intervalsOver100ms": 10,
+      "medianFrameValid": 0.3068,
+      "p10FrameValid": 0.274
+    },
+    {
+      "id": "20261118T022739Z_41e87cb7",
+      "role": "held out",
+      "frames": 61,
+      "sha256": "f3cdc0e358d60524676c15065bb1f6cadbd1a84c45846a0295dfed185fb0238b",
+      "fps": 6.652,
+      "medianIntervalMs": 65.299,
+      "p95IntervalMs": 66.788,
+      "maximumIntervalMs": 2635.979,
+      "intervalsOver100ms": 2,
+      "medianFrameValid": 0.4008,
+      "p10FrameValid": 0.2922
+    },
+    {
+      "id": "20261121T042948Z_ce38081d",
+      "role": "held out",
+      "frames": 915,
+      "sha256": "8a9f2dedeccaf414a87c6867c9ca1e187e75ecc8bf3fb58564031bd82a85e923",
+      "fps": 17.053,
+      "medianIntervalMs": 58.672,
+      "p95IntervalMs": 62.247,
+      "maximumIntervalMs": 73.023,
+      "intervalsOver100ms": 0,
+      "medianFrameValid": 0.4068,
+      "p10FrameValid": 0.22194
+    }
+  ],
+  "totalFrames": 3238,
+  "developmentFrames": 1956,
+  "heldOutFrames": 1282,
+  "timingBasis": "USB packet arrival. Optical exposure time and mounted extrinsics were not established by the archive.",
+  "examples": {
+    "two-pillars": {
+      "frames": 15,
+      "medianValidFraction": 0.2646
+    },
+    "floor-dominated": {
+      "frames": 78,
+      "medianValidFraction": 0.3952
+    },
+    "obstacles-visible": {
+      "frames": 76,
+      "medianValidFraction": 0.27635
+    }
+  }
+}

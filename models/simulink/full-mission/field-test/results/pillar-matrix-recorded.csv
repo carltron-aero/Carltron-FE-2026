@@ -1,0 +1,75 @@
+Case,Target,DetectedSweeps,MaxInjectedBeams,AcceptedVotes,PassSide,DecisionS,Outcome
+recorded,,0,0,0,,NaN,no lidar detection
+stale_green,GREEN,12,90,0,,NaN,undecided
+red_reference_full_normal,RED,12,90,12,right_outer,7.5052,correct side
+red_reference_full_late_camera,RED,12,90,12,,NaN,undecided
+red_reference_full_late_both,RED,6,90,6,,NaN,undecided
+red_reference_limited_normal,RED,9,8,9,,NaN,undecided
+red_reference_limited_late_camera,RED,9,8,9,,NaN,undecided
+red_reference_limited_late_both,RED,3,8,3,,NaN,undecided
+red_reference_few_normal,RED,0,3,0,,NaN,no lidar detection
+red_reference_few_late_camera,RED,0,3,0,,NaN,no lidar detection
+red_reference_few_late_both,RED,0,3,0,,NaN,no lidar detection
+red_dark_matte_full_normal,RED,12,90,12,right_outer,7.5052,correct side
+red_dark_matte_full_late_camera,RED,12,90,12,,NaN,undecided
+red_dark_matte_full_late_both,RED,6,90,6,,NaN,undecided
+red_dark_matte_limited_normal,RED,9,8,9,,NaN,undecided
+red_dark_matte_limited_late_camera,RED,9,8,9,,NaN,undecided
+red_dark_matte_limited_late_both,RED,3,8,3,,NaN,undecided
+red_dark_matte_few_normal,RED,0,3,0,,NaN,no lidar detection
+red_dark_matte_few_late_camera,RED,0,3,0,,NaN,no lidar detection
+red_dark_matte_few_late_both,RED,0,3,0,,NaN,no lidar detection
+red_glare_full_normal,RED,12,90,12,right_outer,7.5052,correct side
+red_glare_full_late_camera,RED,12,90,12,,NaN,undecided
+red_glare_full_late_both,RED,6,90,6,,NaN,undecided
+red_glare_limited_normal,RED,9,8,9,,NaN,undecided
+red_glare_limited_late_camera,RED,9,8,9,,NaN,undecided
+red_glare_limited_late_both,RED,3,8,3,,NaN,undecided
+red_glare_few_normal,RED,0,3,0,,NaN,no lidar detection
+red_glare_few_late_camera,RED,0,3,0,,NaN,no lidar detection
+red_glare_few_late_both,RED,0,3,0,,NaN,no lidar detection
+red_off_colour_full_normal,RED,12,90,12,right_outer,7.5052,correct side
+red_off_colour_full_late_camera,RED,12,90,12,,NaN,undecided
+red_off_colour_full_late_both,RED,6,90,6,,NaN,undecided
+red_off_colour_limited_normal,RED,9,8,9,,NaN,undecided
+red_off_colour_limited_late_camera,RED,9,8,9,,NaN,undecided
+red_off_colour_limited_late_both,RED,3,8,3,,NaN,undecided
+red_off_colour_few_normal,RED,0,3,0,,NaN,no lidar detection
+red_off_colour_few_late_camera,RED,0,3,0,,NaN,no lidar detection
+red_off_colour_few_late_both,RED,0,3,0,,NaN,no lidar detection
+green_reference_full_normal,GREEN,12,90,12,left_inner,7.5052,correct side
+green_reference_full_late_camera,GREEN,12,90,12,,NaN,undecided
+green_reference_full_late_both,GREEN,6,90,6,,NaN,undecided
+green_reference_limited_normal,GREEN,9,8,9,,NaN,undecided
+green_reference_limited_late_camera,GREEN,9,8,9,,NaN,undecided
+green_reference_limited_late_both,GREEN,3,8,3,,NaN,undecided
+green_reference_few_normal,GREEN,0,3,0,,NaN,no lidar detection
+green_reference_few_late_camera,GREEN,0,3,0,,NaN,no lidar detection
+green_reference_few_late_both,GREEN,0,3,0,,NaN,no lidar detection
+green_dark_matte_full_normal,GREEN,12,90,12,left_inner,7.5052,correct side
+green_dark_matte_full_late_camera,GREEN,12,90,12,,NaN,undecided
+green_dark_matte_full_late_both,GREEN,6,90,6,,NaN,undecided
+green_dark_matte_limited_normal,GREEN,9,8,9,,NaN,undecided
+green_dark_matte_limited_late_camera,GREEN,9,8,9,,NaN,undecided
+green_dark_matte_limited_late_both,GREEN,3,8,3,,NaN,undecided
+green_dark_matte_few_normal,GREEN,0,3,0,,NaN,no lidar detection
+green_dark_matte_few_late_camera,GREEN,0,3,0,,NaN,no lidar detection
+green_dark_matte_few_late_both,GREEN,0,3,0,,NaN,no lidar detection
+green_glare_full_normal,GREEN,12,90,12,left_inner,7.5052,correct side
+green_glare_full_late_camera,GREEN,12,90,12,,NaN,undecided
+green_glare_full_late_both,GREEN,6,90,6,,NaN,undecided
+green_glare_limited_normal,GREEN,9,8,9,,NaN,undecided
+green_glare_limited_late_camera,GREEN,9,8,9,,NaN,undecided
+green_glare_limited_late_both,GREEN,3,8,3,,NaN,undecided
+green_glare_few_normal,GREEN,0,3,0,,NaN,no lidar detection
+green_glare_few_late_camera,GREEN,0,3,0,,NaN,no lidar detection
+green_glare_few_late_both,GREEN,0,3,0,,NaN,no lidar detection
+green_off_colour_full_normal,GREEN,12,90,12,left_inner,7.5052,correct side
+green_off_colour_full_late_camera,GREEN,12,90,12,,NaN,undecided
+green_off_colour_full_late_both,GREEN,6,90,6,,NaN,undecided
+green_off_colour_limited_normal,GREEN,9,8,9,,NaN,undecided
+green_off_colour_limited_late_camera,GREEN,9,8,9,,NaN,undecided
+green_off_colour_limited_late_both,GREEN,3,8,3,,NaN,undecided
+green_off_colour_few_normal,GREEN,0,3,0,,NaN,no lidar detection
+green_off_colour_few_late_camera,GREEN,0,3,0,,NaN,no lidar detection
+green_off_colour_few_late_both,GREEN,0,3,0,,NaN,no lidar detection

@@ -1,0 +1,68 @@
+{
+  "format_version": 1,
+  "vehicle_build": "7c3d2e3b",
+  "source_summary_sha256": {
+    "otos-process-stationary-comparison.json": "84e079b94fc3c8d8457c9530dff671a6b4af8cecbd82064b5ee871c39b072dfc",
+    "otos-process-field-3dac5.json": "c1dc718adeda4862cbfb1c9fe6762e44aa547416bd35af9d791422a2a648f5ed"
+  },
+  "stationary": {
+    "conditions": "Same Pi boot, drive disabled, with LiDAR and onboard and field cameras recording.",
+    "reader_thread": {
+      "run": "876f1",
+      "reader_cycles": 2220,
+      "read_rate_hz": 149.22686745581666,
+      "read_intervals_ms": {
+        "median": 6.6722,
+        "p95": 9.0804,
+        "p99": 10.8895,
+        "max": 32.1795
+      },
+      "read_to_pose_ms": {
+        "median": 0.1607,
+        "p95": 0.2606,
+        "p99": 0.338,
+        "max": 2.2185
+      }
+    },
+    "reader_process": {
+      "run": "76da9",
+      "reader_cycles": 2197,
+      "read_rate_hz": 149.9980348720563,
+      "read_intervals_ms": {
+        "median": 6.6619,
+        "p95": 6.8991,
+        "p99": 7.3797,
+        "max": 9.9339
+      },
+      "read_to_pose_ms": {
+        "median": 0.5857,
+        "p95": 3.7165,
+        "p99": 6.2232,
+        "max": 30.1319
+      }
+    }
+  },
+  "driven_dedicated_reader": {
+    "conditions": "Counterclockwise bay-green course, 0.70 m/s request, browser hold-to-drive control.",
+    "steering_measurement": "From the matched floor sensor read completion to successful steering PWM write completion.",
+    "run": "international-west50-20261119T214600-3dac5",
+    "navigation_s": 36.452823609000006,
+    "full_laps": 0,
+    "reader_rate_hz": 150.00022098624143,
+    "received_rate_hz": 138.28445468641974,
+    "transport_drops": 427,
+    "read_to_parent_ms": {
+      "median": 77.91653900005713,
+      "p95": 106.52745300001243,
+      "p99": 139.9768530000075,
+      "max": 168.08761300001152
+    },
+    "matched_steering_calls": 460,
+    "read_to_steering_pwm_ms": {
+      "median": 94.68973400004188,
+      "p95": 117.39917415006289,
+      "p99": 125.57118121000256,
+      "max": 152.0164119999663
+    }
+  }
+}

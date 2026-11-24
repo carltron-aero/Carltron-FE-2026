@@ -1,0 +1,7 @@
+# Colour registration on the car
+
+The isolated Pi build runs the bearing reader and the projected-face reader on the same camera exposure. [`lower_face_pixels`](matrix_colour_association.py) takes the cluster and the car's pose at the LiDAR sweep, maps seven columns on the lower face into the exposure pose, and projects them with the calibrated [camera model](virtual_pillar_optics.py). [`registered_label`](matrix_colour_association.py) reports red or green when at least four columns support that colour. Each column needs agreement at two of its three sampled heights.
+
+The scene renderer uses the reveal setting when it prepares the camera pixels. The registration and colour functions receive the cluster, exposure pose, calibration and sampled pixels. The planner receives the selected colour through its usual vote window. In the reference mode the existing bearing label supplies that input. In the registered mode the projected-face label supplies it, including an unclassified result when the face has insufficient support.
+
+The two Python files are from the recorded test build. The [source manifest](source-manifest.json) gives their hashes and the scenario settings. The extract contains the projection, rendering and classification functions. The live test harness depends on the Pi's camera, LiDAR, tracking and startup services. The [MATLAB audit](../../../REPRODUCE.md#verify-the-moving-car-result) uses the recorded inputs to verify the resulting decisions and crossings offline. [Measured results](../SIGHTLINE.md#paired-colour-readings-on-the-moving-car)

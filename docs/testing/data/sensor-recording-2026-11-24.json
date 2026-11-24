@@ -1,0 +1,83 @@
+{
+  "run_id": "299a8",
+  "recorded_local": "2026-11-24T01:40:34+0100",
+  "scope": "Physical bay-to-bay rehearsal with software-defined signs and bay boundaries. The depth recorder used the right SEN0581. This is a data-delivery check.",
+  "first_authorised_drive_to_park": {
+    "duration_s": 35.44121628000016,
+    "otos_reads": 5314,
+    "lidar_ros_sweeps": 532,
+    "saved_camera_frames": 532,
+    "max_camera_acquisition_gap_ms": 66.74399999997149
+  },
+  "observation_holds": [
+    {
+      "section": "bottom",
+      "verified_rest_s": 0.5067519740000535,
+      "full_size_camera_frames_acquired_at_rest": 8,
+      "depth_packets_arrived_at_rest": 9
+    },
+    {
+      "section": "left",
+      "verified_rest_s": 0.5000324259999616,
+      "full_size_camera_frames_acquired_at_rest": 7,
+      "depth_packets_arrived_at_rest": 9
+    },
+    {
+      "section": "top",
+      "verified_rest_s": 0.5001186179999877,
+      "full_size_camera_frames_acquired_at_rest": 7,
+      "depth_packets_arrived_at_rest": 9
+    },
+    {
+      "section": "right",
+      "verified_rest_s": 0.5065367950001018,
+      "full_size_camera_frames_acquired_at_rest": 8,
+      "depth_packets_arrived_at_rest": 9
+    }
+  ],
+  "complete_capture": {
+    "camera_frames_by_size_px": {
+      "512x512": 730,
+      "1100x1100": 38
+    },
+    "camera_hz": 15.002848193905479,
+    "native_recorder_reported_drops": 0,
+    "depth_frame_id_discontinuities": 57,
+    "depth_invalid_packets": 0,
+    "archived_source_files_verified": 83,
+    "source_archive_sha256": "c3f7da48316d10d21d70dcc29baa1bc2bd5e18d9210fbc1183871dcfaff99fdb"
+  },
+  "source_sha256": {
+    "recording-timing.json": "4c909258923f27919b7d3296f1b264ce3ac1835bf5f859a40bc5cd81705509b3",
+    "recording-verification.json": "c8b9f2242274320eaee1894b79234c4440fd885aec0c190d1072240bfa4de524",
+    "run-analysis.json": "04210b755d408a22a67ac9f9c69950b01e9e67df93c5b6147205b921b1081b4c",
+    "run_manifest.json": "1335aae82fc94c2e2f5cddb10f01a24137be10b445e1c976a9a089c89d229d82"
+  },
+  "follow_up_e9e52": {
+    "scope": "Complete acquisition in a physical clockwise rehearsal with virtual signs and bay dividers. External tracking integration was disabled. The native sensor recording extends beyond the movement interval.",
+    "camera_frames_saved": 1537,
+    "camera_hz": 30.005695221604743,
+    "camera_frames_by_size_px": {
+      "512x512": 1342,
+      "1100x1100": 195
+    },
+    "camera_source_sequence_gaps": [],
+    "otos_reads": 5595,
+    "lidar_ros_sweeps": 613,
+    "raw_recorder_reported_drops": 0,
+    "depth_packets_saved_by_hold": {
+      "bottom": 30,
+      "left": 30,
+      "top": 30,
+      "right": 29
+    },
+    "depth_host_delivery_hz": 17.970579488085356,
+    "depth_sequence_discontinuities": 57,
+    "depth_invalid_packets": 0,
+    "full_size_and_depth_window_padding_s": 0.5,
+    "source_sha256": {
+      "settings.json": "649245a72576ccd8bb347b4c5a9ec7b6fad92b1d753c1f0b7122f6b300b5ed7f",
+      "recording-verification.json": "c81738550aa56e601302cc09de98be858ff03d71c28b575c74b9f0277e10eebb"
+    }
+  }
+}

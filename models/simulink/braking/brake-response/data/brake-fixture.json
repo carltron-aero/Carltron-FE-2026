@@ -1,0 +1,1367 @@
+{
+  "format": "carltron-full-brake-response-v1",
+  "auditSha256": "e1b2d875f4d5a70906d576fce92179ef7df9fc12ddffa03adc1981af14a23325",
+  "samplesSha256": "4e09c604fe1b3ec5cb43714b1147611e8e6f93c99a1b97cf1797ee7d55055403",
+  "brakeHeldAtLeastMs": 120,
+  "minStartMps": 0.12,
+  "maxStartMps": 0.7,
+  "maxAbsSteering": 0.16,
+  "maxOtosReadGapMs": 20,
+  "observations": [
+    {
+      "id": 1,
+      "campaign": "parking-precision-028b204239c1",
+      "cycle": 1,
+      "restart": 0,
+      "split": "evaluation",
+      "writeTimeS": 1739.895478623,
+      "startMps": 0.1831397198706654,
+      "priorDuty": 0.09736
+    },
+    {
+      "id": 2,
+      "campaign": "parking-precision-028b204239c1",
+      "cycle": 2,
+      "restart": 0,
+      "split": "evaluation",
+      "writeTimeS": 1781.657684745,
+      "startMps": 0.18141132560762768,
+      "priorDuty": 0.09743999999999997
+    },
+    {
+      "id": 3,
+      "campaign": "parking-precision-028b204239c1",
+      "cycle": 3,
+      "restart": 0,
+      "split": "evaluation",
+      "writeTimeS": 1823.097995725,
+      "startMps": 0.18291373315852805,
+      "priorDuty": 0.09997999999999996
+    },
+    {
+      "id": 4,
+      "campaign": "parking-precision-14f362dd3be4",
+      "cycle": 1,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 4422.915215545,
+      "startMps": 0.167542132584393,
+      "priorDuty": 0.10709999999999997
+    },
+    {
+      "id": 5,
+      "campaign": "parking-precision-17be6a777c51",
+      "cycle": 1,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 2489.348615173,
+      "startMps": 0.18603009671122364,
+      "priorDuty": 0.10133999999999999
+    },
+    {
+      "id": 6,
+      "campaign": "parking-precision-17be6a777c51",
+      "cycle": 2,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 2527.061716115,
+      "startMps": 0.18837623663385428,
+      "priorDuty": 0.10370000000000001
+    },
+    {
+      "id": 7,
+      "campaign": "parking-precision-17be6a777c51",
+      "cycle": 3,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 2566.163054451,
+      "startMps": 0.18875711604775305,
+      "priorDuty": 0.10094000000000003
+    },
+    {
+      "id": 8,
+      "campaign": "parking-precision-19a0f70271e4",
+      "cycle": 1,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 9488.967463574,
+      "startMps": 0.15094475403026936,
+      "priorDuty": 0.11497999999999997
+    },
+    {
+      "id": 9,
+      "campaign": "parking-precision-213bafd3a830",
+      "cycle": 2,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 11804.804976321,
+      "startMps": 0.15124316224349052,
+      "priorDuty": 0.12024000000000001
+    },
+    {
+      "id": 10,
+      "campaign": "parking-precision-26684daf8e6e",
+      "cycle": 1,
+      "restart": 0,
+      "split": "evaluation",
+      "writeTimeS": 8387.967169276,
+      "startMps": 0.16975674112462635,
+      "priorDuty": 0.19294
+    },
+    {
+      "id": 11,
+      "campaign": "parking-precision-26684daf8e6e",
+      "cycle": 2,
+      "restart": 0,
+      "split": "evaluation",
+      "writeTimeS": 8433.078378079,
+      "startMps": 0.1540773049978641,
+      "priorDuty": 0.0887
+    },
+    {
+      "id": 12,
+      "campaign": "parking-precision-26684daf8e6e",
+      "cycle": 4,
+      "restart": 0,
+      "split": "evaluation",
+      "writeTimeS": 8525.659537675,
+      "startMps": 0.19743443352425377,
+      "priorDuty": 0.09041999999999994
+    },
+    {
+      "id": 13,
+      "campaign": "parking-precision-26684daf8e6e",
+      "cycle": 5,
+      "restart": 0,
+      "split": "evaluation",
+      "writeTimeS": 8655.64419397,
+      "startMps": 0.18716935872098586,
+      "priorDuty": 0.14749999999999996
+    },
+    {
+      "id": 14,
+      "campaign": "parking-precision-26684daf8e6e",
+      "cycle": 6,
+      "restart": 0,
+      "split": "evaluation",
+      "writeTimeS": 8700.601078081,
+      "startMps": 0.19829224193889533,
+      "priorDuty": 0.09514
+    },
+    {
+      "id": 15,
+      "campaign": "parking-precision-2852253168c7",
+      "cycle": 1,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 1295.152304043,
+      "startMps": 0.18010301075580065,
+      "priorDuty": 0.11004000000000003
+    },
+    {
+      "id": 16,
+      "campaign": "parking-precision-2852253168c7",
+      "cycle": 2,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 1313.701541493,
+      "startMps": 0.1875803808581037,
+      "priorDuty": 0.11253999999999997
+    },
+    {
+      "id": 17,
+      "campaign": "parking-precision-2d59818ecbd8",
+      "cycle": 1,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 6421.914259778,
+      "startMps": 0.158390080676589,
+      "priorDuty": 0.09987999999999997
+    },
+    {
+      "id": 18,
+      "campaign": "parking-precision-2d59818ecbd8",
+      "cycle": 2,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 6467.309425875,
+      "startMps": 0.1555213241428678,
+      "priorDuty": 0.09926000000000001
+    },
+    {
+      "id": 19,
+      "campaign": "parking-precision-2d59818ecbd8",
+      "cycle": 3,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 6514.211999711,
+      "startMps": 0.1544967678079266,
+      "priorDuty": 0.10033999999999998
+    },
+    {
+      "id": 20,
+      "campaign": "parking-precision-3085f89ffe12",
+      "cycle": 1,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 3060.948768338,
+      "startMps": 0.18404536041886171,
+      "priorDuty": 0.09848000000000001
+    },
+    {
+      "id": 21,
+      "campaign": "parking-precision-3085f89ffe12",
+      "cycle": 2,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 3102.499934515,
+      "startMps": 0.18281462494097384,
+      "priorDuty": 0.10084000000000004
+    },
+    {
+      "id": 22,
+      "campaign": "parking-precision-3085f89ffe12",
+      "cycle": 3,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 3141.945288853,
+      "startMps": 0.18368833277966187,
+      "priorDuty": 0.10009999999999997
+    },
+    {
+      "id": 23,
+      "campaign": "parking-precision-3085f89ffe12",
+      "cycle": 4,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 3180.34316141,
+      "startMps": 0.18425004373723528,
+      "priorDuty": 0.09860000000000002
+    },
+    {
+      "id": 24,
+      "campaign": "parking-precision-3085f89ffe12",
+      "cycle": 5,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 3221.777736398,
+      "startMps": 0.18392708680880007,
+      "priorDuty": 0.10006000000000004
+    },
+    {
+      "id": 25,
+      "campaign": "parking-precision-3085f89ffe12",
+      "cycle": 6,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 3361.993303705,
+      "startMps": 0.18877241006816464,
+      "priorDuty": 0.10052000000000005
+    },
+    {
+      "id": 26,
+      "campaign": "parking-precision-37969376876a",
+      "cycle": 1,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 11413.228709532,
+      "startMps": 0.17152950615579596,
+      "priorDuty": 0.11904000000000003
+    },
+    {
+      "id": 27,
+      "campaign": "parking-precision-383f3d34b38a",
+      "cycle": 1,
+      "restart": 0,
+      "split": "evaluation",
+      "writeTimeS": 4923.277018607,
+      "startMps": 0.18049314281266726,
+      "priorDuty": 0.11517999999999995
+    },
+    {
+      "id": 28,
+      "campaign": "parking-precision-4a4f4dd7f414",
+      "cycle": 1,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 1267.609405593,
+      "startMps": 0.16806698456153354,
+      "priorDuty": 0.09772000000000003
+    },
+    {
+      "id": 29,
+      "campaign": "parking-precision-4a4f4dd7f414",
+      "cycle": 2,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 1307.469305698,
+      "startMps": 0.1708225155156456,
+      "priorDuty": 0.09630000000000005
+    },
+    {
+      "id": 30,
+      "campaign": "parking-precision-4a4f4dd7f414",
+      "cycle": 3,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 1339.106695467,
+      "startMps": 0.16481395279028835,
+      "priorDuty": 0.09655999999999998
+    },
+    {
+      "id": 31,
+      "campaign": "parking-precision-4a4f4dd7f414",
+      "cycle": 4,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 1369.174119677,
+      "startMps": 0.16615369526948465,
+      "priorDuty": 0.09999999999999998
+    },
+    {
+      "id": 32,
+      "campaign": "parking-precision-4a4f4dd7f414",
+      "cycle": 5,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 1411.149593969,
+      "startMps": 0.17084129889738187,
+      "priorDuty": 0.10041999999999995
+    },
+    {
+      "id": 33,
+      "campaign": "parking-precision-4a4f4dd7f414",
+      "cycle": 6,
+      "restart": 1,
+      "split": "calibration",
+      "writeTimeS": 1542.03729549,
+      "startMps": 0.16678993227274333,
+      "priorDuty": 0.09875999999999996
+    },
+    {
+      "id": 34,
+      "campaign": "parking-precision-4e85b61b0f86",
+      "cycle": 1,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 7864.46346956,
+      "startMps": 0.1787343067390891,
+      "priorDuty": 0.11526000000000003
+    },
+    {
+      "id": 35,
+      "campaign": "parking-precision-4e85b61b0f86",
+      "cycle": 2,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 7883.404041547,
+      "startMps": 0.17865532124566774,
+      "priorDuty": 0.11612
+    },
+    {
+      "id": 36,
+      "campaign": "parking-precision-4e85b61b0f86",
+      "cycle": 3,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 7901.510045948,
+      "startMps": 0.17964586983223535,
+      "priorDuty": 0.11607999999999996
+    },
+    {
+      "id": 37,
+      "campaign": "parking-precision-4e85b61b0f86",
+      "cycle": 4,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 7919.76891734,
+      "startMps": 0.18068182539943217,
+      "priorDuty": 0.11524000000000001
+    },
+    {
+      "id": 38,
+      "campaign": "parking-precision-4e85b61b0f86",
+      "cycle": 5,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 7938.268347778,
+      "startMps": 0.17877531389896478,
+      "priorDuty": 0.11585999999999996
+    },
+    {
+      "id": 39,
+      "campaign": "parking-precision-4e85b61b0f86",
+      "cycle": 6,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 7956.553012701,
+      "startMps": 0.17785961696505098,
+      "priorDuty": 0.11636000000000002
+    },
+    {
+      "id": 40,
+      "campaign": "parking-precision-4e85b61b0f86",
+      "cycle": 7,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 7975.117157317,
+      "startMps": 0.17855202517853114,
+      "priorDuty": 0.11584000000000005
+    },
+    {
+      "id": 41,
+      "campaign": "parking-precision-4e85b61b0f86",
+      "cycle": 8,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 7997.74985669,
+      "startMps": 0.17496570029609224,
+      "priorDuty": 0.11665999999999999
+    },
+    {
+      "id": 42,
+      "campaign": "parking-precision-50d94ba12254",
+      "cycle": 1,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 7367.917112736,
+      "startMps": 0.16333013838282692,
+      "priorDuty": 0.10209999999999997
+    },
+    {
+      "id": 43,
+      "campaign": "parking-precision-50d94ba12254",
+      "cycle": 2,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 7413.656053823,
+      "startMps": 0.16780674414507124,
+      "priorDuty": 0.10063999999999995
+    },
+    {
+      "id": 44,
+      "campaign": "parking-precision-50d94ba12254",
+      "cycle": 3,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 7457.500176151,
+      "startMps": 0.16864207688955368,
+      "priorDuty": 0.10197999999999996
+    },
+    {
+      "id": 45,
+      "campaign": "parking-precision-50d94ba12254",
+      "cycle": 4,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 7507.159213924,
+      "startMps": 0.16186944576624185,
+      "priorDuty": 0.10041999999999995
+    },
+    {
+      "id": 46,
+      "campaign": "parking-precision-64ae37cd85ff",
+      "cycle": 1,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 5340.598284084,
+      "startMps": 0.187317924664023,
+      "priorDuty": 0.10229999999999995
+    },
+    {
+      "id": 47,
+      "campaign": "parking-precision-64ae37cd85ff",
+      "cycle": 2,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 5381.394057493,
+      "startMps": 0.18672332829221394,
+      "priorDuty": 0.10046
+    },
+    {
+      "id": 48,
+      "campaign": "parking-precision-64ae37cd85ff",
+      "cycle": 3,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 5421.67329557,
+      "startMps": 0.17628093420273303,
+      "priorDuty": 0.1008
+    },
+    {
+      "id": 49,
+      "campaign": "parking-precision-64ae37cd85ff",
+      "cycle": 4,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 5460.402781198,
+      "startMps": 0.1828047574756121,
+      "priorDuty": 0.10341999999999996
+    },
+    {
+      "id": 50,
+      "campaign": "parking-precision-64ae37cd85ff",
+      "cycle": 5,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 5501.414622127,
+      "startMps": 0.17849944461614625,
+      "priorDuty": 0.10289999999999999
+    },
+    {
+      "id": 51,
+      "campaign": "parking-precision-64ae37cd85ff",
+      "cycle": 6,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 5631.739828164,
+      "startMps": 0.1792541555835974,
+      "priorDuty": 0.10421999999999998
+    },
+    {
+      "id": 52,
+      "campaign": "parking-precision-64ae37cd85ff",
+      "cycle": 7,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 5673.376998758,
+      "startMps": 0.1849103600687776,
+      "priorDuty": 0.10702
+    },
+    {
+      "id": 53,
+      "campaign": "parking-precision-64ae37cd85ff",
+      "cycle": 8,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 5716.925025858,
+      "startMps": 0.18497064207122454,
+      "priorDuty": 0.10468
+    },
+    {
+      "id": 54,
+      "campaign": "parking-precision-64ae37cd85ff",
+      "cycle": 9,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 5757.892290168,
+      "startMps": 0.18285345195464656,
+      "priorDuty": 0.10584000000000005
+    },
+    {
+      "id": 55,
+      "campaign": "parking-precision-64ae37cd85ff",
+      "cycle": 10,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 5797.195228535,
+      "startMps": 0.18301930043507725,
+      "priorDuty": 0.10550000000000004
+    },
+    {
+      "id": 56,
+      "campaign": "parking-precision-64ae37cd85ff",
+      "cycle": 11,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 5924.293026579,
+      "startMps": 0.18531747208843508,
+      "priorDuty": 0.10684000000000005
+    },
+    {
+      "id": 57,
+      "campaign": "parking-precision-64ae37cd85ff",
+      "cycle": 12,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 5965.826802933,
+      "startMps": 0.1853707823444992,
+      "priorDuty": 0.10609999999999997
+    },
+    {
+      "id": 58,
+      "campaign": "parking-precision-71c1e723973c",
+      "cycle": 1,
+      "restart": 0,
+      "split": "evaluation",
+      "writeTimeS": 1759.62885203,
+      "startMps": 0.5905607470175782,
+      "priorDuty": 0.31106
+    },
+    {
+      "id": 59,
+      "campaign": "parking-precision-71c1e723973c",
+      "cycle": 1,
+      "restart": 1,
+      "split": "evaluation",
+      "writeTimeS": 1763.787886103,
+      "startMps": 0.1713676928748522,
+      "priorDuty": 0.10160000000000002
+    },
+    {
+      "id": 60,
+      "campaign": "parking-precision-71c1e723973c",
+      "cycle": 2,
+      "restart": 0,
+      "split": "evaluation",
+      "writeTimeS": 1780.991093766,
+      "startMps": 0.184042392221551,
+      "priorDuty": 0.11224
+    },
+    {
+      "id": 61,
+      "campaign": "parking-precision-71c1e723973c",
+      "cycle": 3,
+      "restart": 0,
+      "split": "evaluation",
+      "writeTimeS": 1804.271673426,
+      "startMps": 0.5836018556675012,
+      "priorDuty": 0.32167999999999997
+    },
+    {
+      "id": 62,
+      "campaign": "parking-precision-71c1e723973c",
+      "cycle": 3,
+      "restart": 1,
+      "split": "evaluation",
+      "writeTimeS": 1806.760786693,
+      "startMps": 0.17077789897538895,
+      "priorDuty": 0.10750000000000004
+    },
+    {
+      "id": 63,
+      "campaign": "parking-precision-71c1e723973c",
+      "cycle": 4,
+      "restart": 0,
+      "split": "evaluation",
+      "writeTimeS": 1826.007494392,
+      "startMps": 0.18069505227722854,
+      "priorDuty": 0.11248000000000002
+    },
+    {
+      "id": 64,
+      "campaign": "parking-precision-7353ad5b1dea",
+      "cycle": 1,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 5568.842800799,
+      "startMps": 0.160373172947061,
+      "priorDuty": 0.10699999999999998
+    },
+    {
+      "id": 65,
+      "campaign": "parking-precision-7353ad5b1dea",
+      "cycle": 2,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 5587.734346156,
+      "startMps": 0.15984567226487986,
+      "priorDuty": 0.11277999999999999
+    },
+    {
+      "id": 66,
+      "campaign": "parking-precision-91e8bbe95b24",
+      "cycle": 1,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 8937.577334292,
+      "startMps": 0.1740657532423716,
+      "priorDuty": 0.11831999999999998
+    },
+    {
+      "id": 67,
+      "campaign": "parking-precision-91e8bbe95b24",
+      "cycle": 2,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 8956.449169566,
+      "startMps": 0.17587317491290827,
+      "priorDuty": 0.11709999999999998
+    },
+    {
+      "id": 68,
+      "campaign": "parking-precision-91e8bbe95b24",
+      "cycle": 3,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 8974.83497487,
+      "startMps": 0.1739211553989517,
+      "priorDuty": 0.11717999999999995
+    },
+    {
+      "id": 69,
+      "campaign": "parking-precision-91e8bbe95b24",
+      "cycle": 4,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 8995.58506284,
+      "startMps": 0.17098232236384106,
+      "priorDuty": 0.11887999999999999
+    },
+    {
+      "id": 70,
+      "campaign": "parking-precision-91e8bbe95b24",
+      "cycle": 5,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 9014.443694931,
+      "startMps": 0.17760537992292952,
+      "priorDuty": 0.11761999999999995
+    },
+    {
+      "id": 71,
+      "campaign": "parking-precision-91e8bbe95b24",
+      "cycle": 6,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 9033.444422423,
+      "startMps": 0.17417506647306571,
+      "priorDuty": 0.11748000000000003
+    },
+    {
+      "id": 72,
+      "campaign": "parking-precision-afa1a8140537",
+      "cycle": 1,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 4706.870566512,
+      "startMps": 0.4680521497897429,
+      "priorDuty": 0.21677999999999997
+    },
+    {
+      "id": 73,
+      "campaign": "parking-precision-afa1a8140537",
+      "cycle": 1,
+      "restart": 1,
+      "split": "calibration",
+      "writeTimeS": 4707.761241225,
+      "startMps": 0.17547116249438924,
+      "priorDuty": 0.10628000000000004
+    },
+    {
+      "id": 74,
+      "campaign": "parking-precision-afa1a8140537",
+      "cycle": 2,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 4727.305922161,
+      "startMps": 0.1649177477454193,
+      "priorDuty": 0.10873999999999995
+    },
+    {
+      "id": 75,
+      "campaign": "parking-precision-c1dcc9a3d8db",
+      "cycle": 1,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 684.567475859,
+      "startMps": 0.1806188386841419,
+      "priorDuty": 0.09994000000000003
+    },
+    {
+      "id": 76,
+      "campaign": "parking-precision-c1dcc9a3d8db",
+      "cycle": 2,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 710.177942532,
+      "startMps": 0.17762149210464645,
+      "priorDuty": 0.09724
+    },
+    {
+      "id": 77,
+      "campaign": "parking-precision-c3259bea1b35",
+      "cycle": 1,
+      "restart": 0,
+      "split": "evaluation",
+      "writeTimeS": 3528.398107501,
+      "startMps": 0.16653749816952787,
+      "priorDuty": 0.10897999999999997
+    },
+    {
+      "id": 78,
+      "campaign": "parking-precision-c3259bea1b35",
+      "cycle": 2,
+      "restart": 0,
+      "split": "evaluation",
+      "writeTimeS": 3548.912398608,
+      "startMps": 0.16920528527450446,
+      "priorDuty": 0.10826000000000002
+    },
+    {
+      "id": 79,
+      "campaign": "parking-precision-cc212b8e4d32",
+      "cycle": 1,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 4234.639119497,
+      "startMps": 0.18949478903088224,
+      "priorDuty": 0.10128000000000004
+    },
+    {
+      "id": 80,
+      "campaign": "parking-precision-cc212b8e4d32",
+      "cycle": 2,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 4276.775419705,
+      "startMps": 0.18264493545015445,
+      "priorDuty": 0.09916000000000003
+    },
+    {
+      "id": 81,
+      "campaign": "parking-precision-cc212b8e4d32",
+      "cycle": 3,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 4317.949777927,
+      "startMps": 0.17669862035266826,
+      "priorDuty": 0.10031999999999996
+    },
+    {
+      "id": 82,
+      "campaign": "parking-precision-cc212b8e4d32",
+      "cycle": 4,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 4357.892721511,
+      "startMps": 0.17976332941149184,
+      "priorDuty": 0.10062000000000004
+    },
+    {
+      "id": 83,
+      "campaign": "parking-precision-cc212b8e4d32",
+      "cycle": 5,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 4398.477401668,
+      "startMps": 0.17875514876961787,
+      "priorDuty": 0.0998
+    },
+    {
+      "id": 84,
+      "campaign": "parking-precision-cc212b8e4d32",
+      "cycle": 6,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 4548.495252073,
+      "startMps": 0.1814963046158222,
+      "priorDuty": 0.10043999999999997
+    },
+    {
+      "id": 85,
+      "campaign": "parking-precision-cd01a9d8f583",
+      "cycle": 1,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 2009.887126508,
+      "startMps": 0.17699843859003989,
+      "priorDuty": 0.10219999999999996
+    },
+    {
+      "id": 86,
+      "campaign": "parking-precision-cd01a9d8f583",
+      "cycle": 2,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 2048.898521288,
+      "startMps": 0.18242476577310093,
+      "priorDuty": 0.10199999999999998
+    },
+    {
+      "id": 87,
+      "campaign": "parking-precision-cd01a9d8f583",
+      "cycle": 3,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 2086.869508099,
+      "startMps": 0.18390014946640437,
+      "priorDuty": 0.10148000000000001
+    },
+    {
+      "id": 88,
+      "campaign": "parking-precision-cd01a9d8f583",
+      "cycle": 4,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 2124.578955216,
+      "startMps": 0.18122321194043597,
+      "priorDuty": 0.10067999999999999
+    },
+    {
+      "id": 89,
+      "campaign": "parking-precision-cd01a9d8f583",
+      "cycle": 5,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 2164.435944391,
+      "startMps": 0.1814168577550044,
+      "priorDuty": 0.10255999999999998
+    },
+    {
+      "id": 90,
+      "campaign": "parking-precision-d274cd94c09b",
+      "cycle": 1,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 10733.272467755,
+      "startMps": 0.17418323298632937,
+      "priorDuty": 0.11948000000000003
+    },
+    {
+      "id": 91,
+      "campaign": "parking-precision-d274cd94c09b",
+      "cycle": 2,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 10752.605329164,
+      "startMps": 0.16901571711322871,
+      "priorDuty": 0.1199
+    },
+    {
+      "id": 92,
+      "campaign": "parking-precision-d274cd94c09b",
+      "cycle": 3,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 10770.419046139,
+      "startMps": 0.17386303451674295,
+      "priorDuty": 0.11907999999999996
+    },
+    {
+      "id": 93,
+      "campaign": "parking-precision-d274cd94c09b",
+      "cycle": 4,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 10790.238400549,
+      "startMps": 0.17245098888933263,
+      "priorDuty": 0.11975999999999998
+    },
+    {
+      "id": 94,
+      "campaign": "parking-precision-d274cd94c09b",
+      "cycle": 5,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 10807.787604933,
+      "startMps": 0.17245066828474268,
+      "priorDuty": 0.11987999999999999
+    },
+    {
+      "id": 95,
+      "campaign": "parking-precision-d274cd94c09b",
+      "cycle": 6,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 10824.809103243,
+      "startMps": 0.17239028144430668,
+      "priorDuty": 0.11975999999999998
+    },
+    {
+      "id": 96,
+      "campaign": "parking-precision-d274cd94c09b",
+      "cycle": 7,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 10841.587984925,
+      "startMps": 0.17184926251633903,
+      "priorDuty": 0.12
+    },
+    {
+      "id": 97,
+      "campaign": "parking-precision-d274cd94c09b",
+      "cycle": 8,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 10860.969439472,
+      "startMps": 0.1729145771032759,
+      "priorDuty": 0.12014000000000002
+    },
+    {
+      "id": 98,
+      "campaign": "parking-precision-d274cd94c09b",
+      "cycle": 9,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 10883.417763526,
+      "startMps": 0.17720886604990285,
+      "priorDuty": 0.11946000000000001
+    },
+    {
+      "id": 99,
+      "campaign": "parking-precision-d274cd94c09b",
+      "cycle": 10,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 10903.263754183,
+      "startMps": 0.17079740208764335,
+      "priorDuty": 0.11994000000000005
+    },
+    {
+      "id": 100,
+      "campaign": "parking-precision-d274cd94c09b",
+      "cycle": 11,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 10923.530470822,
+      "startMps": 0.16686397818123427,
+      "priorDuty": 0.12173999999999996
+    },
+    {
+      "id": 101,
+      "campaign": "parking-precision-d274cd94c09b",
+      "cycle": 12,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 10943.419838168,
+      "startMps": 0.1737793811126402,
+      "priorDuty": 0.11958000000000002
+    },
+    {
+      "id": 102,
+      "campaign": "parking-precision-d4f19a0fbd61",
+      "cycle": 1,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 2250.981059872,
+      "startMps": 0.17094859754773303,
+      "priorDuty": 0.10204000000000002
+    },
+    {
+      "id": 103,
+      "campaign": "parking-precision-d4f19a0fbd61",
+      "cycle": 2,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 2290.659364341,
+      "startMps": 0.17201151714443838,
+      "priorDuty": 0.10419999999999996
+    },
+    {
+      "id": 104,
+      "campaign": "parking-precision-debf41e260fb",
+      "cycle": 1,
+      "restart": 0,
+      "split": "evaluation",
+      "writeTimeS": 5168.575363543,
+      "startMps": 0.16699390068713643,
+      "priorDuty": 0.10904000000000003
+    },
+    {
+      "id": 105,
+      "campaign": "parking-precision-debf41e260fb",
+      "cycle": 2,
+      "restart": 0,
+      "split": "evaluation",
+      "writeTimeS": 5209.767769108,
+      "startMps": 0.17142341909834813,
+      "priorDuty": 0.1089
+    },
+    {
+      "id": 106,
+      "campaign": "parking-precision-debf41e260fb",
+      "cycle": 3,
+      "restart": 0,
+      "split": "evaluation",
+      "writeTimeS": 5251.136340857,
+      "startMps": 0.174331107104141,
+      "priorDuty": 0.10694000000000004
+    },
+    {
+      "id": 107,
+      "campaign": "parking-precision-debf41e260fb",
+      "cycle": 4,
+      "restart": 1,
+      "split": "evaluation",
+      "writeTimeS": 5293.808391432,
+      "startMps": 0.17463923023742156,
+      "priorDuty": 0.10658000000000001
+    },
+    {
+      "id": 108,
+      "campaign": "parking-precision-debf41e260fb",
+      "cycle": 5,
+      "restart": 0,
+      "split": "evaluation",
+      "writeTimeS": 5341.913969367,
+      "startMps": 0.1735688524930768,
+      "priorDuty": 0.10718000000000005
+    },
+    {
+      "id": 109,
+      "campaign": "parking-precision-debf41e260fb",
+      "cycle": 6,
+      "restart": 0,
+      "split": "evaluation",
+      "writeTimeS": 5383.131838742,
+      "startMps": 0.17135874445613497,
+      "priorDuty": 0.10872000000000004
+    },
+    {
+      "id": 110,
+      "campaign": "parking-precision-df46c154bcb3",
+      "cycle": 2,
+      "restart": 0,
+      "split": "calibration",
+      "writeTimeS": 11211.463042065,
+      "startMps": 0.16678945374126453,
+      "priorDuty": 0.11872000000000005
+    }
+  ],
+  "excludedByReason": {
+    "initial_speed_outside_band": 1,
+    "no_native_full_brake_after_approach": 2,
+    "approach_steering_outside_bound": 1
+  },
+  "sources": [
+    {
+      "campaign": "parking-precision-028b204239c1",
+      "samplesSha256": "2807658d6888973eca2707bc21015e428b145cb501cf98b3640add28958529e9",
+      "completionSha256": "f418065752eab72747805b1ceaadff8cdf96f12bfff57241cf5e99696498b4da",
+      "rawSha256": {
+        "otos-0000.ctr": "945a8b4162b422eb2ec1720930a39520cbf9cc64e79078a871bcc92c7b5a3bdd",
+        "events-0000.ctr": "888c6100855c0f3f92a7879d692319dd35a0588a2b40fd7f3d406b03c44bcbff"
+      }
+    },
+    {
+      "campaign": "parking-precision-14f362dd3be4",
+      "samplesSha256": "fb5734e4700e934660057a29e147caf6271ea9a2c26c5886a59c1c8af26ba896",
+      "completionSha256": "eeff27a8cefbd49156d8995c64cbf31d77a074f06e5f8dd2612c386f2a22e985",
+      "rawSha256": {
+        "otos-0000.ctr": "c680de55d23ebbc2ce3deb095b0b683db467beb6ffc564c493541042c75567ef",
+        "events-0000.ctr": "ee086891805d1b027fad45c0cabb11bf8b3a5487745adb73919567b43d399d01"
+      }
+    },
+    {
+      "campaign": "parking-precision-17be6a777c51",
+      "samplesSha256": "93a03fb7c1f98a2529c3c0af5bc820a829349294dc29e484429ad1ae86fecd9d",
+      "completionSha256": "84c276c00bdf1b8ede94f53def25a78d3ee1967115abc4c19c006348280e3916",
+      "rawSha256": {
+        "otos-0000.ctr": "5689df3cb3b309d47755ce68d646f0ccd7c38fd4f5c00bf26a7326ea3673c4a6",
+        "events-0000.ctr": "07e870bb08705c858da6ca84baa534d6c4b021bce2b9825d7e75932095a77d50"
+      }
+    },
+    {
+      "campaign": "parking-precision-19a0f70271e4",
+      "samplesSha256": "3fb4d7f41eb28af108e93d7c27af39f493f8394d85c832e4e1638fb48991da16",
+      "completionSha256": "9e495677284d0678bf14110193e31785a68acff02689ac71f0d86cb8c70bec20",
+      "rawSha256": {
+        "otos-0000.ctr": "1b717b6af7aaffa79ba578a7ce37e6e9342190a93de15f8ec01b338b8e5fab9b",
+        "events-0000.ctr": "4d7dc7505f7339c3492a62ae33a5ec4d75d4b3504352317922ebe1ec38368da3"
+      }
+    },
+    {
+      "campaign": "parking-precision-213bafd3a830",
+      "samplesSha256": "3b440e47474dde368c505a5bd67988c5fd79f50eda66babdd9c0d7bd44a67f32",
+      "completionSha256": "cfb6ec591c221f62d6d136a61a80ef80fb9ddc7785732bf7970c8f5723a90c5d",
+      "rawSha256": {
+        "otos-0000.ctr": "40032c71b376ee31ec9646c9d0e83a1225f39f72c6a9754800fb5c0da2401231",
+        "events-0000.ctr": "adbf770a3b94aaa471d871e68ec2bdf4c8de71685b2ec26c6111e95573e518c8"
+      }
+    },
+    {
+      "campaign": "parking-precision-26684daf8e6e",
+      "samplesSha256": "a57ae6196074c43ebb42ac42722d6f0669a2dd2532b0faf07ecac2c72602a5a8",
+      "completionSha256": "589b33a2be4dc9c27ef4bdc8f8933ff2f3984739051e6f5c679fdac6e32d411b",
+      "rawSha256": {
+        "otos-0000.ctr": "9269d30729676d3df54f0dbf6bad7998cb5268b38105b3b7bab8e165ed3cfd93",
+        "events-0000.ctr": "b7ac41c144fed221620ce6e43d59ded5f5054574f2b62d3929fb2c9566132d6b"
+      }
+    },
+    {
+      "campaign": "parking-precision-2852253168c7",
+      "samplesSha256": "ca7eb69186957cc35083083db6ae708057f7cb1eda2da597c3268805c249e19a",
+      "completionSha256": "4265d8b005641d74b29bac097aa300e16ffcfae4ce5e5b5d79c2195ba56872f9",
+      "rawSha256": {
+        "otos-0000.ctr": "7bb56084a2e33b6b4bd86a5c3176efef29ce0aa1216564fe3fe693ae5d6ac43a",
+        "events-0000.ctr": "300b77752be823b8fa9ad30c9de8e7d6fa4d401ebef3fc8505e202d25dede7d3"
+      }
+    },
+    {
+      "campaign": "parking-precision-2d59818ecbd8",
+      "samplesSha256": "79b885e08ebd176ccf2310c1bdaae9bf331fd7d29a6738d3461336c52c01feab",
+      "completionSha256": "3dae855cf8d67ddf475b08687f0a593b9ba8b816b9bde507e745d05aa34fbbdf",
+      "rawSha256": {
+        "otos-0000.ctr": "afe7f9c484e0cf058ece144496094a6c88c1b5e69b6e37983b73ae478fcd84a1",
+        "events-0000.ctr": "9065fa8682717132827e35aed8f0131a195c2c9313f086d56faa6cc3e64271bf"
+      }
+    },
+    {
+      "campaign": "parking-precision-3085f89ffe12",
+      "samplesSha256": "4741ac13c4c3344c1fe056b15a418e2bad4e9bde996bad86279d48136c6bc61c",
+      "completionSha256": "03a93a8ece1ac2d06bc52f96680c6797d1fa77af3c63cae361331a7a2ee8f930",
+      "rawSha256": {
+        "otos-0000.ctr": "4e18a56c32572cd52d94f4464f878b3f75712b88a00fdbea8392265b2dfe369f",
+        "events-0000.ctr": "c9d470c4e05a6b4128722764729ae41a188e19b24502f1ae0be1d13b39252370"
+      }
+    },
+    {
+      "campaign": "parking-precision-37969376876a",
+      "samplesSha256": "6112bb54874aa9fd34d37e6880f0a576efdd699a5f28cdeefd56ea5e098bcde4",
+      "completionSha256": "bc30dfa26a70a05744372a7753a3f6a506b7dc98ece53ce6dfb54062ab18301a",
+      "rawSha256": {
+        "otos-0000.ctr": "5ee889dfde963a78fd40e2215fdda2970eadef83996a242e0df9dae8d28433f2",
+        "events-0000.ctr": "ee0df46bdb971f73ca82c07a406bb56bbb2fde9950c23387976fb002c5b509ad"
+      }
+    },
+    {
+      "campaign": "parking-precision-383f3d34b38a",
+      "samplesSha256": "547fe8ca1c31bb7c7eab6451601bcccc1ec4dc8820002641edb5e8c483cdb404",
+      "completionSha256": "13f49b9c51ae8b5579fa90bbc3bdf3af74673e20f6d5fba4944d9ebb5ffd5cad",
+      "rawSha256": {
+        "otos-0000.ctr": "855158972fdb66c3a3e05c7dc2c4ae7abe1fd83cb6f7497e39b1e6a3db14611e",
+        "events-0000.ctr": "b31c876d31536aee371d3df02298e89b29b3307d8b4c2e4215491c9f1e686269"
+      }
+    },
+    {
+      "campaign": "parking-precision-4a4f4dd7f414",
+      "samplesSha256": "0f7e7ccec0068e28a0f134bdf9aae517032d033725e2a9c558f6d7542eec8325",
+      "completionSha256": "9743c6e596630b7f10ebea60eff30bfbe007ee178642568f2920f62354e7e911",
+      "rawSha256": {
+        "otos-0000.ctr": "33004e189e6a7e12073bef1755dd6a0678499259480710e389ce60fc5c41b154",
+        "events-0000.ctr": "095d3278fe458791891b98a44af33c23c58ad49ff0dbe3d4630535c9254b3c93"
+      }
+    },
+    {
+      "campaign": "parking-precision-4e85b61b0f86",
+      "samplesSha256": "e3bb2a5ec7799df29f58e01e40199100439746f90a8d14d645c44d229627766b",
+      "completionSha256": "201529ef94a6fe2f7371669201c57f0510d03e686025c350e7130bd4c6a4764e",
+      "rawSha256": {
+        "otos-0000.ctr": "cde02d60557c7a453b120d69f7895238f0b2da497588388c2bf1f96e45348b08",
+        "events-0000.ctr": "d9ccf83bf57886dc7399f11fe6ac8eefb197586c5c87359f352ae2fbe0baf13c"
+      }
+    },
+    {
+      "campaign": "parking-precision-50d94ba12254",
+      "samplesSha256": "f3ef4b84aa6de39b3b1f385e1140b38bd748ac3460f76d8cae6cf618354a7f21",
+      "completionSha256": "97ebbcefa7b780a2b23628817e762899303ecdeb65b7052cfe7bcd2704f97c74",
+      "rawSha256": {
+        "otos-0000.ctr": "3d7b0001fd456932fad4be69e4f9e215dfeb0fa508daf43dc6a93b5be5ff7cb9",
+        "events-0000.ctr": "059262c71e52e0bef94fc15debace0e510923878f44ba941a39ed1eb703656f1"
+      }
+    },
+    {
+      "campaign": "parking-precision-64ae37cd85ff",
+      "samplesSha256": "5c1db3681c705a2714d1e08edbad54f2091a53b9a83eb81d6fa0d63d7a03e59c",
+      "completionSha256": "e1f6c09ddcbc836f392eac2c2963448c882ab486974b682250d9647d7bc67775",
+      "rawSha256": {
+        "otos-0000.ctr": "557ba476c4b5ca7cb78389e234ae4144e5390d5b8ec37a8acda1478417436b46",
+        "events-0000.ctr": "4fedf7d0caf6855ad3dd3e170372699edffaa40da65ba7abeb786b63998d6348"
+      }
+    },
+    {
+      "campaign": "parking-precision-71c1e723973c",
+      "samplesSha256": "5dfd94d3fe0115431f0a8c94b9479ddeb3a9ed9640671eaa5c2b322510b6d6dd",
+      "completionSha256": "dce23145549f8108958878990006c6c9d8d22da0b3a9103b2f33fc71f531ac4f",
+      "rawSha256": {
+        "otos-0000.ctr": "337a15e49acfcb4fa65fd0ebd5c485f2dc8ca48e8efc4d0bca93d269f54c6668",
+        "events-0000.ctr": "e6c136b5e3d385693a84bfa4e9f3d6a71c18f1cfddc0edd74288d99ebacdfe78"
+      }
+    },
+    {
+      "campaign": "parking-precision-7353ad5b1dea",
+      "samplesSha256": "6f432e995692e40524434483773a6c7758e0c84f8df9555184ac9226c1061a35",
+      "completionSha256": "c32b68f88231880ff5387c0c4d988eb50d0602efb88c7a8c1982a20a5704f700",
+      "rawSha256": {
+        "otos-0000.ctr": "54393d31bc24c3239fd5d4cea517ac29a51066c077f81c039a1ad141ca7cfb79",
+        "events-0000.ctr": "6b666c5d7398bd26b9692de368b1a0121453526fe5975c51441c2da7bcb017b6"
+      }
+    },
+    {
+      "campaign": "parking-precision-91e8bbe95b24",
+      "samplesSha256": "4a469fbcf8f5a04e34d769c994ea890a039362180dd401d2a1ccf6b2e34738f1",
+      "completionSha256": "ec76f44668e77974acf060efe9e163e7f567e742299740919ad86e2b99b088e0",
+      "rawSha256": {
+        "otos-0000.ctr": "9877d126465b6e3a084e1082d3af7f855cddb40fab916d9b0320d3aa3d78014e",
+        "events-0000.ctr": "f53c62b2edd0c64994223d43af496c60eb246688a2fea0c266136cfdf0aa4706"
+      }
+    },
+    {
+      "campaign": "parking-precision-afa1a8140537",
+      "samplesSha256": "b538dab265021d3987acd908e760b095f1e717b60729e3704ed8d92852424393",
+      "completionSha256": "ec0358660f4bcd7c1fee69037a3c39cc87b9c229c3fa52d22a7cc2ab1c84c33f",
+      "rawSha256": {
+        "otos-0000.ctr": "9061bcf4393c99c011fe9724817a389b8e24269de071223d101c4906d2d216ae",
+        "events-0000.ctr": "46bc348817a29c72b64c113b893b3974199063c6e6c40482e06d921b40e86a3e"
+      }
+    },
+    {
+      "campaign": "parking-precision-c1dcc9a3d8db",
+      "samplesSha256": "e90e4becebb774a6cd6c7c445a9bce396aaabc2563f9c72384b7edbc18aeb00a",
+      "completionSha256": "813060dc43f4b14a190cd924ccb63d5393e5555a20113eec74b988124cb5d8e9",
+      "rawSha256": {
+        "otos-0000.ctr": "7d15f0f910f89702684aafb7dccfbe40b888f78f94e71c678279cb77c5958a49",
+        "events-0000.ctr": "cc1f6263c680f8f67beb600a517b7b015da408f95d4a49a2989d6c838db5109a"
+      }
+    },
+    {
+      "campaign": "parking-precision-c3259bea1b35",
+      "samplesSha256": "00284f36fe0c4f933eb23120cf2c4fe529d17f5421269af4251b08733a702ec6",
+      "completionSha256": "7bdca19813c74f7c15a28ba985e68291588da0c5b95a56afc22df9b4b47f7d2c",
+      "rawSha256": {
+        "otos-0000.ctr": "2c3986b4c0f79775e3b1160e282abd1c6a0840c22e81e2ef5935f27d0a15c752",
+        "events-0000.ctr": "f9ea47bdc22b0d6b5b73b0c8461f4952e10b9ec0a2a46d13ae248b5c0673d061"
+      }
+    },
+    {
+      "campaign": "parking-precision-cc212b8e4d32",
+      "samplesSha256": "d53a856513752f66d32d7839eda09fea121cd53cefaec4a60aaaef87d62e4cf0",
+      "completionSha256": "db5e2b18211d97f95a0571138f65f4b02ae8e1e7c3f0cccb15cabae5089b062d",
+      "rawSha256": {
+        "otos-0000.ctr": "fcf160a751a16c8a5547c5ad7fd705bd060cc15060706272aa3cbe26a6dadec0",
+        "events-0000.ctr": "a185dd3d76f5610b2bbe46d24eeeadf998dafdd7d6e4c10cbb4faebcbb7253a4"
+      }
+    },
+    {
+      "campaign": "parking-precision-cd01a9d8f583",
+      "samplesSha256": "452060f46ce4e6832818e58d649f62bdf196cf974d97ace2a9c846e0391d475d",
+      "completionSha256": "47c5a21b7de3b11508a759df67dea6de6b0c90a1f5cdc1f89b2bded51f023ba1",
+      "rawSha256": {
+        "otos-0000.ctr": "b8941f213d9136a0f44866b19bf8af8eb09cf80a70cbabd48a67500d53da8c00",
+        "events-0000.ctr": "8c9711ab52450eb08d2054f17ebda048eeda2f872dd55e78c1bc7fae2f52957f"
+      }
+    },
+    {
+      "campaign": "parking-precision-d274cd94c09b",
+      "samplesSha256": "0bb8bc73274ad8c45c5779f399e5a150b3cd98d75df98f3a35836988c1af17a5",
+      "completionSha256": "3e17d94f538ca36c7dc7519393d0d19e6e31e0c9ca04c5b093b5a69c9fb79d79",
+      "rawSha256": {
+        "otos-0000.ctr": "b6e99b2a22c412f1d43042e5f6f0edeaaa1989ae166d8a191a7618268fecf879",
+        "events-0000.ctr": "ec407a4971eef2cce2e742e5e63f786084d45ec863cbf78ff6f53437d8ec8f03"
+      }
+    },
+    {
+      "campaign": "parking-precision-d4f19a0fbd61",
+      "samplesSha256": "dbb60576b963c26d9808674269dac327841c10a49bfa135d51a427a7e9e9f78a",
+      "completionSha256": "257574702126533931140e249d0dcae1e724564a6e15cbb47f5fa7b7475b8e5b",
+      "rawSha256": {
+        "otos-0000.ctr": "a11a63537bee4cf73184ad678af212e510d28319566c1eee950499fd5f01e443",
+        "events-0000.ctr": "db8264890252332d815892d8a93e9d4332365e3dc3eb52bdf8570b3769e08a7d"
+      }
+    },
+    {
+      "campaign": "parking-precision-debf41e260fb",
+      "samplesSha256": "99f15ec1410faac333641a3fb7efb9aceb63537d7daf2fc367a230dbb347d17e",
+      "completionSha256": "727bc50c632ab2218ac83519932722e8b6f4e0a8fa7429b85fd4c1a06e4944a6",
+      "rawSha256": {
+        "otos-0000.ctr": "a252cc450df033c51fc015c229a405a28ded45beb21089f58a7772aa115044b2",
+        "events-0000.ctr": "79cbbac7483d499a798f5a675656e48e885f676d966d6ae79110592bd2d4a1b5"
+      }
+    },
+    {
+      "campaign": "parking-precision-df46c154bcb3",
+      "samplesSha256": "290285329e457df7054360b54826a51f394531aa092eb740554073669f95beb0",
+      "completionSha256": "ebc839b3af7d0e2d216eada7980f918dd55d56a2503e21694907783d330592e4",
+      "rawSha256": {
+        "otos-0000.ctr": "e10053a1b4942d35042d65adb4e989b40aa89ad5011fbb6443581b1c3241e270",
+        "events-0000.ctr": "7bd8339cb2e6caae25e4c6e75fb753b1a63122471a3bf4595e8945ad0c95efc0"
+      }
+    }
+  ],
+  "rollingControllerFit": [
+    -0.23580170742807047,
+    12.439016355185405,
+    -6.357872852719466
+  ]
+}

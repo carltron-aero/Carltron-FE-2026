@@ -1,10 +1,8 @@
 # Testing and development
 
-After the German final, we wanted to make the robot faster while keeping it reliable. We already had a working drivetrain and localisation system, but we didn't know precisely where their limits were. Before changing the motor or increasing the speed, we wanted to measure how the robot actually moved and compare that with what its sensors reported.
+We check three different outcomes on the field. Complete runs establish whether the car can finish the challenge. Optical Motion Tracking measures the path of the rear axle independently of the onboard estimate. Replaying the same sensor observations then lets us change one part of an algorithm without changing the run it is being judged on.
 
-For this we built our [Optical Motion Tracking](../tracking/README.md) setup. It gives us a position reference separate from the sensors on the robot. We then added sensor recording and automated test sequences, so we could repeat the same measurements after a hardware or software change. Having the original recordings also means we can try another analysis afterwards without having to drive again.
-
-These pages describe that work up to 27 October 2026. The code in `src/prod` is still the version from the German final. We have tested the replacement motor and newer controllers separately, and haven't yet integrated them into that competition version.
+The [full-run validation](german-final.md) covers three laps and parking. The [parking clearance study](parallel-parking.md#comparing-onboard-and-optical-margins) examines a different question. A controller can report a parked pose even when it overestimates the clearance at one edge of the body. Both studies define the finish or clearance they measure.
 
 ## Test setup
 
@@ -15,15 +13,26 @@ As we extended the tests, we also started using tracking during the measurement 
 | Topic | What we tested |
 | --- | --- |
 | [Test setup and recording](measurement-system.md) | Recording the sensors and cameras together, matching their timestamps and repeating tests. |
-| [Motor and drivetrain tests](drivetrain.md) | Speed, starting behaviour, slow driving and braking before and after replacing the motor. |
+| [Motor and drivetrain tests](drivetrain.md) | Speed, starting behaviour and braking across both motor configurations, plus the measured fit and the applied duty limit in the competition build. |
 | [OTOS testing](otos.md) | Read rate, missing movement, sensor replacement and mounting heights of 10, 14 and 20 mm. |
 | [Camera localisation](camera-localisation.md) | Finding wall features and trying learned position estimates from the same images. |
-| [Localisation and driving tests](localisation-development.md) | Combining OTOS with LiDAR and testing the result over several laps. |
+| [Localisation and driving tests](localisation-development.md) | OTOS and LiDAR fusion, and a four-lap comparison of steering prediction using command, gyro and optical trajectory measurements. |
+| [LiDAR motion compensation](lidar-motion.md) | Replaying the same 479 high-speed wall pairs with three projection methods and comparing the resulting scan geometry. |
+| [LiDAR response at a stationary wall](lidar-wall-response.md) | Checking the apparent wall shape in native returns and testing whether a learned correction transfers to held-out field areas. |
+| [Open-layout matching study](open-layout-matching.md) | Comparing three wall-map policies on the same 4,608 simulated moving scans. |
+| [Recorded obstacle decision](obstacle-decision.md) | Matching one pillar across camera queries, slot updates and the route and steering logs. |
+| [Camera and LiDAR timing](sign-timing.md) | Reconstructing scan availability for 38 recorded confirmations and comparing a conditional recheck in Simulink. |
+| [Experimental depth sensing](../driving-strategy.md#measuring-the-height-of-a-sign) | Comparing depth candidates, measuring mounted USB delivery and testing an independent range observation in Simulink. |
+| [Control timing on the Pi](control-timing.md) | Comparing command intervals under two recorders and matching motor writes to control ticks on a driven parking approach. |
+| [Parallel parking tests](parallel-parking.md) | Calibrating the reverse arc, measuring launch delay and parked poses, and tracing a missed staging handoff to the lane stop. |
+| [LiDAR translation during parking](parking-translation.md) | Comparing the response to accumulated odometry error and individual biased LiDAR fits on two saved parking runs. |
+| [International runtime integration](international-integration.md) | Testing start classification, estimator recovery with saved inputs and the body envelope along the planned Open loop. |
+| [Full-brake model](../../models/simulink/braking/) | Fitting a sustained brake response, testing it on separate campaigns and checking travel against Optical Motion Tracking. |
 
-## Results so far
+## What changed on the car
 
-One of the more useful findings was that we were dealing with two different OTOS problems. Reading the encoder put enough load on the program to reduce the OTOS read rate. Disabling encoder acquisition brought it back to about 150 Hz, but the sensor could still miss movement. We then compared the spare sensor at different heights and got substantially better straight-line measurements with its window 20 mm above the floor. We kept that mount for the following tests.
+A slow OTOS read loop and a loss of optical motion both make the car’s position estimate lag, but they respond to different interventions. Disabling encoder acquisition brought the OTOS reader back to about 150 Hz. The sensor still missed travel in the straight runs. Changing the window height on the replacement sensor improved those measurements, and we kept the 20 mm mount for subsequent controller tests.
 
-The lap tests then let us compare localisation over a longer route. The robot could follow the centreline quite well even while the OTOS-only position drifted away from the optical reference. Our experimental OTOS/LiDAR fusion reduced that difference in the recorded runs. We still need more testing before relying on it across the full range of routes and speeds, especially since timing affects the measured error and some runs ended in protective stops. Reaching 2 m/s through the field is still our goal.
+The independent cameras also let us distinguish path following from localisation error. In the lap tests the rear axle could stay close to the commanded route while the OTOS-only position drifted away from its optical reference. Adding LiDAR wall observations reduced that disagreement in the recorded runs. The timing sensitivity and the protective stops are reported with the individual tests.
 
-We have included selected results and nine figures with these pages. The [measurement data and analysis guide](REPRODUCING.md) lists the runs, explains the evaluation methods and shows how to generate the figures. The large original recordings stay outside Git.
+The [measurement data and analysis guide](REPRODUCING.md) shows how to recalculate selected journal results offline and regenerate the archived figures. It also lists the runs behind the archived figures. The large original recordings stay outside Git.

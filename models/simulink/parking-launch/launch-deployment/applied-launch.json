@@ -1,0 +1,380 @@
+{
+  "run": "parking-precision-d274cd94c09b",
+  "plannedCycles": 12,
+  "planSha256": "b07d1e03adcadb2dc81920b7646f0917974ebe3ad8b661b2ede0f8fa710b4479",
+  "batteryLabel": "not-recorded",
+  "controllerArchiveSha256": "07f8decd0460c78900e7e259636094a6c59ecac44ffb4e553e0315a128969521",
+  "controllerSourceSha256": {
+    "tools/measurement/parking_precision_live.py": "9223ea9265306898fb2d1b25a6616a62455ca6dbc8f7515ba56daf58b27ea088",
+    "tools/measurement/parking_precision_core.py": "e811ebd13dbcdcb926a122ce5362fa0a755bf5cbea3df08e50f80fc42ba9dae9",
+    "tools/measurement/real_bay_parking.py": "ea4d8cc2aeb439ebe1bc2952ce9f12c67a637c97abb1481aeb18d06b8c3c0d96"
+  },
+  "rawEvidenceSha256": {
+    "campaign.json": "640ef3de9decf8bb0bb54c622fc6b79a099bbe28871b14b7c1d6caad799c7442",
+    "samples.jsonl": "0bb8bc73274ad8c45c5779f399e5a150b3cd98d75df98f3a35836988c1af17a5",
+    "run.native/completion.json": "3e17d94f538ca36c7dc7519393d0d19e6e31e0c9ca04c5b093b5a69c9fb79d79",
+    "run.native/events-0000.ctr": "ec407a4971eef2cce2e742e5e63f786084d45ec863cbf78ff6f53437d8ec8f03"
+  },
+  "cycles": [
+    {
+      "cycle": 1,
+      "laneCm": 80,
+      "completed": true,
+      "receiptPolicy": "preload_launch",
+      "firstCommand": {
+        "observedPolicy": "preload_launch",
+        "phase": "acquire",
+        "requestedFraction": 0.1052,
+        "configuredInitialFraction": 0.1,
+        "tickNs": 10730682230899,
+        "nextTickNs": 10730700765469,
+        "dutyBeforeNs": [
+          50000,
+          50000
+        ],
+        "periodNs": [
+          50000,
+          50000
+        ],
+        "writes": [
+          {
+            "completedNs": 10730683831608,
+            "channel": 2,
+            "field": "duty_cycle",
+            "valueNs": 44740
+          }
+        ]
+      }
+    },
+    {
+      "cycle": 2,
+      "laneCm": 60,
+      "completed": true,
+      "receiptPolicy": "preload_launch",
+      "firstCommand": {
+        "observedPolicy": "preload_launch",
+        "phase": "acquire",
+        "requestedFraction": 0.1052,
+        "configuredInitialFraction": 0.1,
+        "tickNs": 10750274699971,
+        "nextTickNs": 10750293210021,
+        "dutyBeforeNs": [
+          50000,
+          50000
+        ],
+        "periodNs": [
+          50000,
+          50000
+        ],
+        "writes": [
+          {
+            "completedNs": 10750278747178,
+            "channel": 2,
+            "field": "duty_cycle",
+            "valueNs": 44740
+          }
+        ]
+      }
+    },
+    {
+      "cycle": 3,
+      "laneCm": 60,
+      "completed": true,
+      "receiptPolicy": "preload_launch",
+      "firstCommand": {
+        "observedPolicy": "preload_launch",
+        "phase": "acquire",
+        "requestedFraction": 0.1052,
+        "configuredInitialFraction": 0.1,
+        "tickNs": 10768107334163,
+        "nextTickNs": 10768126945611,
+        "dutyBeforeNs": [
+          50000,
+          50000
+        ],
+        "periodNs": [
+          50000,
+          50000
+        ],
+        "writes": [
+          {
+            "completedNs": 10768111435981,
+            "channel": 2,
+            "field": "duty_cycle",
+            "valueNs": 44740
+          }
+        ]
+      }
+    },
+    {
+      "cycle": 4,
+      "laneCm": 50,
+      "completed": true,
+      "receiptPolicy": "preload_launch",
+      "firstCommand": {
+        "observedPolicy": "preload_launch",
+        "phase": "acquire",
+        "requestedFraction": 0.1052,
+        "configuredInitialFraction": 0.1,
+        "tickNs": 10787848204489,
+        "nextTickNs": 10787866714373,
+        "dutyBeforeNs": [
+          50000,
+          50000
+        ],
+        "periodNs": [
+          50000,
+          50000
+        ],
+        "writes": [
+          {
+            "completedNs": 10787851216798,
+            "channel": 2,
+            "field": "duty_cycle",
+            "valueNs": 44740
+          }
+        ]
+      }
+    },
+    {
+      "cycle": 5,
+      "laneCm": 50,
+      "completed": true,
+      "receiptPolicy": "preload_launch",
+      "firstCommand": {
+        "observedPolicy": "preload_launch",
+        "phase": "acquire",
+        "requestedFraction": 0.1052,
+        "configuredInitialFraction": 0.1,
+        "tickNs": 10805444030579,
+        "nextTickNs": 10805462523166,
+        "dutyBeforeNs": [
+          50000,
+          50000
+        ],
+        "periodNs": [
+          50000,
+          50000
+        ],
+        "writes": [
+          {
+            "completedNs": 10805445675732,
+            "channel": 2,
+            "field": "duty_cycle",
+            "valueNs": 44740
+          }
+        ]
+      }
+    },
+    {
+      "cycle": 6,
+      "laneCm": 40,
+      "completed": true,
+      "receiptPolicy": "preload_launch",
+      "firstCommand": {
+        "observedPolicy": "preload_launch",
+        "phase": "acquire",
+        "requestedFraction": 0.1052,
+        "configuredInitialFraction": 0.1,
+        "tickNs": 10822447346057,
+        "nextTickNs": 10822465853218,
+        "dutyBeforeNs": [
+          50000,
+          50000
+        ],
+        "periodNs": [
+          50000,
+          50000
+        ],
+        "writes": [
+          {
+            "completedNs": 10822452046944,
+            "channel": 2,
+            "field": "duty_cycle",
+            "valueNs": 44740
+          }
+        ]
+      }
+    },
+    {
+      "cycle": 7,
+      "laneCm": 80,
+      "completed": true,
+      "receiptPolicy": "preload_launch",
+      "firstCommand": {
+        "observedPolicy": "preload_launch",
+        "phase": "acquire",
+        "requestedFraction": 0.1052,
+        "configuredInitialFraction": 0.1,
+        "tickNs": 10838880648697,
+        "nextTickNs": 10838899168376,
+        "dutyBeforeNs": [
+          50000,
+          50000
+        ],
+        "periodNs": [
+          50000,
+          50000
+        ],
+        "writes": [
+          {
+            "completedNs": 10838885214548,
+            "channel": 2,
+            "field": "duty_cycle",
+            "valueNs": 44740
+          }
+        ]
+      }
+    },
+    {
+      "cycle": 8,
+      "laneCm": 80,
+      "completed": true,
+      "receiptPolicy": "preload_launch",
+      "firstCommand": {
+        "observedPolicy": "preload_launch",
+        "phase": "acquire",
+        "requestedFraction": 0.1052,
+        "configuredInitialFraction": 0.1,
+        "tickNs": 10858358013003,
+        "nextTickNs": 10858376583311,
+        "dutyBeforeNs": [
+          50000,
+          50000
+        ],
+        "periodNs": [
+          50000,
+          50000
+        ],
+        "writes": [
+          {
+            "completedNs": 10858360768165,
+            "channel": 2,
+            "field": "duty_cycle",
+            "valueNs": 44740
+          }
+        ]
+      }
+    },
+    {
+      "cycle": 9,
+      "laneCm": 80,
+      "completed": true,
+      "receiptPolicy": "preload_launch",
+      "firstCommand": {
+        "observedPolicy": "preload_launch",
+        "phase": "acquire",
+        "requestedFraction": 0.1052,
+        "configuredInitialFraction": 0.1,
+        "tickNs": 10880726703030,
+        "nextTickNs": 10880745391818,
+        "dutyBeforeNs": [
+          50000,
+          50000
+        ],
+        "periodNs": [
+          50000,
+          50000
+        ],
+        "writes": [
+          {
+            "completedNs": 10880728468311,
+            "channel": 2,
+            "field": "duty_cycle",
+            "valueNs": 44740
+          }
+        ]
+      }
+    },
+    {
+      "cycle": 10,
+      "laneCm": 80,
+      "completed": true,
+      "receiptPolicy": "preload_launch",
+      "firstCommand": {
+        "observedPolicy": "preload_launch",
+        "phase": "acquire",
+        "requestedFraction": 0.1052,
+        "configuredInitialFraction": 0.1,
+        "tickNs": 10900613175313,
+        "nextTickNs": 10900631709842,
+        "dutyBeforeNs": [
+          50000,
+          50000
+        ],
+        "periodNs": [
+          50000,
+          50000
+        ],
+        "writes": [
+          {
+            "completedNs": 10900615177833,
+            "channel": 2,
+            "field": "duty_cycle",
+            "valueNs": 44740
+          }
+        ]
+      }
+    },
+    {
+      "cycle": 11,
+      "laneCm": 80,
+      "completed": true,
+      "receiptPolicy": "preload_launch",
+      "firstCommand": {
+        "observedPolicy": "preload_launch",
+        "phase": "acquire",
+        "requestedFraction": 0.1052,
+        "configuredInitialFraction": 0.1,
+        "tickNs": 10920891647021,
+        "nextTickNs": 10920911987979,
+        "dutyBeforeNs": [
+          50000,
+          50000
+        ],
+        "periodNs": [
+          50000,
+          50000
+        ],
+        "writes": [
+          {
+            "completedNs": 10920893817762,
+            "channel": 2,
+            "field": "duty_cycle",
+            "valueNs": 44740
+          }
+        ]
+      }
+    },
+    {
+      "cycle": 12,
+      "laneCm": 80,
+      "completed": true,
+      "receiptPolicy": "preload_launch",
+      "firstCommand": {
+        "observedPolicy": "preload_launch",
+        "phase": "acquire",
+        "requestedFraction": 0.1052,
+        "configuredInitialFraction": 0.1,
+        "tickNs": 10940772774714,
+        "nextTickNs": 10940791560370,
+        "dutyBeforeNs": [
+          50000,
+          50000
+        ],
+        "periodNs": [
+          50000,
+          50000
+        ],
+        "writes": [
+          {
+            "completedNs": 10940776541515,
+            "channel": 2,
+            "field": "duty_cycle",
+            "valueNs": 44740
+          }
+        ]
+      }
+    }
+  ]
+}

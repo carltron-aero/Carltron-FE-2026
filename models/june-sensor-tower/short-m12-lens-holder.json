@@ -1,0 +1,57 @@
+{
+  "source_stl": "Part Studio 3 - Part 1 (4).stl",
+  "sha256": "921101d284d1cf4a50d4b3ba2a4e1df9dba350f44e5ebcb65732c578d57d925a",
+  "units": "millimetres",
+  "scope": "Archived short design variant. Installed variant and printed fit are unverified.",
+  "operation": "Preserve the original STL byte-for-byte.",
+  "bounding_size_xyz_mm": [
+    23.8,
+    16.0,
+    9.0
+  ],
+  "triangles": 27264,
+  "edge_check_vertex_rounding_mm": 0.0001,
+  "edges_with_two_oppositely_oriented_faces": 40896,
+  "mounting_bores_at_base": [
+    {
+      "centre_xy_mm": [
+        -10.0,
+        0.0
+      ],
+      "diameter_mm": 1.8
+    },
+    {
+      "centre_xy_mm": [
+        10.0,
+        0.0
+      ],
+      "diameter_mm": 1.8
+    }
+  ],
+  "bore_spacing_mm": 20.0,
+  "earlier_tall_reference": {
+    "source_stl": "Part Studio 3 - Part 1 (1).stl",
+    "sha256": "afd512bb4af63931ba1a1fe07936abb4042b2bffecde7900b1951e2ac5387c68",
+    "bounding_size_xyz_mm": [
+      23.8,
+      16.0,
+      12.0
+    ],
+    "mounting_bores_at_base": [
+      {
+        "centre_xy_mm": [
+          -10.0,
+          0.0
+        ],
+        "diameter_mm": 1.8
+      },
+      {
+        "centre_xy_mm": [
+          10.0,
+          0.0
+        ],
+        "diameter_mm": 1.8
+      }
+    ]
+  }
+}

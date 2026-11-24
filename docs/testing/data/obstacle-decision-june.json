@@ -1,0 +1,1421 @@
+{
+  "run_id": "2026-06-14_17-52-09",
+  "time_reference": "Race timer start (elapsed seconds). Event timestamps are log records, not exposure times.",
+  "slot": "right_60_0",
+  "nominal_slot_xy_m": [
+    0.9,
+    -0.5
+  ],
+  "presence": {
+    "time_s": 2.126311,
+    "scan_id": 24,
+    "support_points": 13,
+    "centroid_xy_m": [
+      0.8498,
+      -0.5301
+    ]
+  },
+  "colour_queries": [
+    {
+      "time_s": 2.35654,
+      "measurement_id": "right_60_0:3:137895861000:137953536228",
+      "label": "OTHER",
+      "accepted": false,
+      "lidar_bearing_deg": 240.089187,
+      "camera_ring_deg": 58.489187,
+      "sector_width_deg": 2.273691,
+      "valid_pixels": 10,
+      "sector_pixels": 79,
+      "red_fraction": 0.0,
+      "distance_m": 0.976386,
+      "frame_delta_ms": -57.675228,
+      "brightness_flagged_pixels": 69,
+      "classifier_label": "OTHER",
+      "red_strength_rejected": false,
+      "confidence": 0.0
+    },
+    {
+      "time_s": 2.487906,
+      "measurement_id": "right_60_0:5:137962522000:138019768865",
+      "label": "OTHER",
+      "accepted": false,
+      "lidar_bearing_deg": 239.800465,
+      "camera_ring_deg": 58.200465,
+      "sector_width_deg": 2.267281,
+      "valid_pixels": 1,
+      "sector_pixels": 79,
+      "red_fraction": 0.0,
+      "distance_m": 0.979146,
+      "frame_delta_ms": -57.246865,
+      "brightness_flagged_pixels": 78,
+      "classifier_label": "OTHER",
+      "red_strength_rejected": false,
+      "confidence": 0.0
+    },
+    {
+      "time_s": 2.722175,
+      "measurement_id": "right_60_0:8:138162503000:138153405956",
+      "label": "OTHER",
+      "accepted": false,
+      "lidar_bearing_deg": 240.484378,
+      "camera_ring_deg": 58.884378,
+      "sector_width_deg": 2.277218,
+      "valid_pixels": 27,
+      "sector_pixels": 79,
+      "red_fraction": 0.518519,
+      "distance_m": 0.974874,
+      "frame_delta_ms": 9.097044,
+      "brightness_flagged_pixels": 52,
+      "classifier_label": "OTHER",
+      "red_strength_rejected": true,
+      "confidence": 0.483169
+    },
+    {
+      "time_s": 2.776673,
+      "measurement_id": "right_60_0:10:138295824000:138285922033",
+      "label": "OTHER",
+      "accepted": false,
+      "lidar_bearing_deg": 240.441121,
+      "camera_ring_deg": 58.841121,
+      "sector_width_deg": 2.27489,
+      "valid_pixels": 28,
+      "sector_pixels": 81,
+      "red_fraction": 0.5,
+      "distance_m": 0.975871,
+      "frame_delta_ms": 9.901967,
+      "brightness_flagged_pixels": 51,
+      "classifier_label": "OTHER",
+      "red_strength_rejected": true,
+      "confidence": 0.469136
+    },
+    {
+      "time_s": 2.819616,
+      "measurement_id": "right_60_0:12:138362487000:138352168848",
+      "label": "OTHER",
+      "accepted": false,
+      "lidar_bearing_deg": 240.329152,
+      "camera_ring_deg": 58.729152,
+      "sector_width_deg": 2.282035,
+      "valid_pixels": 23,
+      "sector_pixels": 80,
+      "red_fraction": 0.521739,
+      "distance_m": 0.972816,
+      "frame_delta_ms": 10.318152,
+      "brightness_flagged_pixels": 56,
+      "classifier_label": "OTHER",
+      "red_strength_rejected": true,
+      "confidence": 0.474891
+    },
+    {
+      "time_s": 2.892442,
+      "measurement_id": "right_60_0:14:138429146000:138419541899",
+      "label": "OTHER",
+      "accepted": false,
+      "lidar_bearing_deg": 240.017353,
+      "camera_ring_deg": 58.417353,
+      "sector_width_deg": 2.276176,
+      "valid_pixels": 18,
+      "sector_pixels": 80,
+      "red_fraction": 0.0,
+      "distance_m": 0.97532,
+      "frame_delta_ms": 9.604101,
+      "brightness_flagged_pixels": 62,
+      "classifier_label": "OTHER",
+      "red_strength_rejected": false,
+      "confidence": 0.0
+    },
+    {
+      "time_s": 2.965696,
+      "measurement_id": "right_60_0:16:138495812000:138485996712",
+      "label": "OTHER",
+      "accepted": false,
+      "lidar_bearing_deg": 239.920702,
+      "camera_ring_deg": 58.320702,
+      "sector_width_deg": 2.278994,
+      "valid_pixels": 13,
+      "sector_pixels": 79,
+      "red_fraction": 0.0,
+      "distance_m": 0.974114,
+      "frame_delta_ms": 9.815288,
+      "brightness_flagged_pixels": 66,
+      "classifier_label": "OTHER",
+      "red_strength_rejected": false,
+      "confidence": 0.0
+    },
+    {
+      "time_s": 3.01479,
+      "measurement_id": "right_60_0:18:138562468000:138552343317",
+      "label": "OTHER",
+      "accepted": false,
+      "lidar_bearing_deg": 239.766215,
+      "camera_ring_deg": 58.166215,
+      "sector_width_deg": 2.269033,
+      "valid_pixels": 3,
+      "sector_pixels": 80,
+      "red_fraction": 0.0,
+      "distance_m": 0.978391,
+      "frame_delta_ms": 10.124683,
+      "brightness_flagged_pixels": 77,
+      "classifier_label": "OTHER",
+      "red_strength_rejected": false,
+      "confidence": 0.0
+    },
+    {
+      "time_s": 3.066009,
+      "measurement_id": "right_60_0:20:138629127000:138618445862",
+      "label": "OTHER",
+      "accepted": false,
+      "lidar_bearing_deg": 240.577106,
+      "camera_ring_deg": 58.977106,
+      "sector_width_deg": 2.27828,
+      "valid_pixels": 24,
+      "sector_pixels": 79,
+      "red_fraction": 0.291667,
+      "distance_m": 0.974419,
+      "frame_delta_ms": 10.681138,
+      "brightness_flagged_pixels": 55,
+      "classifier_label": "OTHER",
+      "red_strength_rejected": true,
+      "confidence": 0.294093
+    },
+    {
+      "time_s": 3.124862,
+      "measurement_id": "right_60_0:22:138695788000:138685457043",
+      "label": "OTHER",
+      "accepted": false,
+      "lidar_bearing_deg": 242.005344,
+      "camera_ring_deg": 60.405344,
+      "sector_width_deg": 2.282953,
+      "valid_pixels": 44,
+      "sector_pixels": 79,
+      "red_fraction": 0.318182,
+      "distance_m": 0.972425,
+      "frame_delta_ms": 10.330957,
+      "brightness_flagged_pixels": 30,
+      "classifier_label": "OTHER",
+      "red_strength_rejected": false,
+      "confidence": 0.365938
+    },
+    {
+      "time_s": 3.203295,
+      "measurement_id": "right_60_0:24:138762449000:138751471892",
+      "label": "OTHER",
+      "accepted": false,
+      "lidar_bearing_deg": 244.553011,
+      "camera_ring_deg": 62.953011,
+      "sector_width_deg": 2.28274,
+      "valid_pixels": 9,
+      "sector_pixels": 76,
+      "red_fraction": 0.0,
+      "distance_m": 0.972515,
+      "frame_delta_ms": 10.977108,
+      "brightness_flagged_pixels": 67,
+      "classifier_label": "OTHER",
+      "red_strength_rejected": false,
+      "confidence": 0.0
+    },
+    {
+      "time_s": 3.266174,
+      "measurement_id": "right_60_0:26:138829109000:138818455759",
+      "label": "OTHER",
+      "accepted": false,
+      "lidar_bearing_deg": 246.084853,
+      "camera_ring_deg": 64.484853,
+      "sector_width_deg": 2.28932,
+      "valid_pixels": 14,
+      "sector_pixels": 78,
+      "red_fraction": 0.0,
+      "distance_m": 0.96972,
+      "frame_delta_ms": 10.653241,
+      "brightness_flagged_pixels": 64,
+      "classifier_label": "OTHER",
+      "red_strength_rejected": false,
+      "confidence": 0.0
+    },
+    {
+      "time_s": 3.336241,
+      "measurement_id": "right_60_0:28:138895773000:138884653848",
+      "label": "RED",
+      "accepted": true,
+      "lidar_bearing_deg": 247.804241,
+      "camera_ring_deg": 66.204241,
+      "sector_width_deg": 2.280195,
+      "valid_pixels": 26,
+      "sector_pixels": 81,
+      "red_fraction": 0.692308,
+      "distance_m": 0.973601,
+      "frame_delta_ms": 11.119152,
+      "brightness_flagged_pixels": 54,
+      "classifier_label": "RED",
+      "red_strength_rejected": false,
+      "confidence": 0.618044
+    },
+    {
+      "time_s": 3.437271,
+      "measurement_id": "right_60_0:31:138962432000:138950596570",
+      "label": "RED",
+      "accepted": true,
+      "lidar_bearing_deg": 249.59823,
+      "camera_ring_deg": 67.99823,
+      "sector_width_deg": 2.286816,
+      "valid_pixels": 31,
+      "sector_pixels": 79,
+      "red_fraction": 0.870968,
+      "distance_m": 0.970782,
+      "frame_delta_ms": 11.83543,
+      "brightness_flagged_pixels": 44,
+      "classifier_label": "RED",
+      "red_strength_rejected": false,
+      "confidence": 0.775255
+    },
+    {
+      "time_s": 3.495566,
+      "measurement_id": "right_60_0:34:139029091000:139017465054",
+      "label": "OTHER",
+      "accepted": false,
+      "lidar_bearing_deg": 251.752616,
+      "camera_ring_deg": 70.152616,
+      "sector_width_deg": 2.299531,
+      "valid_pixels": 36,
+      "sector_pixels": 82,
+      "red_fraction": 0.527778,
+      "distance_m": 0.965414,
+      "frame_delta_ms": 11.625946,
+      "brightness_flagged_pixels": 45,
+      "classifier_label": "OTHER",
+      "red_strength_rejected": true,
+      "confidence": 0.510027
+    },
+    {
+      "time_s": 3.554999,
+      "measurement_id": "right_60_0:37:139095751000:139083501114",
+      "label": "RED",
+      "accepted": true,
+      "lidar_bearing_deg": 254.067476,
+      "camera_ring_deg": 72.467476,
+      "sector_width_deg": 2.301184,
+      "valid_pixels": 26,
+      "sector_pixels": 79,
+      "red_fraction": 0.730769,
+      "distance_m": 0.964721,
+      "frame_delta_ms": 12.249886,
+      "brightness_flagged_pixels": 53,
+      "classifier_label": "RED",
+      "red_strength_rejected": false,
+      "confidence": 0.650438
+    },
+    {
+      "time_s": 3.633706,
+      "measurement_id": "right_60_0:40:139162414000:139149388058",
+      "label": "RED",
+      "accepted": true,
+      "lidar_bearing_deg": 256.313168,
+      "camera_ring_deg": 74.713168,
+      "sector_width_deg": 2.307121,
+      "valid_pixels": 28,
+      "sector_pixels": 81,
+      "red_fraction": 0.75,
+      "distance_m": 0.962238,
+      "frame_delta_ms": 13.025942,
+      "brightness_flagged_pixels": 53,
+      "classifier_label": "RED",
+      "red_strength_rejected": false,
+      "confidence": 0.669136
+    },
+    {
+      "time_s": 3.717731,
+      "measurement_id": "right_60_0:43:139229074000:139215315944",
+      "label": "OTHER",
+      "accepted": false,
+      "lidar_bearing_deg": 258.199462,
+      "camera_ring_deg": 76.599462,
+      "sector_width_deg": 2.321369,
+      "valid_pixels": 33,
+      "sector_pixels": 80,
+      "red_fraction": 0.242424,
+      "distance_m": 0.956332,
+      "frame_delta_ms": 13.758056,
+      "brightness_flagged_pixels": 42,
+      "classifier_label": "OTHER",
+      "red_strength_rejected": true,
+      "confidence": 0.276439
+    },
+    {
+      "time_s": 3.78577,
+      "measurement_id": "right_60_0:46:139295732000:139282050105",
+      "label": "RED",
+      "accepted": true,
+      "lidar_bearing_deg": 260.853809,
+      "camera_ring_deg": 79.253809,
+      "sector_width_deg": 2.338702,
+      "valid_pixels": 22,
+      "sector_pixels": 81,
+      "red_fraction": 0.727273,
+      "distance_m": 0.949244,
+      "frame_delta_ms": 13.681895,
+      "brightness_flagged_pixels": 59,
+      "classifier_label": "RED",
+      "red_strength_rejected": false,
+      "confidence": 0.636139
+    },
+    {
+      "time_s": 3.845305,
+      "measurement_id": "right_60_0:49:139362393000:139348238366",
+      "label": "OTHER",
+      "accepted": false,
+      "lidar_bearing_deg": 262.715892,
+      "camera_ring_deg": 81.115892,
+      "sector_width_deg": 2.34013,
+      "valid_pixels": 24,
+      "sector_pixels": 80,
+      "red_fraction": 0.416667,
+      "distance_m": 0.948665,
+      "frame_delta_ms": 14.154634,
+      "brightness_flagged_pixels": 56,
+      "classifier_label": "OTHER",
+      "red_strength_rejected": true,
+      "confidence": 0.393333
+    },
+    {
+      "time_s": 3.92922,
+      "measurement_id": "right_60_0:52:139429054000:139414135758",
+      "label": "OTHER",
+      "accepted": false,
+      "lidar_bearing_deg": 264.856277,
+      "camera_ring_deg": 83.256277,
+      "sector_width_deg": 2.344257,
+      "valid_pixels": 15,
+      "sector_pixels": 83,
+      "red_fraction": 0.0,
+      "distance_m": 0.946995,
+      "frame_delta_ms": 14.918242,
+      "brightness_flagged_pixels": 68,
+      "classifier_label": "OTHER",
+      "red_strength_rejected": false,
+      "confidence": 0.0
+    },
+    {
+      "time_s": 3.988032,
+      "measurement_id": "right_60_0:55:139495725000:139480041414",
+      "label": "RED",
+      "accepted": true,
+      "lidar_bearing_deg": 266.473436,
+      "camera_ring_deg": 84.873436,
+      "sector_width_deg": 2.356107,
+      "valid_pixels": 22,
+      "sector_pixels": 83,
+      "red_fraction": 0.636364,
+      "distance_m": 0.942232,
+      "frame_delta_ms": 15.683586,
+      "brightness_flagged_pixels": 61,
+      "classifier_label": "RED",
+      "red_strength_rejected": false,
+      "confidence": 0.562103
+    },
+    {
+      "time_s": 4.035073,
+      "measurement_id": "right_60_0:58:139562375000:139545985344",
+      "label": "OTHER",
+      "accepted": false,
+      "lidar_bearing_deg": 268.378176,
+      "camera_ring_deg": 86.778176,
+      "sector_width_deg": 2.364061,
+      "valid_pixels": 12,
+      "sector_pixels": 84,
+      "red_fraction": 0.0,
+      "distance_m": 0.939062,
+      "frame_delta_ms": 16.389656,
+      "brightness_flagged_pixels": 72,
+      "classifier_label": "OTHER",
+      "red_strength_rejected": false,
+      "confidence": 0.0
+    },
+    {
+      "time_s": 4.126592,
+      "measurement_id": "right_60_0:61:139595705000:139611930219",
+      "label": "RED",
+      "accepted": true,
+      "lidar_bearing_deg": 269.807479,
+      "camera_ring_deg": 88.207479,
+      "sector_width_deg": 2.363574,
+      "valid_pixels": 55,
+      "sector_pixels": 83,
+      "red_fraction": 1.0,
+      "distance_m": 0.939255,
+      "frame_delta_ms": -16.225219,
+      "brightness_flagged_pixels": 28,
+      "classifier_label": "RED",
+      "red_strength_rejected": false,
+      "confidence": 0.93253
+    },
+    {
+      "time_s": 4.201938,
+      "measurement_id": "right_60_0:64:139662369000:139678168786",
+      "label": "RED",
+      "accepted": true,
+      "lidar_bearing_deg": 270.296349,
+      "camera_ring_deg": 88.696349,
+      "sector_width_deg": 2.366789,
+      "valid_pixels": 72,
+      "sector_pixels": 80,
+      "red_fraction": 0.833333,
+      "distance_m": 0.93798,
+      "frame_delta_ms": -15.799786,
+      "brightness_flagged_pixels": 8,
+      "classifier_label": "RED",
+      "red_strength_rejected": false,
+      "confidence": 0.846667
+    },
+    {
+      "time_s": 4.279654,
+      "measurement_id": "right_60_0:67:139729079000:139744441446",
+      "label": "RED",
+      "accepted": true,
+      "lidar_bearing_deg": 270.102556,
+      "camera_ring_deg": 88.502556,
+      "sector_width_deg": 2.357513,
+      "valid_pixels": 68,
+      "sector_pixels": 84,
+      "red_fraction": 0.867647,
+      "distance_m": 0.94167,
+      "frame_delta_ms": -15.362446,
+      "brightness_flagged_pixels": 16,
+      "classifier_label": "RED",
+      "red_strength_rejected": false,
+      "confidence": 0.856022
+    }
+  ],
+  "colour_commit": {
+    "time_s": 4.333328,
+    "scan_id": 55,
+    "colour": "RED",
+    "trust_reason": "stationary"
+  },
+  "gate_lock": {
+    "time_s": 16.70847,
+    "gate_index": 0,
+    "lane": "inner_tight",
+    "waypoint": "right_gate_0_inner_tight",
+    "rear_axle_xy_m": [
+      0.733781,
+      -0.462417
+    ],
+    "lookahead_m": 0.35612872846201943,
+    "steering_request_deg": -2.4816869109315753,
+    "speed_request_mps": 0.72,
+    "lock_reason": "route_passed_gate",
+    "decision_reason": "red",
+    "lookahead_forward_mps": 0.7004597445072122,
+    "lookahead_config": {
+      "minimum_m": 0.16,
+      "maximum_m": 0.44,
+      "saturation_mps": 1.0
+    }
+  },
+  "all_gates_locked": {
+    "time_s": 17.712003,
+    "count": 12
+  },
+  "finish": {
+    "laps": 3,
+    "ranking_time_s": 32.143746628,
+    "total_to_parked_s": 43.712992970000016
+  },
+  "approach": [
+    {
+      "time_s": 15.323002,
+      "rear_axle_xy_m": [
+        0.666609,
+        0.559002
+      ],
+      "steering_request_deg": 7.221714,
+      "lookahead_m": 0.368405
+    },
+    {
+      "time_s": 15.351641,
+      "rear_axle_xy_m": [
+        0.67463,
+        0.531887
+      ],
+      "steering_request_deg": 5.441919,
+      "lookahead_m": 0.367282
+    },
+    {
+      "time_s": 15.387339,
+      "rear_axle_xy_m": [
+        0.67913,
+        0.509461
+      ],
+      "steering_request_deg": 5.441919,
+      "lookahead_m": 0.367282
+    },
+    {
+      "time_s": 15.410922,
+      "rear_axle_xy_m": [
+        0.681645,
+        0.49198
+      ],
+      "steering_request_deg": 3.680526,
+      "lookahead_m": 0.368163
+    },
+    {
+      "time_s": 15.435439,
+      "rear_axle_xy_m": [
+        0.683494,
+        0.472688
+      ],
+      "steering_request_deg": 2.244143,
+      "lookahead_m": 0.370148
+    },
+    {
+      "time_s": 15.469291,
+      "rear_axle_xy_m": [
+        0.684715,
+        0.452804
+      ],
+      "steering_request_deg": 1.23334,
+      "lookahead_m": 0.368591
+    },
+    {
+      "time_s": 15.499025,
+      "rear_axle_xy_m": [
+        0.686432,
+        0.429242
+      ],
+      "steering_request_deg": 1.23334,
+      "lookahead_m": 0.368591
+    },
+    {
+      "time_s": 15.525852,
+      "rear_axle_xy_m": [
+        0.68708,
+        0.410598
+      ],
+      "steering_request_deg": -0.18761,
+      "lookahead_m": 0.370119
+    },
+    {
+      "time_s": 15.551312,
+      "rear_axle_xy_m": [
+        0.687939,
+        0.388893
+      ],
+      "steering_request_deg": -0.18761,
+      "lookahead_m": 0.369095
+    },
+    {
+      "time_s": 15.591064,
+      "rear_axle_xy_m": [
+        0.687925,
+        0.358667
+      ],
+      "steering_request_deg": -1.010966,
+      "lookahead_m": 0.36823
+    },
+    {
+      "time_s": 15.620999,
+      "rear_axle_xy_m": [
+        0.694463,
+        0.3349
+      ],
+      "steering_request_deg": -1.010966,
+      "lookahead_m": 0.367372
+    },
+    {
+      "time_s": 15.648635,
+      "rear_axle_xy_m": [
+        0.693913,
+        0.305912
+      ],
+      "steering_request_deg": -1.162509,
+      "lookahead_m": 0.367372
+    },
+    {
+      "time_s": 15.680333,
+      "rear_axle_xy_m": [
+        0.700722,
+        0.278745
+      ],
+      "steering_request_deg": -0.627094,
+      "lookahead_m": 0.366181
+    },
+    {
+      "time_s": 15.718343,
+      "rear_axle_xy_m": [
+        0.700441,
+        0.258908
+      ],
+      "steering_request_deg": -0.558184,
+      "lookahead_m": 0.36663
+    },
+    {
+      "time_s": 15.73116,
+      "rear_axle_xy_m": [
+        0.700413,
+        0.247613
+      ],
+      "steering_request_deg": -0.558184,
+      "lookahead_m": 0.36663
+    },
+    {
+      "time_s": 15.771833,
+      "rear_axle_xy_m": [
+        0.701065,
+        0.217979
+      ],
+      "steering_request_deg": 0.170038,
+      "lookahead_m": 0.36957
+    },
+    {
+      "time_s": 15.805681,
+      "rear_axle_xy_m": [
+        0.708296,
+        0.194768
+      ],
+      "steering_request_deg": 0.170038,
+      "lookahead_m": 0.36957
+    },
+    {
+      "time_s": 15.826073,
+      "rear_axle_xy_m": [
+        0.708411,
+        0.177973
+      ],
+      "steering_request_deg": 0.44852,
+      "lookahead_m": 0.370801
+    },
+    {
+      "time_s": 15.86121,
+      "rear_axle_xy_m": [
+        0.7167,
+        0.138905
+      ],
+      "steering_request_deg": 1.095593,
+      "lookahead_m": 0.370744
+    },
+    {
+      "time_s": 15.89703,
+      "rear_axle_xy_m": [
+        0.717478,
+        0.113542
+      ],
+      "steering_request_deg": 1.095593,
+      "lookahead_m": 0.369274
+    },
+    {
+      "time_s": 15.925566,
+      "rear_axle_xy_m": [
+        0.725547,
+        0.086586
+      ],
+      "steering_request_deg": 1.82838,
+      "lookahead_m": 0.369274
+    },
+    {
+      "time_s": 15.956766,
+      "rear_axle_xy_m": [
+        0.726708,
+        0.064872
+      ],
+      "steering_request_deg": 1.989211,
+      "lookahead_m": 0.36974
+    },
+    {
+      "time_s": 15.994599,
+      "rear_axle_xy_m": [
+        0.734556,
+        0.033264
+      ],
+      "steering_request_deg": 1.989211,
+      "lookahead_m": 0.36974
+    },
+    {
+      "time_s": 16.019282,
+      "rear_axle_xy_m": [
+        0.735751,
+        0.013379
+      ],
+      "steering_request_deg": 2.416022,
+      "lookahead_m": 0.367727
+    },
+    {
+      "time_s": 16.050538,
+      "rear_axle_xy_m": [
+        0.736908,
+        -0.007726
+      ],
+      "steering_request_deg": 2.416022,
+      "lookahead_m": 0.367727
+    },
+    {
+      "time_s": 16.082169,
+      "rear_axle_xy_m": [
+        0.743291,
+        -0.031566
+      ],
+      "steering_request_deg": 2.856272,
+      "lookahead_m": 0.368203
+    },
+    {
+      "time_s": 16.11842,
+      "rear_axle_xy_m": [
+        0.743552,
+        -0.052032
+      ],
+      "steering_request_deg": 2.593514,
+      "lookahead_m": 0.364449
+    },
+    {
+      "time_s": 16.149628,
+      "rear_axle_xy_m": [
+        0.747606,
+        -0.080815
+      ],
+      "steering_request_deg": 2.593514,
+      "lookahead_m": 0.364449
+    },
+    {
+      "time_s": 16.177417,
+      "rear_axle_xy_m": [
+        0.747737,
+        -0.095781
+      ],
+      "steering_request_deg": 2.521679,
+      "lookahead_m": 0.355843
+    },
+    {
+      "time_s": 16.206811,
+      "rear_axle_xy_m": [
+        0.750372,
+        -0.127188
+      ],
+      "steering_request_deg": 2.307765,
+      "lookahead_m": 0.351297
+    },
+    {
+      "time_s": 16.242593,
+      "rear_axle_xy_m": [
+        0.750328,
+        -0.147644
+      ],
+      "steering_request_deg": 2.307765,
+      "lookahead_m": 0.351297
+    },
+    {
+      "time_s": 16.263221,
+      "rear_axle_xy_m": [
+        0.749535,
+        -0.162885
+      ],
+      "steering_request_deg": 1.914135,
+      "lookahead_m": 0.350493
+    },
+    {
+      "time_s": 16.307337,
+      "rear_axle_xy_m": [
+        0.751726,
+        -0.192458
+      ],
+      "steering_request_deg": 1.382313,
+      "lookahead_m": 0.351999
+    },
+    {
+      "time_s": 16.338148,
+      "rear_axle_xy_m": [
+        0.749786,
+        -0.215908
+      ],
+      "steering_request_deg": 1.108428,
+      "lookahead_m": 0.350837
+    },
+    {
+      "time_s": 16.385523,
+      "rear_axle_xy_m": [
+        0.751179,
+        -0.252448
+      ],
+      "steering_request_deg": 0.559253,
+      "lookahead_m": 0.350116
+    },
+    {
+      "time_s": 16.422878,
+      "rear_axle_xy_m": [
+        0.748502,
+        -0.281374
+      ],
+      "steering_request_deg": 0.559253,
+      "lookahead_m": 0.35309
+    },
+    {
+      "time_s": 16.460211,
+      "rear_axle_xy_m": [
+        0.749935,
+        -0.308607
+      ],
+      "steering_request_deg": 0.2954,
+      "lookahead_m": 0.35309
+    },
+    {
+      "time_s": 16.48497,
+      "rear_axle_xy_m": [
+        0.747985,
+        -0.323817
+      ],
+      "steering_request_deg": -0.363402,
+      "lookahead_m": 0.353462
+    },
+    {
+      "time_s": 16.527505,
+      "rear_axle_xy_m": [
+        0.747254,
+        -0.352703
+      ],
+      "steering_request_deg": -0.724536,
+      "lookahead_m": 0.352149
+    },
+    {
+      "time_s": 16.544206,
+      "rear_axle_xy_m": [
+        0.746065,
+        -0.362745
+      ],
+      "steering_request_deg": -0.724536,
+      "lookahead_m": 0.352149
+    },
+    {
+      "time_s": 16.553488,
+      "rear_axle_xy_m": [
+        0.745314,
+        -0.367914
+      ],
+      "steering_request_deg": -0.724536,
+      "lookahead_m": 0.352149
+    },
+    {
+      "time_s": 16.572055,
+      "rear_axle_xy_m": [
+        0.744918,
+        -0.371262
+      ],
+      "steering_request_deg": -1.150874,
+      "lookahead_m": 0.352489
+    },
+    {
+      "time_s": 16.599899,
+      "rear_axle_xy_m": [
+        0.744125,
+        -0.377957
+      ],
+      "steering_request_deg": -1.641398,
+      "lookahead_m": 0.352149
+    },
+    {
+      "time_s": 16.602608,
+      "rear_axle_xy_m": [
+        0.744125,
+        -0.377957
+      ],
+      "steering_request_deg": -1.641398,
+      "lookahead_m": 0.352149
+    },
+    {
+      "time_s": 16.622922,
+      "rear_axle_xy_m": [
+        0.739577,
+        -0.410499
+      ],
+      "steering_request_deg": -1.670877,
+      "lookahead_m": 0.352149
+    },
+    {
+      "time_s": 16.639092,
+      "rear_axle_xy_m": [
+        0.739577,
+        -0.410499
+      ],
+      "steering_request_deg": -1.670877,
+      "lookahead_m": 0.352426
+    },
+    {
+      "time_s": 16.659835,
+      "rear_axle_xy_m": [
+        0.735672,
+        -0.441837
+      ],
+      "steering_request_deg": -2.102684,
+      "lookahead_m": 0.354137
+    },
+    {
+      "time_s": 16.663961,
+      "rear_axle_xy_m": [
+        0.735672,
+        -0.441837
+      ],
+      "steering_request_deg": -2.102684,
+      "lookahead_m": 0.354137
+    },
+    {
+      "time_s": 16.688615,
+      "rear_axle_xy_m": [
+        0.733781,
+        -0.462417
+      ],
+      "steering_request_deg": -2.451407,
+      "lookahead_m": 0.355109
+    },
+    {
+      "time_s": 16.689728,
+      "rear_axle_xy_m": [
+        0.733781,
+        -0.462417
+      ],
+      "steering_request_deg": -2.451407,
+      "lookahead_m": 0.355109
+    },
+    {
+      "time_s": 16.70847,
+      "rear_axle_xy_m": [
+        0.733781,
+        -0.462417
+      ],
+      "steering_request_deg": -2.481687,
+      "lookahead_m": 0.356129
+    },
+    {
+      "time_s": 16.721595,
+      "rear_axle_xy_m": [
+        0.730974,
+        -0.487069
+      ],
+      "steering_request_deg": -2.481687,
+      "lookahead_m": 0.356129
+    },
+    {
+      "time_s": 16.731117,
+      "rear_axle_xy_m": [
+        0.729026,
+        -0.502586
+      ],
+      "steering_request_deg": -2.481687,
+      "lookahead_m": 0.356129
+    },
+    {
+      "time_s": 16.748213,
+      "rear_axle_xy_m": [
+        0.728538,
+        -0.509289
+      ],
+      "steering_request_deg": -2.289363,
+      "lookahead_m": 0.360849
+    },
+    {
+      "time_s": 16.761487,
+      "rear_axle_xy_m": [
+        0.728538,
+        -0.509289
+      ],
+      "steering_request_deg": -2.289363,
+      "lookahead_m": 0.360849
+    },
+    {
+      "time_s": 16.778505,
+      "rear_axle_xy_m": [
+        0.728538,
+        -0.509289
+      ],
+      "steering_request_deg": -2.299339,
+      "lookahead_m": 0.360434
+    },
+    {
+      "time_s": 16.786862,
+      "rear_axle_xy_m": [
+        0.72582,
+        -0.541881
+      ],
+      "steering_request_deg": -2.299339,
+      "lookahead_m": 0.360434
+    },
+    {
+      "time_s": 16.798329,
+      "rear_axle_xy_m": [
+        0.72582,
+        -0.541881
+      ],
+      "steering_request_deg": -2.299339,
+      "lookahead_m": 0.360434
+    },
+    {
+      "time_s": 16.820568,
+      "rear_axle_xy_m": [
+        0.725424,
+        -0.545228
+      ],
+      "steering_request_deg": -2.299339,
+      "lookahead_m": 0.360434
+    },
+    {
+      "time_s": 16.823746,
+      "rear_axle_xy_m": [
+        0.723731,
+        -0.562583
+      ],
+      "steering_request_deg": -2.299339,
+      "lookahead_m": 0.360434
+    },
+    {
+      "time_s": 16.84155,
+      "rear_axle_xy_m": [
+        0.722575,
+        -0.571405
+      ],
+      "steering_request_deg": -1.713605,
+      "lookahead_m": 0.361959
+    },
+    {
+      "time_s": 16.85726,
+      "rear_axle_xy_m": [
+        0.722575,
+        -0.571405
+      ],
+      "steering_request_deg": -1.713605,
+      "lookahead_m": 0.361959
+    },
+    {
+      "time_s": 16.869834,
+      "rear_axle_xy_m": [
+        0.721733,
+        -0.579931
+      ],
+      "steering_request_deg": -1.07768,
+      "lookahead_m": 0.363184
+    },
+    {
+      "time_s": 16.890335,
+      "rear_axle_xy_m": [
+        0.719525,
+        -0.6162
+      ],
+      "steering_request_deg": -1.07768,
+      "lookahead_m": 0.362769
+    },
+    {
+      "time_s": 16.910885,
+      "rear_axle_xy_m": [
+        0.719689,
+        -0.621394
+      ],
+      "steering_request_deg": -0.99872,
+      "lookahead_m": 0.362769
+    },
+    {
+      "time_s": 16.941197,
+      "rear_axle_xy_m": [
+        0.719032,
+        -0.65679
+      ],
+      "steering_request_deg": 0.06518,
+      "lookahead_m": 0.361995
+    },
+    {
+      "time_s": 16.974508,
+      "rear_axle_xy_m": [
+        0.719365,
+        -0.703465
+      ],
+      "steering_request_deg": 0.06518,
+      "lookahead_m": 0.361995
+    },
+    {
+      "time_s": 17.004228,
+      "rear_axle_xy_m": [
+        0.719693,
+        -0.713854
+      ],
+      "steering_request_deg": 1.499306,
+      "lookahead_m": 0.36023
+    },
+    {
+      "time_s": 17.051092,
+      "rear_axle_xy_m": [
+        0.709296,
+        -0.743799
+      ],
+      "steering_request_deg": 4.58543,
+      "lookahead_m": 0.361442
+    },
+    {
+      "time_s": 17.073308,
+      "rear_axle_xy_m": [
+        0.710025,
+        -0.773127
+      ],
+      "steering_request_deg": 4.58543,
+      "lookahead_m": 0.361442
+    },
+    {
+      "time_s": 17.120933,
+      "rear_axle_xy_m": [
+        0.711785,
+        -0.798209
+      ],
+      "steering_request_deg": 11.920864,
+      "lookahead_m": 0.360946
+    },
+    {
+      "time_s": 17.157827,
+      "rear_axle_xy_m": [
+        0.710049,
+        -0.838556
+      ],
+      "steering_request_deg": 14.372381,
+      "lookahead_m": 0.359525
+    },
+    {
+      "time_s": 17.185519,
+      "rear_axle_xy_m": [
+        0.709321,
+        -0.854106
+      ],
+      "steering_request_deg": 14.372381,
+      "lookahead_m": 0.359525
+    },
+    {
+      "time_s": 17.218625,
+      "rear_axle_xy_m": [
+        0.706794,
+        -0.880968
+      ],
+      "steering_request_deg": 16.462806,
+      "lookahead_m": 0.359992
+    },
+    {
+      "time_s": 17.248231,
+      "rear_axle_xy_m": [
+        0.703814,
+        -0.90073
+      ],
+      "steering_request_deg": 16.462806,
+      "lookahead_m": 0.358343
+    },
+    {
+      "time_s": 17.286839,
+      "rear_axle_xy_m": [
+        0.696645,
+        -0.928622
+      ],
+      "steering_request_deg": 17.096587,
+      "lookahead_m": 0.358343
+    },
+    {
+      "time_s": 17.323739,
+      "rear_axle_xy_m": [
+        0.68551,
+        -0.956406
+      ],
+      "steering_request_deg": 17.754259,
+      "lookahead_m": 0.357827
+    },
+    {
+      "time_s": 17.36553,
+      "rear_axle_xy_m": [
+        0.674547,
+        -0.977167
+      ],
+      "steering_request_deg": 17.303468,
+      "lookahead_m": 0.355195
+    },
+    {
+      "time_s": 17.409581,
+      "rear_axle_xy_m": [
+        0.654585,
+        -1.003792
+      ],
+      "steering_request_deg": 17.303468,
+      "lookahead_m": 0.355195
+    },
+    {
+      "time_s": 17.433483,
+      "rear_axle_xy_m": [
+        0.64044,
+        -1.018669
+      ],
+      "steering_request_deg": 16.367688,
+      "lookahead_m": 0.351069
+    },
+    {
+      "time_s": 17.466285,
+      "rear_axle_xy_m": [
+        0.625748,
+        -1.031379
+      ],
+      "steering_request_deg": 14.909059,
+      "lookahead_m": 0.352358
+    },
+    {
+      "time_s": 17.498452,
+      "rear_axle_xy_m": [
+        0.604891,
+        -1.046073
+      ],
+      "steering_request_deg": 11.758145,
+      "lookahead_m": 0.357023
+    }
+  ],
+  "source_sha256": {
+    "obstacle_slot_debug.csv": "055d170d1286660d5e32260034cda967e0b0ab7b2460726c5aa2763cb122100a",
+    "camera_color_debug.csv": "e871fb0568136c8e3e71b934ad1919df3176a2bb969b27eee62fb4e7a90ac286",
+    "drive_debug.csv": "a5e078de19427b8ae8297682adb1194fc56018833d5499551a59b5c69fab8e1a"
+  },
+  "waypoint_active": {
+    "time_s": 15.435439,
+    "waypoint": "right_gate_0_inner_tight",
+    "rear_axle_xy_m": [
+      0.683494,
+      0.472688
+    ]
+  },
+  "steering_delivery": {
+    "config": {
+      "max_steer_deg": 40.0,
+      "trim_norm": -0.017,
+      "write_deadband_norm": 0.004,
+      "write_keepalive_s": 0.25,
+      "servo_neutral_us": 1500,
+      "servo_half_span_us": 500
+    },
+    "samples": [
+      {
+        "time_s": 16.659835,
+        "request_deg": -2.1026835237045063,
+        "request_norm": -0.05256708809261266,
+        "write_due": true,
+        "queued_norm": -0.06956708809261267,
+        "queued_seq": 179,
+        "applied_norm": -0.058034949805866376,
+        "applied_seq": 178,
+        "pending": true
+      },
+      {
+        "time_s": 16.663961,
+        "request_deg": -2.1026835237045063,
+        "request_norm": -0.05256708809261266,
+        "write_due": false,
+        "queued_norm": -0.06956708809261267,
+        "queued_seq": 179,
+        "applied_norm": -0.058034949805866376,
+        "applied_seq": 178,
+        "pending": true
+      },
+      {
+        "time_s": 16.688615,
+        "request_deg": -2.45140727667059,
+        "request_norm": -0.061285181916764755,
+        "write_due": true,
+        "queued_norm": -0.07828518191676476,
+        "queued_seq": 180,
+        "applied_norm": -0.06956708809261267,
+        "applied_seq": 179,
+        "pending": true
+      },
+      {
+        "time_s": 16.689728,
+        "request_deg": -2.45140727667059,
+        "request_norm": -0.061285181916764755,
+        "write_due": false,
+        "queued_norm": -0.07828518191676476,
+        "queued_seq": 180,
+        "applied_norm": -0.06956708809261267,
+        "applied_seq": 179,
+        "pending": true
+      },
+      {
+        "time_s": 16.70847,
+        "request_deg": -2.4816869109315753,
+        "request_norm": -0.062042172773289384,
+        "write_due": false,
+        "queued_norm": -0.07828518191676476,
+        "queued_seq": 180,
+        "applied_norm": -0.07828518191676476,
+        "applied_seq": 180,
+        "pending": false
+      },
+      {
+        "time_s": 16.721595,
+        "request_deg": -2.4816869109315753,
+        "request_norm": -0.062042172773289384,
+        "write_due": false,
+        "queued_norm": -0.07828518191676476,
+        "queued_seq": 180,
+        "applied_norm": -0.07828518191676476,
+        "applied_seq": 180,
+        "pending": false
+      },
+      {
+        "time_s": 16.731117,
+        "request_deg": -2.4816869109315753,
+        "request_norm": -0.062042172773289384,
+        "write_due": false,
+        "queued_norm": -0.07828518191676476,
+        "queued_seq": 180,
+        "applied_norm": -0.07828518191676476,
+        "applied_seq": 180,
+        "pending": false
+      },
+      {
+        "time_s": 16.748213,
+        "request_deg": -2.2893628298661794,
+        "request_norm": -0.057234070746654486,
+        "write_due": true,
+        "queued_norm": -0.07423407074665449,
+        "queued_seq": 181,
+        "applied_norm": -0.07828518191676476,
+        "applied_seq": 180,
+        "pending": true
+      },
+      {
+        "time_s": 16.761487,
+        "request_deg": -2.2893628298661794,
+        "request_norm": -0.057234070746654486,
+        "write_due": false,
+        "queued_norm": -0.07423407074665449,
+        "queued_seq": 181,
+        "applied_norm": -0.07828518191676476,
+        "applied_seq": 180,
+        "pending": true
+      },
+      {
+        "time_s": 16.778505,
+        "request_deg": -2.2993388248447544,
+        "request_norm": -0.05748347062111886,
+        "write_due": false,
+        "queued_norm": -0.07423407074665449,
+        "queued_seq": 181,
+        "applied_norm": -0.07828518191676476,
+        "applied_seq": 180,
+        "pending": true
+      },
+      {
+        "time_s": 16.786862,
+        "request_deg": -2.2993388248447544,
+        "request_norm": -0.05748347062111886,
+        "write_due": false,
+        "queued_norm": -0.07423407074665449,
+        "queued_seq": 181,
+        "applied_norm": -0.07423407074665449,
+        "applied_seq": 181,
+        "pending": false
+      },
+      {
+        "time_s": 16.798329,
+        "request_deg": -2.2993388248447544,
+        "request_norm": -0.05748347062111886,
+        "write_due": false,
+        "queued_norm": -0.07423407074665449,
+        "queued_seq": 181,
+        "applied_norm": -0.07423407074665449,
+        "applied_seq": 181,
+        "pending": false
+      }
+    ]
+  }
+}

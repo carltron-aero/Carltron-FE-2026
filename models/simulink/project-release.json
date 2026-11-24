@@ -1,0 +1,55 @@
+{
+  "archive": "Carltron-Matrix-MATLAB-Project.zip",
+  "sha256": "14f89da67aaf38bb13726738d3b24673cc455cc18253caaeefb0d60d624e7b47",
+  "bytes": 35545864,
+  "files_with_sha256": 412,
+  "project_file": "CarltronMatrix.prj",
+  "editable_mission_model": "full-mission/field-test/results/carltron_sensor_mission.slx",
+  "mission_model_sha256": "bef0bda857586eb72055d708f81062a24bc935bfb1bdcb8cd89e52665a1960d0",
+  "matlab_release": "2026b",
+  "verified_from_clean_archive": true,
+  "archived_evidence_tests_passed": 5,
+  "visibility_cases_checked": 6,
+  "moving_drives_audited": 5,
+  "moving_drives_meeting_acceptance": 4,
+  "active_colour_build": "aaf83e95",
+  "active_colour_result": {
+    "Run": "association-b-eed5f",
+    "LiDAROnsetM": 0.95,
+    "CameraOnsetM": 0.62,
+    "FirstUsableExposureS": 3.0666868461466947,
+    "CommitS": 3.954030930146928,
+    "AxleBeforeLineAtCommitMm": 567.3311348573513,
+    "FirstCrossingS": 7.095291223968805,
+    "SupportedVotes": 12,
+    "Crossings": 3,
+    "CorrectSideCrossings": 3,
+    "OffsetsMm": [
+      -198.21343271042417,
+      -202.18760318823638,
+      -202.4701055570846
+    ],
+    "Parked": true,
+    "QualifiedMission": true,
+    "RejectedEarlyRed": 33,
+    "RetainedGreen": 38
+  },
+  "clean_archive_closed_loop_pair": {
+    "case": "late_cw",
+    "matches_archived_scores": true,
+    "reference": {
+      "accepted": false,
+      "correct_crossings": 9,
+      "total_crossings": 12,
+      "minimum_pillar_gap_mm": 75.91,
+      "elapsed_s": 62.34
+    },
+    "candidate": {
+      "accepted": true,
+      "correct_crossings": 12,
+      "total_crossings": 12,
+      "minimum_pillar_gap_mm": 43.52,
+      "elapsed_s": 67.51
+    }
+  }
+}

@@ -1,0 +1,202 @@
+{
+  "section_order": [
+    "bottom",
+    "right",
+    "top",
+    "left"
+  ],
+  "width_threshold_m": 0.8,
+  "outer_wall_coordinate_abs_m": 1.5,
+  "mid_section_half_width_m": 0.2,
+  "runs": [
+    {
+      "layout": "mixed",
+      "run_id": "2026-06-15_19-50-32",
+      "drive_sha256": "7650d10d1c269da40ac0043dd5c6d1fbb0542d73194c52a0a17c0221e769d37a",
+      "manifest_sha256": "c83845f57f05b56b6f951df95ba640e976e7453484341a5ea80bd790c6aa7941",
+      "startup": {
+        "time_s": 2.449297,
+        "gap_m": 0.96010311177738,
+        "left_m": 0.5092340642250898,
+        "right_m": 0.4508690475522902,
+        "votes": 3
+      },
+      "lap_one_s": 12.149635,
+      "widths_locked_s": 12.237099,
+      "ranking_time_s": 28.538354244999994,
+      "completed_laps": 3,
+      "direction": "CLOCK",
+      "finish_state": "free_done",
+      "sections": [
+        {
+          "section": "bottom",
+          "width_class": "far",
+          "median_gap_m": 0.9561894078075638,
+          "wide_votes": 11,
+          "narrow_votes": 0,
+          "final_lane": "inner_tight",
+          "first_inner_change": {
+            "time_s": 10.109249,
+            "lap_completed": 0,
+            "observed_nav_section": "top",
+            "reason": "bottom:lap1_return_corner"
+          }
+        },
+        {
+          "section": "right",
+          "width_class": "far",
+          "median_gap_m": 0.9496162020958122,
+          "wide_votes": 10,
+          "narrow_votes": 0,
+          "final_lane": "inner_tight",
+          "first_inner_change": {
+            "time_s": 15.925605,
+            "lap_completed": 1,
+            "observed_nav_section": "top",
+            "reason": "right:corner_entry_top_to_right"
+          }
+        },
+        {
+          "section": "top",
+          "width_class": "far",
+          "median_gap_m": 0.9453121480780065,
+          "wide_votes": 11,
+          "narrow_votes": 0,
+          "final_lane": "inner_tight",
+          "first_inner_change": {
+            "time_s": 13.989409,
+            "lap_completed": 1,
+            "observed_nav_section": "left",
+            "reason": "top:corner_entry_left_to_top"
+          }
+        },
+        {
+          "section": "left",
+          "width_class": "close",
+          "median_gap_m": 0.5662024820164776,
+          "wide_votes": 0,
+          "narrow_votes": 11,
+          "final_lane": "outer_pass",
+          "first_inner_change": null
+        }
+      ]
+    },
+    {
+      "layout": "narrow",
+      "run_id": "2026-06-15_20-04-08",
+      "drive_sha256": "77ecd51b4e1b609ae262021fc9783f1d1fb3f4aa7d38bd4e2aed09c237e1779c",
+      "manifest_sha256": "2d52639f66ae1e24313c073e53fe70dfe87daf140bfe0ff50cbfd0c05cbb036f",
+      "startup": {
+        "time_s": 2.429906,
+        "gap_m": 0.5873112342354474,
+        "left_m": 0.45539311544048633,
+        "right_m": 0.13191811879496107,
+        "votes": 3
+      },
+      "lap_one_s": 12.797881,
+      "widths_locked_s": 12.97007,
+      "ranking_time_s": 32.05936288399994,
+      "completed_laps": 3,
+      "direction": "CLOCK",
+      "finish_state": "free_done",
+      "sections": [
+        {
+          "section": "bottom",
+          "width_class": "close",
+          "median_gap_m": 0.5751650456147394,
+          "wide_votes": 0,
+          "narrow_votes": 14,
+          "final_lane": "outer_pass",
+          "first_inner_change": null
+        },
+        {
+          "section": "right",
+          "width_class": "close",
+          "median_gap_m": 0.5777415709036308,
+          "wide_votes": 0,
+          "narrow_votes": 9,
+          "final_lane": "outer_pass",
+          "first_inner_change": null
+        },
+        {
+          "section": "top",
+          "width_class": "close",
+          "median_gap_m": 0.5796186625756337,
+          "wide_votes": 0,
+          "narrow_votes": 10,
+          "final_lane": "outer_pass",
+          "first_inner_change": null
+        },
+        {
+          "section": "left",
+          "width_class": "close",
+          "median_gap_m": 0.5720593397440514,
+          "wide_votes": 0,
+          "narrow_votes": 11,
+          "final_lane": "outer_pass",
+          "first_inner_change": null
+        }
+      ]
+    }
+  ],
+  "argv": [
+    "--lidar-processing-worker-process",
+    "--drive-command-max-speed-mps",
+    "1.2",
+    "--linear-scalar",
+    "1.028",
+    "--angular-scalar",
+    "0.99582",
+    "--otos-offset-x",
+    "0.1261",
+    "--otos-offset-y",
+    "-0.0161",
+    "--otos-offset-h",
+    "181",
+    "--lidar-correction-mode",
+    "apply",
+    "--lidar-axis-correction-heading",
+    "--lidar-wall-distance-full-m",
+    "0.44",
+    "--lidar-wall-distance-min-authority",
+    "0.00",
+    "--lidar-wall-distance-min-m",
+    "0.33",
+    "--lidar-axis-correction-max-error-m",
+    "0.14",
+    "--lidar-axis-trend-window",
+    "5",
+    "--lidar-axis-trend-min-samples",
+    "3",
+    "--lidar-axis-trend-sign-ratio",
+    "0.65",
+    "--lidar-axis-correction-max-step-deg",
+    "0.08",
+    "--unpark-forward-duty-max",
+    "0.58",
+    "--unpark-reverse-duty-max",
+    "0.58",
+    "--lidar-axis-correction-max-step-m",
+    "0.014",
+    "--smart-parking-turn-radius-m",
+    "0.12",
+    "--smart-parking-heading-target-deg",
+    "88.3",
+    "--lidar-axis-correction-max-error-m",
+    "0.12",
+    "--unpark-front-anchor-clearance-m",
+    "0.018",
+    "--unpark-front-wall-min-clearance-m",
+    "0.018",
+    "--smart-parking-reverse-turn-speed-mps",
+    "0.12",
+    "--smart-parking-straight-reverse-speed-mps",
+    "0.14",
+    "--collision-lidar-active-hard-brake",
+    "--collision-persistent-recovery",
+    "--navigation-adaptive-corridor-min-lookahead-m",
+    "0.22",
+    "--navigation-adaptive-corridor-max-lookahead-m",
+    "0.32"
+  ]
+}

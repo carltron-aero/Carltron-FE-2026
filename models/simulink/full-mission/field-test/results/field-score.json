@@ -1,0 +1,199 @@
+{
+  "forecasts": 3561,
+  "fitRuns": [
+    "c4a32",
+    "2cf37"
+  ],
+  "evaluationRuns": [
+    "b5c4d",
+    "2225a",
+    "096f7",
+    "c286e",
+    "2652f",
+    "3ec98",
+    "bc1c8",
+    "30061"
+  ],
+  "results": [
+    {
+      "shiftMs": -10,
+      "horizonS": 0.5,
+      "phase": 1,
+      "windows": 134,
+      "runs": 8,
+      "improved": 0,
+      "baselineRunMedianMm": 43.712,
+      "responseRunMedianMm": 140.725
+    },
+    {
+      "shiftMs": -10,
+      "horizonS": 0.5,
+      "phase": 2,
+      "windows": 271,
+      "runs": 8,
+      "improved": 7,
+      "baselineRunMedianMm": 40.506,
+      "responseRunMedianMm": 29.926
+    },
+    {
+      "shiftMs": -10,
+      "horizonS": 0.5,
+      "phase": 3,
+      "windows": 84,
+      "runs": 8,
+      "improved": 0,
+      "baselineRunMedianMm": 24.089,
+      "responseRunMedianMm": 73.182
+    },
+    {
+      "shiftMs": -10,
+      "horizonS": 1,
+      "phase": 1,
+      "windows": 67,
+      "runs": 8,
+      "improved": 0,
+      "baselineRunMedianMm": 90.125,
+      "responseRunMedianMm": 254.204
+    },
+    {
+      "shiftMs": -10,
+      "horizonS": 1,
+      "phase": 2,
+      "windows": 144,
+      "runs": 8,
+      "improved": 8,
+      "baselineRunMedianMm": 147.57,
+      "responseRunMedianMm": 55.783
+    },
+    {
+      "shiftMs": -10,
+      "horizonS": 1,
+      "phase": 3,
+      "windows": 42,
+      "runs": 8,
+      "improved": 0,
+      "baselineRunMedianMm": 49.554,
+      "responseRunMedianMm": 125.707
+    },
+    {
+      "shiftMs": 0,
+      "horizonS": 0.5,
+      "phase": 1,
+      "windows": 134,
+      "runs": 8,
+      "improved": 0,
+      "baselineRunMedianMm": 44.557,
+      "responseRunMedianMm": 144.141
+    },
+    {
+      "shiftMs": 0,
+      "horizonS": 0.5,
+      "phase": 2,
+      "windows": 271,
+      "runs": 8,
+      "improved": 7,
+      "baselineRunMedianMm": 39.445,
+      "responseRunMedianMm": 28.826
+    },
+    {
+      "shiftMs": 0,
+      "horizonS": 0.5,
+      "phase": 3,
+      "windows": 84,
+      "runs": 8,
+      "improved": 0,
+      "baselineRunMedianMm": 24.674,
+      "responseRunMedianMm": 71.701
+    },
+    {
+      "shiftMs": 0,
+      "horizonS": 1,
+      "phase": 1,
+      "windows": 67,
+      "runs": 8,
+      "improved": 0,
+      "baselineRunMedianMm": 90.125,
+      "responseRunMedianMm": 258.301
+    },
+    {
+      "shiftMs": 0,
+      "horizonS": 1,
+      "phase": 2,
+      "windows": 144,
+      "runs": 8,
+      "improved": 8,
+      "baselineRunMedianMm": 146.059,
+      "responseRunMedianMm": 56.064
+    },
+    {
+      "shiftMs": 0,
+      "horizonS": 1,
+      "phase": 3,
+      "windows": 42,
+      "runs": 8,
+      "improved": 0,
+      "baselineRunMedianMm": 51.665,
+      "responseRunMedianMm": 122.242
+    },
+    {
+      "shiftMs": 10,
+      "horizonS": 0.5,
+      "phase": 1,
+      "windows": 134,
+      "runs": 8,
+      "improved": 0,
+      "baselineRunMedianMm": 45.408,
+      "responseRunMedianMm": 146.555
+    },
+    {
+      "shiftMs": 10,
+      "horizonS": 0.5,
+      "phase": 2,
+      "windows": 271,
+      "runs": 8,
+      "improved": 7,
+      "baselineRunMedianMm": 39.18,
+      "responseRunMedianMm": 29.749
+    },
+    {
+      "shiftMs": 10,
+      "horizonS": 0.5,
+      "phase": 3,
+      "windows": 84,
+      "runs": 8,
+      "improved": 0,
+      "baselineRunMedianMm": 25.318,
+      "responseRunMedianMm": 70.124
+    },
+    {
+      "shiftMs": 10,
+      "horizonS": 1,
+      "phase": 1,
+      "windows": 67,
+      "runs": 8,
+      "improved": 0,
+      "baselineRunMedianMm": 90.125,
+      "responseRunMedianMm": 262.356
+    },
+    {
+      "shiftMs": 10,
+      "horizonS": 1,
+      "phase": 2,
+      "windows": 144,
+      "runs": 8,
+      "improved": 8,
+      "baselineRunMedianMm": 146.32,
+      "responseRunMedianMm": 56.369
+    },
+    {
+      "shiftMs": 10,
+      "horizonS": 1,
+      "phase": 3,
+      "windows": 42,
+      "runs": 8,
+      "improved": 0,
+      "baselineRunMedianMm": 53.999,
+      "responseRunMedianMm": 118.762
+    }
+  ]
+}

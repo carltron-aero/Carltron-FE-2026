@@ -1,0 +1,256 @@
+{
+  "study": "Clockwise six-sign bay rehearsal, 24 November 2026",
+  "method": "The robot drove on the physical mat with virtual traffic signs and bay dividers. For each lap we placed the body polygon at the logged steering poses and, separately, the accepted LiDAR-fit poses. The reported quantity is the minimum signed separation between that outline and the 50 x 50 mm virtual sign E. Negative values indicate modeled overlap. The two pose streams share onboard sensor information. The island comparison reports the tightest outline-to-inner-barrier gap in the corner window.",
+  "figure": {
+    "file": "../figures/corner-rehearsal-sign-e.png",
+    "archive_png_sha256": "aedafa90676b3d23966371e61905a4476f26353d86581ce68ec0b4df37e680a6",
+    "content": "Planned rear-axle geometry for the three variants and onboard rear-axle traces from lap 2 of the first two drives."
+  },
+  "runs": [
+    {
+      "run": "baseline-20261124T014032-299a8",
+      "route_variant": "Reference",
+      "archive_analysis_sha256": "04210b755d408a22a67ac9f9c69950b01e9e67df93c5b6147205b921b1081b4c",
+      "sign_e_minima_by_lap": {
+        "steering_pose": [
+          {
+            "lap": 1,
+            "gap_mm": 87.838376642292,
+            "t_s": 13.070352445000026
+          },
+          {
+            "lap": 2,
+            "gap_mm": 20.039486498121345,
+            "t_s": 18.70007616099997
+          },
+          {
+            "lap": 3,
+            "gap_mm": 11.002393772455946,
+            "t_s": 24.160015066000142
+          }
+        ],
+        "accepted_lidar_fit": [
+          {
+            "lap": 1,
+            "gap_mm": 91.73588102335195,
+            "t_s": 13.048633353736022
+          },
+          {
+            "lap": 2,
+            "gap_mm": 31.585242389781733,
+            "t_s": 18.717107042507905
+          },
+          {
+            "lap": 3,
+            "gap_mm": 27.035752833566427,
+            "t_s": 24.115249854295143
+          }
+        ]
+      }
+    },
+    {
+      "run": "baseline-20261124T015454-91c4c",
+      "route_variant": "Extra 50 mm westward waypoint offset on laps 2 and 3",
+      "archive_analysis_sha256": "98efbd871c70247f8080aea8fd33205ed516211cd97966a1f6791d27c5f472ab",
+      "sign_e_minima_by_lap": {
+        "steering_pose": [
+          {
+            "lap": 1,
+            "gap_mm": 84.05274112935628,
+            "t_s": 13.010012136000114
+          },
+          {
+            "lap": 2,
+            "gap_mm": -23.849928595203075,
+            "t_s": 18.600003486999867
+          },
+          {
+            "lap": 3,
+            "gap_mm": -17.307409722363776,
+            "t_s": 24.060003126000083
+          }
+        ],
+        "accepted_lidar_fit": [
+          {
+            "lap": 1,
+            "gap_mm": 86.43502431362796,
+            "t_s": 12.980137600714897
+          },
+          {
+            "lap": 2,
+            "gap_mm": -14.01223792709516,
+            "t_s": 18.584272479482934
+          },
+          {
+            "lap": 3,
+            "gap_mm": -10.392248334041842,
+            "t_s": 24.04631962875692
+          }
+        ]
+      }
+    },
+    {
+      "run": "baseline-20261124T022026-e9e52",
+      "route_variant": "Tangent entry with revised waypoint headings on laps 2 and 3",
+      "archive_analysis_sha256": "f93cc5922706f41c68a3a132a5535d481993244574f58021f64fb448ad68f0fc",
+      "sign_e_minima_by_lap": {
+        "steering_pose": [
+          {
+            "lap": 1,
+            "gap_mm": 87.20368507493582,
+            "t_s": 13.289982710000004
+          },
+          {
+            "lap": 2,
+            "gap_mm": 110.37724728778738,
+            "t_s": 19.360081018999608
+          },
+          {
+            "lap": 3,
+            "gap_mm": 110.03299545993426,
+            "t_s": 24.819985106999866
+          }
+        ],
+        "accepted_lidar_fit": [
+          {
+            "lap": 1,
+            "gap_mm": 90.93744760839226,
+            "t_s": 13.285765156640082
+          },
+          {
+            "lap": 2,
+            "gap_mm": 117.16841810670795,
+            "t_s": 19.35568512799273
+          },
+          {
+            "lap": 3,
+            "gap_mm": 116.58971585790376,
+            "t_s": 24.819095515912522
+          }
+        ]
+      }
+    }
+  ],
+  "axle_at_sign_y": {
+    "archive_sha256": "32e63796fb5726a27093e4481a75b27001c68cfcb195f64a575d4eaeef0987f3",
+    "samples": [
+      {
+        "lap": 2,
+        "axle_x_at_y_2m": {
+          "baseline": 2.2564902152293405,
+          "current": 2.3054579935584343
+        },
+        "eastward_difference_mm": 48.967778329093825
+      },
+      {
+        "lap": 3,
+        "axle_x_at_y_2m": {
+          "baseline": 2.2683345455505144,
+          "current": 2.3029398665311995
+        },
+        "eastward_difference_mm": 34.605320980685136
+      }
+    ]
+  },
+  "minimum_inner_barrier_gap_near_e": {
+    "archive_sha256": "80862990383ee10a5554954c19aaadc630bb37e82d882cbf59bb39dd2e3ed23a",
+    "by_run": {
+      "91c4c": {
+        "steering_pose": [
+          {
+            "gap_mm": 100.59900273513463,
+            "t_s": 12.890581164000196,
+            "x_m": 0.6356916876654095,
+            "y_m": 0.5942624011648219,
+            "h_deg": -50.24399600195683
+          },
+          {
+            "gap_mm": 136.53987600742707,
+            "t_s": 18.319995052000195,
+            "x_m": 0.5125758747077209,
+            "y_m": 0.7008806414751501,
+            "h_deg": -8.477026206888699
+          },
+          {
+            "gap_mm": 136.98331841261614,
+            "t_s": 23.59999651199996,
+            "x_m": 0.26471987573817546,
+            "y_m": 0.701997173270533,
+            "h_deg": 2.650392508000749
+          }
+        ],
+        "accepted_lidar_fit": [
+          {
+            "gap_mm": 97.64770464630405,
+            "t_s": 12.781449866819912,
+            "x_m": 0.5943618523454139,
+            "y_m": 0.631729823103194,
+            "h_deg": -39.60191738148222
+          },
+          {
+            "gap_mm": 126.37974019682741,
+            "t_s": 18.177764645161915,
+            "x_m": 0.32906293366709893,
+            "y_m": 0.6915906261319331,
+            "h_deg": 3.2119735343908373
+          },
+          {
+            "gap_mm": 130.52222430528005,
+            "t_s": 23.640070403651407,
+            "x_m": 0.3281939088927137,
+            "y_m": 0.6958699081064093,
+            "h_deg": 3.612793911180195
+          }
+        ]
+      },
+      "e9e52": {
+        "steering_pose": [
+          {
+            "gap_mm": 98.56446196351718,
+            "t_s": 13.119991112999742,
+            "x_m": 0.6014336540210126,
+            "y_m": 0.6274537640894455,
+            "h_deg": -42.13900980878348
+          },
+          {
+            "gap_mm": 58.051413517638764,
+            "t_s": 19.270283629000005,
+            "x_m": 0.5719546820154533,
+            "y_m": 0.5993465450476352,
+            "h_deg": -41.65790472468421
+          },
+          {
+            "gap_mm": 58.1584777433293,
+            "t_s": 24.74190966199967,
+            "x_m": 0.5831589702310964,
+            "y_m": 0.5894871234064589,
+            "h_deg": -43.28356008016927
+          }
+        ],
+        "accepted_lidar_fit": [
+          {
+            "gap_mm": 95.9215123755095,
+            "t_s": 13.152551668603337,
+            "x_m": 0.6156082350935383,
+            "y_m": 0.6104972484643882,
+            "h_deg": -46.24985648619464
+          },
+          {
+            "gap_mm": 52.070298735113404,
+            "t_s": 19.290143976114905,
+            "x_m": 0.5900645343098421,
+            "y_m": 0.5738659522705425,
+            "h_deg": -45.83106144661987
+          },
+          {
+            "gap_mm": 53.83743156625522,
+            "t_s": 24.68630452376283,
+            "x_m": 0.5391085138741514,
+            "y_m": 0.6167761768901849,
+            "h_deg": -35.407850428739465
+          }
+        ]
+      }
+    }
+  }
+}

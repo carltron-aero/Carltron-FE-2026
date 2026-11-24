@@ -1,0 +1,134 @@
+[
+  {
+    "timeS": 6.8827,
+    "original": {
+      "detected": false,
+      "points": 0
+    },
+    "withPillar": {
+      "detected": true,
+      "points": 25
+    }
+  },
+  {
+    "timeS": 6.9487,
+    "original": {
+      "detected": false,
+      "points": 0
+    },
+    "withPillar": {
+      "detected": true,
+      "points": 27
+    }
+  },
+  {
+    "timeS": 7.0131,
+    "original": {
+      "detected": false,
+      "points": 0
+    },
+    "withPillar": {
+      "detected": true,
+      "points": 29
+    }
+  },
+  {
+    "timeS": 7.0778,
+    "original": {
+      "detected": false,
+      "points": 0
+    },
+    "withPillar": {
+      "detected": true,
+      "points": 31
+    }
+  },
+  {
+    "timeS": 7.1465,
+    "original": {
+      "detected": false,
+      "points": 0
+    },
+    "withPillar": {
+      "detected": true,
+      "points": 34
+    }
+  },
+  {
+    "timeS": 7.2109,
+    "original": {
+      "detected": false,
+      "points": 0
+    },
+    "withPillar": {
+      "detected": true,
+      "points": 37
+    }
+  },
+  {
+    "timeS": 7.2776,
+    "original": {
+      "detected": false,
+      "points": 0
+    },
+    "withPillar": {
+      "detected": true,
+      "points": 41
+    }
+  },
+  {
+    "timeS": 7.3407,
+    "original": {
+      "detected": false,
+      "points": 0
+    },
+    "withPillar": {
+      "detected": true,
+      "points": 46
+    }
+  },
+  {
+    "timeS": 7.409,
+    "original": {
+      "detected": false,
+      "points": 0
+    },
+    "withPillar": {
+      "detected": true,
+      "points": 52
+    }
+  },
+  {
+    "timeS": 7.4732,
+    "original": {
+      "detected": false,
+      "points": 0
+    },
+    "withPillar": {
+      "detected": true,
+      "points": 60
+    }
+  },
+  {
+    "timeS": 7.5627,
+    "original": {
+      "detected": false,
+      "points": 0
+    },
+    "withPillar": {
+      "detected": true,
+      "points": 77
+    }
+  },
+  {
+    "timeS": 7.6076,
+    "original": {
+      "detected": false,
+      "points": 0
+    },
+    "withPillar": {
+      "detected": true,
+      "points": 90
+    }
+  }
+]

@@ -1,0 +1,101 @@
+{
+  "legacyPlantCrossingParity": true,
+  "archivedHarnessSha256": "4ec602babf1ef930c5cb7277703fa125069ff307a7fe6e603a378243e0fde66c",
+  "cases": [
+    {
+      "id": "late-green",
+      "parked": true,
+      "elapsedS": 54.2099999999905,
+      "verified": true,
+      "passOffsetsMm": [
+        -176.051,
+        -133.75,
+        -133.498
+      ],
+      "correctPasses": 3,
+      "signGapMm": 19.277,
+      "wallGapMm": 40.904,
+      "finalSpeedMps": 0.0,
+      "retreatTicks": 255,
+      "expiryTicks": 0,
+      "expiryAfterInjectionMs": null,
+      "resumeAfterInjectionMs": null
+    },
+    {
+      "id": "mirrored-late-red",
+      "parked": true,
+      "elapsedS": 55.9599999999889,
+      "verified": true,
+      "passOffsetsMm": [
+        182.102,
+        133.359,
+        134.322
+      ],
+      "correctPasses": 3,
+      "signGapMm": 19.41,
+      "wallGapMm": 40.868,
+      "finalSpeedMps": 0.0,
+      "retreatTicks": 247,
+      "expiryTicks": 0,
+      "expiryAfterInjectionMs": null,
+      "resumeAfterInjectionMs": null
+    },
+    {
+      "id": "authorization-gap",
+      "parked": true,
+      "elapsedS": 54.1999999999905,
+      "verified": true,
+      "passOffsetsMm": [
+        -179.451,
+        -132.959,
+        -134.497
+      ],
+      "correctPasses": 3,
+      "signGapMm": 18.87,
+      "wallGapMm": 40.904,
+      "finalSpeedMps": 0.0,
+      "retreatTicks": 255,
+      "expiryTicks": 11,
+      "expiryAfterInjectionMs": 50.0,
+      "resumeAfterInjectionMs": 160.0
+    },
+    {
+      "id": "slower-brake",
+      "parked": true,
+      "elapsedS": 54.1599999999905,
+      "verified": true,
+      "passOffsetsMm": [
+        -172.513,
+        -132.767,
+        -134.46
+      ],
+      "correctPasses": 3,
+      "signGapMm": 18.72,
+      "wallGapMm": 40.819,
+      "finalSpeedMps": 0.0,
+      "retreatTicks": 267,
+      "expiryTicks": 0,
+      "expiryAfterInjectionMs": null,
+      "resumeAfterInjectionMs": null
+    },
+    {
+      "id": "combined",
+      "parked": true,
+      "elapsedS": 54.2399999999905,
+      "verified": true,
+      "passOffsetsMm": [
+        -178.064,
+        -132.717,
+        -134.215
+      ],
+      "correctPasses": 3,
+      "signGapMm": 18.617,
+      "wallGapMm": 40.819,
+      "finalSpeedMps": 0.0,
+      "retreatTicks": 267,
+      "expiryTicks": 11,
+      "expiryAfterInjectionMs": 50.0,
+      "resumeAfterInjectionMs": 160.0
+    }
+  ]
+}

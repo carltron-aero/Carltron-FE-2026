@@ -12,7 +12,7 @@
 
 ## Chassis views
 
-The outer shell is removed to expose the sensors, drivetrain and electronics. The LiDAR cover and upward-facing camera stay on the chassis. Each callout identifies hardware visible in that photograph. [Power and sensors](../docs/hardware.md) · [Earlier annotated photo set](details.md)
+Removing the outer shell exposes the sensors, drivetrain and electronics. The LiDAR cover and upward-facing camera stay on the chassis. The gallery shows the sensor stack and removable nose, and the assembled CAD shows where the two depth modules fit in that nose. [Complete vehicle CAD](../models/#complete-competition-vehicle) · [Power and sensors](../docs/hardware.md)
 
 ### Front
 
@@ -52,4 +52,4 @@ The outer shell is removed to expose the sensors, drivetrain and electronics. Th
 
 ## International bodywork
 
-The front and rear photographs show the international outer shell fitted, with the light strips switched on. [Front bodywork](international-front.jpg) · [Rear bodywork](international-rear.jpg)
+The front and rear photographs show the international outer shell fitted, with the light strips switched on. [Front bodywork](international-front.jpg) · [Rear bodywork](international-rear.jpg) · [Bodywork design](../docs/mobility.md#bodywork)

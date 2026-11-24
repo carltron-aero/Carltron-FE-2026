@@ -1,14 +1,12 @@
 # Main Script Flags
 
-Main program:
+Original-motor application
 
 ```bash
 python3 src/tests/perception_web_test.py
 ```
 
-This file lists the flags most likely to matter at competition. It is not a full replacement for `--help`; it is a practical tuning map.
-
-Current baseline: with no flags, the program uses the tuned competition defaults listed here.
+This file lists the validation-campaign application's tuning flags and defaults, which also provide context for reproducing the earlier validation runs. For the packaged field build, use the [competition launcher](../../competition/run_clean_pair.py) and its [field arguments](../../competition/tools/measurement/competition_integration_run.py#L68-L94). Those arguments select the replacement motor and encoder-off configuration among other changes.
 
 ## Command Pattern
 
@@ -26,7 +24,7 @@ python3 src/tests/perception_web_test.py \
   --navigation-caution-speed-mps 0.35
 ```
 
-For systemd autostart, edit `/usr/local/bin/run_midcmbfol.sh` only if you need the service to use non-default flags. Otherwise leave it as the simple default command.
+For a run launched by systemd, verify the wrapper's arguments in the [runbook](runbook.md#systemd-service) and inspect `argv` in its run manifest. Our recorded wrapper enabled `--navigation-party-mode` explicitly.
 
 ## Startup, Mode, And Deadman
 
@@ -148,7 +146,9 @@ These are recovery systems for pose jumps or missing/low-quality LiDAR correctio
 
 If localization holds trigger too often, first inspect logs. Do not blindly disable them, because they protect against real OTOS jumps.
 
-## Free Race
+## Open Challenge
+
+The table lists the recorded validation application's defaults. The packaged field profile uses a 0.90 m/s Open speed cap and places its conservative line 0.25 m from the outer wall. It exposes adaptive lane selection through `--free-race-adaptive-inner-route`. [Packaged arguments](../../competition/src/prod/robot_core/perception.py#L18225-L18234)
 
 | Flag | Default | Use |
 | --- | ---: | --- |

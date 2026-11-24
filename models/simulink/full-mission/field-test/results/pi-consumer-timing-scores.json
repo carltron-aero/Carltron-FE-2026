@@ -1,0 +1,233 @@
+[
+  {
+    "id": "steady-step",
+    "expected": 12,
+    "correct": 12,
+    "park": true,
+    "gap": 85.08,
+    "wall": 40.82,
+    "bayWall": 28.9,
+    "bayMargin": 5.63,
+    "success": true,
+    "votes": {
+      "correct": 245
+    },
+    "pillars": [
+      {
+        "id": "right_60_50",
+        "color": "RED",
+        "correct": 3,
+        "offsetMm": [
+          196.47,
+          200.24,
+          200.21
+        ],
+        "gapMm": 106.24
+      },
+      {
+        "id": "top_40_0",
+        "color": "GREEN",
+        "correct": 3,
+        "offsetMm": [
+          -208.0,
+          -244.23,
+          -244.4
+        ],
+        "gapMm": 104.14
+      },
+      {
+        "id": "top_60_100",
+        "color": "RED",
+        "correct": 3,
+        "offsetMm": [
+          179.61,
+          176.37,
+          176.25
+        ],
+        "gapMm": 85.08
+      },
+      {
+        "id": "left_60_100",
+        "color": "GREEN",
+        "correct": 3,
+        "offsetMm": [
+          -187.52,
+          -208.29,
+          -208.34
+        ],
+        "gapMm": 91.11
+      }
+    ],
+    "fixtureVerified": true,
+    "fixtureMessage": "",
+    "elapsedS": 52.99,
+    "scanTiming": {
+      "captured": 758,
+      "delivered": 757,
+      "acceptedWallFits": 757,
+      "recordedWithoutApply": 0,
+      "supersededAtDelivery": 0,
+      "extrapolatedScans": 0,
+      "ticksWithAcceptedFit": 5295,
+      "medianAgeMs": 80.00000000004093,
+      "p95AgeMs": 110.00000000005627,
+      "maximumAgeMs": 110.00000000005627,
+      "atLeast200Ms": 0,
+      "atLeast300Ms": 0
+    }
+  },
+  {
+    "id": "encoder-on",
+    "expected": 12,
+    "correct": 12,
+    "park": true,
+    "gap": 84.96,
+    "wall": 40.82,
+    "bayWall": 28.84,
+    "bayMargin": 6.15,
+    "success": true,
+    "votes": {
+      "correct": 229
+    },
+    "pillars": [
+      {
+        "id": "right_60_50",
+        "color": "RED",
+        "correct": 3,
+        "offsetMm": [
+          196.59,
+          200.44,
+          201.51
+        ],
+        "gapMm": 106.34
+      },
+      {
+        "id": "top_40_0",
+        "color": "GREEN",
+        "correct": 3,
+        "offsetMm": [
+          -207.38,
+          -244.17,
+          -244.26
+        ],
+        "gapMm": 103.51
+      },
+      {
+        "id": "top_60_100",
+        "color": "RED",
+        "correct": 3,
+        "offsetMm": [
+          179.59,
+          176.28,
+          176.11
+        ],
+        "gapMm": 84.96
+      },
+      {
+        "id": "left_60_100",
+        "color": "GREEN",
+        "correct": 3,
+        "offsetMm": [
+          -187.7,
+          -208.51,
+          -209.11
+        ],
+        "gapMm": 91.36
+      }
+    ],
+    "fixtureVerified": true,
+    "fixtureMessage": "",
+    "elapsedS": 52.99,
+    "scanTiming": {
+      "captured": 796,
+      "delivered": 596,
+      "acceptedWallFits": 596,
+      "recordedWithoutApply": 199,
+      "supersededAtDelivery": 0,
+      "extrapolatedScans": 0,
+      "ticksWithAcceptedFit": 5297,
+      "medianAgeMs": 150.12300001299295,
+      "p95AgeMs": 509.60460000726454,
+      "maximumAgeMs": 1082.0050000038464,
+      "atLeast200Ms": 1568,
+      "atLeast300Ms": 648
+    }
+  },
+  {
+    "id": "encoder-off",
+    "expected": 12,
+    "correct": 12,
+    "park": true,
+    "gap": 85.12,
+    "wall": 40.82,
+    "bayWall": 23.67,
+    "bayMargin": 7.18,
+    "success": true,
+    "votes": {
+      "correct": 238
+    },
+    "pillars": [
+      {
+        "id": "right_60_50",
+        "color": "RED",
+        "correct": 3,
+        "offsetMm": [
+          196.48,
+          200.46,
+          200.29
+        ],
+        "gapMm": 106.25
+      },
+      {
+        "id": "top_40_0",
+        "color": "GREEN",
+        "correct": 3,
+        "offsetMm": [
+          -207.94,
+          -244.37,
+          -244.44
+        ],
+        "gapMm": 103.94
+      },
+      {
+        "id": "top_60_100",
+        "color": "RED",
+        "correct": 3,
+        "offsetMm": [
+          179.5,
+          176.29,
+          176.3
+        ],
+        "gapMm": 85.12
+      },
+      {
+        "id": "left_60_100",
+        "color": "GREEN",
+        "correct": 3,
+        "offsetMm": [
+          -187.73,
+          -208.51,
+          -208.3
+        ],
+        "gapMm": 91.29
+      }
+    ],
+    "fixtureVerified": true,
+    "fixtureMessage": "",
+    "elapsedS": 51.21,
+    "scanTiming": {
+      "captured": 769,
+      "delivered": 701,
+      "acceptedWallFits": 701,
+      "recordedWithoutApply": 67,
+      "supersededAtDelivery": 0,
+      "extrapolatedScans": 14,
+      "ticksWithAcceptedFit": 5117,
+      "medianAgeMs": 111.42300000327765,
+      "p95AgeMs": 193.00300000936832,
+      "maximumAgeMs": 283.64600001081544,
+      "atLeast200Ms": 208,
+      "atLeast300Ms": 0
+    }
+  }
+]

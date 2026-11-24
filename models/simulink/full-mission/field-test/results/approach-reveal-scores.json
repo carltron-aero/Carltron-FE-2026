@@ -1,0 +1,209 @@
+[
+  {
+    "case": "both_540",
+    "recipe": {
+      "profile": {
+        "seed": 261123
+      },
+      "lidarOnsetS": 0,
+      "cameraOnsetS": 0,
+      "lidarRevealLeadM": 0.54,
+      "cameraRevealLeadM": 0.54
+    },
+    "reveals": {
+      "lidar": {
+        "time_s": 6.790000000003474,
+        "axle_lead_m": 0.5287473341387925
+      },
+      "camera": {
+        "time_s": 6.800000000003479,
+        "axle_lead_m": 0.5250664792959648
+      }
+    },
+    "first_target_colour_query_s": 7,
+    "first_target_commit_s": 7.65,
+    "first_crossing": {
+      "time_s": 10.034,
+      "offset_mm": 192.3
+    },
+    "final_axle_lead_m": null,
+    "correct_target_crossings": 3,
+    "target_min_clearance_mm": 100.73,
+    "correct_course_crossings": 12,
+    "expected_course_crossings": 12,
+    "parked": true,
+    "geometric_pass": true,
+    "fixture_verified": true,
+    "contact": null
+  },
+  {
+    "case": "both_420",
+    "recipe": {
+      "profile": {
+        "seed": 261123
+      },
+      "lidarOnsetS": 0,
+      "cameraOnsetS": 0,
+      "lidarRevealLeadM": 0.42,
+      "cameraRevealLeadM": 0.42
+    },
+    "reveals": {
+      "lidar": {
+        "time_s": 7.140000000003653,
+        "axle_lead_m": 0.3991253169841569
+      },
+      "camera": {
+        "time_s": 7.100000000003632,
+        "axle_lead_m": 0.4139904416784904
+      }
+    },
+    "first_target_colour_query_s": 7.35,
+    "first_target_commit_s": 8,
+    "first_crossing": {
+      "time_s": 11.357,
+      "offset_mm": 192.8
+    },
+    "final_axle_lead_m": null,
+    "correct_target_crossings": 3,
+    "target_min_clearance_mm": 101.23,
+    "correct_course_crossings": 12,
+    "expected_course_crossings": 12,
+    "parked": true,
+    "geometric_pass": true,
+    "fixture_verified": true,
+    "contact": null
+  },
+  {
+    "case": "both_300",
+    "recipe": {
+      "profile": {
+        "seed": 261123
+      },
+      "lidarOnsetS": 0,
+      "cameraOnsetS": 0,
+      "lidarRevealLeadM": 0.3,
+      "cameraRevealLeadM": 0.3
+    },
+    "reveals": {
+      "lidar": {
+        "time_s": 7.420000000003796,
+        "axle_lead_m": 0.29495501605173136
+      },
+      "camera": {
+        "time_s": 7.450000000003811,
+        "axle_lead_m": 0.28378812092399436
+      }
+    },
+    "first_target_colour_query_s": 7.65,
+    "first_target_commit_s": 8.3,
+    "first_crossing": {
+      "time_s": 11.948,
+      "offset_mm": 191.9
+    },
+    "final_axle_lead_m": null,
+    "correct_target_crossings": 3,
+    "target_min_clearance_mm": 73.53,
+    "correct_course_crossings": 12,
+    "expected_course_crossings": 12,
+    "parked": true,
+    "geometric_pass": true,
+    "fixture_verified": true,
+    "contact": null
+  },
+  {
+    "case": "both_220",
+    "recipe": {
+      "profile": {
+        "seed": 261123
+      },
+      "lidarOnsetS": 0,
+      "cameraOnsetS": 0,
+      "lidarRevealLeadM": 0.22,
+      "cameraRevealLeadM": 0.22
+    },
+    "reveals": {
+      "lidar": {
+        "time_s": 7.630000000003903,
+        "axle_lead_m": 0.21677958673613026
+      },
+      "camera": {
+        "time_s": 7.650000000003914,
+        "axle_lead_m": 0.20933377791655047
+      }
+    },
+    "first_target_colour_query_s": 7.85,
+    "first_target_commit_s": 8.5,
+    "first_crossing": null,
+    "final_axle_lead_m": 0.1886,
+    "correct_target_crossings": 0,
+    "target_min_clearance_mm": 23.32,
+    "correct_course_crossings": 0,
+    "expected_course_crossings": 12,
+    "parked": false,
+    "geometric_pass": false,
+    "fixture_verified": false,
+    "contact": null
+  },
+  {
+    "case": "camera_300",
+    "recipe": {
+      "profile": {
+        "seed": 261123
+      },
+      "lidarOnsetS": 0,
+      "cameraOnsetS": 0,
+      "lidarRevealLeadM": 0.54,
+      "cameraRevealLeadM": 0.3
+    },
+    "reveals": {
+      "lidar": {
+        "time_s": 6.790000000003474,
+        "axle_lead_m": 0.5287473341387925
+      },
+      "camera": null
+    },
+    "first_target_colour_query_s": 19.3,
+    "first_target_commit_s": null,
+    "first_crossing": null,
+    "final_axle_lead_m": 0.3043,
+    "correct_target_crossings": 0,
+    "target_min_clearance_mm": 145.52,
+    "correct_course_crossings": 0,
+    "expected_course_crossings": 12,
+    "parked": false,
+    "geometric_pass": false,
+    "fixture_verified": false,
+    "contact": null
+  },
+  {
+    "case": "camera_220",
+    "recipe": {
+      "profile": {
+        "seed": 261123
+      },
+      "lidarOnsetS": 0,
+      "cameraOnsetS": 0,
+      "lidarRevealLeadM": 0.54,
+      "cameraRevealLeadM": 0.22
+    },
+    "reveals": {
+      "lidar": {
+        "time_s": 6.790000000003474,
+        "axle_lead_m": 0.5287473341387925
+      },
+      "camera": null
+    },
+    "first_target_colour_query_s": 19.3,
+    "first_target_commit_s": null,
+    "first_crossing": null,
+    "final_axle_lead_m": 0.3043,
+    "correct_target_crossings": 0,
+    "target_min_clearance_mm": 145.52,
+    "correct_course_crossings": 0,
+    "expected_course_crossings": 12,
+    "parked": false,
+    "geometric_pass": false,
+    "fixture_verified": false,
+    "contact": null
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "run": "international-live-bay-20261124T121404-eed5f",
+  "isolated_build": "aaf83e95",
+  "recipe": {
+    "colour": "GREEN",
+    "profile": {
+      "brightness": 1,
+      "chroma": 1,
+      "glare": 0,
+      "seed": 261123
+    },
+    "lidar_onset_m": 0.95,
+    "camera_onset_m": 0.62,
+    "lidar_through_crossing": true,
+    "colour_delay_s": 3.0,
+    "decoy_m": [
+      0.155,
+      0.42,
+      0.05,
+      0.1
+    ],
+    "association": "registered"
+  },
+  "source_sha256": {
+    "matrix_colour_association.py": "4752a4246f38c738844853ceb01f514277c7b297b55d8feda34f0cc66b897050",
+    "virtual_pillar_optics.py": "971c59837e97d15c47ef06d8da5a4be083dad2e3e0d3f6cf019d9c70cec739a5"
+  }
+}

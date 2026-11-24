@@ -14,7 +14,7 @@ from urllib.parse import unquote, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 EXCLUDED = {".git", ".venv", ".venv-tracking", ".venv-plots", "venv", "__pycache__",
-            "logs", "tmp", "output", "recordings"}
+            "logs", "tmp", "output", "recordings", "node_modules"}
 LINK = re.compile(r"!?\[[^\]\n]*\]\((<[^>]+>|[^)\n]+)\)")
 
 

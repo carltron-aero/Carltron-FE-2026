@@ -1,0 +1,1017 @@
+{
+  "method": "Normalized progress through a constant-curvature arc. Offsets apply only to the endpoint forecast.",
+  "endpoints": 28,
+  "candidateCostsChecked": 140,
+  "maxArchiveEndpointDifferenceM": 5.3622881375119547E-16,
+  "maxArchiveCostDifferenceM": 5.3622881375119547E-16,
+  "pairedTrials": 10,
+  "pairsImproved": 8,
+  "medianObservedGainMm": 1.6041738167326227,
+  "medianPredictedGainMm": 3.6090083752862019,
+  "interrupted": [
+    {
+      "campaign": "v39",
+      "trial": "arc-target-02",
+      "attempt": 1,
+      "reason": "tracking_stale"
+    }
+  ],
+  "campaigns": [
+    {
+      "name": "v38",
+      "endpoints": 16,
+      "symmetricMedianMm": 11.037765692160686,
+      "radiusOnlyMedianMm": 9.7015712274240187,
+      "calibratedMedianMm": 2.5247400824913431,
+      "calibratedMaxMm": 8.9932731746284933,
+      "pairs": 4,
+      "pairsImproved": 3
+    },
+    {
+      "name": "v39",
+      "endpoints": 12,
+      "symmetricMedianMm": 10.221255263259703,
+      "radiusOnlyMedianMm": 9.34614223451589,
+      "calibratedMedianMm": 2.4749976570534464,
+      "calibratedMaxMm": 6.5478349192056244,
+      "pairs": 6,
+      "pairsImproved": 5
+    }
+  ],
+  "rows": [
+    {
+      "campaign": "v38",
+      "trial": "arc-target-01",
+      "scenario": "wide",
+      "policy": "fixed",
+      "repeat": 1,
+      "steering": -0.8,
+      "actualTargetErrorMm": 9.6450094819426688,
+      "symmetricForecastErrorMm": 7.9358776396647333,
+      "radiusOnlyForecastErrorMm": 7.9358776396647253,
+      "calibratedForecastErrorMm": 1.0803537380643875,
+      "archiveEndpointDifferenceM": 2.8066088919804617E-16,
+      "archiveCostDifferenceM": 4.6837533851373792E-17,
+      "predictedGainMm": 0,
+      "nominalEndpointM": [
+        -0.10948179732028283,
+        0.11947841612796756
+      ],
+      "predictedEndpointM": [
+        -0.11202079732028282,
+        0.11106041612796755
+      ],
+      "allCostsMm": [
+        7.062224520109325,
+        7.9451844081265577,
+        10.671232895396141,
+        13.316607522968877,
+        16.196808872441594
+      ]
+    },
+    {
+      "campaign": "v38",
+      "trial": "arc-target-02",
+      "scenario": "wide",
+      "policy": "select",
+      "repeat": 1,
+      "steering": -0.75,
+      "actualTargetErrorMm": 8.5473733454092589,
+      "symmetricForecastErrorMm": 5.931880067944979,
+      "radiusOnlyForecastErrorMm": 13.510910297821928,
+      "calibratedForecastErrorMm": 8.9932731746284933,
+      "archiveEndpointDifferenceM": 5.887846720064156E-17,
+      "archiveCostDifferenceM": 1.214306433183765E-16,
+      "predictedGainMm": 3.6090083752862245,
+      "nominalEndpointM": [
+        -0.10948179732028283,
+        0.1194784161279676
+      ],
+      "predictedEndpointM": [
+        -0.11787144878217566,
+        0.1174452818051246
+      ],
+      "allCostsMm": [
+        7.0622245201099849,
+        7.9451844081269,
+        10.67123289539621,
+        13.316607522968816,
+        16.196808872441448
+      ]
+    },
+    {
+      "campaign": "v38",
+      "trial": "arc-target-03",
+      "scenario": "wide",
+      "policy": "select",
+      "repeat": 1,
+      "steering": 0.775,
+      "actualTargetErrorMm": 11.104880439607395,
+      "symmetricForecastErrorMm": 13.062653420555078,
+      "radiusOnlyForecastErrorMm": 11.98816916717392,
+      "calibratedForecastErrorMm": 3.9677999328728197,
+      "archiveEndpointDifferenceM": 5.7219584981527968E-17,
+      "archiveCostDifferenceM": 2.3418766925686896E-16,
+      "predictedGainMm": 3.5551459942119279,
+      "nominalEndpointM": [
+        -0.10948179732028283,
+        -0.1194784161279676
+      ],
+      "predictedEndpointM": [
+        -0.12023897811634185,
+        -0.11935120617671136
+      ],
+      "allCostsMm": [
+        11.20284302275156,
+        7.3349889645465884,
+        10.890134958758516,
+        17.090131760476762,
+        23.971560007146987
+      ]
+    },
+    {
+      "campaign": "v38",
+      "trial": "arc-target-04",
+      "scenario": "wide",
+      "policy": "fixed",
+      "repeat": 1,
+      "steering": 0.8,
+      "actualTargetErrorMm": 9.549633040746297,
+      "symmetricForecastErrorMm": 8.4361413664380969,
+      "radiusOnlyForecastErrorMm": 8.4361413664380969,
+      "calibratedForecastErrorMm": 2.3677217159702493,
+      "archiveEndpointDifferenceM": 1.9724042404289787E-16,
+      "archiveCostDifferenceM": 1.7347234759768071E-16,
+      "predictedGainMm": 0,
+      "nominalEndpointM": [
+        -0.10948179732028283,
+        -0.1194784161279676
+      ],
+      "predictedEndpointM": [
+        -0.11465779732028283,
+        -0.1132604161279676
+      ],
+      "allCostsMm": [
+        11.202843022751367,
+        7.334988964546441,
+        10.890134958758518,
+        17.090131760476819,
+        23.971560007147069
+      ]
+    },
+    {
+      "campaign": "v38",
+      "trial": "arc-target-05",
+      "scenario": "midpoint",
+      "policy": "fixed",
+      "repeat": 1,
+      "steering": -0.775,
+      "actualTargetErrorMm": 0.94495188089601823,
+      "symmetricForecastErrorMm": 8.6649069976227224,
+      "radiusOnlyForecastErrorMm": 9.506170834809641,
+      "calibratedForecastErrorMm": 0.94495188089643256,
+      "archiveEndpointDifferenceM": 4.7204882646353781E-16,
+      "archiveCostDifferenceM": 4.7204882646353781E-16,
+      "predictedGainMm": 4.1528381259084473,
+      "nominalEndpointM": [
+        -0.1099,
+        0.10989999999999994
+      ],
+      "predictedEndpointM": [
+        -0.11537549999999999,
+        0.10441849999999993
+      ],
+      "allCostsMm": [
+        4.1528381259082821,
+        4.7204882646353779E-13,
+        4.15283812590892,
+        7.3008775157513979,
+        10.448916905593917
+      ]
+    },
+    {
+      "campaign": "v38",
+      "trial": "arc-target-06",
+      "scenario": "midpoint",
+      "policy": "fixed",
+      "repeat": 1,
+      "steering": 0.825,
+      "actualTargetErrorMm": 2.6817584490120558,
+      "symmetricForecastErrorMm": 10.675652500707619,
+      "radiusOnlyForecastErrorMm": 9.3627060013574841,
+      "calibratedForecastErrorMm": 2.6817584490124369,
+      "archiveEndpointDifferenceM": 3.8384064498906774E-16,
+      "archiveCostDifferenceM": 4.0766001685454967E-16,
+      "predictedGainMm": 7.0830886271449369,
+      "nominalEndpointM": [
+        -0.1099,
+        -0.10989999999999998
+      ],
+      "predictedEndpointM": [
+        -0.1100675,
+        -0.098673499999999983
+      ],
+      "allCostsMm": [
+        22.929351593535831,
+        15.0062201103406,
+        7.0830886271453215,
+        3.8384064498906776E-13,
+        7.083088627145969
+      ]
+    },
+    {
+      "campaign": "v38",
+      "trial": "arc-target-07",
+      "scenario": "midpoint",
+      "policy": "fixed",
+      "repeat": 1,
+      "steering": -0.825,
+      "actualTargetErrorMm": 0.88651136821419863,
+      "symmetricForecastErrorMm": 11.399878883613752,
+      "radiusOnlyForecastErrorMm": 9.4044476261713026,
+      "calibratedForecastErrorMm": 0.88651136821423759,
+      "archiveEndpointDifferenceM": 9.8130778667735945E-17,
+      "archiveCostDifferenceM": 1.5265566588595902E-16,
+      "predictedGainMm": 3.148039389842439,
+      "nominalEndpointM": [
+        -0.1099,
+        0.10989999999999998
+      ],
+      "predictedEndpointM": [
+        -0.110213,
+        0.099256
+      ],
+      "allCostsMm": [
+        11.45371564165975,
+        7.300877515751143,
+        3.1480393898425372,
+        9.8130778667735951E-14,
+        3.1480393898424586
+      ]
+    },
+    {
+      "campaign": "v38",
+      "trial": "arc-target-08",
+      "scenario": "midpoint",
+      "policy": "fixed",
+      "repeat": 1,
+      "steering": 0.775,
+      "actualTargetErrorMm": 1.8947435866331812,
+      "symmetricForecastErrorMm": 11.683620159068125,
+      "radiusOnlyForecastErrorMm": 9.8969716200383964,
+      "calibratedForecastErrorMm": 1.8947435866332731,
+      "archiveEndpointDifferenceM": 5.3622881375119547E-16,
+      "archiveCostDifferenceM": 5.3622881375119547E-16,
+      "predictedGainMm": 7.9231314831951849,
+      "nominalEndpointM": [
+        -0.1099,
+        -0.10989999999999998
+      ],
+      "predictedEndpointM": [
+        -0.12067850000000001,
+        -0.10928449999999999
+      ],
+      "allCostsMm": [
+        7.92313148319479,
+        5.3622881375119544E-13,
+        7.9231314831957214,
+        15.006220110341367,
+        22.089308737487009
+      ]
+    },
+    {
+      "campaign": "v38",
+      "trial": "arc-target-09",
+      "scenario": "tight",
+      "policy": "fixed",
+      "repeat": 1,
+      "steering": 0.8,
+      "actualTargetErrorMm": 7.5597891063679583,
+      "symmetricForecastErrorMm": 9.3428467988732962,
+      "radiusOnlyForecastErrorMm": 9.3428467988732962,
+      "calibratedForecastErrorMm": 2.8281998146903127,
+      "archiveEndpointDifferenceM": 2.9406505148178845E-16,
+      "archiveCostDifferenceM": 2.2204460492503131E-16,
+      "predictedGainMm": 0,
+      "nominalEndpointM": [
+        -0.10948179732028283,
+        -0.10032158387203234
+      ],
+      "predictedEndpointM": [
+        -0.11465779732028283,
+        -0.09410358387203234
+      ],
+      "allCostsMm": [
+        23.980457397017481,
+        16.770188269326958,
+        10.10076913976472,
+        6.23212623576794,
+        8.2005069481685773
+      ]
+    },
+    {
+      "campaign": "v38",
+      "trial": "arc-target-10",
+      "scenario": "tight",
+      "policy": "select",
+      "repeat": 1,
+      "steering": 0.825,
+      "actualTargetErrorMm": 3.2258933741952109,
+      "symmetricForecastErrorMm": 13.299872435524865,
+      "radiusOnlyForecastErrorMm": 11.616907212158385,
+      "calibratedForecastErrorMm": 3.595159763793228,
+      "archiveEndpointDifferenceM": 1.0007415106216802E-16,
+      "archiveCostDifferenceM": 3.1571967262777889E-16,
+      "predictedGainMm": 3.8686429039969741,
+      "nominalEndpointM": [
+        -0.10948179732028283,
+        -0.10032158387203237
+      ],
+      "predictedEndpointM": [
+        -0.10966835617489033,
+        -0.089531603409584021
+      ],
+      "allCostsMm": [
+        23.980457397017592,
+        16.770188269327026,
+        10.100769139764719,
+        6.232126235767744,
+        8.20050694816828
+      ]
+    },
+    {
+      "campaign": "v38",
+      "trial": "arc-target-11",
+      "scenario": "tight",
+      "policy": "select",
+      "repeat": 1,
+      "steering": -0.85,
+      "actualTargetErrorMm": 5.6356700700015265,
+      "symmetricForecastErrorMm": 12.790283035093623,
+      "radiusOnlyForecastErrorMm": 9.2770411394139227,
+      "calibratedForecastErrorMm": 0.79191507775399639,
+      "archiveEndpointDifferenceM": 1.962615573354719E-17,
+      "archiveCostDifferenceM": 7.28583859910259E-17,
+      "predictedGainMm": 3.7634049907165119,
+      "nominalEndpointM": [
+        -0.10948179732028283,
+        0.10032158387203237
+      ],
+      "predictedEndpointM": [
+        -0.10758573852437839,
+        0.087839601238744944
+      ],
+      "allCostsMm": [
+        16.98178347490817,
+        13.321730128373927,
+        9.9016139652000312,
+        7.6689868250923228,
+        6.1382089744835193
+      ]
+    },
+    {
+      "campaign": "v38",
+      "trial": "arc-target-12",
+      "scenario": "tight",
+      "policy": "fixed",
+      "repeat": 1,
+      "steering": -0.8,
+      "actualTargetErrorMm": 6.9783071518754856,
+      "symmetricForecastErrorMm": 12.915304966526712,
+      "radiusOnlyForecastErrorMm": 12.915304966526694,
+      "calibratedForecastErrorMm": 7.2552119284936945,
+      "archiveEndpointDifferenceM": 3.7367087251761354E-16,
+      "archiveCostDifferenceM": 1.7520707107365752E-16,
+      "predictedGainMm": 0,
+      "nominalEndpointM": [
+        -0.10948179732028283,
+        0.10032158387203237
+      ],
+      "predictedEndpointM": [
+        -0.11202079732028282,
+        0.09190358387203236
+      ],
+      "allCostsMm": [
+        16.981783474907793,
+        13.321730128373632,
+        9.9016139651998767,
+        7.66898682509236,
+        6.1382089744838622
+      ]
+    },
+    {
+      "campaign": "v38",
+      "trial": "arc-target-13",
+      "scenario": "midpoint",
+      "policy": "fixed",
+      "repeat": 1,
+      "steering": 0.775,
+      "actualTargetErrorMm": 3.4506465650561382,
+      "symmetricForecastErrorMm": 12.986299215029071,
+      "radiusOnlyForecastErrorMm": 11.501184195701217,
+      "calibratedForecastErrorMm": 3.4506465650560334,
+      "archiveEndpointDifferenceM": 3.7030556577017743E-16,
+      "archiveCostDifferenceM": 3.7030556577017743E-16,
+      "predictedGainMm": 7.9231314831945951,
+      "nominalEndpointM": [
+        -0.1099,
+        -0.10989999999999998
+      ],
+      "predictedEndpointM": [
+        -0.12067850000000001,
+        -0.10928449999999999
+      ],
+      "allCostsMm": [
+        7.9231314831955446,
+        3.7030556577017745E-13,
+        7.9231314831949646,
+        15.00622011034061,
+        22.089308737486256
+      ]
+    },
+    {
+      "campaign": "v38",
+      "trial": "arc-target-14",
+      "scenario": "midpoint",
+      "policy": "fixed",
+      "repeat": 1,
+      "steering": -0.825,
+      "actualTargetErrorMm": 0.30976138626790106,
+      "symmetricForecastErrorMm": 10.348992665976159,
+      "radiusOnlyForecastErrorMm": 8.5245957249752511,
+      "calibratedForecastErrorMm": 0.30976138626787153,
+      "archiveEndpointDifferenceM": 1.2412670766236366E-16,
+      "archiveCostDifferenceM": 2.3462135012586316E-16,
+      "predictedGainMm": 3.1480393898423151,
+      "nominalEndpointM": [
+        -0.1099,
+        0.10989999999999998
+      ],
+      "predictedEndpointM": [
+        -0.110213,
+        0.099256
+      ],
+      "allCostsMm": [
+        11.453715641659651,
+        7.3008775157510453,
+        3.148039389842439,
+        1.2412670766236365E-13,
+        3.1480393898425572
+      ]
+    },
+    {
+      "campaign": "v38",
+      "trial": "arc-target-15",
+      "scenario": "midpoint",
+      "policy": "fixed",
+      "repeat": 1,
+      "steering": 0.825,
+      "actualTargetErrorMm": 3.6405554665206825,
+      "symmetricForecastErrorMm": 14.008321053790755,
+      "radiusOnlyForecastErrorMm": 11.712462147264533,
+      "calibratedForecastErrorMm": 3.6405554665207132,
+      "archiveEndpointDifferenceM": 5.7219584981527968E-17,
+      "archiveCostDifferenceM": 2.9837243786801082E-16,
+      "predictedGainMm": 7.0830886271455391,
+      "nominalEndpointM": [
+        -0.1099,
+        -0.10989999999999998
+      ],
+      "predictedEndpointM": [
+        -0.1100675,
+        -0.098673499999999983
+      ],
+      "allCostsMm": [
+        22.929351593536108,
+        15.006220110340877,
+        7.083088627145596,
+        5.721958498152797E-14,
+        7.0830886271456945
+      ]
+    },
+    {
+      "campaign": "v38",
+      "trial": "arc-target-16",
+      "scenario": "midpoint",
+      "policy": "fixed",
+      "repeat": 1,
+      "steering": -0.775,
+      "actualTargetErrorMm": 1.890893582794354,
+      "symmetricForecastErrorMm": 9.5479085079875574,
+      "radiusOnlyForecastErrorMm": 10.154730148979485,
+      "calibratedForecastErrorMm": 1.8908935827947693,
+      "archiveEndpointDifferenceM": 4.7266042096723034E-16,
+      "archiveCostDifferenceM": 4.7266042096723034E-16,
+      "predictedGainMm": 4.1528381259084766,
+      "nominalEndpointM": [
+        -0.1099,
+        0.10989999999999994
+      ],
+      "predictedEndpointM": [
+        -0.11537549999999999,
+        0.10441849999999993
+      ],
+      "allCostsMm": [
+        4.1528381259082527,
+        4.7266042096723034E-13,
+        4.1528381259089491,
+        7.3008775157514272,
+        10.448916905593945
+      ]
+    },
+    {
+      "campaign": "v39",
+      "trial": "arc-target-01",
+      "scenario": "wide",
+      "policy": "fixed",
+      "repeat": 1,
+      "steering": -0.8,
+      "actualTargetErrorMm": 9.8087858298121038,
+      "symmetricForecastErrorMm": 9.1216228414650811,
+      "radiusOnlyForecastErrorMm": 9.12162284146508,
+      "calibratedForecastErrorMm": 3.4404689300810372,
+      "archiveEndpointDifferenceM": 1.6243534171511178E-16,
+      "archiveCostDifferenceM": 3.6168984474116428E-16,
+      "predictedGainMm": 0,
+      "nominalEndpointM": [
+        -0.10948179732028283,
+        0.1194784161279676
+      ],
+      "predictedEndpointM": [
+        -0.11202079732028282,
+        0.11106041612796759
+      ],
+      "allCostsMm": [
+        7.0622245201096669,
+        7.9451844081267176,
+        10.671232895396146,
+        13.316607522968811,
+        16.196808872441483
+      ]
+    },
+    {
+      "campaign": "v39",
+      "trial": "arc-target-03",
+      "scenario": "wide",
+      "policy": "select",
+      "repeat": 1,
+      "steering": 0.775,
+      "actualTargetErrorMm": 8.7802847119951153,
+      "symmetricForecastErrorMm": 11.767598526498579,
+      "radiusOnlyForecastErrorMm": 9.549931396719586,
+      "calibratedForecastErrorMm": 1.4595972611392236,
+      "archiveEndpointDifferenceM": 2.4980018054066022E-16,
+      "archiveCostDifferenceM": 1.8214596497756474E-16,
+      "predictedGainMm": 3.5551459942118431,
+      "nominalEndpointM": [
+        -0.10948179732028283,
+        -0.1194784161279676
+      ],
+      "predictedEndpointM": [
+        -0.12023897811634185,
+        -0.11935120617671136
+      ],
+      "allCostsMm": [
+        11.202843022751681,
+        7.3349889645467012,
+        10.890134958758544,
+        17.090131760476751,
+        23.971560007146962
+      ]
+    },
+    {
+      "campaign": "v39",
+      "trial": "arc-target-04",
+      "scenario": "wide",
+      "policy": "fixed",
+      "repeat": 1,
+      "steering": 0.8,
+      "actualTargetErrorMm": 9.8299217038175328,
+      "symmetricForecastErrorMm": 6.7969543748737937,
+      "radiusOnlyForecastErrorMm": 6.7969543748737937,
+      "calibratedForecastErrorMm": 1.3032407013081533,
+      "archiveEndpointDifferenceM": 8.7770836714417531E-17,
+      "archiveCostDifferenceM": 1.700029006457271E-16,
+      "predictedGainMm": 0,
+      "nominalEndpointM": [
+        -0.10948179732028283,
+        -0.11947841612796758
+      ],
+      "predictedEndpointM": [
+        -0.11465779732028283,
+        -0.11326041612796758
+      ],
+      "allCostsMm": [
+        11.202843022751914,
+        7.3349889645469712,
+        10.890134958758653,
+        17.090131760476797,
+        23.971560007146959
+      ]
+    },
+    {
+      "campaign": "v39",
+      "trial": "arc-target-05",
+      "scenario": "tight",
+      "policy": "fixed",
+      "repeat": 1,
+      "steering": 0.8,
+      "actualTargetErrorMm": 11.279485047574605,
+      "symmetricForecastErrorMm": 7.7379598973440116,
+      "radiusOnlyForecastErrorMm": 7.7379598973440116,
+      "calibratedForecastErrorMm": 1.2395749545518575,
+      "archiveEndpointDifferenceM": 1.1188630228279524E-16,
+      "archiveCostDifferenceM": 4.0072112295064244E-16,
+      "predictedGainMm": 0,
+      "nominalEndpointM": [
+        -0.10948179732028283,
+        -0.10032158387203237
+      ],
+      "predictedEndpointM": [
+        -0.11465779732028283,
+        -0.094103583872032368
+      ],
+      "allCostsMm": [
+        23.980457397017709,
+        16.770188269327132,
+        10.100769139764788,
+        6.2321262357677023,
+        8.2005069481681332
+      ]
+    },
+    {
+      "campaign": "v39",
+      "trial": "arc-target-06",
+      "scenario": "tight",
+      "policy": "select",
+      "repeat": 1,
+      "steering": 0.825,
+      "actualTargetErrorMm": 9.109812000720197,
+      "symmetricForecastErrorMm": 9.303112661710772,
+      "radiusOnlyForecastErrorMm": 5.1937355653265787,
+      "calibratedForecastErrorMm": 3.0545431825511193,
+      "archiveEndpointDifferenceM": 1.2566871346510768E-16,
+      "archiveCostDifferenceM": 2.5153490401663703E-16,
+      "predictedGainMm": 3.8686429039969044,
+      "nominalEndpointM": [
+        -0.10948179732028283,
+        -0.10032158387203231
+      ],
+      "predictedEndpointM": [
+        -0.10966835617489033,
+        -0.089531603409583965
+      ],
+      "allCostsMm": [
+        23.980457397017695,
+        16.770188269327164,
+        10.100769139764898,
+        6.2321262357679936,
+        8.2005069481684387
+      ]
+    },
+    {
+      "campaign": "v39",
+      "trial": "arc-target-07",
+      "scenario": "wide",
+      "policy": "fixed",
+      "repeat": 2,
+      "steering": 0.8,
+      "actualTargetErrorMm": 14.198616360800496,
+      "symmetricForecastErrorMm": 10.570884395266587,
+      "radiusOnlyForecastErrorMm": 10.570884395266587,
+      "calibratedForecastErrorMm": 3.344366956661994,
+      "archiveEndpointDifferenceM": 1.3947004136484323E-16,
+      "archiveCostDifferenceM": 6.9388939039072284E-17,
+      "predictedGainMm": 0,
+      "nominalEndpointM": [
+        -0.10948179732028283,
+        -0.1194784161279676
+      ],
+      "predictedEndpointM": [
+        -0.11465779732028283,
+        -0.1132604161279676
+      ],
+      "allCostsMm": [
+        11.202843022751836,
+        7.3349889645467981,
+        10.890134958758516,
+        17.09013176047668,
+        23.971560007146874
+      ]
+    },
+    {
+      "campaign": "v39",
+      "trial": "arc-target-08",
+      "scenario": "wide",
+      "policy": "select",
+      "repeat": 2,
+      "steering": 0.775,
+      "actualTargetErrorMm": 10.668406851596943,
+      "symmetricForecastErrorMm": 11.293972397615617,
+      "radiusOnlyForecastErrorMm": 11.785158828871493,
+      "calibratedForecastErrorMm": 4.6269256969922195,
+      "archiveEndpointDifferenceM": 1.4288057044435644E-16,
+      "archiveCostDifferenceM": 2.7235158572835871E-16,
+      "predictedGainMm": 3.5551459942117112,
+      "nominalEndpointM": [
+        -0.10948179732028283,
+        -0.1194784161279676
+      ],
+      "predictedEndpointM": [
+        -0.12023897811634185,
+        -0.11935120617671136
+      ],
+      "allCostsMm": [
+        11.202843022751807,
+        7.3349889645466941,
+        10.890134958758406,
+        17.090131760476584,
+        23.971560007146788
+      ]
+    },
+    {
+      "campaign": "v39",
+      "trial": "arc-target-09",
+      "scenario": "tight",
+      "policy": "select",
+      "repeat": 1,
+      "steering": -0.85,
+      "actualTargetErrorMm": 7.608095962198675,
+      "symmetricForecastErrorMm": 11.506745120706043,
+      "radiusOnlyForecastErrorMm": 7.3613128658375411,
+      "calibratedForecastErrorMm": 1.4776408981619105,
+      "archiveEndpointDifferenceM": 5.887846720064156E-17,
+      "archiveCostDifferenceM": 7.28583859910259E-17,
+      "predictedGainMm": 3.763404990716348,
+      "nominalEndpointM": [
+        -0.10948179732028283,
+        0.10032158387203237
+      ],
+      "predictedEndpointM": [
+        -0.10758573852437839,
+        0.087839601238744944
+      ],
+      "allCostsMm": [
+        16.981783474908074,
+        13.321730128373863,
+        9.9016139652000152,
+        7.6689868250923716,
+        6.1382089744836676
+      ]
+    },
+    {
+      "campaign": "v39",
+      "trial": "arc-target-10",
+      "scenario": "tight",
+      "policy": "fixed",
+      "repeat": 1,
+      "steering": -0.8,
+      "actualTargetErrorMm": 7.1591305220099342,
+      "symmetricForecastErrorMm": 12.272097003248923,
+      "radiusOnlyForecastErrorMm": 12.272097003248906,
+      "calibratedForecastErrorMm": 6.5478349192056244,
+      "archiveEndpointDifferenceM": 4.163336342344337E-17,
+      "archiveCostDifferenceM": 1.457167719820518E-16,
+      "predictedGainMm": 0,
+      "nominalEndpointM": [
+        -0.10948179732028283,
+        0.10032158387203237
+      ],
+      "predictedEndpointM": [
+        -0.11202079732028282,
+        0.09190358387203236
+      ],
+      "allCostsMm": [
+        16.981783474908053,
+        13.321730128373829,
+        9.9016139651999655,
+        7.6689868250923,
+        6.1382089744835708
+      ]
+    },
+    {
+      "campaign": "v39",
+      "trial": "arc-target-11",
+      "scenario": "wide",
+      "policy": "select",
+      "repeat": 3,
+      "steering": 0.775,
+      "actualTargetErrorMm": 10.842517708452077,
+      "symmetricForecastErrorMm": 13.069144109103069,
+      "radiusOnlyForecastErrorMm": 11.682962160791465,
+      "calibratedForecastErrorMm": 3.6155797708667956,
+      "archiveEndpointDifferenceM": 2.7894008272968645E-16,
+      "archiveCostDifferenceM": 2.1770779623508929E-16,
+      "predictedGainMm": 3.5551459942117303,
+      "nominalEndpointM": [
+        -0.10948179732028283,
+        -0.1194784161279676
+      ],
+      "predictedEndpointM": [
+        -0.12023897811634185,
+        -0.11935120617671136
+      ],
+      "allCostsMm": [
+        11.2028430227518,
+        7.3349889645467305,
+        10.890134958758461,
+        17.090131760476638,
+        23.971560007146842
+      ]
+    },
+    {
+      "campaign": "v39",
+      "trial": "arc-target-12",
+      "scenario": "wide",
+      "policy": "fixed",
+      "repeat": 3,
+      "steering": 0.8,
+      "actualTargetErrorMm": 12.708228260043363,
+      "symmetricForecastErrorMm": 9.8716261312528175,
+      "radiusOnlyForecastErrorMm": 9.8716261312528175,
+      "calibratedForecastErrorMm": 1.8954521315557735,
+      "archiveEndpointDifferenceM": 3.1309716410295113E-16,
+      "archiveCostDifferenceM": 1.3010426069826053E-16,
+      "predictedGainMm": 0,
+      "nominalEndpointM": [
+        -0.10948179732028283,
+        -0.11947841612796758
+      ],
+      "predictedEndpointM": [
+        -0.11465779732028283,
+        -0.11326041612796758
+      ],
+      "allCostsMm": [
+        11.202843022751946,
+        7.3349889645469739,
+        10.890134958758626,
+        17.090131760476762,
+        23.97156000714692
+      ]
+    },
+    {
+      "campaign": "v39",
+      "trial": "arc-target-02",
+      "scenario": "wide",
+      "policy": "select",
+      "repeat": 1,
+      "steering": -0.75,
+      "actualTargetErrorMm": 7.37958397789664,
+      "symmetricForecastErrorMm": 8.8612372265685764,
+      "radiusOnlyForecastErrorMm": 9.1423530723121935,
+      "calibratedForecastErrorMm": 0.3539428749526789,
+      "archiveEndpointDifferenceM": 1.3877787807814457E-17,
+      "archiveCostDifferenceM": 6.591949208711867E-17,
+      "predictedGainMm": 3.6090083752861792,
+      "nominalEndpointM": [
+        -0.10948179732028283,
+        0.11947841612796765
+      ],
+      "predictedEndpointM": [
+        -0.11787144878217566,
+        0.11744528180512466
+      ],
+      "allCostsMm": [
+        7.0622245201099449,
+        7.9451844081268268,
+        10.671232895396125,
+        13.316607522968731,
+        16.19680887244138
+      ]
+    }
+  ],
+  "pairs": [
+    {
+      "campaign": "v38",
+      "scenario": "wide",
+      "repeat": 1,
+      "sign": -1,
+      "chosenSteering": -0.75,
+      "baselineTrial": "arc-target-01",
+      "selectionTrial": "arc-target-02",
+      "fixedErrorMm": 9.6450094819426688,
+      "selectedErrorMm": 8.5473733454092589,
+      "observedGainMm": 1.09763613653341,
+      "predictedGainMm": 3.6090083752862245
+    },
+    {
+      "campaign": "v38",
+      "scenario": "wide",
+      "repeat": 1,
+      "sign": 1,
+      "chosenSteering": 0.775,
+      "baselineTrial": "arc-target-04",
+      "selectionTrial": "arc-target-03",
+      "fixedErrorMm": 9.549633040746297,
+      "selectedErrorMm": 11.104880439607395,
+      "observedGainMm": -1.5552473988610984,
+      "predictedGainMm": 3.5551459942119279
+    },
+    {
+      "campaign": "v38",
+      "scenario": "tight",
+      "repeat": 1,
+      "sign": 1,
+      "chosenSteering": 0.825,
+      "baselineTrial": "arc-target-09",
+      "selectionTrial": "arc-target-10",
+      "fixedErrorMm": 7.5597891063679583,
+      "selectedErrorMm": 3.2258933741952109,
+      "observedGainMm": 4.3338957321727474,
+      "predictedGainMm": 3.8686429039969741
+    },
+    {
+      "campaign": "v38",
+      "scenario": "tight",
+      "repeat": 1,
+      "sign": -1,
+      "chosenSteering": -0.85,
+      "baselineTrial": "arc-target-12",
+      "selectionTrial": "arc-target-11",
+      "fixedErrorMm": 6.9783071518754856,
+      "selectedErrorMm": 5.6356700700015265,
+      "observedGainMm": 1.342637081873959,
+      "predictedGainMm": 3.7634049907165119
+    },
+    {
+      "campaign": "v39",
+      "scenario": "wide",
+      "repeat": 1,
+      "sign": -1,
+      "chosenSteering": -0.75,
+      "baselineTrial": "arc-target-01",
+      "selectionTrial": "arc-target-02",
+      "fixedErrorMm": 9.8087858298121038,
+      "selectedErrorMm": 7.37958397789664,
+      "observedGainMm": 2.4292018519154635,
+      "predictedGainMm": 3.6090083752861792
+    },
+    {
+      "campaign": "v39",
+      "scenario": "wide",
+      "repeat": 1,
+      "sign": 1,
+      "chosenSteering": 0.775,
+      "baselineTrial": "arc-target-04",
+      "selectionTrial": "arc-target-03",
+      "fixedErrorMm": 9.8299217038175328,
+      "selectedErrorMm": 8.7802847119951153,
+      "observedGainMm": 1.0496369918224175,
+      "predictedGainMm": 3.5551459942118431
+    },
+    {
+      "campaign": "v39",
+      "scenario": "tight",
+      "repeat": 1,
+      "sign": 1,
+      "chosenSteering": 0.825,
+      "baselineTrial": "arc-target-05",
+      "selectionTrial": "arc-target-06",
+      "fixedErrorMm": 11.279485047574605,
+      "selectedErrorMm": 9.109812000720197,
+      "observedGainMm": 2.1696730468544079,
+      "predictedGainMm": 3.8686429039969044
+    },
+    {
+      "campaign": "v39",
+      "scenario": "wide",
+      "repeat": 2,
+      "sign": 1,
+      "chosenSteering": 0.775,
+      "baselineTrial": "arc-target-07",
+      "selectionTrial": "arc-target-08",
+      "fixedErrorMm": 14.198616360800496,
+      "selectedErrorMm": 10.668406851596943,
+      "observedGainMm": 3.5302095092035533,
+      "predictedGainMm": 3.5551459942117112
+    },
+    {
+      "campaign": "v39",
+      "scenario": "tight",
+      "repeat": 1,
+      "sign": -1,
+      "chosenSteering": -0.85,
+      "baselineTrial": "arc-target-10",
+      "selectionTrial": "arc-target-09",
+      "fixedErrorMm": 7.1591305220099342,
+      "selectedErrorMm": 7.608095962198675,
+      "observedGainMm": -0.44896544018874085,
+      "predictedGainMm": 3.763404990716348
+    },
+    {
+      "campaign": "v39",
+      "scenario": "wide",
+      "repeat": 3,
+      "sign": 1,
+      "chosenSteering": 0.775,
+      "baselineTrial": "arc-target-12",
+      "selectionTrial": "arc-target-11",
+      "fixedErrorMm": 12.708228260043363,
+      "selectedErrorMm": 10.842517708452077,
+      "observedGainMm": 1.8657105515912864,
+      "predictedGainMm": 3.5551459942117303
+    }
+  ],
+  "exampleTrial": "arc-target-03",
+  "exampleCampaign": "v38"
+}

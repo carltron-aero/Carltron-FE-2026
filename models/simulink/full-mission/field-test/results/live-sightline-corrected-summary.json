@@ -1,0 +1,47 @@
+{
+  "run": "international-live-bay-20261124T121404-eed5f",
+  "isolated_build": "aaf83e95",
+  "case": "association_registered",
+  "target_xy_m": [
+    0.6,
+    1.98
+  ],
+  "target_colour": "GREEN",
+  "first_green_exposure_after_lidar_s": 3.0666868461466947,
+  "first_commit_after_lidar_s": 3.954030930146928,
+  "first_commit_colour": "GREEN",
+  "decision_source": "rolling_window",
+  "crossing_after_lidar_s": [
+    7.095291189113141,
+    27.603966753451004,
+    46.445012240734286
+  ],
+  "crossing_lateral_offset_mm": [
+    -198.2134327104242,
+    -202.18760318823635,
+    -202.47010555708462
+  ],
+  "fixed_marker_holdout_rms_max_mm": 13.95929474750551,
+  "optical_crossing_frame_gap_s": [
+    0.0941605999978492,
+    0.09603619999688817,
+    0.09508839999762131
+  ],
+  "optical_poses": 869,
+  "optical_camera_frame_counts": [
+    2817,
+    2815
+  ],
+  "onboard_files_verified": 139,
+  "onboard_archive_sha256": "fb7935c66602fc24039b3d63997834a5741a6cf38687df0f37f39065d37e130a",
+  "association": {
+    "unsupportedRedMeasurements": 33,
+    "rejectedUnsupportedRedMeasurements": 33,
+    "commitVoteIds": 20,
+    "matchedBeforeCommit": 20,
+    "redDecoyVotesUsed": 0,
+    "registeredGreenVotesUsed": 12,
+    "wrongSideReproduced": false,
+    "correctionVerified": true
+  }
+}

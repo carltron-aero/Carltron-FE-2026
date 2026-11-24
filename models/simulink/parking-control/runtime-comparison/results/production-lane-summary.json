@@ -1,0 +1,185 @@
+{
+  "cases": 22,
+  "controllerSource": {
+    "sha256": "24693a65442bdd6a76370fae95d951c681d4a13ba14ed3f7f6875fcdf58c16e5",
+    "path": "src/prod/robot_core/parking_control.py"
+  },
+  "stepS": 0.02,
+  "verifiedNativeControllerTicks": 9192,
+  "maximumControllerDifference": 4.9404924595819466e-15,
+  "simulated": {
+    "baseline": {
+      "terminalTicks": 504,
+      "terminalAbsoluteErrorP95Mps": 0.08903412605271185,
+      "terminalAboveCapP95Mps": 0.08903412605271185,
+      "zeroDutySpells": 0,
+      "spellsStartingOutsideEvaluationBand": 0,
+      "zeroDutySpellsUnder120Ms": 0,
+      "rightCensoredSpells": 0
+    },
+    "targetRolling": {
+      "terminalTicks": 504,
+      "terminalAbsoluteErrorP95Mps": 0.013441171022055406,
+      "terminalAboveCapP95Mps": 0.004088203673846396,
+      "zeroDutySpells": 15,
+      "spellsStartingOutsideEvaluationBand": 4,
+      "zeroDutySpellsUnder120Ms": 15,
+      "rightCensoredSpells": 0
+    },
+    "targetDelayed": {
+      "terminalTicks": 504,
+      "terminalAbsoluteErrorP95Mps": 0.012948852266153905,
+      "terminalAboveCapP95Mps": 0.006832359825200237,
+      "zeroDutySpells": 15,
+      "spellsStartingOutsideEvaluationBand": 5,
+      "zeroDutySpellsUnder120Ms": 15,
+      "rightCensoredSpells": 0
+    },
+    "targetImmediate": {
+      "terminalTicks": 504,
+      "terminalAbsoluteErrorP95Mps": 0.02050164003487623,
+      "terminalAboveCapP95Mps": 0.004720109784460811,
+      "zeroDutySpells": 14,
+      "spellsStartingOutsideEvaluationBand": 4,
+      "zeroDutySpellsUnder120Ms": 14,
+      "rightCensoredSpells": 0
+    }
+  },
+  "heldOutFullBrakeEvaluationBandMps": [
+    0.1540773049978641,
+    0.19829224193889533
+  ],
+  "terminalProfiles": 20,
+  "improvedProfilesAgainstBaseline": {
+    "targetRolling": 20,
+    "targetDelayed": 20,
+    "targetImmediate": 20
+  },
+  "profiles": {
+    "1": {
+      "baseline": 0.07405794457143478,
+      "targetRolling": 0.0036798255048677885,
+      "targetDelayed": 0.0036798255048677885,
+      "targetImmediate": 0.0036798255048677885
+    },
+    "2": {
+      "baseline": 0.06723350720380825,
+      "targetRolling": 0.01108555936323799,
+      "targetDelayed": 0.01108555936323799,
+      "targetImmediate": 0.01108555936323799
+    },
+    "3": {
+      "baseline": 0.06347696811483397,
+      "targetRolling": 0.016094597751776796,
+      "targetDelayed": 0.006631399136351002,
+      "targetImmediate": 0.021024909116929183
+    },
+    "4": {
+      "baseline": 0.10950410637534994,
+      "targetRolling": 0.02175606391570444,
+      "targetDelayed": 0.037860904500399556,
+      "targetImmediate": 0.006300250027923339
+    },
+    "7": {
+      "baseline": 0.09868934800130846,
+      "targetRolling": 0.005754768809124329,
+      "targetDelayed": 0.02569574523503769,
+      "targetImmediate": 0.019751607250100667
+    },
+    "8": {
+      "baseline": 0.11509772854864952,
+      "targetRolling": 0.04721253770844434,
+      "targetDelayed": 0.05094591876913004,
+      "targetImmediate": 0.03225588750155953
+    },
+    "9": {
+      "baseline": 0.04827832288079378,
+      "targetRolling": 0.007654749068540194,
+      "targetDelayed": 0.018517341506515145,
+      "targetImmediate": 0.028051257363837952
+    },
+    "10": {
+      "baseline": 0.10047464319314163,
+      "targetRolling": 0.012619480811281596,
+      "targetDelayed": 0.012619480811281596,
+      "targetImmediate": 0.012619480811281596
+    },
+    "11": {
+      "baseline": 0.0745662713146442,
+      "targetRolling": 0.007894492482127606,
+      "targetDelayed": 0.007894492482127606,
+      "targetImmediate": 0.007894492482127606
+    },
+    "12": {
+      "baseline": 0.08628533596939976,
+      "targetRolling": 0.018732017194667,
+      "targetDelayed": 0.013911811632587,
+      "targetImmediate": 0.040126322726485496
+    },
+    "13": {
+      "baseline": 0.08377527121543847,
+      "targetRolling": 0.02790943955818929,
+      "targetDelayed": 0.005544745801225694,
+      "targetImmediate": 0.031675186744379163
+    },
+    "14": {
+      "baseline": 0.08900830047184126,
+      "targetRolling": 0.02372187660236074,
+      "targetDelayed": 0.012354237555562253,
+      "targetImmediate": 0.0468471194400227
+    },
+    "15": {
+      "baseline": 0.0799782406762322,
+      "targetRolling": 0.017525447386612648,
+      "targetDelayed": 0.017525447386612648,
+      "targetImmediate": 0.017525447386612648
+    },
+    "16": {
+      "baseline": 0.08815205707593095,
+      "targetRolling": 0.012368583874744593,
+      "targetDelayed": 0.012368583874744593,
+      "targetImmediate": 0.012368583874744593
+    },
+    "17": {
+      "baseline": 0.089614881903317,
+      "targetRolling": 0.008425834849977748,
+      "targetDelayed": 0.008374314012592497,
+      "targetImmediate": 0.02419474463421349
+    },
+    "18": {
+      "baseline": 0.09289994994481225,
+      "targetRolling": 0.008489339904321505,
+      "targetDelayed": 0.012356295000536262,
+      "targetImmediate": 0.011904458093271238
+    },
+    "19": {
+      "baseline": 0.08039462568638897,
+      "targetRolling": 0.015102652917783572,
+      "targetDelayed": 0.0008137587227559862,
+      "targetImmediate": 0.007606577607432385
+    },
+    "20": {
+      "baseline": 0.09185076967652397,
+      "targetRolling": 0.0012063995471417901,
+      "targetDelayed": 0.0085640855531342,
+      "targetImmediate": 0.020936328493248002
+    },
+    "21": {
+      "baseline": 0.08636704541705216,
+      "targetRolling": 0.006126460009023595,
+      "targetDelayed": 0.006126460009023595,
+      "targetImmediate": 0.006126460009023595
+    },
+    "22": {
+      "baseline": 0.07931495226545537,
+      "targetRolling": 0.0072556405041782025,
+      "targetDelayed": 0.009401447640339,
+      "targetImmediate": 0.023026548582865368
+    }
+  },
+  "shadow": {
+    "zeroDutySpells": 29,
+    "affectedProfiles": 20,
+    "rightCensoredSpells": 0
+  }
+}

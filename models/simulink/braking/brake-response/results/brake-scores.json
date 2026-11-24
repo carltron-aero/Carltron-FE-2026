@@ -1,0 +1,192 @@
+{
+  "Models": {
+    "rollingExtrapolation": {
+      "withinFitSpeed": {
+        "stops": 21,
+        "speedRmseMps": 0.076744118624140559,
+        "measuredMedianTravelMm": 8.1358417758248613,
+        "travelAbsoluteMedianErrorMm": 5.4702600349263752,
+        "travelAbsoluteWorstErrorMm": 7.09123380618604,
+        "travelWorstUnderpredictionMm": 0,
+        "travelMedianSignedErrorMm": 5.4702600349263752
+      },
+      "outsideFitSpeed": {
+        "stops": 2,
+        "speedRmseMps": 0.029386444978767967,
+        "measuredMedianTravelMm": 49.233757193902235,
+        "travelAbsoluteMedianErrorMm": 1.2843059160158354,
+        "travelAbsoluteWorstErrorMm": 1.842898604170486,
+        "travelWorstUnderpredictionMm": 1.842898604170486,
+        "travelMedianSignedErrorMm": -1.2843059160158354
+      },
+      "allHeldOut": {
+        "stops": 23,
+        "speedRmseMps": 0.073841775883156047,
+        "measuredMedianTravelMm": 8.1365285622563466,
+        "travelAbsoluteMedianErrorMm": 5.44799660384137,
+        "travelAbsoluteWorstErrorMm": 7.09123380618604,
+        "travelWorstUnderpredictionMm": 1.842898604170486,
+        "travelMedianSignedErrorMm": 5.44799660384137
+      }
+    },
+    "selectedBrakeModel": {
+      "withinFitSpeed": {
+        "stops": 21,
+        "speedRmseMps": 0.023667584295984537,
+        "measuredMedianTravelMm": 8.1358417758248613,
+        "travelAbsoluteMedianErrorMm": 0.18172375589719092,
+        "travelAbsoluteWorstErrorMm": 1.2950377166530789,
+        "travelWorstUnderpredictionMm": 0.77326179739012169,
+        "travelMedianSignedErrorMm": -0.060074663813655782
+      },
+      "outsideFitSpeed": {
+        "stops": 2,
+        "speedRmseMps": 0.022863146712366576,
+        "measuredMedianTravelMm": 49.233757193902235,
+        "travelAbsoluteMedianErrorMm": 1.8189181658855453,
+        "travelAbsoluteWorstErrorMm": 2.316357088940137,
+        "travelWorstUnderpredictionMm": 2.316357088940137,
+        "travelMedianSignedErrorMm": -1.8189181658855453
+      },
+      "allHeldOut": {
+        "stops": 23,
+        "speedRmseMps": 0.023598721805603951,
+        "measuredMedianTravelMm": 8.1365285622563466,
+        "travelAbsoluteMedianErrorMm": 0.18840774600223309,
+        "travelAbsoluteWorstErrorMm": 2.316357088940137,
+        "travelWorstUnderpredictionMm": 2.316357088940137,
+        "travelMedianSignedErrorMm": -0.062553105500333217
+      }
+    }
+  },
+  "trainingStops": 87,
+  "heldOutStops": 23,
+  "fitSpeedRangeMps": [
+    0.15094475403026936,
+    0.46805214978974291
+  ],
+  "evaluatedWithinFitSpeedMps": [
+    0.1540773049978641,
+    0.19829224193889533
+  ],
+  "evaluatedOutsideFitSpeedMps": [
+    0.59056074701757821,
+    0.58360185566750122
+  ],
+  "heldOutCampaigns": [
+    "parking-precision-028b204239c1",
+    "parking-precision-26684daf8e6e",
+    "parking-precision-383f3d34b38a",
+    "parking-precision-71c1e723973c",
+    "parking-precision-c3259bea1b35",
+    "parking-precision-debf41e260fb"
+  ],
+  "modelSelection": {
+    "methods": [
+      "constant",
+      "viscous",
+      "affine-delayed"
+    ],
+    "campaignRmsMps": [
+      0.026412006538477785,
+      0.043019092160729404,
+      0.022309561503715304
+    ],
+    "selected": "affine-delayed",
+    "calibrationModels": [
+      {
+        "constant": 2.15014396833342,
+        "viscous": 0,
+        "delay": 0
+      },
+      {
+        "constant": 0,
+        "viscous": 21.90748730164054,
+        "delay": 0
+      },
+      {
+        "constant": 2.5164054049182791,
+        "viscous": 3.8133628846053247,
+        "delay": 0.015
+      }
+    ],
+    "rollingExtrapolation": {
+      "constant": 0.23580170742807047,
+      "viscous": 6.3578728527194661,
+      "delay": 0
+    }
+  },
+  "timingSensitivity": [
+    {
+      "shiftMs": -5,
+      "horizonMs": 115,
+      "rolling": {
+        "stops": 21,
+        "speedRmseMps": 0.06884824520529946,
+        "measuredMedianTravelMm": 9.041615477031705,
+        "travelAbsoluteMedianErrorMm": 4.3085955999307863,
+        "travelAbsoluteWorstErrorMm": 6.421756124693319,
+        "travelWorstUnderpredictionMm": 0,
+        "travelMedianSignedErrorMm": 4.3085955999307863
+      },
+      "brake": {
+        "stops": 21,
+        "speedRmseMps": 0.022800242304072252,
+        "measuredMedianTravelMm": 9.041615477031705,
+        "travelAbsoluteMedianErrorMm": 0.94424281024324941,
+        "travelAbsoluteWorstErrorMm": 2.2330653462725376,
+        "travelWorstUnderpredictionMm": 2.2330653462725376,
+        "travelMedianSignedErrorMm": -0.90941336341656065
+      }
+    },
+    {
+      "shiftMs": 0,
+      "horizonMs": 115,
+      "rolling": {
+        "stops": 21,
+        "speedRmseMps": 0.075092458116730071,
+        "measuredMedianTravelMm": 8.1358417758248613,
+        "travelAbsoluteMedianErrorMm": 5.1540954120192195,
+        "travelAbsoluteWorstErrorMm": 6.7190326073632072,
+        "travelWorstUnderpredictionMm": 0,
+        "travelMedianSignedErrorMm": 5.1540954120192195
+      },
+      "brake": {
+        "stops": 21,
+        "speedRmseMps": 0.022163244286009381,
+        "measuredMedianTravelMm": 8.1358417758248613,
+        "travelAbsoluteMedianErrorMm": 0.18172375589719092,
+        "travelAbsoluteWorstErrorMm": 1.2950377166530789,
+        "travelWorstUnderpredictionMm": 0.77326179739012169,
+        "travelMedianSignedErrorMm": -0.060074663813655782
+      }
+    },
+    {
+      "shiftMs": 5,
+      "horizonMs": 115,
+      "rolling": {
+        "stops": 21,
+        "speedRmseMps": null,
+        "measuredMedianTravelMm": 7.2081868297751059,
+        "travelAbsoluteMedianErrorMm": 6.0244487152237092,
+        "travelAbsoluteWorstErrorMm": 7.5074647982776,
+        "travelWorstUnderpredictionMm": 0,
+        "travelMedianSignedErrorMm": 6.0244487152237092
+      },
+      "brake": {
+        "stops": 21,
+        "speedRmseMps": null,
+        "measuredMedianTravelMm": 7.2081868297751059,
+        "travelAbsoluteMedianErrorMm": 0.81636157754438088,
+        "travelAbsoluteWorstErrorMm": 2.1005149071867288,
+        "travelWorstUnderpredictionMm": 0,
+        "travelMedianSignedErrorMm": 0.81636157754438088
+      }
+    }
+  ],
+  "defaultCase": 106,
+  "nativeComparison": {
+    "samples": 25,
+    "maximumDifferenceMps": 0
+  }
+}

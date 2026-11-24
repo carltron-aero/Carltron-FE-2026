@@ -1,0 +1,19 @@
+{
+  "source": "models.json",
+  "sha256": "016432cc066100ea246912edd27e323664fcbf6d688e400bd4131653b637da82",
+  "parameters": [
+    -0.020596070273964352,
+    0.0012502354093337402,
+    0.03731778198770783,
+    0.030571720006033268,
+    -0.008260048516465623,
+    -0.009919854873447737,
+    -0.0002665356815872899,
+    -0.03696727152297222
+  ],
+  "provenance": "Existing Run1 OMT-assisted calibration, unchanged. Run1 calibrated score is in-sample; other runs previously inspected, not blind.",
+  "qualification": "Empirical correction can absorb map/extrinsic/reference errors; not a separately verified physical ranging law.",
+  "format": "carltron-frozen-lidar-v51",
+  "source_frozen_experiment_sha256": "54fc146e1e0930de264071856b927192adf62164be17a57089f18ecee8d7daff",
+  "current_data_refitted": false
+}

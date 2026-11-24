@@ -1,0 +1,70 @@
+[
+  {
+    "id": "red-evidence-reopened",
+    "direction": "COUNTER",
+    "slot": "right_60_50",
+    "color": "RED",
+    "speed": 0.7,
+    "silence": [
+      0,
+      0
+    ],
+    "dynamics": [
+      3.0,
+      2.4,
+      1.0,
+      0.01,
+      0.109576,
+      0.107861
+    ],
+    "guard": [
+      1,
+      0.1968,
+      0.03535533905932738,
+      0.01,
+      0.25,
+      2.1
+    ],
+    "visibilityM": 0.43,
+    "cameraLagS": 0.1,
+    "rawRangeM": 0.43,
+    "pixelCamera": true,
+    "blankUntilS": 14,
+    "observer": "competition-ring",
+    "requireColourEvidence": true
+  },
+  {
+    "id": "red-evidence-covered",
+    "direction": "COUNTER",
+    "slot": "right_60_50",
+    "color": "RED",
+    "speed": 0.7,
+    "silence": [
+      0,
+      0
+    ],
+    "dynamics": [
+      3.0,
+      2.4,
+      1.0,
+      0.01,
+      0.109576,
+      0.107861
+    ],
+    "guard": [
+      1,
+      0.1968,
+      0.03535533905932738,
+      0.01,
+      0.25,
+      2.1
+    ],
+    "visibilityM": 0.43,
+    "cameraLagS": 0.1,
+    "rawRangeM": 0.43,
+    "pixelCamera": true,
+    "blankUntilS": 200,
+    "observer": "competition-ring",
+    "requireColourEvidence": true
+  }
+]

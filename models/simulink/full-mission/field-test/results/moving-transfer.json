@@ -1,0 +1,143 @@
+{
+  "basis": "Optical Motion Tracking planar rear-axle centres from the wide external camera",
+  "lanePositiveX": "right relative to the northbound direction",
+  "targetFieldXYMm": [
+    600,
+    1980
+  ],
+  "targetWidthMm": 50,
+  "qualificationOffsetMm": 30,
+  "approachSpeedCapMps": 0.38,
+  "runs": [
+    {
+      "run": "green-39d3a",
+      "colour": "GREEN",
+      "fixture": "Original injection",
+      "recipe": {
+        "colour": "GREEN",
+        "profile": {
+          "brightness": 1,
+          "chroma": 1,
+          "glare": 0,
+          "seed": 261123
+        },
+        "lidar_onset_m": 0.95,
+        "camera_onset_m": 0.95
+      },
+      "targetDetections": 53,
+      "usedInjectedColour": true,
+      "commitVoteCount": 10,
+      "parked": true,
+      "signedRearAxleOffsetsMm": [
+        -197.9,
+        -97.6,
+        -94.4
+      ],
+      "fixedMarkerMaximumHoldoutResidualMm": 13.09,
+      "onboardArchiveSha256": "8325ff44da8c866ec5371cb25673d3c5bfcbea985df906af7c96f8711b9aa29d",
+      "verifiedOnboardFiles": 171,
+      "cameraFrames": [
+        3557,
+        3555
+      ]
+    },
+    {
+      "run": "red-3a871",
+      "colour": "RED",
+      "fixture": "Original injection",
+      "recipe": {
+        "colour": "RED",
+        "profile": {
+          "brightness": 1,
+          "chroma": 1,
+          "glare": 0,
+          "seed": 261123
+        },
+        "lidar_onset_m": 0.95,
+        "camera_onset_m": 0.95
+      },
+      "targetDetections": 35,
+      "usedInjectedColour": true,
+      "commitVoteCount": 10,
+      "parked": true,
+      "signedRearAxleOffsetsMm": [
+        -15.6,
+        -95.2,
+        -96.8
+      ],
+      "fixedMarkerMaximumHoldoutResidualMm": 13.58,
+      "onboardArchiveSha256": "cbf3eae3f7e6d0cf4fad5c8274c9f6e26dcf35cc7bffdc5d9eb6601fa255c53a",
+      "verifiedOnboardFiles": 170,
+      "cameraFrames": [
+        3514,
+        3513
+      ]
+    },
+    {
+      "run": "red-e8b02",
+      "colour": "RED",
+      "fixture": "Revised injection",
+      "recipe": {
+        "colour": "RED",
+        "profile": {
+          "brightness": 1,
+          "chroma": 1,
+          "glare": 0,
+          "seed": 261123
+        },
+        "lidar_onset_m": 0.95,
+        "camera_onset_m": 0.95,
+        "lidar_through_crossing": true
+      },
+      "targetDetections": 89,
+      "usedInjectedColour": true,
+      "commitVoteCount": 10,
+      "parked": true,
+      "signedRearAxleOffsetsMm": [
+        189.5,
+        188.4,
+        188.5
+      ],
+      "fixedMarkerMaximumHoldoutResidualMm": 14.05,
+      "onboardArchiveSha256": "5ff30536393bba6942864fe0548cba377a2c1056d91346e02c15d9ee75f4a1a9",
+      "verifiedOnboardFiles": 186,
+      "cameraFrames": [
+        3720,
+        3714
+      ]
+    },
+    {
+      "run": "late-red-c9c3a",
+      "colour": "RED",
+      "fixture": "Revised injection",
+      "recipe": {
+        "colour": "RED",
+        "profile": {
+          "brightness": 1,
+          "chroma": 1,
+          "glare": 0,
+          "seed": 261123
+        },
+        "lidar_onset_m": 0.95,
+        "camera_onset_m": 0.62,
+        "lidar_through_crossing": true
+      },
+      "targetDetections": 89,
+      "usedInjectedColour": true,
+      "commitVoteCount": 10,
+      "parked": true,
+      "signedRearAxleOffsetsMm": [
+        179.1,
+        188.4,
+        188.7
+      ],
+      "fixedMarkerMaximumHoldoutResidualMm": 15.21,
+      "onboardArchiveSha256": "181e0baafb67e2afdcb01ea18af53d36d50efc181233a8d7a9b11bd5536a1cb7",
+      "verifiedOnboardFiles": 185,
+      "cameraFrames": [
+        3633,
+        3655
+      ]
+    }
+  ]
+}

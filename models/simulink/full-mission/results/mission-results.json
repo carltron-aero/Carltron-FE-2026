@@ -1,0 +1,432 @@
+[
+  {
+    "verified": true,
+    "parked": true,
+    "witness": {
+      "passing_offsets_m": [
+        -0.17605130982609696,
+        -0.13374977963336421,
+        -0.13349790946121154
+      ],
+      "min_sign_clearance_m": 0.019277388836396465,
+      "min_wall_clearance_near_sign_m": 0.088217759764073755,
+      "closest_by_pass": {
+        "x1": {
+          "distance_m": 0.049887083242098292,
+          "t": 11.98,
+          "x": 0.78597782618036283,
+          "y": -0.0960398327864445,
+          "yaw_deg": 129.17173971643234,
+          "speed_mps": 0.38,
+          "steering": 0.28048269306714829,
+          "lookahead_m": 0.2664,
+          "waypoint": "right_gate_1_inner_tight"
+        },
+        "x2": {
+          "distance_m": 0.019277388836396465,
+          "t": 31.14,
+          "x": 0.80239449847762823,
+          "y": -0.06587481079073057,
+          "yaw_deg": 121.22189441737055,
+          "speed_mps": 0.7,
+          "steering": 0.16616623593732527,
+          "lookahead_m": 0.356,
+          "waypoint": "right_gate_1_inner_tight"
+        },
+        "x3": {
+          "distance_m": 0.019666038581968755,
+          "t": 41.24,
+          "x": 0.80414291883024669,
+          "y": -0.069523287890804836,
+          "yaw_deg": 120.94888735923222,
+          "speed_mps": 0.7,
+          "steering": 0.160606655668851,
+          "lookahead_m": 0.356,
+          "waypoint": "right_gate_1_inner_tight"
+        }
+      },
+      "recovery": [
+        [
+          "close_color_recovery",
+          false,
+          true
+        ],
+        [
+          "close_color_recovery_done",
+          true,
+          false
+        ]
+      ],
+      "parked": true,
+      "pose_before_offset": []
+    },
+    "error": [],
+    "config": {
+      "id": "late-green",
+      "direction": "COUNTER",
+      "slot": "right_60_50",
+      "color": "GREEN",
+      "speed": 0.7,
+      "silence": [
+        0,
+        0
+      ],
+      "dynamics": [
+        3,
+        3,
+        1,
+        0.01,
+        0.109576,
+        0.107861
+      ]
+    },
+    "harness_sha256": "4ec602babf1ef930c5cb7277703fa125069ff307a7fe6e603a378243e0fde66c",
+    "elapsedS": 54.209999999990494,
+    "expiredTicks": 0,
+    "resumedAfterExpiry": false
+  },
+  {
+    "verified": true,
+    "parked": true,
+    "witness": {
+      "passing_offsets_m": [
+        0.18210248940947305,
+        0.13335942576750659,
+        0.13432213077084632
+      ],
+      "min_sign_clearance_m": 0.01941002770749805,
+      "min_wall_clearance_near_sign_m": 0.084234882425044511,
+      "closest_by_pass": {
+        "x1": {
+          "distance_m": 0.05453785718890531,
+          "t": 13.66,
+          "x": -0.78530676184723391,
+          "y": -0.10250760123611974,
+          "yaw_deg": 49.671043489653457,
+          "speed_mps": 0.38,
+          "steering": -0.28868739055704279,
+          "lookahead_m": 0.2664,
+          "waypoint": "left_gate_1_inner_tight"
+        },
+        "x2": {
+          "distance_m": 0.01941002770749805,
+          "t": 32.23,
+          "x": -0.80439372568657574,
+          "y": -0.0694372067958925,
+          "yaw_deg": 58.939166875855506,
+          "speed_mps": 0.7,
+          "steering": -0.16135225394015273,
+          "lookahead_m": 0.35600000000000004,
+          "waypoint": "left_gate_1_inner_tight"
+        },
+        "x3": {
+          "distance_m": 0.020332424126148534,
+          "t": 42.34,
+          "x": -0.801907577690775,
+          "y": -0.0670854880898227,
+          "yaw_deg": 59.173073977200794,
+          "speed_mps": 0.7,
+          "steering": -0.16289396248672111,
+          "lookahead_m": 0.356,
+          "waypoint": "left_gate_1_inner_tight"
+        }
+      },
+      "recovery": [
+        [
+          "close_color_recovery",
+          false,
+          true
+        ],
+        [
+          "close_color_recovery_done",
+          true,
+          false
+        ]
+      ],
+      "parked": true,
+      "pose_before_offset": []
+    },
+    "error": [],
+    "config": {
+      "id": "mirrored-late-red",
+      "direction": "CLOCK",
+      "slot": "left_60_50",
+      "color": "RED",
+      "speed": 0.7,
+      "silence": [
+        0,
+        0
+      ],
+      "dynamics": [
+        3,
+        3,
+        1,
+        0.01,
+        0.109576,
+        0.107861
+      ]
+    },
+    "harness_sha256": "4ec602babf1ef930c5cb7277703fa125069ff307a7fe6e603a378243e0fde66c",
+    "elapsedS": 55.9599999999889,
+    "expiredTicks": 0,
+    "resumedAfterExpiry": false
+  },
+  {
+    "verified": true,
+    "parked": true,
+    "witness": {
+      "passing_offsets_m": [
+        -0.17945082010856273,
+        -0.13295923899861362,
+        -0.13449738901458108
+      ],
+      "min_sign_clearance_m": 0.01887034606967156,
+      "min_wall_clearance_near_sign_m": 0.080831821656452973,
+      "closest_by_pass": {
+        "x1": {
+          "distance_m": 0.049887083242098292,
+          "t": 11.98,
+          "x": 0.78597782618036283,
+          "y": -0.0960398327864445,
+          "yaw_deg": 129.17173971643234,
+          "speed_mps": 0.38,
+          "steering": 0.28048269306714829,
+          "lookahead_m": 0.2664,
+          "waypoint": "right_gate_1_inner_tight"
+        },
+        "x2": {
+          "distance_m": 0.01887034606967156,
+          "t": 31.24,
+          "x": 0.8056250681528575,
+          "y": -0.070411509106675957,
+          "yaw_deg": 121.30365799174048,
+          "speed_mps": 0.7,
+          "steering": 0.16190246169553094,
+          "lookahead_m": 0.356,
+          "waypoint": "right_gate_1_inner_tight"
+        },
+        "x3": {
+          "distance_m": 0.020455949453783987,
+          "t": 41.35,
+          "x": 0.80261526359534374,
+          "y": -0.06851164662812792,
+          "yaw_deg": 120.95795817389917,
+          "speed_mps": 0.7,
+          "steering": 0.16312291965304776,
+          "lookahead_m": 0.356,
+          "waypoint": "right_gate_1_inner_tight"
+        }
+      },
+      "recovery": [
+        [
+          "close_color_recovery",
+          false,
+          true
+        ],
+        [
+          "close_color_recovery_done",
+          true,
+          false
+        ]
+      ],
+      "parked": true,
+      "pose_before_offset": []
+    },
+    "error": [],
+    "config": {
+      "id": "authorization-gap",
+      "direction": "COUNTER",
+      "slot": "right_60_50",
+      "color": "GREEN",
+      "speed": 0.7,
+      "silence": [
+        12,
+        12.16
+      ],
+      "dynamics": [
+        3,
+        3,
+        1,
+        0.01,
+        0.109576,
+        0.107861
+      ]
+    },
+    "harness_sha256": "4ec602babf1ef930c5cb7277703fa125069ff307a7fe6e603a378243e0fde66c",
+    "elapsedS": 54.1999999999905,
+    "expiredTicks": 11,
+    "resumedAfterExpiry": true
+  },
+  {
+    "verified": true,
+    "parked": true,
+    "witness": {
+      "passing_offsets_m": [
+        -0.17251277262582299,
+        -0.13276716651431819,
+        -0.13446040894326239
+      ],
+      "min_sign_clearance_m": 0.018719860586633771,
+      "min_wall_clearance_near_sign_m": 0.089723978920626335,
+      "closest_by_pass": {
+        "x1": {
+          "distance_m": 0.046820571737873906,
+          "t": 12.09,
+          "x": 0.78886309584279357,
+          "y": -0.094725562923247145,
+          "yaw_deg": 129.06465043586243,
+          "speed_mps": 0.38,
+          "steering": 0.27541918693223666,
+          "lookahead_m": 0.2664,
+          "waypoint": "right_gate_1_inner_tight"
+        },
+        "x2": {
+          "distance_m": 0.018719860586633771,
+          "t": 31.19,
+          "x": 0.80588946271379491,
+          "y": -0.070557179074881307,
+          "yaw_deg": 121.29860781485455,
+          "speed_mps": 0.7,
+          "steering": 0.1614363831033083,
+          "lookahead_m": 0.356,
+          "waypoint": "right_gate_1_inner_tight"
+        },
+        "x3": {
+          "distance_m": 0.020423432721319988,
+          "t": 41.3,
+          "x": 0.80266341406486286,
+          "y": -0.068528699828928522,
+          "yaw_deg": 120.95901197395412,
+          "speed_mps": 0.7,
+          "steering": 0.16305675828912644,
+          "lookahead_m": 0.356,
+          "waypoint": "right_gate_1_inner_tight"
+        }
+      },
+      "recovery": [
+        [
+          "close_color_recovery",
+          false,
+          true
+        ],
+        [
+          "close_color_recovery_done",
+          true,
+          false
+        ]
+      ],
+      "parked": true,
+      "pose_before_offset": []
+    },
+    "error": [],
+    "config": {
+      "id": "slower-brake",
+      "direction": "COUNTER",
+      "slot": "right_60_50",
+      "color": "GREEN",
+      "speed": 0.7,
+      "silence": [
+        0,
+        0
+      ],
+      "dynamics": [
+        3,
+        2.4,
+        1,
+        0.01,
+        0.109576,
+        0.107861
+      ]
+    },
+    "harness_sha256": "4ec602babf1ef930c5cb7277703fa125069ff307a7fe6e603a378243e0fde66c",
+    "elapsedS": 54.159999999990539,
+    "expiredTicks": 0,
+    "resumedAfterExpiry": false
+  },
+  {
+    "verified": true,
+    "parked": true,
+    "witness": {
+      "passing_offsets_m": [
+        -0.17806388763728631,
+        -0.13271720199882464,
+        -0.13421498465281045
+      ],
+      "min_sign_clearance_m": 0.018616519210290488,
+      "min_wall_clearance_near_sign_m": 0.081277891665585744,
+      "closest_by_pass": {
+        "x1": {
+          "distance_m": 0.047087066691181172,
+          "t": 12.04,
+          "x": 0.8010941195854735,
+          "y": -0.1092640682896935,
+          "yaw_deg": 131.10456572366803,
+          "speed_mps": 0.38,
+          "steering": 0.2677038148928626,
+          "lookahead_m": 0.2664,
+          "waypoint": "right_gate_1_inner_tight"
+        },
+        "x2": {
+          "distance_m": 0.018616519210290488,
+          "t": 31.28,
+          "x": 0.80506355903603033,
+          "y": -0.069002944784964951,
+          "yaw_deg": 121.22775942893593,
+          "speed_mps": 0.7,
+          "steering": 0.16198488403414307,
+          "lookahead_m": 0.356,
+          "waypoint": "right_gate_1_inner_tight"
+        },
+        "x3": {
+          "distance_m": 0.020211331653199351,
+          "t": 41.39,
+          "x": 0.8019459115225146,
+          "y": -0.066913973835093843,
+          "yaw_deg": 120.83807614049893,
+          "speed_mps": 0.7,
+          "steering": 0.1629445079836189,
+          "lookahead_m": 0.356,
+          "waypoint": "right_gate_1_inner_tight"
+        }
+      },
+      "recovery": [
+        [
+          "close_color_recovery",
+          false,
+          true
+        ],
+        [
+          "close_color_recovery_done",
+          true,
+          false
+        ]
+      ],
+      "parked": true,
+      "pose_before_offset": []
+    },
+    "error": [],
+    "config": {
+      "id": "combined",
+      "direction": "COUNTER",
+      "slot": "right_60_50",
+      "color": "GREEN",
+      "speed": 0.7,
+      "silence": [
+        12,
+        12.16
+      ],
+      "dynamics": [
+        3,
+        2.4,
+        1,
+        0.01,
+        0.109576,
+        0.107861
+      ]
+    },
+    "harness_sha256": "4ec602babf1ef930c5cb7277703fa125069ff307a7fe6e603a378243e0fde66c",
+    "elapsedS": 54.239999999990467,
+    "expiredTicks": 11,
+    "resumedAfterExpiry": true
+  }
+]

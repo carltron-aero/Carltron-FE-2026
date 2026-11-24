@@ -1,0 +1,102 @@
+{
+  "verified": true,
+  "parked": true,
+  "witness": {
+    "passing_offsets_m": [
+      -0.17251277262582299,
+      -0.13276716651431819,
+      -0.13446040894326239
+    ],
+    "min_sign_clearance_m": 0.018719860586633771,
+    "min_wall_clearance_near_sign_m": 0.089723978920626335,
+    "closest_by_pass": {
+      "x1": {
+        "distance_m": 0.046820571737873906,
+        "t": 12.34,
+        "x": 0.78886309584279357,
+        "y": -0.094725562923247145,
+        "yaw_deg": 129.06465043586243,
+        "speed_mps": 0.38,
+        "steering": 0.27541918693223666,
+        "lookahead_m": 0.2664,
+        "waypoint": "right_gate_1_inner_tight"
+      },
+      "x2": {
+        "distance_m": 0.018719860586633771,
+        "t": 31.44,
+        "x": 0.80588946271379491,
+        "y": -0.070557179074881307,
+        "yaw_deg": 121.29860781485455,
+        "speed_mps": 0.7,
+        "steering": 0.1614363831033083,
+        "lookahead_m": 0.356,
+        "waypoint": "right_gate_1_inner_tight"
+      },
+      "x3": {
+        "distance_m": 0.020423432721319988,
+        "t": 41.55,
+        "x": 0.80266341406486286,
+        "y": -0.068528699828928522,
+        "yaw_deg": 120.95901197395412,
+        "speed_mps": 0.7,
+        "steering": 0.16305675828912644,
+        "lookahead_m": 0.356,
+        "waypoint": "right_gate_1_inner_tight"
+      }
+    },
+    "recovery": [
+      [
+        "close_color_recovery",
+        false,
+        true
+      ],
+      [
+        "close_color_recovery_done",
+        true,
+        false
+      ]
+    ],
+    "parked": true,
+    "pose_before_offset": []
+  },
+  "error": [],
+  "config": {
+    "id": "v32-reference",
+    "direction": "COUNTER",
+    "slot": "right_60_50",
+    "color": "GREEN",
+    "speed": 0.7,
+    "silence": [
+      0,
+      0
+    ],
+    "dynamics": [
+      3,
+      2.4,
+      1,
+      0.01,
+      0.109576,
+      0.107861
+    ],
+    "guard": [
+      0,
+      0.1968,
+      0.035355339059327383,
+      0.01,
+      0.25,
+      2.1
+    ],
+    "visibilityM": 0.32,
+    "cameraLagS": 0.24,
+    "rawRangeM": 0.43
+  },
+  "harness_sha256": "4ec602babf1ef930c5cb7277703fa125069ff307a7fe6e603a378243e0fde66c",
+  "firstDetectionS": 7.5000000000038369,
+  "firstClassificationS": 7.6500000000039137,
+  "firstCommitS": 8.25000000000422,
+  "firstRawReturnS": 7.0500000000036067,
+  "elapsedS": 54.409999999990312,
+  "expiredTicks": 0,
+  "cappedTicks": 0,
+  "resumedAfterExpiry": false
+}

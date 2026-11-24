@@ -1,0 +1,101 @@
+{
+  "captured_utc": "2026-11-23T00:41:43Z",
+  "scope": "Stationary delivery check with motors inhibited. Optical Motion Tracking offline.",
+  "depth": {
+    "module": "Right DFRobot SEN0581 / Sipeed MaixSense-A010",
+    "left_module": "mounted and disconnected",
+    "resolution_px": [
+      100,
+      100
+    ],
+    "range_unit_mode": 0,
+    "host_delivery_only": true,
+    "short_window_tests": [
+      {
+        "requested_fps": 19,
+        "mode": "USB",
+        "accepted_frames": 70,
+        "observed_hz": 17.56070197863698,
+        "median_arrival_gap_ms": 56.87831100004814
+      },
+      {
+        "requested_fps": 15,
+        "mode": "USB",
+        "accepted_frames": 69,
+        "observed_hz": 17.518646195213684,
+        "median_arrival_gap_ms": 57.145837000007305
+      },
+      {
+        "requested_fps": 15,
+        "mode": "USB and LCD",
+        "accepted_frames": 34,
+        "observed_hz": 8.538978762080143,
+        "median_arrival_gap_ms": 117.13037000004078
+      },
+      {
+        "requested_fps": 19,
+        "mode": "USB and LCD",
+        "accepted_frames": 34,
+        "observed_hz": 8.485963927013126,
+        "median_arrival_gap_ms": 117.94856599999548
+      }
+    ],
+    "usb_only_preview": {
+      "duration_s": 90,
+      "checksum_valid_frames": 1561,
+      "frame_id_discontinuities": 156,
+      "max_usb_arrival_gap_ms": 60.50769700004821,
+      "last_window_rate_hz": 17.46349316848106
+    },
+    "reported_right_lens_relative_to_rear_axle_midpoint_mm": {
+      "forward": 174.1,
+      "right": 22.75
+    },
+    "reported_right_mount_yaw_deg_right": 29
+  },
+  "lidar": {
+    "sweeps": 23,
+    "rate_hz": 15.011720059260933,
+    "unique_ros_stamps": 23,
+    "beam_count": {
+      "2160": 23
+    },
+    "valid_range_bounds": [
+      1619,
+      1679
+    ]
+  },
+  "onboard_camera": {
+    "distinct_image_frames": 3
+  },
+  "primary_otos": {
+    "age_ms": [
+      9.674685000049976,
+      1.1446350000596794,
+      1.405577000014091,
+      6.885605999968902,
+      2.9219670000202314,
+      1.0942099999056154,
+      9.168468999973811,
+      0.7327319999603787,
+      0.4447540000001027,
+      5.586731999983385
+    ],
+    "samples": 10,
+    "xy_span_m": {
+      "x": 0.00030517578125,
+      "y": 0.0
+    },
+    "max_reported_speed_mps": 0.000457763671875,
+    "reported_window_height_mm": 20,
+    "PCB_centre_relative_to_rear_axle_midpoint_mm": {
+      "forward": 146.1,
+      "right": 13.6
+    }
+  },
+  "source_sha256": {
+    "stationary-sensors.json": "f4046eb3d1e7e79a85ed4e35bca7a08f5a355a3ef954457eed487f8a5b6081b6",
+    "usb-depth-modes.jsonl": "89f4a5cd17b5aef0238a4490f690a1c6ad9d679b80d989bc0bf57bfe2d236982",
+    "depth-preview-usb-only.jsonl": "22546dedd5034fb911c42ecb8a7189f6e528ed620c812e12a6ec4d7c62b99729"
+  }
+}

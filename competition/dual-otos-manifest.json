@@ -1,0 +1,17 @@
+{
+  "field_source_manifest_sha256": "be6182892cc1408c597a3e46d590818fd1ebdd9d1b2741698663075d69917fd1",
+  "files": {
+    "src/prod/robot_core/dual_otos.py": {
+      "sha256": "1444fb30f8cb668b69b3f9a30de671b63fa0acc4f08c364e4636a9274f02e493"
+    },
+    "src/prod/robot_core/otos_acquisition.py": {
+      "sha256": "a173e386fc5f0c4a4651825543a559c17697d26fd7b48023afba66e00286cf4f"
+    },
+    "src/prod/robot_core/perception.py": {
+      "sha256": "a4db60ed59a766f8a69deb610b9cb395e8b8bb206fd8af817bb6f51f88ac0c60"
+    },
+    "src/tests/perception_web_test.py": {
+      "sha256": "4eb1c6816ab76ca8eba46d97b68033c26c6ae5b739edde71d0ccf730931d074b"
+    }
+  }
+}

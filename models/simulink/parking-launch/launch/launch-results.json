@@ -1,0 +1,163 @@
+{
+  "run": "parking-precision-cc212b8e4d32",
+  "fit": {
+    "calibrationCycles": [
+      1,
+      6
+    ],
+    "thresholdDuty": 0.13485999999999998,
+    "rampPerSecond": 0.26794289565781038,
+    "fixedDelayS": 0.535214737500155
+  },
+  "results": [
+    {
+      "cycle": 1,
+      "variant": "motion_launch",
+      "stagingOffsetMm": 0,
+      "initialWriteS": 0.0032492460004505119,
+      "initialDuty": 0.0028399999999999537,
+      "earlyRampPerSecond": 0.26595521511414438,
+      "otosMotionS": 0.54105177500059654,
+      "dutyAtOtosMotion": 0.13807999999999998,
+      "opticalMotionS": 0.63159086650011886,
+      "laneStopErrorMm": 4.7180806962572843,
+      "bayMouthClearanceMm": 12.192560748035735,
+      "completed": true,
+      "contained": true,
+      "predictedMotionS": 0.49596617240331603,
+      "fixedPredictionS": 0.535214737500155,
+      "opticalAbsErrorMs": 135.62469409680284,
+      "fixedOpticalAbsErrorMs": 96.376128999963839
+    },
+    {
+      "cycle": 2,
+      "variant": "preload_launch",
+      "stagingOffsetMm": 0,
+      "initialWriteS": 0.0033121380001830403,
+      "initialDuty": 0.10294000000000003,
+      "earlyRampPerSecond": 0.26160053694833341,
+      "otosMotionS": 0.12295001300026343,
+      "dutyAtOtosMotion": 0.12707999999999997,
+      "opticalMotionS": 0.161173213499751,
+      "laneStopErrorMm": 3.6335078864087027,
+      "bayMouthClearanceMm": 12.730212497589655,
+      "completed": true,
+      "contained": true,
+      "predictedMotionS": 0.12244199931497958,
+      "fixedPredictionS": 0.535214737500155,
+      "opticalAbsErrorMs": 38.731214184771417,
+      "fixedOpticalAbsErrorMs": 374.041524000404
+    },
+    {
+      "cycle": 3,
+      "variant": "preload_launch",
+      "stagingOffsetMm": -5,
+      "initialWriteS": 0.0045263210004122811,
+      "initialDuty": 0.10262000000000004,
+      "earlyRampPerSecond": 0.27025683085810603,
+      "otosMotionS": 0.12235650300044654,
+      "dutyAtOtosMotion": 0.12766,
+      "opticalMotionS": 0.20796635450005851,
+      "laneStopErrorMm": 4.3275999969902523,
+      "bayMouthClearanceMm": 14.058078113089456,
+      "completed": true,
+      "contained": true,
+      "predictedMotionS": 0.12485046663916663,
+      "fixedPredictionS": 0.535214737500155,
+      "opticalAbsErrorMs": 83.115887860891888,
+      "fixedOpticalAbsErrorMs": 327.24838300009651
+    },
+    {
+      "cycle": 4,
+      "variant": "preload_launch",
+      "stagingOffsetMm": -5,
+      "initialWriteS": 0.004119387999708124,
+      "initialDuty": 0.10274000000000005,
+      "earlyRampPerSecond": 0.26202935926534554,
+      "otosMotionS": 0.15821504299947264,
+      "dutyAtOtosMotion": 0.13951999999999998,
+      "opticalMotionS": 0.18612826749995293,
+      "laneStopErrorMm": 1.4471532668446512,
+      "bayMouthClearanceMm": 21.28819947641486,
+      "completed": true,
+      "contained": true,
+      "predictedMotionS": 0.12399567701697824,
+      "fixedPredictionS": 0.535214737500155,
+      "opticalAbsErrorMs": 62.132590482974692,
+      "fixedOpticalAbsErrorMs": 349.0864700002021
+    },
+    {
+      "cycle": 5,
+      "variant": "preload_launch",
+      "stagingOffsetMm": 0,
+      "initialWriteS": 0.0034161450003011851,
+      "initialDuty": 0.10292000000000001,
+      "earlyRampPerSecond": 0.27300013820582014,
+      "otosMotionS": 0.12281888300003629,
+      "dutyAtOtosMotion": 0.12722,
+      "opticalMotionS": 0.16780174050018104,
+      "laneStopErrorMm": 5.077632203785825,
+      "bayMouthClearanceMm": 14.784490554876129,
+      "completed": true,
+      "contained": true,
+      "predictedMotionS": 0.12262064908534516,
+      "fixedPredictionS": 0.535214737500155,
+      "opticalAbsErrorMs": 45.181091414835883,
+      "fixedOpticalAbsErrorMs": 367.412996999974
+    },
+    {
+      "cycle": 6,
+      "variant": "motion_launch",
+      "stagingOffsetMm": 0,
+      "initialWriteS": 0.0024267609996968531,
+      "initialDuty": 0.0029000000000000137,
+      "earlyRampPerSecond": 0.26993057620147631,
+      "otosMotionS": 0.52937769999971351,
+      "dutyAtOtosMotion": 0.13163999999999998,
+      "opticalMotionS": 0.53109367350043613,
+      "laneStopErrorMm": 4.6908874277826751,
+      "bayMouthClearanceMm": 17.366923405622515,
+      "completed": true,
+      "contained": true,
+      "predictedMotionS": 0.49491975909182,
+      "fixedPredictionS": 0.535214737500155,
+      "opticalAbsErrorMs": 36.173914408616113,
+      "fixedOpticalAbsErrorMs": 4.1210639997188991
+    }
+  ],
+  "matchedGeometryPairs": [
+    {
+      "baselineCycle": 1,
+      "preloadCycle": 2,
+      "opticalTimeSavedMs": 470.41765300036786,
+      "laneStopErrorChangeMm": -1.0845728098485816,
+      "bayMouthClearanceChangeMm": 0.5376517495539197
+    },
+    {
+      "baselineCycle": 6,
+      "preloadCycle": 5,
+      "opticalTimeSavedMs": 363.29193300025509,
+      "laneStopErrorChangeMm": 0.38674477600314994,
+      "bayMouthClearanceChangeMm": -2.5824328507463861
+    }
+  ],
+  "timingSensitivity": [
+    {
+      "opticalTimestampShiftMs": -35,
+      "thresholdMedianAbsErrorMs": 18.65684094890528,
+      "fixedMedianAbsErrorMs": 393.2497335000881
+    },
+    {
+      "opticalTimestampShiftMs": 0,
+      "thresholdMedianAbsErrorMs": 53.656840948905284,
+      "fixedMedianAbsErrorMs": 358.24973350008804
+    },
+    {
+      "opticalTimestampShiftMs": 35,
+      "thresholdMedianAbsErrorMs": 88.656840948905284,
+      "fixedMedianAbsErrorMs": 323.249733500088
+    }
+  ],
+  "completed": 6,
+  "contained": 6
+}

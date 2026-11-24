@@ -1,0 +1,10 @@
+rplidar_node:
+  ros__parameters:
+    channel_type: serial
+    serial_port: /dev/ttyAMA0
+    serial_baudrate: 1000000
+    frame_id: laser
+    inverted: false
+    angle_compensate: true
+    scan_mode: DenseBoost
+    scan_frequency: 15.0

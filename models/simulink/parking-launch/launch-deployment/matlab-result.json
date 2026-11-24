@@ -1,0 +1,143 @@
+{
+  "run": "parking-precision-d274cd94c09b",
+  "plannedCycles": 12,
+  "completedCycles": 12,
+  "qualifiedCycles": 12,
+  "laneWidthsCm": [
+    40,
+    50,
+    60,
+    80
+  ],
+  "appliedDutyPctRange": [
+    10.52,
+    10.52
+  ],
+  "maxRequestErrorPctPoints": 0,
+  "timeToWriteMsRange": [
+    1.600709,
+    4.700887
+  ],
+  "cycles": [
+    {
+      "cycle": 1,
+      "laneCm": 80,
+      "completed": true,
+      "qualified": true,
+      "configuredDutyPct": 10,
+      "requestedDutyPct": 10.52,
+      "appliedDutyPct": 10.52,
+      "timeToWriteMs": 1.600709
+    },
+    {
+      "cycle": 2,
+      "laneCm": 60,
+      "completed": true,
+      "qualified": true,
+      "configuredDutyPct": 10,
+      "requestedDutyPct": 10.52,
+      "appliedDutyPct": 10.52,
+      "timeToWriteMs": 4.047207
+    },
+    {
+      "cycle": 3,
+      "laneCm": 60,
+      "completed": true,
+      "qualified": true,
+      "configuredDutyPct": 10,
+      "requestedDutyPct": 10.52,
+      "appliedDutyPct": 10.52,
+      "timeToWriteMs": 4.101818
+    },
+    {
+      "cycle": 4,
+      "laneCm": 50,
+      "completed": true,
+      "qualified": true,
+      "configuredDutyPct": 10,
+      "requestedDutyPct": 10.52,
+      "appliedDutyPct": 10.52,
+      "timeToWriteMs": 3.012309
+    },
+    {
+      "cycle": 5,
+      "laneCm": 50,
+      "completed": true,
+      "qualified": true,
+      "configuredDutyPct": 10,
+      "requestedDutyPct": 10.52,
+      "appliedDutyPct": 10.52,
+      "timeToWriteMs": 1.645153
+    },
+    {
+      "cycle": 6,
+      "laneCm": 40,
+      "completed": true,
+      "qualified": true,
+      "configuredDutyPct": 10,
+      "requestedDutyPct": 10.52,
+      "appliedDutyPct": 10.52,
+      "timeToWriteMs": 4.700887
+    },
+    {
+      "cycle": 7,
+      "laneCm": 80,
+      "completed": true,
+      "qualified": true,
+      "configuredDutyPct": 10,
+      "requestedDutyPct": 10.52,
+      "appliedDutyPct": 10.52,
+      "timeToWriteMs": 4.565851
+    },
+    {
+      "cycle": 8,
+      "laneCm": 80,
+      "completed": true,
+      "qualified": true,
+      "configuredDutyPct": 10,
+      "requestedDutyPct": 10.52,
+      "appliedDutyPct": 10.52,
+      "timeToWriteMs": 2.755162
+    },
+    {
+      "cycle": 9,
+      "laneCm": 80,
+      "completed": true,
+      "qualified": true,
+      "configuredDutyPct": 10,
+      "requestedDutyPct": 10.52,
+      "appliedDutyPct": 10.52,
+      "timeToWriteMs": 1.765281
+    },
+    {
+      "cycle": 10,
+      "laneCm": 80,
+      "completed": true,
+      "qualified": true,
+      "configuredDutyPct": 10,
+      "requestedDutyPct": 10.52,
+      "appliedDutyPct": 10.52,
+      "timeToWriteMs": 2.00252
+    },
+    {
+      "cycle": 11,
+      "laneCm": 80,
+      "completed": true,
+      "qualified": true,
+      "configuredDutyPct": 10,
+      "requestedDutyPct": 10.52,
+      "appliedDutyPct": 10.52,
+      "timeToWriteMs": 2.170741
+    },
+    {
+      "cycle": 12,
+      "laneCm": 80,
+      "completed": true,
+      "qualified": true,
+      "configuredDutyPct": 10,
+      "requestedDutyPct": 10.52,
+      "appliedDutyPct": 10.52,
+      "timeToWriteMs": 3.766801
+    }
+  ]
+}

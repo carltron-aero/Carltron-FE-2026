@@ -1,0 +1,13 @@
+{
+  "holds": 43,
+  "runs": 35,
+  "namedAdmittedVotes": 1091,
+  "trainingVotes": 45,
+  "testVotes": 1046,
+  "unpairedTimingRows": 0,
+  "resultLagMs": 65.781061249999965,
+  "workerLagMs": -76.967922500000014,
+  "clockQualified": 1011,
+  "clockQualifiedHolds": 39,
+  "matlab": "2026b"
+}

@@ -1,0 +1,38 @@
+{
+  "part": "June short shell",
+  "model_units": "millimetres",
+  "slicer_project": "Chassus.3mf",
+  "project_saved_modification_date": "2026-06-14",
+  "project_sha256": "993a1fc96d79ae3a4c7be1cb72fe94857a43e6471f30f14392ba1d4ec85f71b2",
+  "project_mesh_member": "3D/Objects/object_1.model",
+  "stl_named_by_print_project": "Main Chassus (82).stl",
+  "stl_sha256": "374b8e49315b172c53867a36d53b1be2f8961dfbc24fe84be9986a013717420e",
+  "stl_triangles": 935740,
+  "stl_bounding_size_xyz_mm": [
+    128.11588,
+    192.30763,
+    48.80458
+  ],
+  "triangles": 984202,
+  "indexed_vertices": 490204,
+  "bounding_size_xyz_mm": [
+    128.116,
+    192.308,
+    48.804
+  ],
+  "mesh_edge_counts": {
+    "unique_edges": 1476303,
+    "one_face_edges": 0,
+    "more_than_two_face_edges": 0,
+    "two_face_edges_with_same_orientation": 0
+  },
+  "earlier_same_size_candidate": "Karosserie.stl",
+  "earlier_candidate_triangles": 915889,
+  "earlier_candidate_size_xyz_mm": [
+    128.11588,
+    192.30763,
+    48.80458
+  ],
+  "operation": "Keep all source mesh vertices and face indices in order. Translate the build item onto the positive coordinate plane. Exclude slicer settings, colours and account metadata.",
+  "sha256": "b8050e0a307225bef3275c7330039e763a31b944ec7ba6371ffbd230b28e34ef"
+}

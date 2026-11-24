@@ -1,0 +1,92 @@
+[
+  {
+    "id": "mirror-reference",
+    "direction": "CLOCK",
+    "slot": "left_60_50",
+    "color": "RED",
+    "speed": 0.7,
+    "silence": [
+      0,
+      0
+    ],
+    "dynamics": [
+      3.0,
+      2.0,
+      1.0,
+      0.01,
+      0.109576,
+      0.107861
+    ],
+    "guard": [
+      0,
+      0.1968,
+      0.03535533905932738,
+      0.01,
+      0.25,
+      2.1
+    ],
+    "visibilityM": 0.285,
+    "cameraLagS": 0.18,
+    "rawRangeM": 0.43
+  },
+  {
+    "id": "mirror-reserve",
+    "direction": "CLOCK",
+    "slot": "left_60_50",
+    "color": "RED",
+    "speed": 0.7,
+    "silence": [
+      0,
+      0
+    ],
+    "dynamics": [
+      3.0,
+      2.0,
+      1.0,
+      0.01,
+      0.109576,
+      0.107861
+    ],
+    "guard": [
+      1,
+      0.1968,
+      0.03535533905932738,
+      0.01,
+      0.25,
+      2.1
+    ],
+    "visibilityM": 0.285,
+    "cameraLagS": 0.18,
+    "rawRangeM": 0.43
+  },
+  {
+    "id": "v24-reserve-hold",
+    "direction": "COUNTER",
+    "slot": "right_60_50",
+    "color": "GREEN",
+    "speed": 0.7,
+    "silence": [
+      0,
+      0
+    ],
+    "dynamics": [
+      3.0,
+      2.4,
+      1.0,
+      0.01,
+      0.109576,
+      0.107861
+    ],
+    "guard": [
+      1,
+      0.1968,
+      0.03535533905932738,
+      0.01,
+      0.25,
+      2.1
+    ],
+    "visibilityM": 0.24,
+    "cameraLagS": 0.36,
+    "rawRangeM": 0.43
+  }
+]

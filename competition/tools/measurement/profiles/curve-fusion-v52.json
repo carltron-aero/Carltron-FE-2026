@@ -1,0 +1,19 @@
+{
+  "format": "carltron-curve-fusion-v52",
+  "id": "otos-increments-lidar-map15-v52",
+  "parameters": {
+    "velocity_source": "position_increment",
+    "map_xy_sigma_m": 0.015,
+    "map_yaw_sigma_deg": 0.5
+  },
+  "study_sha256": "22467f58b75d81d08f1d4628d691f5af32155c3e1541eb7dc863d0d872ce94ee",
+  "selection": "Exploratory saved-curve development; next physical run is prospective",
+  "firmware_scalars_changed": false,
+  "additional_i2c_reads": false,
+  "sources": [
+    "OTOS position increments at 25 Hz, 40-ms window",
+    "OTOS gyro at 150 Hz",
+    "all valid LiDAR beams with existing range/angle correction and continuous deskew"
+  ],
+  "correlation": "Reported OTOS velocity is not added as an independent duplicate. Acceleration lead did not beat increments. Encoder, BNO and internal camera are off."
+}

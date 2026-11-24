@@ -1,0 +1,29 @@
+{
+  "document": "Das Auto 2026",
+  "version": "De_Final",
+  "assembly": "Assembly 3",
+  "source_archive_sha256": "b60f97fae073b10dfcf965ebc4521c9f7dbb45a446a2990e777fbec334d01fa6",
+  "source_file": "assembly_3/meshes/Part_1.stl",
+  "source_sha256": "3bb2ee5e6e7e2afa17ce23ce7e3258c2c30a86001f5a7c9c8b8814263553e891",
+  "file": "chassis.stl",
+  "sha256": "a9149e0e967ff6be2e8aab3f9370f14106115233f4e5472941b716db3b7178db",
+  "units": "millimetres",
+  "bounding_size_mm": [
+    128.0,
+    181.553,
+    24.0
+  ],
+  "front_kingpin_spacing_mm": 92.0,
+  "source_triangles": 40182,
+  "output_triangles": 40180,
+  "removed_source_facets_zero_based": [
+    26107,
+    26229
+  ],
+  "repair": "Removed one geometrically coincident pair of opposite-winding triangles. All remaining facets retain their vertex order and are converted from metres to millimetres.",
+  "topology": {
+    "connected_components": 1,
+    "edges_with_two_oppositely_oriented_faces": 60270,
+    "vertices_with_single_closed_face_fan": 20036
+  }
+}

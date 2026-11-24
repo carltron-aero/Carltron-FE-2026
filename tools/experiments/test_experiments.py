@@ -1,6 +1,7 @@
 """Offline checks for the included numerical data and its manifest."""
 import hashlib
 import json
+import math
 from pathlib import Path
 import subprocess
 import tempfile
@@ -8,6 +9,7 @@ import unittest
 from unittest.mock import patch
 
 import render_figures as figures
+import journal_results as journal
 
 
 class DataValidationTests(unittest.TestCase):
@@ -35,14 +37,50 @@ class DataValidationTests(unittest.TestCase):
 
     def test_git_preserves_the_hashed_export_bytes(self):
         repo = Path(__file__).resolve().parents[2]
-        for name in figures.verify_data()['files']:
-            with self.subTest(file=name):
-                relative = f'tools/experiments/data/{name}'
+        journal.verify_exports()
+        exports = [f'tools/experiments/data/{name}' for name in figures.verify_data()['files']]
+        exports.extend(f'docs/testing/data/{name}' for name in sorted(journal.EXPORTS))
+        for relative in exports:
+            with self.subTest(file=relative):
                 raw = subprocess.check_output(
                     ['git', '-C', str(repo), 'hash-object', '--no-filters', '--', relative])
                 stored = subprocess.check_output(
                     ['git', '-C', str(repo), 'hash-object', f'--path={relative}', '--', relative])
                 self.assertEqual(raw, stored, 'Git must preserve the bytes covered by the manifest')
+
+    def test_journal_open_results_keep_rejected_fits_in_the_denominator(self):
+        sweeps, policies = journal.open_layouts()['Degraded']
+        self.assertEqual(sweeps, 2304)
+        rejected, over_limit, accepted_p95 = policies['fixed_nominal_inner']
+        self.assertEqual((rejected, over_limit), (230, 152))
+        self.assertAlmostEqual(accepted_p95, 23.3, delta=0.05)
+
+    def test_open_route_uses_the_turned_outline_for_island_clearance(self):
+        study = journal.read_json('v98-open-route.json')
+        for direction, poses in study['directions'].items():
+            with self.subTest(direction=direction):
+                inner, outer = zip(*journal.open_route_clearances(study, poses))
+                self.assertAlmostEqual(min(inner), .123867965644, places=10)
+                self.assertAlmostEqual(min(outer), .1674, places=4)
+
+    def test_island_contact_and_containment_have_zero_clearance(self):
+        cases = (
+            [(1, 1), (2, 1), (2, 2), (1, 2)],
+            [(-2, -.1), (2, -.1), (2, .1), (-2, .1)],
+            [(-2, -2), (2, -2), (2, 2), (-2, 2)],
+            [(-.5, -.5), (.5, -.5), (.5, .5), (-.5, .5)],
+        )
+        for body in cases:
+            with self.subTest(body=body):
+                self.assertEqual(math.dist(*journal.closest_body_island(body, 1)), 0)
+
+    def test_parking_launch_uses_first_qualifying_sample_and_keeps_interrupted_return(self):
+        delays = journal.parking_launch()
+        self.assertEqual(len(delays), 6)
+        self.assertTrue(all(len(trials) == 3 for trials in delays.values()))
+        self.assertAlmostEqual(delays['reverse_entry_turn', 'legacy'][0], 1.028869562)
+        self.assertAlmostEqual(delays['reverse_entry_turn', 'calibrated_duty'][0], 0.093098906)
+        self.assertAlmostEqual(delays['parking_turn', 'calibrated_duty'][-1], 0.124637131)
 
     def test_unchanged_fixture_passes(self):
         manifest = self.dataset()

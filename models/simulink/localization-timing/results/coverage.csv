@@ -1,0 +1,5 @@
+run,fastTicks,matchedTicks,exclusionCounts
+c4a32,3440,3363,anchor=28; recorded source=44; odometry coverage=5; status=0
+2cf37,2869,2854,anchor=15; recorded source=0; odometry coverage=0; status=0
+b5c4d,2975,2940,anchor=30; recorded source=5; odometry coverage=0; status=0
+2225a,2912,2882,anchor=30; recorded source=0; odometry coverage=0; status=0

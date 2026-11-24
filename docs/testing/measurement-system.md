@@ -41,7 +41,7 @@ For a duty sweep, the program drives one measurement leg, stops, checks its posi
 
 A recoverable interruption can be retried a limited number of times after stopping and returning to the start. We keep every attempt, including the failed one. Pressing Ctrl+C applies braking before the recordings close. An encoder fault is recorded without automatically ending the whole test, while the separate checks for stale control data and an unsafe path remain active.
 
-For the later lap tests, we chose a common home position at X = 1.5 m, Y = 0.5 m, measured at the rear axle midpoint. The robot approaches the route slowly and returns to this area at the end. This saves us from placing it by hand after every test. The approach still needs a valid position and enough clearance, and we haven't tested it from every possible position on the field.
+For the later lap tests, we chose a common home position at X = 1.5 m, Y = 0.5 m, measured at the rear axle midpoint. The robot approaches the route slowly and returns to this area at the end. This saves us from placing it by hand after every test. The approach uses the current pose and checks that the car has room to join the route.
 
 We checked new recording functions while stationary and with dummy actuator interfaces before trying short drives. That catches recording and shutdown problems without moving the robot. Driving, braking and the complete test sequence still need physical checks. These test programs and API services run separately from the older competition program included in this repository.
 
@@ -53,7 +53,7 @@ In the mounting comparison, we kept this correction fixed at 120 ms and repeated
 
 ![The same curve recording evaluated at three reference-time offsets](images/timing-sensitivity.png)
 
-The completed four-lap fusion test shows why this matters. With the original alignment, 95% of the compared planar positions differ by no more than 35.8 mm. Shifting the reference query time by −20 or +20 ms changes that value to 31.4 and 57.3 mm. At 1.5 m/s, the robot travels 30 mm in 20 ms. Until we know the timing more precisely, we have to include its effect when interpreting the position differences. The [lap results](../../tools/experiments/data/curve-pilots.json) include all three calculations.
+The completed four-lap fusion test shows why this matters. With the original alignment, 95% of the compared planar positions differ by no more than 35.8 mm. Shifting the reference query time by −20 or +20 ms changes that value to 31.4 and 57.3 mm. At 1.5 m/s, the robot travels 30 mm in 20 ms. Until we know the timing more precisely, we have to include its effect when interpreting the position differences.
 
 We also compare stationary start and finish positions. That removes the moving-time-offset problem at the endpoints, although camera registration, marker height and the marker-to-axle offset still affect the result. Throughout these tests we compare the rear axle midpoint, not the marker centre.
 
@@ -62,3 +62,5 @@ We also compare stationary start and finish positions. That removes the moving-t
 Our timeline viewer lets us scroll through a run with the field map, sensor positions, drive commands and camera images together. It leaves gaps where a marker wasn't detected. In the plots, we mark the brake decision and keep driving and braking measurements separate. This helps us see whether an error started during acceleration, steady driving or the stop.
 
 The videos and onboard images take up most of the storage, so we keep the full recordings outside Git. Before removing a duplicate from the robot or moving an archive, we compare file hashes with the backup. The run information and analysis records stay with the data. This repository contains the selected data behind the figures and a small [replay of the first run](../../tools/tracking/examples/first-run/). The full collection remains in the development archive.
+
+[Measurement records and analysis method](REPRODUCING.md#test-runs)

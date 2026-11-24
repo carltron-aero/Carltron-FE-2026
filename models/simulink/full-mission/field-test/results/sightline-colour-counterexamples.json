@@ -1,0 +1,445 @@
+{
+  "summary": {
+    "missions": 20,
+    "suspect_missions": 7,
+    "reconstructed_frames": 21,
+    "singleton_frames": 21,
+    "rejected_by_registration": 21
+  },
+  "cases": {
+    "late_cw_reference": [
+      {
+        "time_s": 12.15,
+        "committed": "RED",
+        "reproduced": true,
+        "replay": "RED",
+        "first_commitment_s": 12.8,
+        "target_enable_s": 14.750000000007546,
+        "nominated_target": "left_60_50",
+        "nominated_target_colour": "GREEN",
+        "retained_pillars": [
+          {
+            "id": "top_60_0",
+            "colour": "RED"
+          }
+        ],
+        "camera_with_each_retained_pillar_removed": {
+          "top_60_0": "OTHER"
+        },
+        "registered_camera_vote": "OTHER"
+      },
+      {
+        "time_s": 12.4,
+        "committed": "RED",
+        "reproduced": true,
+        "replay": "RED",
+        "first_commitment_s": 12.8,
+        "target_enable_s": 14.750000000007546,
+        "nominated_target": "left_60_50",
+        "nominated_target_colour": "GREEN",
+        "retained_pillars": [
+          {
+            "id": "top_60_0",
+            "colour": "RED"
+          }
+        ],
+        "camera_with_each_retained_pillar_removed": {
+          "top_60_0": "OTHER"
+        },
+        "registered_camera_vote": "OTHER"
+      },
+      {
+        "time_s": 12.65,
+        "committed": "RED",
+        "reproduced": true,
+        "replay": "RED",
+        "first_commitment_s": 12.8,
+        "target_enable_s": 14.750000000007546,
+        "nominated_target": "left_60_50",
+        "nominated_target_colour": "GREEN",
+        "retained_pillars": [
+          {
+            "id": "top_60_0",
+            "colour": "RED"
+          }
+        ],
+        "camera_with_each_retained_pillar_removed": {
+          "top_60_0": "OTHER"
+        },
+        "registered_camera_vote": "OTHER"
+      }
+    ],
+    "late_dim_cw_reference": [
+      {
+        "time_s": 9.05,
+        "committed": "GREEN",
+        "reproduced": true,
+        "replay": "GREEN",
+        "first_commitment_s": 9.3,
+        "target_enable_s": 10.900000000005576,
+        "nominated_target": "left_60_50",
+        "nominated_target_colour": "RED",
+        "retained_pillars": [
+          {
+            "id": "top_40_0",
+            "colour": "GREEN"
+          }
+        ],
+        "camera_with_each_retained_pillar_removed": {
+          "top_40_0": "OTHER"
+        },
+        "registered_camera_vote": "OTHER"
+      },
+      {
+        "time_s": 9.1,
+        "committed": "GREEN",
+        "reproduced": true,
+        "replay": "GREEN",
+        "first_commitment_s": 9.3,
+        "target_enable_s": 10.900000000005576,
+        "nominated_target": "left_60_50",
+        "nominated_target_colour": "RED",
+        "retained_pillars": [
+          {
+            "id": "top_40_0",
+            "colour": "GREEN"
+          }
+        ],
+        "camera_with_each_retained_pillar_removed": {
+          "top_40_0": "OTHER"
+        },
+        "registered_camera_vote": "OTHER"
+      },
+      {
+        "time_s": 9.15,
+        "committed": "GREEN",
+        "reproduced": true,
+        "replay": "GREEN",
+        "first_commitment_s": 9.3,
+        "target_enable_s": 10.900000000005576,
+        "nominated_target": "left_60_50",
+        "nominated_target_colour": "RED",
+        "retained_pillars": [
+          {
+            "id": "top_40_0",
+            "colour": "GREEN"
+          }
+        ],
+        "camera_with_each_retained_pillar_removed": {
+          "top_40_0": "OTHER"
+        },
+        "registered_camera_vote": "OTHER"
+      }
+    ],
+    "outside_reserve_reference": [
+      {
+        "time_s": 7.35,
+        "committed": "GREEN",
+        "reproduced": true,
+        "replay": "GREEN",
+        "first_commitment_s": 7.55,
+        "target_enable_s": 9.550000000004886,
+        "nominated_target": "right_60_50",
+        "nominated_target_colour": "RED",
+        "retained_pillars": [
+          {
+            "id": "top_40_100",
+            "colour": "GREEN"
+          }
+        ],
+        "camera_with_each_retained_pillar_removed": {
+          "top_40_100": "OTHER"
+        },
+        "registered_camera_vote": "OTHER"
+      },
+      {
+        "time_s": 7.4,
+        "committed": "GREEN",
+        "reproduced": true,
+        "replay": "GREEN",
+        "first_commitment_s": 7.55,
+        "target_enable_s": 9.550000000004886,
+        "nominated_target": "right_60_50",
+        "nominated_target_colour": "RED",
+        "retained_pillars": [
+          {
+            "id": "top_40_100",
+            "colour": "GREEN"
+          }
+        ],
+        "camera_with_each_retained_pillar_removed": {
+          "top_40_100": "OTHER"
+        },
+        "registered_camera_vote": "OTHER"
+      },
+      {
+        "time_s": 7.45,
+        "committed": "GREEN",
+        "reproduced": true,
+        "replay": "GREEN",
+        "first_commitment_s": 7.55,
+        "target_enable_s": 9.550000000004886,
+        "nominated_target": "right_60_50",
+        "nominated_target_colour": "RED",
+        "retained_pillars": [
+          {
+            "id": "top_40_100",
+            "colour": "GREEN"
+          }
+        ],
+        "camera_with_each_retained_pillar_removed": {
+          "top_40_100": "OTHER"
+        },
+        "registered_camera_vote": "OTHER"
+      }
+    ],
+    "no_colour_reference": [
+      {
+        "time_s": 9.15,
+        "committed": "GREEN",
+        "reproduced": true,
+        "replay": "GREEN",
+        "first_commitment_s": 9.35,
+        "target_enable_s": 120,
+        "nominated_target": "left_60_50",
+        "nominated_target_colour": "RED",
+        "retained_pillars": [
+          {
+            "id": "top_40_0",
+            "colour": "GREEN"
+          }
+        ],
+        "camera_with_each_retained_pillar_removed": {
+          "top_40_0": "OTHER"
+        },
+        "registered_camera_vote": "OTHER"
+      },
+      {
+        "time_s": 9.2,
+        "committed": "GREEN",
+        "reproduced": true,
+        "replay": "GREEN",
+        "first_commitment_s": 9.35,
+        "target_enable_s": 120,
+        "nominated_target": "left_60_50",
+        "nominated_target_colour": "RED",
+        "retained_pillars": [
+          {
+            "id": "top_40_0",
+            "colour": "GREEN"
+          }
+        ],
+        "camera_with_each_retained_pillar_removed": {
+          "top_40_0": "OTHER"
+        },
+        "registered_camera_vote": "OTHER"
+      },
+      {
+        "time_s": 9.25,
+        "committed": "GREEN",
+        "reproduced": true,
+        "replay": "GREEN",
+        "first_commitment_s": 9.35,
+        "target_enable_s": 120,
+        "nominated_target": "left_60_50",
+        "nominated_target_colour": "RED",
+        "retained_pillars": [
+          {
+            "id": "top_40_0",
+            "colour": "GREEN"
+          }
+        ],
+        "camera_with_each_retained_pillar_removed": {
+          "top_40_0": "OTHER"
+        },
+        "registered_camera_vote": "OTHER"
+      }
+    ],
+    "late_ccw_motion_only": [
+      {
+        "time_s": 11.85,
+        "committed": "RED",
+        "reproduced": true,
+        "replay": "RED",
+        "first_commitment_s": 12.1,
+        "target_enable_s": 14.050000000007188,
+        "nominated_target": "right_60_50",
+        "nominated_target_colour": "RED",
+        "retained_pillars": [
+          {
+            "id": "top_60_100",
+            "colour": "RED"
+          }
+        ],
+        "camera_with_each_retained_pillar_removed": {
+          "top_60_100": "OTHER"
+        },
+        "registered_camera_vote": "OTHER"
+      },
+      {
+        "time_s": 11.9,
+        "committed": "RED",
+        "reproduced": true,
+        "replay": "RED",
+        "first_commitment_s": 12.1,
+        "target_enable_s": 14.050000000007188,
+        "nominated_target": "right_60_50",
+        "nominated_target_colour": "RED",
+        "retained_pillars": [
+          {
+            "id": "top_60_100",
+            "colour": "RED"
+          }
+        ],
+        "camera_with_each_retained_pillar_removed": {
+          "top_60_100": "OTHER"
+        },
+        "registered_camera_vote": "OTHER"
+      },
+      {
+        "time_s": 11.95,
+        "committed": "RED",
+        "reproduced": true,
+        "replay": "RED",
+        "first_commitment_s": 12.1,
+        "target_enable_s": 14.050000000007188,
+        "nominated_target": "right_60_50",
+        "nominated_target_colour": "RED",
+        "retained_pillars": [
+          {
+            "id": "top_60_100",
+            "colour": "RED"
+          }
+        ],
+        "camera_with_each_retained_pillar_removed": {
+          "top_60_100": "OTHER"
+        },
+        "registered_camera_vote": "OTHER"
+      }
+    ],
+    "late_cw_motion_only": [
+      {
+        "time_s": 12.15,
+        "committed": "RED",
+        "reproduced": true,
+        "replay": "RED",
+        "first_commitment_s": 12.8,
+        "target_enable_s": 14.750000000007546,
+        "nominated_target": "left_60_50",
+        "nominated_target_colour": "GREEN",
+        "retained_pillars": [
+          {
+            "id": "top_60_0",
+            "colour": "RED"
+          }
+        ],
+        "camera_with_each_retained_pillar_removed": {
+          "top_60_0": "OTHER"
+        },
+        "registered_camera_vote": "OTHER"
+      },
+      {
+        "time_s": 12.4,
+        "committed": "RED",
+        "reproduced": true,
+        "replay": "RED",
+        "first_commitment_s": 12.8,
+        "target_enable_s": 14.750000000007546,
+        "nominated_target": "left_60_50",
+        "nominated_target_colour": "GREEN",
+        "retained_pillars": [
+          {
+            "id": "top_60_0",
+            "colour": "RED"
+          }
+        ],
+        "camera_with_each_retained_pillar_removed": {
+          "top_60_0": "OTHER"
+        },
+        "registered_camera_vote": "OTHER"
+      },
+      {
+        "time_s": 12.65,
+        "committed": "RED",
+        "reproduced": true,
+        "replay": "RED",
+        "first_commitment_s": 12.8,
+        "target_enable_s": 14.750000000007546,
+        "nominated_target": "left_60_50",
+        "nominated_target_colour": "GREEN",
+        "retained_pillars": [
+          {
+            "id": "top_60_0",
+            "colour": "RED"
+          }
+        ],
+        "camera_with_each_retained_pillar_removed": {
+          "top_60_0": "OTHER"
+        },
+        "registered_camera_vote": "OTHER"
+      }
+    ],
+    "late_dim_cw_motion_only": [
+      {
+        "time_s": 9.05,
+        "committed": "GREEN",
+        "reproduced": true,
+        "replay": "GREEN",
+        "first_commitment_s": 9.3,
+        "target_enable_s": 10.900000000005576,
+        "nominated_target": "left_60_50",
+        "nominated_target_colour": "RED",
+        "retained_pillars": [
+          {
+            "id": "top_40_0",
+            "colour": "GREEN"
+          }
+        ],
+        "camera_with_each_retained_pillar_removed": {
+          "top_40_0": "OTHER"
+        },
+        "registered_camera_vote": "OTHER"
+      },
+      {
+        "time_s": 9.1,
+        "committed": "GREEN",
+        "reproduced": true,
+        "replay": "GREEN",
+        "first_commitment_s": 9.3,
+        "target_enable_s": 10.900000000005576,
+        "nominated_target": "left_60_50",
+        "nominated_target_colour": "RED",
+        "retained_pillars": [
+          {
+            "id": "top_40_0",
+            "colour": "GREEN"
+          }
+        ],
+        "camera_with_each_retained_pillar_removed": {
+          "top_40_0": "OTHER"
+        },
+        "registered_camera_vote": "OTHER"
+      },
+      {
+        "time_s": 9.15,
+        "committed": "GREEN",
+        "reproduced": true,
+        "replay": "GREEN",
+        "first_commitment_s": 9.3,
+        "target_enable_s": 10.900000000005576,
+        "nominated_target": "left_60_50",
+        "nominated_target_colour": "RED",
+        "retained_pillars": [
+          {
+            "id": "top_40_0",
+            "colour": "GREEN"
+          }
+        ],
+        "camera_with_each_retained_pillar_removed": {
+          "top_40_0": "OTHER"
+        },
+        "registered_camera_vote": "OTHER"
+      }
+    ]
+  }
+}

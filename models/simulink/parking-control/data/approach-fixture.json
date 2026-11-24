@@ -1,0 +1,547 @@
+{
+  "format": "carltron-rolling-approach-v1",
+  "stepS": 0.02,
+  "auditSha256": "e1b2d875f4d5a70906d576fce92179ef7df9fc12ddffa03adc1981af14a23325",
+  "commandsSha256": "78cc9f393a423759f84a092365f7b1350d3e5ef3780957752f5c45ada0b57f92",
+  "coefficientFitCampaigns": [
+    "parking-precision-14f362dd3be4",
+    "parking-precision-17be6a777c51",
+    "parking-precision-19a0f70271e4",
+    "parking-precision-213bafd3a830",
+    "parking-precision-2852253168c7",
+    "parking-precision-2d59818ecbd8",
+    "parking-precision-3085f89ffe12",
+    "parking-precision-37969376876a",
+    "parking-precision-4a4f4dd7f414",
+    "parking-precision-4e85b61b0f86",
+    "parking-precision-50d94ba12254",
+    "parking-precision-64ae37cd85ff",
+    "parking-precision-7353ad5b1dea",
+    "parking-precision-91e8bbe95b24",
+    "parking-precision-afa1a8140537",
+    "parking-precision-c1dcc9a3d8db",
+    "parking-precision-cc212b8e4d32",
+    "parking-precision-cd01a9d8f583",
+    "parking-precision-d274cd94c09b",
+    "parking-precision-d4f19a0fbd61",
+    "parking-precision-df46c154bcb3"
+  ],
+  "simulationPlantCampaigns": [
+    "parking-precision-028b204239c1",
+    "parking-precision-26684daf8e6e",
+    "parking-precision-383f3d34b38a",
+    "parking-precision-71c1e723973c",
+    "parking-precision-c3259bea1b35",
+    "parking-precision-debf41e260fb"
+  ],
+  "cases": [
+    {
+      "id": 1,
+      "campaign": "parking-precision-028b204239c1",
+      "segment": 1,
+      "recordedTimeS": 1737.4422908659988,
+      "samples": 121,
+      "initialSpeedMps": 0.13883895014652697,
+      "initialDuty": 0.1421
+    },
+    {
+      "id": 2,
+      "campaign": "parking-precision-028b204239c1",
+      "segment": 2,
+      "recordedTimeS": 1779.3092665359989,
+      "samples": 116,
+      "initialSpeedMps": 0.2740340104290517,
+      "initialDuty": 0.18628
+    },
+    {
+      "id": 3,
+      "campaign": "parking-precision-028b204239c1",
+      "segment": 3,
+      "recordedTimeS": 1820.7726565679989,
+      "samples": 115,
+      "initialSpeedMps": 0.2838912477219989,
+      "initialDuty": 0.18691999999999998
+    },
+    {
+      "id": 4,
+      "campaign": "parking-precision-26684daf8e6e",
+      "segment": 1,
+      "recordedTimeS": 8384.221216006028,
+      "samples": 103,
+      "initialSpeedMps": 0.11929930430472788,
+      "initialDuty": 0.15812000000000004
+    },
+    {
+      "id": 5,
+      "campaign": "parking-precision-26684daf8e6e",
+      "segment": 2,
+      "recordedTimeS": 8430.365225583037,
+      "samples": 78,
+      "initialSpeedMps": 0.31682079237400473,
+      "initialDuty": 0.22314
+    },
+    {
+      "id": 6,
+      "campaign": "parking-precision-26684daf8e6e",
+      "segment": 4,
+      "recordedTimeS": 8474.294205541057,
+      "samples": 39,
+      "initialSpeedMps": 0.5359335622872983,
+      "initialDuty": 0.33124
+    },
+    {
+      "id": 7,
+      "campaign": "parking-precision-26684daf8e6e",
+      "segment": 5,
+      "recordedTimeS": 8522.142416139039,
+      "samples": 82,
+      "initialSpeedMps": 0.3639427478479704,
+      "initialDuty": 0.25804000000000005
+    },
+    {
+      "id": 8,
+      "campaign": "parking-precision-26684daf8e6e",
+      "segment": 6,
+      "recordedTimeS": 8652.382424304036,
+      "samples": 88,
+      "initialSpeedMps": 0.2118188000852203,
+      "initialDuty": 0.18406
+    },
+    {
+      "id": 9,
+      "campaign": "parking-precision-26684daf8e6e",
+      "segment": 9,
+      "recordedTimeS": 8698.852408956054,
+      "samples": 86,
+      "initialSpeedMps": 0.48715639752149664,
+      "initialDuty": 0.24482000000000004
+    },
+    {
+      "id": 10,
+      "campaign": "parking-precision-383f3d34b38a",
+      "segment": 1,
+      "recordedTimeS": 4920.7810133850135,
+      "samples": 123,
+      "initialSpeedMps": 0.48955006421067976,
+      "initialDuty": 0.2942
+    },
+    {
+      "id": 11,
+      "campaign": "parking-precision-71c1e723973c",
+      "segment": 1,
+      "recordedTimeS": 1760.1351746269997,
+      "samples": 181,
+      "initialSpeedMps": 0.23570456130641237,
+      "initialDuty": 0.16788000000000003
+    },
+    {
+      "id": 12,
+      "campaign": "parking-precision-71c1e723973c",
+      "segment": 2,
+      "recordedTimeS": 1779.2433714089984,
+      "samples": 86,
+      "initialSpeedMps": 0.506774957908265,
+      "initialDuty": 0.2865
+    },
+    {
+      "id": 13,
+      "campaign": "parking-precision-71c1e723973c",
+      "segment": 4,
+      "recordedTimeS": 1804.8142509279996,
+      "samples": 96,
+      "initialSpeedMps": 0.24425012746740998,
+      "initialDuty": 0.17418
+    },
+    {
+      "id": 14,
+      "campaign": "parking-precision-71c1e723973c",
+      "segment": 6,
+      "recordedTimeS": 1823.867806774999,
+      "samples": 105,
+      "initialSpeedMps": 0.5980212720548402,
+      "initialDuty": 0.31577999999999995
+    },
+    {
+      "id": 15,
+      "campaign": "parking-precision-c3259bea1b35",
+      "segment": 1,
+      "recordedTimeS": 3526.9350329509994,
+      "samples": 72,
+      "initialSpeedMps": 0.5079543495635541,
+      "initialDuty": 0.29284
+    },
+    {
+      "id": 16,
+      "campaign": "parking-precision-c3259bea1b35",
+      "segment": 2,
+      "recordedTimeS": 3547.4557098439996,
+      "samples": 71,
+      "initialSpeedMps": 0.5014960050019147,
+      "initialDuty": 0.29372
+    },
+    {
+      "id": 17,
+      "campaign": "parking-precision-debf41e260fb",
+      "segment": 1,
+      "recordedTimeS": 5165.987192433022,
+      "samples": 128,
+      "initialSpeedMps": 0.1334003414288382,
+      "initialDuty": 0.15808
+    },
+    {
+      "id": 18,
+      "campaign": "parking-precision-debf41e260fb",
+      "segment": 2,
+      "recordedTimeS": 5207.4200262110335,
+      "samples": 116,
+      "initialSpeedMps": 0.326715722138052,
+      "initialDuty": 0.22082000000000002
+    },
+    {
+      "id": 19,
+      "campaign": "parking-precision-debf41e260fb",
+      "segment": 3,
+      "recordedTimeS": 5248.527313284025,
+      "samples": 129,
+      "initialSpeedMps": 0.1281173019009401,
+      "initialDuty": 0.14142
+    },
+    {
+      "id": 20,
+      "campaign": "parking-precision-debf41e260fb",
+      "segment": 4,
+      "recordedTimeS": 5291.392815640027,
+      "samples": 119,
+      "initialSpeedMps": 0.12668640678627613,
+      "initialDuty": 0.15061999999999998
+    },
+    {
+      "id": 21,
+      "campaign": "parking-precision-debf41e260fb",
+      "segment": 5,
+      "recordedTimeS": 5339.301206390029,
+      "samples": 129,
+      "initialSpeedMps": 0.11777144426937124,
+      "initialDuty": 0.14132
+    },
+    {
+      "id": 22,
+      "campaign": "parking-precision-debf41e260fb",
+      "segment": 6,
+      "recordedTimeS": 5380.782508366034,
+      "samples": 115,
+      "initialSpeedMps": 0.33499533559629546,
+      "initialDuty": 0.22119999999999995
+    }
+  ],
+  "sourceTraces": [
+    {
+      "campaign": "parking-precision-028b204239c1",
+      "samplesSha256": "2807658d6888973eca2707bc21015e428b145cb501cf98b3640add28958529e9",
+      "campaignSha256": "78b28bad454ef9f18bef389917950a7001c58e09c8700bd544d0c9b183efa64a",
+      "completionSha256": "f418065752eab72747805b1ceaadff8cdf96f12bfff57241cf5e99696498b4da",
+      "nativeSourceHashes": {
+        "otos-0000.ctr": "945a8b4162b422eb2ec1720930a39520cbf9cc64e79078a871bcc92c7b5a3bdd",
+        "events-0000.ctr": "888c6100855c0f3f92a7879d692319dd35a0588a2b40fd7f3d406b03c44bcbff"
+      }
+    },
+    {
+      "campaign": "parking-precision-26684daf8e6e",
+      "samplesSha256": "a57ae6196074c43ebb42ac42722d6f0669a2dd2532b0faf07ecac2c72602a5a8",
+      "campaignSha256": "046ee9acee47b29cb4bb43676b28b929e7999f0efe5b2602601820652a558e6f",
+      "completionSha256": "589b33a2be4dc9c27ef4bdc8f8933ff2f3984739051e6f5c679fdac6e32d411b",
+      "nativeSourceHashes": {
+        "otos-0000.ctr": "9269d30729676d3df54f0dbf6bad7998cb5268b38105b3b7bab8e165ed3cfd93",
+        "events-0000.ctr": "b7ac41c144fed221620ce6e43d59ded5f5054574f2b62d3929fb2c9566132d6b"
+      }
+    },
+    {
+      "campaign": "parking-precision-383f3d34b38a",
+      "samplesSha256": "547fe8ca1c31bb7c7eab6451601bcccc1ec4dc8820002641edb5e8c483cdb404",
+      "campaignSha256": "2abc8aed4bf9bb7d2db52a79e2aa1a2c77d3586f2474eee3fe6d6d948d471387",
+      "completionSha256": "13f49b9c51ae8b5579fa90bbc3bdf3af74673e20f6d5fba4944d9ebb5ffd5cad",
+      "nativeSourceHashes": {
+        "otos-0000.ctr": "855158972fdb66c3a3e05c7dc2c4ae7abe1fd83cb6f7497e39b1e6a3db14611e",
+        "events-0000.ctr": "b31c876d31536aee371d3df02298e89b29b3307d8b4c2e4215491c9f1e686269"
+      }
+    },
+    {
+      "campaign": "parking-precision-71c1e723973c",
+      "samplesSha256": "5dfd94d3fe0115431f0a8c94b9479ddeb3a9ed9640671eaa5c2b322510b6d6dd",
+      "campaignSha256": "28fbe0c581303d5fa5d92c96a559172d350f6e5243f8d7c9a95edfa642a453f1",
+      "completionSha256": "dce23145549f8108958878990006c6c9d8d22da0b3a9103b2f33fc71f531ac4f",
+      "nativeSourceHashes": {
+        "otos-0000.ctr": "337a15e49acfcb4fa65fd0ebd5c485f2dc8ca48e8efc4d0bca93d269f54c6668",
+        "events-0000.ctr": "e6c136b5e3d385693a84bfa4e9f3d6a71c18f1cfddc0edd74288d99ebacdfe78"
+      }
+    },
+    {
+      "campaign": "parking-precision-c3259bea1b35",
+      "samplesSha256": "00284f36fe0c4f933eb23120cf2c4fe529d17f5421269af4251b08733a702ec6",
+      "campaignSha256": "f3da8c93638ee97f029de24f6fd2cb592098a19aaa6438564afc17b98f5f3081",
+      "completionSha256": "7bdca19813c74f7c15a28ba985e68291588da0c5b95a56afc22df9b4b47f7d2c",
+      "nativeSourceHashes": {
+        "otos-0000.ctr": "2c3986b4c0f79775e3b1160e282abd1c6a0840c22e81e2ef5935f27d0a15c752",
+        "events-0000.ctr": "f9ea47bdc22b0d6b5b73b0c8461f4952e10b9ec0a2a46d13ae248b5c0673d061"
+      }
+    },
+    {
+      "campaign": "parking-precision-debf41e260fb",
+      "samplesSha256": "99f15ec1410faac333641a3fb7efb9aceb63537d7daf2fc367a230dbb347d17e",
+      "campaignSha256": "565ddd137545b58bdd3fe7ca7acdc537164d75d48f2d83bf6f57af04a6339f7f",
+      "completionSha256": "727bc50c632ab2218ac83519932722e8b6f4e0a8fa7429b85fd4c1a06e4944a6",
+      "nativeSourceHashes": {
+        "otos-0000.ctr": "a252cc450df033c51fc015c229a405a28ded45beb21089f58a7772aa115044b2",
+        "events-0000.ctr": "79cbbac7483d499a798f5a675656e48e885f676d966d6ae79110592bd2d4a1b5"
+      }
+    }
+  ],
+  "controllerFit": [
+    -0.23580170742807047,
+    12.439016355185405,
+    -6.357872852719466
+  ],
+  "simulationPlantFit": [
+    -0.3517893439421292,
+    17.438080667881554,
+    -8.907780756891967
+  ],
+  "leaveOneCampaignOutPlantFits": [
+    {
+      "excludedCampaign": "parking-precision-028b204239c1",
+      "fitCampaigns": [
+        "parking-precision-26684daf8e6e",
+        "parking-precision-383f3d34b38a",
+        "parking-precision-71c1e723973c",
+        "parking-precision-c3259bea1b35",
+        "parking-precision-debf41e260fb"
+      ],
+      "coefficients": [
+        -0.4505556723011805,
+        19.82141551977219,
+        -10.11670295362597
+      ]
+    },
+    {
+      "excludedCampaign": "parking-precision-26684daf8e6e",
+      "fitCampaigns": [
+        "parking-precision-028b204239c1",
+        "parking-precision-383f3d34b38a",
+        "parking-precision-71c1e723973c",
+        "parking-precision-c3259bea1b35",
+        "parking-precision-debf41e260fb"
+      ],
+      "coefficients": [
+        -0.29014324509047645,
+        17.98578433710379,
+        -9.22604769142008
+      ]
+    },
+    {
+      "excludedCampaign": "parking-precision-383f3d34b38a",
+      "fitCampaigns": [
+        "parking-precision-028b204239c1",
+        "parking-precision-26684daf8e6e",
+        "parking-precision-71c1e723973c",
+        "parking-precision-c3259bea1b35",
+        "parking-precision-debf41e260fb"
+      ],
+      "coefficients": [
+        -0.36484703449678024,
+        17.28304167381358,
+        -8.762298560874216
+      ]
+    },
+    {
+      "excludedCampaign": "parking-precision-71c1e723973c",
+      "fitCampaigns": [
+        "parking-precision-028b204239c1",
+        "parking-precision-26684daf8e6e",
+        "parking-precision-383f3d34b38a",
+        "parking-precision-c3259bea1b35",
+        "parking-precision-debf41e260fb"
+      ],
+      "coefficients": [
+        -0.36228866701313706,
+        17.19314575587768,
+        -8.822010439554793
+      ]
+    },
+    {
+      "excludedCampaign": "parking-precision-c3259bea1b35",
+      "fitCampaigns": [
+        "parking-precision-028b204239c1",
+        "parking-precision-26684daf8e6e",
+        "parking-precision-383f3d34b38a",
+        "parking-precision-71c1e723973c",
+        "parking-precision-debf41e260fb"
+      ],
+      "coefficients": [
+        -0.3216805473435923,
+        16.95330199020682,
+        -8.731336056065343
+      ]
+    },
+    {
+      "excludedCampaign": "parking-precision-debf41e260fb",
+      "fitCampaigns": [
+        "parking-precision-028b204239c1",
+        "parking-precision-26684daf8e6e",
+        "parking-precision-383f3d34b38a",
+        "parking-precision-71c1e723973c",
+        "parking-precision-c3259bea1b35"
+      ],
+      "coefficients": [
+        -0.3339291157292291,
+        16.127367398647266,
+        -8.139098945553993
+      ]
+    }
+  ],
+  "inverseDutyBounds": [
+    0.09499999999999997,
+    0.33343999999999996
+  ],
+  "archivedSpeedPrediction": {
+    "persistence": {
+      "n": 756,
+      "median": 0.05986438435842824,
+      "p90": 0.18298549576015127,
+      "p95": 0.20116407162539518,
+      "maximum": 0.29628230849874515
+    },
+    "bestSpeedDependent": {
+      "model": "speed-dependent",
+      "delay_ms": 0,
+      "beta": [
+        0.3563072350685164,
+        19.611691553359215,
+        -14.61561797449498,
+        -14.82389469426266,
+        13.969261247804862
+      ],
+      "held_out_error_mps": {
+        "n": 756,
+        "median": 0.022488987182859466,
+        "p90": 0.051919985971036614,
+        "p95": 0.06595876462425965,
+        "maximum": 0.11433410077898165
+      },
+      "per_run": {
+        "parking-precision-028b204239c1": {
+          "n": 107,
+          "median": 0.018501000839636184,
+          "p90": 0.10122370569555628,
+          "p95": 0.10858356068590122,
+          "maximum": 0.11433410077898165
+        },
+        "parking-precision-26684daf8e6e": {
+          "n": 149,
+          "median": 0.02603114388104283,
+          "p90": 0.0573649511099602,
+          "p95": 0.06794504111629132,
+          "maximum": 0.08215109498194684
+        },
+        "parking-precision-383f3d34b38a": {
+          "n": 46,
+          "median": 0.029772734477036655,
+          "p90": 0.04415319947100149,
+          "p95": 0.046589393455466074,
+          "maximum": 0.05432880279060803
+        },
+        "parking-precision-71c1e723973c": {
+          "n": 175,
+          "median": 0.021338232455562295,
+          "p90": 0.04609427501191795,
+          "p95": 0.0584457780598772,
+          "maximum": 0.067851009833512
+        },
+        "parking-precision-c3259bea1b35": {
+          "n": 56,
+          "median": 0.02271285123493244,
+          "p90": 0.06186362957548194,
+          "p95": 0.0658728224696734,
+          "maximum": 0.07159915584123977
+        },
+        "parking-precision-debf41e260fb": {
+          "n": 223,
+          "median": 0.021298227674364123,
+          "p90": 0.03638358125589565,
+          "p95": 0.039807226766768795,
+          "maximum": 0.0479388456934533
+        }
+      }
+    }
+  },
+  "archivedControllerScores": {
+    "absolute_error_mps": {
+      "existing_rolling_pi": {
+        "n": 2298,
+        "median": 0.031670138038221066,
+        "p90": 0.13565561127112566,
+        "p95": 0.24673630841237865,
+        "maximum": 0.4822285557306287
+      },
+      "inverse_feedforward_pi": {
+        "n": 2298,
+        "median": 0.041210440137272875,
+        "p90": 0.11658735638678186,
+        "p95": 0.12681841805460672,
+        "maximum": 0.4822285557306287
+      },
+      "target_feedforward_pi": {
+        "n": 2298,
+        "median": 0.026907407476081807,
+        "p90": 0.07163887511779085,
+        "p95": 0.09122234819169328,
+        "maximum": 0.4822285557306287
+      }
+    },
+    "positive_speed_error_mps": {
+      "existing_rolling_pi": {
+        "n": 2298,
+        "median": 0.007496341012620478,
+        "p90": 0.06143139084429624,
+        "p95": 0.07446244896289307,
+        "maximum": 0.10689951880226731
+      },
+      "inverse_feedforward_pi": {
+        "n": 2298,
+        "median": 0.0132575926787043,
+        "p90": 0.10535908036503357,
+        "p95": 0.11802806007683818,
+        "maximum": 0.14504922643670765
+      },
+      "target_feedforward_pi": {
+        "n": 2298,
+        "median": 0.0,
+        "p90": 0.012257105417362333,
+        "p95": 0.019511873564665216,
+        "maximum": 0.04934010101648528
+      }
+    },
+    "terminal_absolute_error_mps": {
+      "existing_rolling_pi": {
+        "n": 504,
+        "median": 0.027085142887488492,
+        "p90": 0.07069355663442858,
+        "p95": 0.08641017452823634,
+        "maximum": 0.10689951880226731
+      },
+      "inverse_feedforward_pi": {
+        "n": 504,
+        "median": 0.09036475680580089,
+        "p90": 0.12140702373951608,
+        "p95": 0.12298843473364526,
+        "maximum": 0.135232115328392
+      },
+      "target_feedforward_pi": {
+        "n": 504,
+        "median": 0.003460209060238459,
+        "p90": 0.015703780841191006,
+        "p95": 0.021597368730706362,
+        "maximum": 0.04934010101648528
+      }
+    }
+  }
+}

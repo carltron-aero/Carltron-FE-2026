@@ -1,0 +1,123 @@
+{
+  "run": "parking-precision-26684daf8e6e",
+  "cycle": 3,
+  "durationMs": 23.873766998804058,
+  "observedInitialMps": 0.14465719191831763,
+  "observedReleaseMps": 0.08673951922146754,
+  "sourceSha256": {
+    "campaign.json": "046ee9acee47b29cb4bb43676b28b929e7999f0efe5b2602601820652a558e6f",
+    "replay.json": "44b99052c92d351da0f97389415b1b635eba48d34f1e2f8759b1091ca66efc39",
+    "samples.jsonl": "a57ae6196074c43ebb42ac42722d6f0669a2dd2532b0faf07ecac2c72602a5a8",
+    "run.native/completion.json": "589b33a2be4dc9c27ef4bdc8f8933ff2f3984739051e6f5c679fdac6e32d411b",
+    "run.native/events-0000.ctr": "b7ac41c144fed221620ce6e43d59ded5f5054574f2b62d3929fb2c9566132d6b",
+    "run.native/otos-0000.ctr": "9269d30729676d3df54f0dbf6bad7998cb5268b38105b3b7bab8e165ed3cfd93"
+  },
+  "pulseModelEvaluationBandMps": [
+    0.1540773049978641,
+    0.19829224193889533
+  ],
+  "shiftSensitivity": [
+    {
+      "otosShiftMs": -5,
+      "predictions": {
+        "Immediate brake": 0.08683344685563599,
+        "Fitted brake delay": 0.1307916696052521
+      },
+      "observedReleaseMps": 0.10038663415046147
+    },
+    {
+      "otosShiftMs": 0,
+      "predictions": {
+        "Immediate brake": 0.07464681787358857,
+        "Fitted brake delay": 0.11788763775715402
+      },
+      "observedReleaseMps": 0.08673951922146754
+    },
+    {
+      "otosShiftMs": 5,
+      "predictions": {
+        "Immediate brake": 0.06439702661641195,
+        "Fitted brake delay": 0.10703446145927811
+      },
+      "observedReleaseMps": 0.07157011255255272
+    }
+  ],
+  "samples": [
+    {
+      "fromBrakeWriteMs": -35.758437999902526,
+      "speedMps": 0.23542727389590237
+    },
+    {
+      "fromBrakeWriteMs": -33.29430500161834,
+      "speedMps": 0.2238412495161731
+    },
+    {
+      "fromBrakeWriteMs": -19.912087000193424,
+      "speedMps": 0.209358199709604
+    },
+    {
+      "fromBrakeWriteMs": -19.10709200092242,
+      "speedMps": 0.193184353429364
+    },
+    {
+      "fromBrakeWriteMs": -10.64388200029498,
+      "speedMps": 0.17210262206783106
+    },
+    {
+      "fromBrakeWriteMs": -5.764503001046251,
+      "speedMps": 0.16004629597912473
+    },
+    {
+      "fromBrakeWriteMs": 0.9186239985865541,
+      "speedMps": 0.14220480351563358
+    },
+    {
+      "fromBrakeWriteMs": 7.590269999127486,
+      "speedMps": 0.12786178875049029
+    },
+    {
+      "fromBrakeWriteMs": 14.239082998756203,
+      "speedMps": 0.11303664719210593
+    },
+    {
+      "fromBrakeWriteMs": 24.353856999368872,
+      "speedMps": 0.08542915053867378
+    },
+    {
+      "fromBrakeWriteMs": 27.59913399859215,
+      "speedMps": 0.07338091335844471
+    },
+    {
+      "fromBrakeWriteMs": 36.507988999801455,
+      "speedMps": 0.06072459439205771
+    },
+    {
+      "fromBrakeWriteMs": 47.88882999855559,
+      "speedMps": 0.024696881943515284
+    },
+    {
+      "fromBrakeWriteMs": 51.61017799946421,
+      "speedMps": 0.016167818675102558
+    },
+    {
+      "fromBrakeWriteMs": 55.79970899998443,
+      "speedMps": -0.004754359029854365
+    },
+    {
+      "fromBrakeWriteMs": 64.77848999929847,
+      "speedMps": -0.021669210047699703
+    },
+    {
+      "fromBrakeWriteMs": 68.7506519989256,
+      "speedMps": -0.026396909094914288
+    },
+    {
+      "fromBrakeWriteMs": 76.67414199931954,
+      "speedMps": -0.03020201172019243
+    },
+    {
+      "fromBrakeWriteMs": 82.04716599902895,
+      "speedMps": -0.03462337226240406
+    }
+  ]
+}

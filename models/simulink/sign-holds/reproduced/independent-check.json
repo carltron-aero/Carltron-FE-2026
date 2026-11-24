@@ -1,0 +1,101 @@
+{
+  "archiveHolds": 43,
+  "verifiedForecasts": 387,
+  "verifiedAdvisories": 258,
+  "verifiedNamedVotes": 1091,
+  "completeLabelSequences": 59049,
+  "scoredLaterDay": 35,
+  "unscoredLaterDay": 3,
+  "scoredLaterRuns": 30,
+  "scoredLaterSlots": 11,
+  "byFirstWindow": {
+    "RED": {
+      "n": 7,
+      "correct": 7,
+      "cameraLeadMedianMs": 320.480643,
+      "plannerWitnesses": 6,
+      "plannerLeadMedianMs": 201.214858
+    },
+    "GREEN": {
+      "n": 15,
+      "correct": 15,
+      "cameraLeadMedianMs": 375.916477,
+      "plannerWitnesses": 14,
+      "plannerLeadMedianMs": 212.649196
+    },
+    "NO_MAJORITY": {
+      "n": 13,
+      "correct": 13,
+      "cameraLeadMedianMs": 3650.720353,
+      "plannerWitnesses": 13,
+      "plannerLeadMedianMs": 3426.417619
+    }
+  },
+  "onsetSensitivity": {
+    "-40": 34,
+    "0": 35,
+    "40": 34
+  },
+  "exposureChecks": [
+    {
+      "shiftMs": -40,
+      "window": 6,
+      "scored": 35,
+      "actualRetries": 11,
+      "directionMatches": 8,
+      "incorrectAlerts": 1,
+      "missed": 3,
+      "leadMedianMs": 3626.274108
+    },
+    {
+      "shiftMs": -40,
+      "window": 10,
+      "scored": 35,
+      "actualRetries": 11,
+      "directionMatches": 11,
+      "incorrectAlerts": 0,
+      "missed": 0,
+      "leadMedianMs": 3330.376916
+    },
+    {
+      "shiftMs": 0,
+      "window": 6,
+      "scored": 35,
+      "actualRetries": 11,
+      "directionMatches": 9,
+      "incorrectAlerts": 0,
+      "missed": 2,
+      "leadMedianMs": 3622.793028
+    },
+    {
+      "shiftMs": 0,
+      "window": 10,
+      "scored": 35,
+      "actualRetries": 11,
+      "directionMatches": 11,
+      "incorrectAlerts": 1,
+      "missed": 0,
+      "leadMedianMs": 3325.712351
+    },
+    {
+      "shiftMs": 40,
+      "window": 6,
+      "scored": 35,
+      "actualRetries": 11,
+      "directionMatches": 9,
+      "incorrectAlerts": 0,
+      "missed": 2,
+      "leadMedianMs": 3566.096202
+    },
+    {
+      "shiftMs": 40,
+      "window": 10,
+      "scored": 35,
+      "actualRetries": 11,
+      "directionMatches": 11,
+      "incorrectAlerts": 1,
+      "missed": 0,
+      "leadMedianMs": 3216.595033
+    }
+  ]
+}

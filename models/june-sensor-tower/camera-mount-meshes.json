@@ -1,0 +1,108 @@
+{
+  "source_print_project": "All small Parts.3mf",
+  "source_print_project_sha256": "55a7155c52cdb5d4b9313fce44e0a569ad2b065313d108ba4143699439e6c986",
+  "units": "millimetres in the original STL axes",
+  "plate_frame_mating_plane_z_mm": 67.3,
+  "rectangular_mounting_pattern_mm": [
+    21.0,
+    13.5
+  ],
+  "parts": {
+    "camera-carrier-plate.stl": {
+      "source_stl": "Main Chassus - Part 10 (8).stl",
+      "print_project_member": "3D/Objects/object_13.model",
+      "mesh_object_id": "5",
+      "sha256": "da9bf0555be78fa7e5c999a886d902b72ee227029e904216f1a9a5531f98e270",
+      "triangles": 14416,
+      "oppositely_paired_edges": 21624,
+      "bounding_size_xyz_mm": [
+        52.89853,
+        71.83966,
+        6.8
+      ],
+      "z_extent_mm": [
+        60.5,
+        67.3
+      ],
+      "max_coordinate_difference_after_translation_from_print_project_mm": 1.9570996059314894e-06,
+      "pcb_pattern_bores": [
+        {
+          "centre_xy_mm": [
+            -10.5,
+            -0.25
+          ],
+          "diameter_mm": 1.28
+        },
+        {
+          "centre_xy_mm": [
+            10.5,
+            -0.25
+          ],
+          "diameter_mm": 1.28
+        },
+        {
+          "centre_xy_mm": [
+            10.5,
+            13.25
+          ],
+          "diameter_mm": 1.28
+        },
+        {
+          "centre_xy_mm": [
+            -10.5,
+            13.25
+          ],
+          "diameter_mm": 1.28
+        }
+      ]
+    },
+    "camera-pcb-frame.stl": {
+      "source_stl": "Main Chassus - Part 12 (4).stl",
+      "print_project_member": "3D/Objects/object_14.model",
+      "mesh_object_id": "25",
+      "sha256": "c2d4064930469e26e8b7e02da1b03a1fc422925521cd43c906f0b5624fb03887",
+      "triangles": 4404,
+      "oppositely_paired_edges": 6606,
+      "bounding_size_xyz_mm": [
+        29.2,
+        20.0,
+        2.75
+      ],
+      "z_extent_mm": [
+        67.3,
+        70.05
+      ],
+      "max_coordinate_difference_after_translation_from_print_project_mm": 2.428546146404642e-07,
+      "pcb_pattern_bores": [
+        {
+          "centre_xy_mm": [
+            -10.5,
+            -0.25
+          ],
+          "diameter_mm": 2.0
+        },
+        {
+          "centre_xy_mm": [
+            10.5,
+            -0.25
+          ],
+          "diameter_mm": 2.0
+        },
+        {
+          "centre_xy_mm": [
+            10.5,
+            13.25
+          ],
+          "diameter_mm": 2.0
+        },
+        {
+          "centre_xy_mm": [
+            -10.5,
+            13.25
+          ],
+          "diameter_mm": 2.0
+        }
+      ]
+    }
+  }
+}

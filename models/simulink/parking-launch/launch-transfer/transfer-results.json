@@ -1,0 +1,303 @@
+{
+  "sourceThresholdDuty": 0.13485999999999998,
+  "sourceRun": "parking-precision-cc212b8e4d32",
+  "cases": [
+    {
+      "slot": 1,
+      "pair": 1,
+      "laneCm": 50,
+      "version": "v73",
+      "run": "parking-precision-05f882fe50bb",
+      "variant": "baseline",
+      "initialCommandDuty": 0.0035869599001671303,
+      "opticalMotionS": 0.59174259750579949,
+      "onboardMotionS": 0.6229171969998788,
+      "fixedRampPredictionS": 0.48992916859225677,
+      "policyPredictionS": 1.4357101336661093,
+      "observedCommandThresholdCrossingS": 0.51640096299979632,
+      "firstRegulateCommandS": 0.30319907299963234,
+      "regulationEntryDuty": 0.0740062786800263,
+      "completed": true,
+      "contained": true
+    },
+    {
+      "slot": 2,
+      "pair": 1,
+      "laneCm": 50,
+      "version": "v73",
+      "run": "parking-precision-05f882fe50bb",
+      "variant": "preload_launch",
+      "initialCommandDuty": 0.10283819484015112,
+      "opticalMotionS": 0.18855521849582146,
+      "onboardMotionS": 0.20172433499919862,
+      "fixedRampPredictionS": 0.11950981227262646,
+      "policyPredictionS": 0.12316078907634176,
+      "observedCommandThresholdCrossingS": 0.12679969900000287,
+      "firstRegulateCommandS": 0.14558110300004046,
+      "regulationEntryDuty": 0.13642140492058877,
+      "completed": true,
+      "contained": true
+    },
+    {
+      "slot": 3,
+      "pair": 2,
+      "laneCm": 60,
+      "version": "v73",
+      "run": "parking-precision-05f882fe50bb",
+      "variant": "preload_launch",
+      "initialCommandDuty": 0.10290441268005453,
+      "opticalMotionS": 0.2993297435086788,
+      "onboardMotionS": 0.27413213999989239,
+      "fixedRampPredictionS": 0.11926267812211712,
+      "policyPredictionS": 0.12290610507671328,
+      "observedCommandThresholdCrossingS": 0.12506161999954202,
+      "firstRegulateCommandS": 0.2553900689999864,
+      "regulationEntryDuty": 0.15545903369419675,
+      "completed": true,
+      "contained": true
+    },
+    {
+      "slot": 4,
+      "pair": 2,
+      "laneCm": 60,
+      "version": "v73",
+      "run": "parking-precision-05f882fe50bb",
+      "variant": "baseline",
+      "initialCommandDuty": 0.0034478444998967462,
+      "opticalMotionS": 1.3524856365011146,
+      "onboardMotionS": 1.4018613190000906,
+      "fixedRampPredictionS": 0.49044836653526946,
+      "policyPredictionS": 1.4361738516670106,
+      "observedCommandThresholdCrossingS": 1.3333681679996516,
+      "firstRegulateCommandS": 1.3148414649995175,
+      "regulationEntryDuty": 0.13452700463965822,
+      "completed": false,
+      "contained": true
+    },
+    {
+      "slot": 4,
+      "pair": 2,
+      "laneCm": 60,
+      "version": "v74",
+      "run": "parking-precision-bc18c064501a",
+      "variant": "baseline",
+      "initialCommandDuty": 0.004672239899991837,
+      "opticalMotionS": 1.4637936685012392,
+      "onboardMotionS": 1.4726111930003754,
+      "fixedRampPredictionS": 0.48587875330820796,
+      "policyPredictionS": 1.4320925336666936,
+      "observedCommandThresholdCrossingS": 1.4165719599996009,
+      "firstRegulateCommandS": 1.4165719599996009,
+      "regulationEntryDuty": 0.1392089666999709,
+      "completed": true,
+      "contained": true
+    },
+    {
+      "slot": 5,
+      "pair": 3,
+      "laneCm": 50,
+      "version": "v74",
+      "run": "parking-precision-bc18c064501a",
+      "variant": "preload_launch",
+      "initialCommandDuty": 0.10351981317991886,
+      "opticalMotionS": 0.18617854349759,
+      "onboardMotionS": 0.20407246499962639,
+      "fixedRampPredictionS": 0.11696591821604273,
+      "policyPredictionS": 0.12053918007723508,
+      "observedCommandThresholdCrossingS": 0.12711256700004014,
+      "firstRegulateCommandS": 0.1462550790001842,
+      "regulationEntryDuty": 0.13728094738178262,
+      "completed": true,
+      "contained": true
+    },
+    {
+      "slot": 6,
+      "pair": 3,
+      "laneCm": 50,
+      "version": "v74",
+      "run": "parking-precision-bc18c064501a",
+      "variant": "baseline",
+      "initialCommandDuty": 0.0036614369998460459,
+      "opticalMotionS": 1.4745526705091834,
+      "onboardMotionS": 1.5101338530002977,
+      "fixedRampPredictionS": 0.48965120974025556,
+      "policyPredictionS": 1.4354618766671796,
+      "observedCommandThresholdCrossingS": 1.4058809540001675,
+      "firstRegulateCommandS": 1.443570020000152,
+      "regulationEntryDuty": 0.14237481347987344,
+      "completed": false,
+      "contained": true
+    },
+    {
+      "slot": 6,
+      "pair": 3,
+      "laneCm": 50,
+      "version": "v76",
+      "run": "parking-precision-ab196e507637",
+      "variant": "baseline",
+      "initialCommandDuty": 0.0033528948000821402,
+      "opticalMotionS": 1.6376065900039976,
+      "onboardMotionS": 1.6823681329988176,
+      "fixedRampPredictionS": 0.49080273196668533,
+      "policyPredictionS": 1.4364903506663926,
+      "observedCommandThresholdCrossingS": 1.3968675569994957,
+      "firstRegulateCommandS": 1.644900401999621,
+      "regulationEntryDuty": 0.15745697315996954,
+      "completed": false,
+      "contained": []
+    }
+  ],
+  "timingSensitivity": [
+    {
+      "opticalShiftMs": -35,
+      "allAttempts": {
+        "attempts": 8,
+        "fixedRampMedianAbsErrorMs": 486.05216767620345,
+        "policyMedianAbsErrorMs": 74.6637892931254,
+        "fixedRampLargestAbsErrorMs": 1111.8038580373125,
+        "policyLargestAbsErrorMs": 878.96753616030992,
+        "closerWithPolicy": 7
+      },
+      "firstAttempts": {
+        "attempts": 6,
+        "fixedRampMedianAbsErrorMs": 105.94024715005219,
+        "policyMedianAbsErrorMs": 74.6637892931254,
+        "fixedRampLargestAbsErrorMs": 949.9014607689279,
+        "policyLargestAbsErrorMs": 878.96753616030992,
+        "closerWithPolicy": 5
+      },
+      "baseline": {
+        "attempts": 5,
+        "fixedRampMedianAbsErrorMs": 942.91491519303133,
+        "policyMedianAbsErrorMs": 118.6882151658959,
+        "fixedRampLargestAbsErrorMs": 1111.8038580373125,
+        "policyLargestAbsErrorMs": 878.96753616030992,
+        "closerWithPolicy": 4
+      },
+      "preload": {
+        "attempts": 3,
+        "fixedRampMedianAbsErrorMs": 34.212625281547268,
+        "policyMedianAbsErrorMs": 30.639363420354922,
+        "fixedRampLargestAbsErrorMs": 145.06706538656167,
+        "policyLargestAbsErrorMs": 141.42363843196549,
+        "closerWithPolicy": 3
+      }
+    },
+    {
+      "opticalShiftMs": 0,
+      "allAttempts": {
+        "attempts": 8,
+        "fixedRampMedianAbsErrorMs": 521.05216767620345,
+        "policyMedianAbsErrorMs": 74.663789293125447,
+        "fixedRampLargestAbsErrorMs": 1146.803858037312,
+        "policyLargestAbsErrorMs": 843.96753616030981,
+        "closerWithPolicy": 7
+      },
+      "firstAttempts": {
+        "attempts": 6,
+        "fixedRampMedianAbsErrorMs": 140.94024715005222,
+        "policyMedianAbsErrorMs": 74.663789293125447,
+        "fixedRampLargestAbsErrorMs": 984.90146076892779,
+        "policyLargestAbsErrorMs": 843.96753616030981,
+        "closerWithPolicy": 5
+      },
+      "baseline": {
+        "attempts": 5,
+        "fixedRampMedianAbsErrorMs": 977.91491519303122,
+        "policyMedianAbsErrorMs": 83.688215165895969,
+        "fixedRampLargestAbsErrorMs": 1146.803858037312,
+        "policyLargestAbsErrorMs": 843.96753616030981,
+        "closerWithPolicy": 4
+      },
+      "preload": {
+        "attempts": 3,
+        "fixedRampMedianAbsErrorMs": 69.212625281547275,
+        "policyMedianAbsErrorMs": 65.639363420354925,
+        "fixedRampLargestAbsErrorMs": 180.06706538656169,
+        "policyLargestAbsErrorMs": 176.42363843196551,
+        "closerWithPolicy": 3
+      }
+    },
+    {
+      "opticalShiftMs": 35,
+      "allAttempts": {
+        "attempts": 8,
+        "fixedRampMedianAbsErrorMs": 556.05216767620334,
+        "policyMedianAbsErrorMs": 100.51689641991732,
+        "fixedRampLargestAbsErrorMs": 1181.8038580373122,
+        "policyLargestAbsErrorMs": 808.96753616030981,
+        "closerWithPolicy": 7
+      },
+      "firstAttempts": {
+        "attempts": 6,
+        "fixedRampMedianAbsErrorMs": 175.94024715005224,
+        "policyMedianAbsErrorMs": 100.51689641991732,
+        "fixedRampLargestAbsErrorMs": 1019.9014607689278,
+        "policyLargestAbsErrorMs": 808.96753616030981,
+        "closerWithPolicy": 5
+      },
+      "baseline": {
+        "attempts": 5,
+        "fixedRampMedianAbsErrorMs": 1012.914915193031,
+        "policyMedianAbsErrorMs": 74.090793842003677,
+        "fixedRampLargestAbsErrorMs": 1181.8038580373122,
+        "policyLargestAbsErrorMs": 808.96753616030981,
+        "closerWithPolicy": 4
+      },
+      "preload": {
+        "attempts": 3,
+        "fixedRampMedianAbsErrorMs": 104.21262528154728,
+        "policyMedianAbsErrorMs": 100.63936342035493,
+        "fixedRampLargestAbsErrorMs": 215.06706538656172,
+        "policyLargestAbsErrorMs": 211.42363843196554,
+        "closerWithPolicy": 3
+      }
+    }
+  ],
+  "firstAttemptPairs": [
+    {
+      "pair": 1,
+      "laneCm": 50,
+      "baselineSlot": 1,
+      "preloadSlot": 2,
+      "baselineS": 0.59174259750579949,
+      "preloadS": 0.18855521849582146,
+      "timeSavedMs": 403.18737900997803,
+      "baselineCompleted": true,
+      "preloadCompleted": true
+    },
+    {
+      "pair": 2,
+      "laneCm": 60,
+      "baselineSlot": 4,
+      "preloadSlot": 3,
+      "baselineS": 1.3524856365011146,
+      "preloadS": 0.2993297435086788,
+      "timeSavedMs": 1053.1558929924358,
+      "baselineCompleted": false,
+      "preloadCompleted": true
+    },
+    {
+      "pair": 3,
+      "laneCm": 50,
+      "baselineSlot": 6,
+      "preloadSlot": 5,
+      "baselineS": 1.4745526705091834,
+      "preloadS": 0.18617854349759,
+      "timeSavedMs": 1288.3741270115934,
+      "baselineCompleted": false,
+      "preloadCompleted": true
+    }
+  ],
+  "unstartedSlots": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "completedAttempts": 5,
+  "scheduledSlots": 12,
+  "startedSlots": 6
+}

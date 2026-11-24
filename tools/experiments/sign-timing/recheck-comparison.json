@@ -1,0 +1,344 @@
+{
+  "scope": "Closed-loop simulation using the pinned competition planner and modeled camera, scan and vehicle.",
+  "baselineFixturesSha256": {
+    "timing": "93220cf484a21206530c067d647b303f6a32497027867aabb56d4e7733078e8e",
+    "geometry": "a88f303da1e5f18cc4cb31c06ff9731d7e6a462ff60c5153e341e9f6bff67c0d",
+    "negative": "3eade7882a9ddc6c8b27919f2b7050d869cc1fb742ba0c8dd3a48f7de893a9b4"
+  },
+  "comparisons": [
+    {
+      "scenario": "timeout-1100",
+      "group": "timing",
+      "baseline": {
+        "qualified": false,
+        "outcome": "pillar_approach_timeout",
+        "scoreEndS": 32.0,
+        "minimumSampledClearanceMm": 89.516894215111,
+        "firstTargetPublicationS": null,
+        "allSlotPublications": 0
+      },
+      "oneTickRecheck": {
+        "qualified": true,
+        "outcome": "none",
+        "scoreEndS": 11.43,
+        "minimumSampledClearanceMm": 89.516894215111,
+        "firstTargetPublicationS": 8.450000000000001,
+        "allSlotPublications": 1
+      },
+      "recheckedPublications": [
+        {
+          "slot": "right_40_50",
+          "exposureS": 8.3,
+          "initialReleaseS": 8.4,
+          "publicationS": 8.450000000000001,
+          "olderScanS": 8.200000000000001,
+          "newerScanS": 8.3,
+          "visibleColour": "green",
+          "passingColour": "red",
+          "imageVotes": 3
+        }
+      ],
+      "sameScoreAndSensorEvents": false
+    },
+    {
+      "scenario": "timeout-1101",
+      "group": "timing",
+      "baseline": {
+        "qualified": false,
+        "outcome": "pillar_approach_timeout",
+        "scoreEndS": 32.0,
+        "minimumSampledClearanceMm": 104.07671278843,
+        "firstTargetPublicationS": null,
+        "allSlotPublications": 0
+      },
+      "oneTickRecheck": {
+        "qualified": true,
+        "outcome": "none",
+        "scoreEndS": 11.46,
+        "minimumSampledClearanceMm": 78.7380790308295,
+        "firstTargetPublicationS": 8.450000000000001,
+        "allSlotPublications": 1
+      },
+      "recheckedPublications": [
+        {
+          "slot": "right_40_50",
+          "exposureS": 8.3,
+          "initialReleaseS": 8.4,
+          "publicationS": 8.450000000000001,
+          "olderScanS": 8.200000000000001,
+          "newerScanS": 8.3,
+          "visibleColour": "green",
+          "passingColour": "red",
+          "imageVotes": 3
+        }
+      ],
+      "sameScoreAndSensorEvents": false
+    },
+    {
+      "scenario": "timeout-1110",
+      "group": "timing",
+      "baseline": {
+        "qualified": false,
+        "outcome": "pillar_approach_timeout",
+        "scoreEndS": 32.0,
+        "minimumSampledClearanceMm": 87.6892843571169,
+        "firstTargetPublicationS": null,
+        "allSlotPublications": 0
+      },
+      "oneTickRecheck": {
+        "qualified": true,
+        "outcome": "none",
+        "scoreEndS": 11.53,
+        "minimumSampledClearanceMm": 83.21338033978961,
+        "firstTargetPublicationS": 8.55,
+        "allSlotPublications": 1
+      },
+      "recheckedPublications": [
+        {
+          "slot": "right_40_50",
+          "exposureS": 8.4,
+          "initialReleaseS": 8.5,
+          "publicationS": 8.55,
+          "olderScanS": 8.3,
+          "newerScanS": 8.4,
+          "visibleColour": "green",
+          "passingColour": "red",
+          "imageVotes": 3
+        }
+      ],
+      "sameScoreAndSensorEvents": false
+    },
+    {
+      "scenario": "timeout-1111",
+      "group": "timing",
+      "baseline": {
+        "qualified": false,
+        "outcome": "pillar_approach_timeout",
+        "scoreEndS": 32.0,
+        "minimumSampledClearanceMm": 91.331507436113,
+        "firstTargetPublicationS": null,
+        "allSlotPublications": 0
+      },
+      "oneTickRecheck": {
+        "qualified": true,
+        "outcome": "none",
+        "scoreEndS": 11.5,
+        "minimumSampledClearanceMm": 82.9475739946606,
+        "firstTargetPublicationS": 8.55,
+        "allSlotPublications": 1
+      },
+      "recheckedPublications": [
+        {
+          "slot": "right_40_50",
+          "exposureS": 8.4,
+          "initialReleaseS": 8.5,
+          "publicationS": 8.55,
+          "olderScanS": 8.3,
+          "newerScanS": 8.4,
+          "visibleColour": "green",
+          "passingColour": "red",
+          "imageVotes": 3
+        }
+      ],
+      "sameScoreAndSensorEvents": false
+    },
+    {
+      "scenario": "timeout-0100",
+      "group": "timing",
+      "baseline": {
+        "qualified": true,
+        "outcome": "none",
+        "scoreEndS": 11.49,
+        "minimumSampledClearanceMm": 89.516894215111,
+        "firstTargetPublicationS": 8.35,
+        "allSlotPublications": 1
+      },
+      "oneTickRecheck": {
+        "qualified": true,
+        "outcome": "none",
+        "scoreEndS": 11.49,
+        "minimumSampledClearanceMm": 89.516894215111,
+        "firstTargetPublicationS": 8.35,
+        "allSlotPublications": 1
+      },
+      "recheckedPublications": [],
+      "sameScoreAndSensorEvents": true
+    },
+    {
+      "scenario": "timeout-1000",
+      "group": "timing",
+      "baseline": {
+        "qualified": true,
+        "outcome": "none",
+        "scoreEndS": 11.42,
+        "minimumSampledClearanceMm": 89.516894215111,
+        "firstTargetPublicationS": 8.4,
+        "allSlotPublications": 1
+      },
+      "oneTickRecheck": {
+        "qualified": true,
+        "outcome": "none",
+        "scoreEndS": 11.42,
+        "minimumSampledClearanceMm": 89.516894215111,
+        "firstTargetPublicationS": 8.4,
+        "allSlotPublications": 1
+      },
+      "recheckedPublications": [],
+      "sameScoreAndSensorEvents": true
+    },
+    {
+      "scenario": "clock-reference-refined-released",
+      "group": "geometry",
+      "baseline": {
+        "qualified": true,
+        "outcome": "none",
+        "scoreEndS": 11.47,
+        "minimumSampledClearanceMm": 94.5288984942476,
+        "firstTargetPublicationS": 8.3,
+        "allSlotPublications": 1
+      },
+      "oneTickRecheck": {
+        "qualified": true,
+        "outcome": "none",
+        "scoreEndS": 11.47,
+        "minimumSampledClearanceMm": 94.5288984942476,
+        "firstTargetPublicationS": 8.3,
+        "allSlotPublications": 1
+      },
+      "recheckedPublications": [],
+      "sameScoreAndSensorEvents": true
+    },
+    {
+      "scenario": "clock-outward-refined-released",
+      "group": "geometry",
+      "baseline": {
+        "qualified": true,
+        "outcome": "none",
+        "scoreEndS": 11.36,
+        "minimumSampledClearanceMm": 97.78104167483009,
+        "firstTargetPublicationS": 8.200000000000001,
+        "allSlotPublications": 1
+      },
+      "oneTickRecheck": {
+        "qualified": true,
+        "outcome": "none",
+        "scoreEndS": 11.36,
+        "minimumSampledClearanceMm": 97.78104167483009,
+        "firstTargetPublicationS": 8.200000000000001,
+        "allSlotPublications": 1
+      },
+      "recheckedPublications": [],
+      "sameScoreAndSensorEvents": true
+    },
+    {
+      "scenario": "clock-beam-above-refined-released",
+      "group": "geometry",
+      "baseline": {
+        "qualified": false,
+        "outcome": "pillar_approach_timeout",
+        "scoreEndS": 32.0,
+        "minimumSampledClearanceMm": 94.5288984942476,
+        "firstTargetPublicationS": null,
+        "allSlotPublications": 0
+      },
+      "oneTickRecheck": {
+        "qualified": false,
+        "outcome": "pillar_approach_timeout",
+        "scoreEndS": 32.0,
+        "minimumSampledClearanceMm": 94.5288984942476,
+        "firstTargetPublicationS": null,
+        "allSlotPublications": 0
+      },
+      "recheckedPublications": [],
+      "sameScoreAndSensorEvents": true
+    },
+    {
+      "scenario": "counter-pose-gap-refined-released",
+      "group": "geometry",
+      "baseline": {
+        "qualified": true,
+        "outcome": "none",
+        "scoreEndS": 11.74,
+        "minimumSampledClearanceMm": 87.9803593696427,
+        "firstTargetPublicationS": 8.4,
+        "allSlotPublications": 1
+      },
+      "oneTickRecheck": {
+        "qualified": true,
+        "outcome": "none",
+        "scoreEndS": 11.74,
+        "minimumSampledClearanceMm": 87.9803593696427,
+        "firstTargetPublicationS": 8.4,
+        "allSlotPublications": 1
+      },
+      "recheckedPublications": [],
+      "sameScoreAndSensorEvents": true
+    },
+    {
+      "scenario": "blank-refined-released",
+      "group": "negative",
+      "baseline": {
+        "qualified": false,
+        "outcome": "pillar_approach_timeout",
+        "scoreEndS": 19.0,
+        "minimumSampledClearanceMm": 103.868934485074,
+        "firstTargetPublicationS": null,
+        "allSlotPublications": 0
+      },
+      "oneTickRecheck": {
+        "qualified": false,
+        "outcome": "pillar_approach_timeout",
+        "scoreEndS": 19.0,
+        "minimumSampledClearanceMm": 103.868934485074,
+        "firstTargetPublicationS": null,
+        "allSlotPublications": 0
+      },
+      "recheckedPublications": [],
+      "sameScoreAndSensorEvents": true
+    },
+    {
+      "scenario": "decoy-refined-released",
+      "group": "negative",
+      "baseline": {
+        "qualified": false,
+        "outcome": "pillar_approach_timeout",
+        "scoreEndS": 19.0,
+        "minimumSampledClearanceMm": 103.868934485074,
+        "firstTargetPublicationS": null,
+        "allSlotPublications": 0
+      },
+      "oneTickRecheck": {
+        "qualified": false,
+        "outcome": "pillar_approach_timeout",
+        "scoreEndS": 19.0,
+        "minimumSampledClearanceMm": 103.868934485074,
+        "firstTargetPublicationS": null,
+        "allSlotPublications": 0
+      },
+      "recheckedPublications": [],
+      "sameScoreAndSensorEvents": true
+    },
+    {
+      "scenario": "stale-refined-released",
+      "group": "negative",
+      "baseline": {
+        "qualified": false,
+        "outcome": "pillar_approach_timeout",
+        "scoreEndS": 19.0,
+        "minimumSampledClearanceMm": 103.868934485074,
+        "firstTargetPublicationS": null,
+        "allSlotPublications": 0
+      },
+      "oneTickRecheck": {
+        "qualified": false,
+        "outcome": "pillar_approach_timeout",
+        "scoreEndS": 19.0,
+        "minimumSampledClearanceMm": 103.868934485074,
+        "firstTargetPublicationS": null,
+        "allSlotPublications": 0
+      },
+      "recheckedPublications": [],
+      "sameScoreAndSensorEvents": true
+    }
+  ]
+}

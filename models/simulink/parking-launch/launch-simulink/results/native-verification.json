@@ -1,0 +1,104 @@
+{
+  "solverTickS": 0.0005,
+  "thresholdDuty": 0.13485999999999998,
+  "traceColumns": [
+    "time_s",
+    "first_arm_duty",
+    "second_arm_duty"
+  ],
+  "nativeChecks": [
+    {
+      "version": "v73",
+      "slot": 1,
+      "policyThresholdS": 1.434,
+      "analyticPolicyS": 1.4357101336661093,
+      "originalRampThresholdS": 0.49,
+      "analyticOriginalRampS": 0.48992916859225677,
+      "opticalMotionS": 0.59174259750579949
+    },
+    {
+      "version": "v73",
+      "slot": 2,
+      "policyThresholdS": 0.1235,
+      "analyticPolicyS": 0.12316078907634176,
+      "originalRampThresholdS": 0.12,
+      "analyticOriginalRampS": 0.11950981227262646,
+      "opticalMotionS": 0.18855521849582146
+    },
+    {
+      "version": "v73",
+      "slot": 3,
+      "policyThresholdS": 0.123,
+      "analyticPolicyS": 0.12290610507671328,
+      "originalRampThresholdS": 0.11950000000000001,
+      "analyticOriginalRampS": 0.11926267812211712,
+      "opticalMotionS": 0.2993297435086788
+    },
+    {
+      "version": "v73",
+      "slot": 4,
+      "policyThresholdS": 1.4345,
+      "analyticPolicyS": 1.4361738516670106,
+      "originalRampThresholdS": 0.4905,
+      "analyticOriginalRampS": 0.49044836653526946,
+      "opticalMotionS": 1.3524856365011146
+    },
+    {
+      "version": "v74",
+      "slot": 4,
+      "policyThresholdS": 1.432,
+      "analyticPolicyS": 1.4320925336666936,
+      "originalRampThresholdS": 0.486,
+      "analyticOriginalRampS": 0.48587875330820796,
+      "opticalMotionS": 1.4637936685012392
+    },
+    {
+      "version": "v74",
+      "slot": 5,
+      "policyThresholdS": 0.121,
+      "analyticPolicyS": 0.12053918007723508,
+      "originalRampThresholdS": 0.117,
+      "analyticOriginalRampS": 0.11696591821604273,
+      "opticalMotionS": 0.18617854349759
+    },
+    {
+      "version": "v74",
+      "slot": 6,
+      "policyThresholdS": 1.435,
+      "analyticPolicyS": 1.4354618766671796,
+      "originalRampThresholdS": 0.49,
+      "analyticOriginalRampS": 0.48965120974025556,
+      "opticalMotionS": 1.4745526705091834
+    },
+    {
+      "version": "v76",
+      "slot": 6,
+      "policyThresholdS": 1.436,
+      "analyticPolicyS": 1.4364903506663926,
+      "originalRampThresholdS": 0.491,
+      "analyticOriginalRampS": 0.49080273196668533,
+      "opticalMotionS": 1.6376065900039976
+    }
+  ],
+  "maxPolicyDifferenceMs": 1.7101336661093924,
+  "maxFrozenDifferenceMs": 0.49018772737353944,
+  "pair2": {
+    "baselineSlot": 4,
+    "preloadSlot": 3,
+    "nativeBaselineS": 1.4345,
+    "nativePreloadS": 0.123,
+    "opticalBaselineS": 1.3524856365011146,
+    "opticalPreloadS": 0.2993297435086788
+  },
+  "loggedModeDiagnostic": {
+    "version": "v73",
+    "slot": 1,
+    "loggedSwitchS": 0.30319907299963234,
+    "loggedSwitchDuty": 0.0740062786800263,
+    "assumedRegulationSlew": 0.3,
+    "openLoopThresholdS": 1.434,
+    "loggedModeThresholdS": 0.53,
+    "actualRequestedThresholdS": 0.51640096299979632,
+    "opticalMotionS": 0.59174259750579949
+  }
+}

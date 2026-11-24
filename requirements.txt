@@ -1,6 +1,6 @@
 # Python dependency inventory for the current production runner and test tools.
 # ROS 2 and libcamera must be supplied by the robot's Linux installation.
-# Export exact versions from the validated robot environment before deployment.
+# These entries are unpinned. See docs/setup.md for the prepared Pi configuration.
 numpy
 opencv-python
 gpiozero

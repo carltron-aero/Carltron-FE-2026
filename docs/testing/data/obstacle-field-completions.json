@@ -1,0 +1,404 @@
+{
+  "route_development": {
+    "configuration": "Car on the field, with six sign positions and the parking boundaries represented in software. Clockwise runs using the current motor across controller iterations.",
+    "clock": "Pi monotonic seconds. Each lap event is the first drive_debug sample carrying the corresponding race gate count. The parked timestamp comes from the controller completion record.",
+    "selection": "The clockwise six-sign development logs in this export that contain three logged lap counts and a controller-confirmed park. These are recorded completions.",
+    "runs": [
+      {
+        "run": "4a1b6",
+        "lap_gate_times_s": [
+          7979.806564651,
+          7989.346283986,
+          7999.876340351
+        ],
+        "parked_time_s": 8013.059474701,
+        "parking_state": "parked",
+        "lane_stop_event_s": 8000.799274913,
+        "speed_ceiling_mps": 0.7,
+        "source_sha256": {
+          "drive_debug.csv": "ab6f31e40ea9509a23d750c704b11599dea995aaeed8243c26a67bd498c20158",
+          "completion.json": "a8bb84bc678fd0907a81f8b2060a6acf2d3ea9a893be510eb0629761db4dceec",
+          "settings.json": "36f8282ac723ab406c22155c1c01cb11195d3311a2294c0d7b7dd83186979b2b"
+        }
+      },
+      {
+        "run": "8d3c1",
+        "lap_gate_times_s": [
+          8471.273305367,
+          8478.653120669,
+          8486.302646529
+        ],
+        "parked_time_s": 8494.274830951,
+        "parking_state": "parked",
+        "lane_stop_event_s": 8487.203678685,
+        "speed_ceiling_mps": 0.9,
+        "source_sha256": {
+          "drive_debug.csv": "f42c2f7493e5964ddcc3a1e1e277d9c87f8e5dea6a976063aa1beeec9cf149cb",
+          "completion.json": "be0da2dd3a3e752223c964fe7f3aa46993c1c935184a0f7988c4716d70454bec",
+          "settings.json": "5a769c60dacf622f11b209eeab7997c6e42aefa3f43293c77de5fd0ae701ac3d"
+        }
+      },
+      {
+        "run": "4e872",
+        "lap_gate_times_s": [
+          9180.771167909,
+          9188.060718305,
+          9195.62054039
+        ],
+        "parked_time_s": 9218.875532656,
+        "parking_state": "parked",
+        "lane_stop_event_s": 9196.485513361,
+        "speed_ceiling_mps": 1.1,
+        "source_sha256": {
+          "drive_debug.csv": "a313f3a484625425c3af948a89754b843abce61a1dceb68258121c0cab86b833",
+          "completion.json": "1feaa4356fdafdcebf7febbdec287c16ac6d61fe231673473c6895dbbd1f92cd",
+          "settings.json": "fe36b20ea2e3cd8bfc16f28eb77e6c8e695b395c180907d8caeb338a22b1e384"
+        }
+      },
+      {
+        "run": "07ec5",
+        "lap_gate_times_s": [
+          320.837790428,
+          327.13776257,
+          333.797620968
+        ],
+        "parked_time_s": 343.95616667,
+        "parking_state": "parked",
+        "lane_stop_event_s": 334.791149431,
+        "speed_ceiling_mps": 1.3,
+        "source_sha256": {
+          "drive_debug.csv": "ca880d4a77f4de7834eafc5581482f1c49006cfca4405caeeee4cd274cf5713d",
+          "completion.json": "b0852908962422d5e0989d362c3c72aafc82cfb3716998fd357afa0bf77bc47b",
+          "settings.json": "48bf37b7a7b31650d613341a4edabce8ba4e569a5cad8a7b7d164c1d245e87bf"
+        }
+      },
+      {
+        "run": "41096",
+        "lap_gate_times_s": [
+          812.132196774,
+          818.152167801,
+          824.451811216
+        ],
+        "parked_time_s": 831.596038672,
+        "parking_state": "parked",
+        "lane_stop_event_s": 825.473741684,
+        "speed_ceiling_mps": 1.3,
+        "source_sha256": {
+          "drive_debug.csv": "be4f111e354fa4a2dd20b62fa828ba163837cd192518a30c678e922d56c76537",
+          "completion.json": "8b99a96d00e19a441c955dda30c62b3d82c5e5454701c08620c18dada13079af",
+          "settings.json": "48bf37b7a7b31650d613341a4edabce8ba4e569a5cad8a7b7d164c1d245e87bf"
+        }
+      },
+      {
+        "run": "e022c",
+        "lap_gate_times_s": [
+          1534.957557401,
+          1540.897887798,
+          1548.727243441
+        ],
+        "parked_time_s": 1556.26362131,
+        "parking_state": "parked",
+        "lane_stop_event_s": 1549.729393797,
+        "speed_ceiling_mps": 1.5,
+        "source_sha256": {
+          "drive_debug.csv": "b749efc7092952ea45d02b4b77225e126a352afd731876b02b48e401d3541c93",
+          "completion.json": "7980fcea7c3c8778d9e149676e2b86978ae908181b0a45e31b9d472ed0c0e80e",
+          "settings.json": "45d30140e642cf19c5cc8c486ec3361dc6f18933f626bebcbb34cc7aa60a7cc8"
+        }
+      },
+      {
+        "run": "f42a1",
+        "lap_gate_times_s": [
+          2026.988289453,
+          2032.298299307,
+          2038.687980418
+        ],
+        "parked_time_s": 2046.277644964,
+        "parking_state": "parked",
+        "lane_stop_event_s": 2039.94076896,
+        "speed_ceiling_mps": 1.4,
+        "source_sha256": {
+          "drive_debug.csv": "53a171f2102d12c5b53efa20aff6ce09f5c3dbddcbcfcdb15fd869e53beb5924",
+          "completion.json": "0ab789f4c831f6f53bef52f9b547901ecb9bd669eedff55c7fcd63cb0c70b00c",
+          "settings.json": "9cf7175d83eb3f1c901e5fea2c4f2d3d0aaa647a405f5f215fc7ef3a22bb0952"
+        }
+      },
+      {
+        "run": "439c6",
+        "lap_gate_times_s": [
+          2575.307391089,
+          2582.137936508,
+          2588.697723031
+        ],
+        "parked_time_s": 2596.026068303,
+        "parking_state": "parked",
+        "lane_stop_event_s": 2589.815620397,
+        "speed_ceiling_mps": 1.5,
+        "source_sha256": {
+          "drive_debug.csv": "9ad7562c9fe4815c3fab56c25ed121beb8440eeea03a571224e98167cd476ef5",
+          "completion.json": "3dc6933e24991463bb9957614fde51e3fc6207bd9f862bfa2aff703626491668",
+          "settings.json": "45d30140e642cf19c5cc8c486ec3361dc6f18933f626bebcbb34cc7aa60a7cc8"
+        }
+      },
+      {
+        "run": "5f818",
+        "lap_gate_times_s": [
+          3282.290450382,
+          3287.600769319,
+          3294.189166891
+        ],
+        "parked_time_s": 3304.424677418,
+        "parking_state": "parked",
+        "lane_stop_event_s": 3295.380361775,
+        "speed_ceiling_mps": 1.4,
+        "source_sha256": {
+          "drive_debug.csv": "cd78794fb6c3f1b9c08842ead118ce8b0e90a49bf0f7e811c96d8c59f051f6a1",
+          "completion.json": "cc80afc558d8d423eb806a75ad8b1e66f865132dcf04e961a763d32c9d822efd",
+          "settings.json": "9cf7175d83eb3f1c901e5fea2c4f2d3d0aaa647a405f5f215fc7ef3a22bb0952"
+        }
+      },
+      {
+        "run": "1d972",
+        "lap_gate_times_s": [
+          3635.188347451,
+          3641.036595516,
+          3646.976609378
+        ],
+        "parked_time_s": 3655.07656518,
+        "parking_state": "parked",
+        "lane_stop_event_s": 3648.143563756,
+        "speed_ceiling_mps": 1.4,
+        "source_sha256": {
+          "drive_debug.csv": "bcc06b4b1514003065f79b22cbb2f22b18211eb964486a16db6fd03986bc094c",
+          "completion.json": "a94bcd2471d6ee8ad142a7d8cc05670902593f8a0a58f7486b5af2dfb6842318",
+          "settings.json": "9cf7175d83eb3f1c901e5fea2c4f2d3d0aaa647a405f5f215fc7ef3a22bb0952"
+        }
+      },
+      {
+        "run": "81dda",
+        "lap_gate_times_s": [
+          4273.543036891,
+          4278.942962924,
+          4284.612766071
+        ],
+        "parked_time_s": 4292.458123015,
+        "parking_state": "parked",
+        "lane_stop_event_s": 4285.814908585,
+        "speed_ceiling_mps": 1.4,
+        "source_sha256": {
+          "drive_debug.csv": "7a904bc4f88ddc622797f3ae79f0d8d9c8f8bbb87713f7d8e7596fab7dc86a7c",
+          "completion.json": "29f15427dd8fafffb9a7ccb773b5fd0c11f01c4f950c2e3140c161bb3b2094e4",
+          "settings.json": "9cf7175d83eb3f1c901e5fea2c4f2d3d0aaa647a405f5f215fc7ef3a22bb0952"
+        }
+      },
+      {
+        "run": "e857c",
+        "lap_gate_times_s": [
+          4315.620466489,
+          4321.020656252,
+          4326.691671848
+        ],
+        "parked_time_s": 4334.771783647,
+        "parking_state": "parked",
+        "lane_stop_event_s": 4327.880733823,
+        "speed_ceiling_mps": 1.4,
+        "source_sha256": {
+          "drive_debug.csv": "4b8a98a2393d8f6c950ddd34391b870eebf69049c91c4b84c04149fb752a1647",
+          "completion.json": "c227f514044b543393aa2946db8fb9bc0c5b7eab8fc7474593e075cbe594c62e",
+          "settings.json": "9cf7175d83eb3f1c901e5fea2c4f2d3d0aaa647a405f5f215fc7ef3a22bb0952"
+        }
+      },
+      {
+        "run": "201db",
+        "lap_gate_times_s": [
+          5733.321990949,
+          5738.722109643,
+          5744.39176703
+        ],
+        "parked_time_s": 5752.547106342,
+        "parking_state": "parked",
+        "lane_stop_event_s": 5745.417358109,
+        "speed_ceiling_mps": 1.4,
+        "source_sha256": {
+          "drive_debug.csv": "74a7f3b610d70b3a354c59bca0170ee6d00d8ee3386d9c03b88ef16b9d5ec103",
+          "completion.json": "930801a16c4beaba1f343659ce26da8b57d273648fbc67b2b5f9f70b347fab3c",
+          "settings.json": "9cf7175d83eb3f1c901e5fea2c4f2d3d0aaa647a405f5f215fc7ef3a22bb0952"
+        }
+      },
+      {
+        "run": "977af",
+        "lap_gate_times_s": [
+          6597.853669964,
+          6603.342790203,
+          6609.012565058
+        ],
+        "parked_time_s": 6617.651857039,
+        "parking_state": "parked",
+        "lane_stop_event_s": 6610.028841251,
+        "speed_ceiling_mps": 1.4,
+        "source_sha256": {
+          "drive_debug.csv": "4bc47576b464a151aea87ef2e71b3b3e66b2db99574c3ab55414b81e4d69e4e6",
+          "completion.json": "f144123c320d590d84f91f02db8c12df2eb7e7034d6a7b9dfd7f98055d12f7fc",
+          "settings.json": "9cf7175d83eb3f1c901e5fea2c4f2d3d0aaa647a405f5f215fc7ef3a22bb0952"
+        }
+      },
+      {
+        "run": "7f7f1",
+        "lap_gate_times_s": [
+          8746.786985289,
+          8752.866789851,
+          8758.716847629
+        ],
+        "parked_time_s": 8774.369337995,
+        "parking_state": "parked",
+        "lane_stop_event_s": 8759.658246439,
+        "speed_ceiling_mps": 1.4,
+        "source_sha256": {
+          "drive_debug.csv": "8ddfad4db12571b695828735c7ea6248217d64c5f3f4bf0497b48dddb1fd480e",
+          "completion.json": "44a8fd38ce510b3f62e49ec7a721d786766609efa422013334d2cb450be6eee4",
+          "settings.json": "680ad97ddd4b673338fabd8d01beba9d55c074857a8be27314421e612746634a"
+        }
+      },
+      {
+        "run": "6a978",
+        "lap_gate_times_s": [
+          233.671324988,
+          239.071563263,
+          244.830233157
+        ],
+        "parked_time_s": 251.742440222,
+        "parking_state": "parked",
+        "lane_stop_event_s": 246.067635048,
+        "speed_ceiling_mps": 1.4,
+        "source_sha256": {
+          "drive_debug.csv": "049268fc27d38076490a6c0a961c7d884ebfd36fc3ce82556da26455f239d3e7",
+          "completion.json": "30ab10d3c7bd98a934da885412b07a8df6ebc2057dd6352d8ac6ab6459d426fb",
+          "settings.json": "680ad97ddd4b673338fabd8d01beba9d55c074857a8be27314421e612746634a"
+        }
+      },
+      {
+        "run": "299a8",
+        "lap_gate_times_s": [
+          1457.789726001,
+          1463.189997086,
+          1468.860716663
+        ],
+        "parked_time_s": 1478.300200411,
+        "parking_state": "parked",
+        "lane_stop_event_s": 1470.1279288,
+        "speed_ceiling_mps": 1.4,
+        "source_sha256": {
+          "drive_debug.csv": "2f66d418a2c76971a543028d842dc222beb1e9780e046242ff89204f2fc64f1a",
+          "completion.json": "d810d48d3b7cb73cb721eca0dbee558361b64410daad277a5aefaadc29661aa2",
+          "settings.json": "9052275eff94c9eaf3c1946c4a74a580806a9ece4e15709998bb1760e84c20d2"
+        }
+      },
+      {
+        "run": "91c4c",
+        "lap_gate_times_s": [
+          2319.908137731,
+          2324.946945114,
+          2330.97677156
+        ],
+        "parked_time_s": 2338.673531495,
+        "parking_state": "parked",
+        "lane_stop_event_s": 2332.524571129,
+        "speed_ceiling_mps": 1.4,
+        "source_sha256": {
+          "drive_debug.csv": "b3c122ac9dcddcfc6a7da7eadac14469e13f90df7e3c7b6648329cf017eae711",
+          "completion.json": "6bb85391f41aefc51c20e866bb4d9be7aa0adbaf8d33e031fb400280de32c7a7",
+          "settings.json": "d15ada0af795238de7619bb06757c2d91a1bc81d84e727e94f6091e51d691adc"
+        }
+      },
+      {
+        "run": "e9e52",
+        "lap_gate_times_s": [
+          3853.014778492,
+          3858.68463497,
+          3864.443609204
+        ],
+        "parked_time_s": 3872.248562296,
+        "parking_state": "parked",
+        "lane_stop_event_s": 3866.022655143,
+        "speed_ceiling_mps": 1.4,
+        "source_sha256": {
+          "drive_debug.csv": "865e61f3928870d53664e0a6099192883c26f0022e98e58a741760b6a348d603",
+          "completion.json": "4f2d5bc839a7a61147d20143fbf0980cad9b539c083b6fcebf921d49ebaab6dc",
+          "settings.json": "649245a72576ccd8bb347b4c5a9ec7b6fad92b1d753c1f0b7122f6b300b5ed7f"
+        }
+      },
+      {
+        "run": "c49c3",
+        "lap_gate_times_s": [
+          5345.974349562,
+          5351.374317196,
+          5357.0441356
+        ],
+        "parked_time_s": 5364.842567114,
+        "parking_state": "parked",
+        "lane_stop_event_s": 5358.214918626,
+        "speed_ceiling_mps": 1.4,
+        "source_sha256": {
+          "drive_debug.csv": "2e00cc97e9531bfb4fe60ecacc74a9610ff3b1328afbd322e70516f20552344e",
+          "completion.json": "9a1c421c542ad87255dce71bd711ff118d2bea1c2c08a27cf5c6fea99598347a",
+          "settings.json": "649245a72576ccd8bb347b4c5a9ec7b6fad92b1d753c1f0b7122f6b300b5ed7f"
+        }
+      }
+    ]
+  },
+  "physical_sign_rehearsals": {
+    "configuration": "Right-wall course with six physical signs and a supplied start and sign map. The per-run divider field identifies whether the bay dividers were installed.",
+    "clock": "Seconds since the first authorised drive command.",
+    "runs": [
+      {
+        "run": "7f0ec",
+        "physical_dividers": false,
+        "lap_gate_times_s": [
+          17.23121797499971,
+          24.341701630999523,
+          31.91083251300006
+        ],
+        "parked_time_s": 40.45346296899879,
+        "parking_state": "parked",
+        "lane_stop_event_s": 33.08087247500043,
+        "source_sha256": {
+          "run-analysis.json": "460ca9e30e65212fa942a18a0c4f9c4213f8d7d79f8fa86d48ce7acd5aa72b24"
+        }
+      },
+      {
+        "run": "5d22a",
+        "physical_dividers": false,
+        "lap_gate_times_s": [
+          15.501141821000033,
+          22.431566190000012,
+          29.540634701000045
+        ],
+        "parked_time_s": 36.616618180000046,
+        "parking_state": "parked",
+        "lane_stop_event_s": 30.681331287000035,
+        "source_sha256": {
+          "run-analysis.json": "2f205a8475dac0ba1043159f97adba2f5a8f85d380b58dfc03f5072bd53cd632"
+        }
+      },
+      {
+        "run": "1ae09",
+        "physical_dividers": true,
+        "lap_gate_times_s": [
+          19.25106859199991,
+          26.271283447000087,
+          33.380485706999934
+        ],
+        "parked_time_s": 40.44553500400002,
+        "parking_state": "parked",
+        "lane_stop_event_s": 34.68809654300003,
+        "source_sha256": {
+          "completion.json": "190f2f39455db0cd133969a171b42086770336fe5b88a2b6fc674b8978d99195",
+          "settings.json": "55df9e2739f1b659759266c4622bf3fa06be8900546e7571a65b0252c94df685",
+          "drive_debug.csv": "c84f96359289f5edf26477a3709d74592a3f7da0dedc8fda9fb31ac9d13a4dc6",
+          "drive_debug_commands.csv": "8c229e9c0f9ae58a552fc136786774f47554cfe2b09fe41463a79e1c84f1c644",
+          "run_manifest.json": "6b3572ef221d50889ec996a3c3a4af42214c07d4b2163a226deced35208df434"
+        }
+      }
+    ]
+  }
+}

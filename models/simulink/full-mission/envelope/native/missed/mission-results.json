@@ -1,0 +1,151 @@
+[
+  {
+    "verified": false,
+    "parked": false,
+    "witness": {},
+    "error": "AssertionError: (Position(x=1.0339857300502784, y=-0.20702145318296744, yaw=1.6408044581804377), {'idle'}, {'state': 'done', 'direction': 'COUNTER', 'decision': 'PARK_COUNTER', 'start_mode': 'forward_first', 'retry_count': 1, 'started_t': 100.50000000000026, 'state_t': 102.97000000000152, 'start_h': 0.0, 'heading_progress_deg': 57.46912151436857, 'exit_heading_reached': True, 'reverse_start_x': 0.28172260225744983, 'reverse_start_y': -1.3759505248387502, 'reverse_start_h': 16.581360706901325, 'reverse_target_m': 0.04, 'reverse_progress_m': 0.037423173191321255, 'reverse_last_progress_m': 0.037423173191321255, 'reverse_last_progress_t': 102.29000000000117, 'reverse_steering_mode': 'opposite', 'reverse_commit_s': 3.0, 'reverse_commit_until_t': 104.81000000000093, 'reverse_commit_remaining_s': 2.5199999999997544, 'reverse_entry_rear_clearance_m': 0.07635158225278743, 'reverse_first_initialized': False, 'reverse_first_active': False, 'reverse_first_target_m': 0.0, 'reverse_first_progress_m': 0.0, 'reverse_first_stop_reason': '', 'reverse_arm_last_count': None, 'reverse_arm_last_change_t': 100.81000000000041, 'reverse_arm_stable_s': 0.0, 'reverse_arm_speed_mps': 999.0, 'reverse_arm_ready': False, 'anchor_phase': 'reverse_settle', 'anchor_cause': 'front_emergency', 'anchor_arm_timed_out': True, 'reverse_direct_duty': -0.58, 'reverse_commit_active': False, 'reverse_stop_reason': 'rear_wall_guard', 'clearance_m': 0.07924935429490383, 'rear_clearance_m': 0.08356890454489405, 'reverse_room_m': 0.051568904544894045, 'reverse_stop_clearance_m': 0.032, 'reason': 'exit_heading_reached', 'passive_color_confirmation': {'enabled': True, 'active': False, 'reason': 'unpark_inactive', 'state': 'done', 'state_age_s': 107.01999999993824, 'stationary': True, 'stationary_speed_mps': 0.0, 'stationary_yaw_rate_dps': 0.0, 'candidate_count': 0, 'last_slot': '', 'last_measurement_id': '', 'last_sample_label': '', 'last_skip_reason': '', 'committed_slot': '', 'committed_color': '', 'committed_confidence': 0.0, 'sample_count': 0, 'red_count': 0, 'green_count': 0, 'other_count': 0, 'measurement_events_available': 0, 'measurement_events_added': 0, 'measurement_events_duplicate': 0, 'measurement_events_not_real': 0, 'measurement_events_stale': 0, 'measurement_events_before_window': 0, 'measurement_events_outside_stationary': 0, 'measurement_events_missing_id': 0, 'stationary_window_start_t': 0.0, 'stationary_epoch_count': 0, 'stationary_epoch_active': False, 'stationary_epoch_last_start_t': 0.0, 'stationary_epoch_last_end_t': 0.0, 'stationary_epoch_grace_active': False}, 'forward_direct_duty': 0.58, 'precision_reverse': False, 'forward_direct_age_s': 0.520000000000266, 'anchor_rebrake_count': 17, 'anchor_release_age_s': 0.0, 'anchor_release_brake_level': 0.0, 'anchor_brake_order': 'forward_first', 'anchor_otos_speed_mps': 0.0, 'anchor_release_started_t': 101.79000000000092, 'forward_direct_started_t': 102.44000000000125}, 'close_color_recovery_safety_suppressed')",
+    "config": {
+      "id": "raw32-miss2",
+      "direction": "COUNTER",
+      "slot": "right_60_50",
+      "color": "GREEN",
+      "speed": 0.7,
+      "silence": [
+        0,
+        0
+      ],
+      "dynamics": [
+        3,
+        2.4,
+        1,
+        0.01,
+        0.109576,
+        0.107861
+      ],
+      "guard": [
+        1,
+        0.1968,
+        0.035355339059327383,
+        0.01,
+        0.25,
+        2.1
+      ],
+      "visibilityM": 0.28,
+      "cameraLagS": 0.24,
+      "rawRangeM": 0.32,
+      "missFirstRawFrames": 2
+    },
+    "harness_sha256": "4ec602babf1ef930c5cb7277703fa125069ff307a7fe6e603a378243e0fde66c",
+    "firstDetectionS": 7.6000000000038881,
+    "firstClassificationS": 7.7500000000039648,
+    "firstCommitS": 8.3500000000042718,
+    "firstRawReturnS": 7.5000000000038369,
+    "elapsedS": 109.99999999993976,
+    "expiredTicks": 0,
+    "cappedTicks": 10,
+    "resumedAfterExpiry": false
+  },
+  {
+    "verified": true,
+    "parked": true,
+    "witness": {
+      "passing_offsets_m": [
+        -0.1847176389626739,
+        -0.13287153029789012,
+        -0.13447376945864109
+      ],
+      "min_sign_clearance_m": 0.018803306981411923,
+      "min_wall_clearance_near_sign_m": 0.084406046275916524,
+      "closest_by_pass": {
+        "x1": {
+          "distance_m": 0.058102888521519264,
+          "t": 12.21,
+          "x": 0.77957332639105215,
+          "y": -0.10118976138571929,
+          "yaw_deg": 129.27023284189772,
+          "speed_mps": 0.38,
+          "steering": 0.29013520120652209,
+          "lookahead_m": 0.2664,
+          "waypoint": "right_gate_1_inner_tight"
+        },
+        "x2": {
+          "distance_m": 0.018803306981411923,
+          "t": 31.33,
+          "x": 0.80574531950946349,
+          "y": -0.070480502505515352,
+          "yaw_deg": 121.30086374773732,
+          "speed_mps": 0.7,
+          "steering": 0.16168538457189563,
+          "lookahead_m": 0.356,
+          "waypoint": "right_gate_1_inner_tight"
+        },
+        "x3": {
+          "distance_m": 0.0204338445872794,
+          "t": 41.44,
+          "x": 0.80264481735098425,
+          "y": -0.068517937849833163,
+          "yaw_deg": 120.95945791559302,
+          "speed_mps": 0.7,
+          "steering": 0.16309101371977619,
+          "lookahead_m": 0.356,
+          "waypoint": "right_gate_1_inner_tight"
+        }
+      },
+      "recovery": [
+        [
+          "close_color_recovery",
+          false,
+          true
+        ],
+        [
+          "close_color_recovery_done",
+          true,
+          false
+        ]
+      ],
+      "parked": true,
+      "pose_before_offset": []
+    },
+    "error": [],
+    "config": {
+      "id": "raw36-miss2",
+      "direction": "COUNTER",
+      "slot": "right_60_50",
+      "color": "GREEN",
+      "speed": 0.7,
+      "silence": [
+        0,
+        0
+      ],
+      "dynamics": [
+        3,
+        2.4,
+        1,
+        0.01,
+        0.109576,
+        0.107861
+      ],
+      "guard": [
+        1,
+        0.1968,
+        0.035355339059327383,
+        0.01,
+        0.25,
+        2.1
+      ],
+      "visibilityM": 0.28,
+      "cameraLagS": 0.24,
+      "rawRangeM": 0.36,
+      "missFirstRawFrames": 2
+    },
+    "harness_sha256": "4ec602babf1ef930c5cb7277703fa125069ff307a7fe6e603a378243e0fde66c",
+    "firstDetectionS": 7.850000000004016,
+    "firstClassificationS": 8.0000000000040927,
+    "firstCommitS": 8.6000000000044,
+    "firstRawReturnS": 7.35000000000376,
+    "elapsedS": 54.299999999990412,
+    "expiredTicks": 0,
+    "cappedTicks": 50,
+    "resumedAfterExpiry": false
+  }
+]

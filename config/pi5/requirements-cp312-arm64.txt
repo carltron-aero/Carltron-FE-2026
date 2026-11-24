@@ -1,0 +1,6 @@
+# AArch64 wheels for the recorded Pi's Python 3.12 virtual environment.
+# NumPy, OpenCV, GPIO Zero and ROS come from Ubuntu/ROS packages.
+gpiod==2.4.2 --hash=sha256:452defdf75edf175a5f85d42a4186e3ad16b8d99aeac1843d1da939ec4643d0f
+sparkfun-qwiic-otos==2.0.0 --hash=sha256:0bd52733afd0060248622b8950c65a863eac65b54b41f5c3925ce0bbc99df4d6
+sparkfun-qwiic-i2c==2.0.0 --hash=sha256:75a8f0353fbd3208780f9c0a71cc87d050c7853538d0a7198121b318c0d2ecd5
+smbus2==0.6.1 --hash=sha256:650feeb27ca0ed58b07db4c10201c2a662c41305b7bf6e5fab9d888056f48180

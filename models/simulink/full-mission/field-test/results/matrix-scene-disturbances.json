@@ -1,0 +1,336 @@
+{
+  "localisation_region": "Right straight, |Y|<0.65 m, X>0.65 m, heading 90\u00b0 \u00b125\u00b0, speed>0.05 m/s",
+  "provenance": "Known simulated chassis pose versus scheduled estimator output",
+  "cases": [
+    {
+      "id": "scene_reference",
+      "recipe": {
+        "profile": {
+          "seed": 261123
+        },
+        "lidarOnsetS": 0,
+        "cameraOnsetS": 0
+      },
+      "simulated_body_crossings": 12,
+      "expected_crossings": 12,
+      "parked": true,
+      "target_clearance_mm": 106.34,
+      "geometry_success": true,
+      "simulated_contact": null,
+      "controller_fixture_verified": true,
+      "first_commitment_s": 7.2000000000036835,
+      "right_straight_pose_samples": 777,
+      "right_straight_median_x_error_mm": -0.02,
+      "right_straight_error_p95_mm": 0.87,
+      "replay_pillar_hits": 12,
+      "replay_max_injected_beams": 90,
+      "replay_decision": {
+        "time_s": 7.5052,
+        "label": "RED",
+        "vote_ids": [
+          "512",
+          "514",
+          "516",
+          "518",
+          "520",
+          "522",
+          "524",
+          "526",
+          "528",
+          "530"
+        ],
+        "lane": "outer_tight",
+        "lane_m": 0.2,
+        "passing_side": "right_outer",
+        "signed_nominal_lane_gap_m": 0.1999999999999999
+      },
+      "simulated_modified_scans": 0,
+      "simulated_shifted_wall_scans": 0
+    },
+    {
+      "id": "ambient_shadow",
+      "recipe": {
+        "profile": {
+          "ambient_gain": 0.43,
+          "seed": 261123
+        },
+        "lidarOnsetS": 0,
+        "cameraOnsetS": 0
+      },
+      "simulated_body_crossings": 12,
+      "expected_crossings": 12,
+      "parked": true,
+      "target_clearance_mm": 106.34,
+      "geometry_success": true,
+      "simulated_contact": null,
+      "controller_fixture_verified": true,
+      "first_commitment_s": 7.2000000000036835,
+      "right_straight_pose_samples": 777,
+      "right_straight_median_x_error_mm": -0.02,
+      "right_straight_error_p95_mm": 0.87,
+      "replay_pillar_hits": 12,
+      "replay_max_injected_beams": 90,
+      "replay_decision": {
+        "time_s": 7.5052,
+        "label": "RED",
+        "vote_ids": [
+          "512",
+          "514",
+          "516",
+          "518",
+          "520",
+          "522",
+          "524",
+          "526",
+          "528",
+          "530"
+        ],
+        "lane": "outer_tight",
+        "lane_m": 0.2,
+        "passing_side": "right_outer",
+        "signed_nominal_lane_gap_m": 0.1999999999999999
+      },
+      "simulated_modified_scans": 0,
+      "simulated_shifted_wall_scans": 0
+    },
+    {
+      "id": "moved_pillar",
+      "recipe": {
+        "profile": {
+          "offset_x_m": -0.035,
+          "offset_y_m": 0.045,
+          "seed": 261123
+        },
+        "lidarOnsetS": 0,
+        "cameraOnsetS": 0
+      },
+      "simulated_body_crossings": 12,
+      "expected_crossings": 12,
+      "parked": true,
+      "target_clearance_mm": 141.86,
+      "geometry_success": true,
+      "simulated_contact": null,
+      "controller_fixture_verified": true,
+      "first_commitment_s": 7.250000000003709,
+      "right_straight_pose_samples": 777,
+      "right_straight_median_x_error_mm": -0.03,
+      "right_straight_error_p95_mm": 0.93,
+      "replay_pillar_hits": 12,
+      "replay_max_injected_beams": 75,
+      "replay_decision": {
+        "time_s": 7.5052,
+        "label": "RED",
+        "vote_ids": [
+          "512",
+          "514",
+          "516",
+          "518",
+          "520",
+          "522",
+          "524",
+          "526",
+          "528",
+          "530"
+        ],
+        "lane": "outer_tight",
+        "lane_m": 0.2,
+        "passing_side": "right_outer",
+        "signed_nominal_lane_gap_m": 0.1999999999999999
+      },
+      "simulated_modified_scans": 0,
+      "simulated_shifted_wall_scans": 0
+    },
+    {
+      "id": "small_pillar",
+      "recipe": {
+        "profile": {
+          "width_m": 0.028,
+          "depth_m": 0.034,
+          "height_m": 0.055,
+          "seed": 261123
+        },
+        "lidarOnsetS": 0,
+        "cameraOnsetS": 0
+      },
+      "simulated_body_crossings": 0,
+      "expected_crossings": 12,
+      "parked": false,
+      "target_clearance_mm": 168.73,
+      "geometry_success": false,
+      "simulated_contact": null,
+      "controller_fixture_verified": false,
+      "first_commitment_s": null,
+      "right_straight_pose_samples": 121,
+      "right_straight_median_x_error_mm": 0.05,
+      "right_straight_error_p95_mm": 0.66,
+      "replay_pillar_hits": 12,
+      "replay_max_injected_beams": 49,
+      "replay_decision": null,
+      "simulated_modified_scans": 0,
+      "simulated_shifted_wall_scans": 0
+    },
+    {
+      "id": "intermittent",
+      "recipe": {
+        "profile": {
+          "return_period_scans": 6,
+          "active_scans": 2,
+          "range_noise_m": 0.004,
+          "seed": 261123
+        },
+        "lidarOnsetS": 0,
+        "cameraOnsetS": 0
+      },
+      "simulated_body_crossings": 12,
+      "expected_crossings": 12,
+      "parked": true,
+      "target_clearance_mm": 10.78,
+      "geometry_success": true,
+      "simulated_contact": null,
+      "controller_fixture_verified": false,
+      "first_commitment_s": null,
+      "right_straight_pose_samples": 792,
+      "right_straight_median_x_error_mm": -0.0,
+      "right_straight_error_p95_mm": 0.86,
+      "replay_pillar_hits": 4,
+      "replay_max_injected_beams": 46,
+      "replay_decision": null,
+      "simulated_modified_scans": 0,
+      "simulated_shifted_wall_scans": 0
+    },
+    {
+      "id": "wall_inward",
+      "recipe": {
+        "profile": {
+          "seed": 261123
+        },
+        "lidarOnsetS": 0,
+        "cameraOnsetS": 0,
+        "lidarFault": {
+          "right_wall_delta_m": -0.035
+        }
+      },
+      "simulated_body_crossings": 12,
+      "expected_crossings": 12,
+      "parked": true,
+      "target_clearance_mm": 83.44,
+      "geometry_success": true,
+      "simulated_contact": null,
+      "controller_fixture_verified": true,
+      "first_commitment_s": 7.2000000000036835,
+      "right_straight_pose_samples": 775,
+      "right_straight_median_x_error_mm": 23.41,
+      "right_straight_error_p95_mm": 24.14,
+      "replay_pillar_hits": 12,
+      "replay_max_injected_beams": 90,
+      "replay_decision": {
+        "time_s": 7.5052,
+        "label": "RED",
+        "vote_ids": [
+          "512",
+          "514",
+          "516",
+          "518",
+          "520",
+          "522",
+          "524",
+          "526",
+          "528",
+          "530"
+        ],
+        "lane": "outer_tight",
+        "lane_m": 0.2,
+        "passing_side": "right_outer",
+        "signed_nominal_lane_gap_m": 0.1999999999999999
+      },
+      "simulated_modified_scans": 699,
+      "simulated_shifted_wall_scans": 699
+    },
+    {
+      "id": "range_ripple",
+      "recipe": {
+        "profile": {
+          "seed": 261123
+        },
+        "lidarOnsetS": 0,
+        "cameraOnsetS": 0,
+        "lidarFault": {
+          "range_ripple_m": 0.022
+        }
+      },
+      "simulated_body_crossings": 12,
+      "expected_crossings": 12,
+      "parked": false,
+      "target_clearance_mm": 103.87,
+      "geometry_success": false,
+      "simulated_contact": null,
+      "controller_fixture_verified": false,
+      "first_commitment_s": 7.450000000003811,
+      "right_straight_pose_samples": 775,
+      "right_straight_median_x_error_mm": -0.85,
+      "right_straight_error_p95_mm": 10.02,
+      "replay_pillar_hits": 12,
+      "replay_max_injected_beams": 90,
+      "replay_decision": {
+        "time_s": 7.5052,
+        "label": "RED",
+        "vote_ids": [
+          "512",
+          "514",
+          "516",
+          "518",
+          "520",
+          "522",
+          "524",
+          "526",
+          "528",
+          "530"
+        ],
+        "lane": "outer_tight",
+        "lane_m": 0.2,
+        "passing_side": "right_outer",
+        "signed_nominal_lane_gap_m": 0.1999999999999999
+      },
+      "simulated_modified_scans": 1572,
+      "simulated_shifted_wall_scans": 0
+    },
+    {
+      "id": "combined",
+      "recipe": {
+        "profile": {
+          "ambient_gain": 0.5,
+          "width_m": 0.031,
+          "depth_m": 0.035,
+          "height_m": 0.065,
+          "offset_x_m": -0.025,
+          "offset_y_m": 0.025,
+          "return_period_scans": 5,
+          "active_scans": 3,
+          "seed": 261123
+        },
+        "lidarOnsetS": 0,
+        "cameraOnsetS": 0,
+        "lidarFault": {
+          "right_wall_delta_m": -0.035,
+          "range_ripple_m": 0.018
+        }
+      },
+      "simulated_body_crossings": 12,
+      "expected_crossings": 12,
+      "parked": false,
+      "target_clearance_mm": 116.03,
+      "geometry_success": false,
+      "simulated_contact": null,
+      "controller_fixture_verified": false,
+      "first_commitment_s": 7.850000000004016,
+      "right_straight_pose_samples": 777,
+      "right_straight_median_x_error_mm": 22.5,
+      "right_straight_error_p95_mm": 26.32,
+      "replay_pillar_hits": 8,
+      "replay_max_injected_beams": 51,
+      "replay_decision": null,
+      "simulated_modified_scans": 1572,
+      "simulated_shifted_wall_scans": 1516
+    }
+  ]
+}

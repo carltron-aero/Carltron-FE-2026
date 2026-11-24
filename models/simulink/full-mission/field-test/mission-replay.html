@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Carltron · Closed-loop field simulation</title>
+<style>
+:root{color-scheme:dark;--ink:#eef2ec;--muted:#a9b9b7;--bg:#10191d;--panel:#18252a;--line:#33484d;--aqua:#77e5ce;--orange:#ffb680;--bad:#fa8c87}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Segoe UI",system-ui,sans-serif}main{max-width:1500px;margin:auto;padding:22px clamp(14px,3vw,45px) 50px}header{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding:0 0 14px;gap:8px}header strong{font-size:15px;letter-spacing:.12em;color:var(--aqua)}header span,.muted,small{color:var(--muted)}h1{font-size:clamp(26px,4.7vw,56px);letter-spacing:-.05em;line-height:1.05;margin:16px 0 8px}h2,h3,p{margin:0}h2{font-size:18px}h3{font-size:15px}.intro{max-width:78ch;color:var(--muted)}a{color:var(--aqua)}button,select{font:inherit;color:var(--ink);background:#203339;border:1px solid #587375;border-radius:7px;padding:7px 11px;cursor:pointer}button:hover,select:hover{border-color:var(--aqua)}button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--orange);outline-offset:3px}button[aria-pressed=true],#play{background:var(--aqua);color:#112324;border-color:var(--aqua);font-weight:650}button:disabled{opacity:.5;cursor:default}.toolbar,.controls,.cap{display:flex;align-items:center;flex-wrap:wrap;gap:10px}.toolbar{margin:17px 0 11px;justify-content:space-between}.dashboard{display:grid;grid-template-columns:minmax(0,2fr) minmax(285px,1fr);gap:11px}.panel{background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden}.panel h2,.panel h3{padding:9px 12px}.cap{justify-content:space-between;padding:7px 12px;font-size:13px;color:var(--muted)}canvas{width:100%;height:auto;display:block;background:#111b20}#sceneB[hidden],#decisionB[hidden]{display:none}#sceneB{border-top:1px solid var(--line)}.sensors{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line)}.sensors>div+div{border-left:1px solid var(--line)}.sensors canvas{aspect-ratio:1}.status{margin:10px 12px;display:grid;gap:9px}.decision{border-left:3px solid var(--aqua);padding:5px 9px;background:#153032}.decision.alt{border-color:var(--orange);background:#332e29}.stats{display:grid;grid-template-columns:repeat(3,1fr);padding:9px 0 3px;border-top:1px solid var(--line);gap:7px}.stats b{display:block;font-size:20px;font-variant-numeric:tabular-nums}.controls{flex-wrap:nowrap;margin:12px 0 6px}.controls input{width:100%;min-width:15px;accent-color:var(--aqua)}output{min-width:57px;text-align:right;font-variant-numeric:tabular-nums}.subline{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:0 0 12px}.subline button{font-size:13px;padding:4px 8px}.section{display:grid;grid-template-columns:1fr 1fr;gap:11px;margin-top:11px}.history{padding:9px 12px;color:var(--muted)}.history div{display:flex;gap:10px;justify-content:space-between;padding:3px 0;border-bottom:1px solid #425154}.history div:last-child{border:0}.history time{font-variant-numeric:tabular-nums}.notes{padding:0 12px 12px;color:var(--muted)}.notes p+p{margin-top:8px}.good{color:var(--aqua)}.bad{color:var(--bad)}.present{color:var(--orange)}.small{font-size:13px}@media(max-width:790px){.dashboard,.section{grid-template-columns:1fr}.toolbar{gap:6px}.controls{gap:5px}.controls button,.controls select{padding:5px}}
+</style>
+<style>
+.world-views{display:grid;grid-template-columns:1fr}.world-views.paired{grid-template-columns:1fr 1fr}.world-views.paired #sceneB{border-top:0;border-left:1px solid var(--line)}.world-views.paired canvas{height:100%;object-fit:contain}.evidence{margin-top:11px}.evidence summary{padding:10px 12px;cursor:pointer}.evidence-frame{width:min(100%,500px);height:auto;margin:3px 12px 10px;border-radius:6px}
+.campaign{margin-top:11px}.campaign summary{padding:10px 12px;cursor:pointer}.campaign-grid{padding:0 12px 12px;display:grid;gap:7px;grid-template-columns:repeat(auto-fit,minmax(114px,1fr))}.campaign-grid button{text-align:left;display:grid;gap:3px}.campaign-grid small{font-size:12px}
+.pair-results{display:grid;grid-template-columns:1fr 1fr;margin:6px 12px 0;gap:10px}.pair-results[hidden]{display:none}.pair-results>div{border-top:2px solid var(--aqua);padding:10px 0}.pair-results>div+div{border-color:var(--orange)}.pair-results b{font-variant-numeric:tabular-nums;display:block;font-size:clamp(18px,3vw,32px);line-height:1.2}.pair-results span{color:var(--muted)}
+.depth{display:grid;grid-template-columns:104px 1fr;gap:10px;border-top:1px solid var(--line);padding:10px 12px;align-items:center}.depth[hidden]{display:none}.depth canvas{image-rendering:pixelated;border:1px solid var(--line)}.depth h3{padding:0;margin-bottom:5px}
+</style>
+</head>
+<body><main><header><strong>CARLTRON</strong><span>MATLAB &amp; Simulink · Mission Lab</span></header>
+<h1>Closed-loop field simulation</h1>
+<p class="intro">Watch a complete mission with the archived competition controller. Follow the simulated car from its starting bay through three laps and back to park, with LiDAR, fisheye images and the controller’s decisions on one clock.</p>
+<div class="toolbar"><label>Scenario <select id="run"></select></label><button id="compare" aria-pressed="false">Compare timeout policies</button></div>
+<div class="dashboard">
+<section class="panel"><div class="cap"><b id="sceneLabel">Full field</b><span id="progress"></span></div>
+<div id="worldViews" class="world-views"><canvas id="scene" width="900" height="490" aria-label="Field and current vehicle pose"></canvas>
+<canvas id="sceneB" width="900" height="490" aria-label="Original timeout policy path" hidden></canvas></div>
+<div class="pair-results" id="pairResults" hidden><div><b id="pairA"></b><span id="pairADetail"></span></div><div><b id="pairB"></b><span id="pairBDetail"></span></div></div>
+<div class="cap"><span>Solid outline · simulated car</span><span>Dashed outline · onboard pose estimate</span></div></section>
+<section class="panel"><h2>Onboard observations</h2><div class="sensors">
+<div><h3>Fisheye frame</h3><canvas id="camera" width="220" height="220" aria-label="Calibration-based simulated fisheye frame"></canvas><div class="cap"><span id="cameraNote"></span></div></div>
+<div><h3>LiDAR scan</h3><canvas id="lidar" width="220" height="220" aria-label="Ray-cast planar lidar return plot"></canvas><div class="cap"><span id="scanNote"></span></div></div>
+</div><div id="depthPanel" class="depth" hidden><canvas id="depthMap" width="25" height="25" aria-label="Quantised SEN0581 depth image"></canvas>
+<div><h3>SEN0581 depth</h3><p id="depthNote"></p><small>Yellow · near return. Blue · far return. Dark · no valid range.</small></div></div>
+<div class="status">
+<div class="decision"><b id="decision"></b><div id="vote" class="small muted"></div></div>
+<div class="decision alt" id="decisionB" hidden><b id="decisionTitleB"></b><div id="voteB" class="small muted"></div></div>
+<div class="stats"><div><small>Speed</small><b id="speed"></b></div><div><small>Laps</small><b id="laps"></b></div><div><small>Correct passes</small><b id="passes"></b></div></div>
+</div></section>
+</div>
+<div class="controls"><button id="play">Play</button><input id="seek" type="range" min="0" value="0" step=".01" aria-label="Mission timeline"><output id="clock"></output><label><select id="rate" aria-label="Playback speed"><option value="1">1×</option><option value="2" selected>2×</option><option value="4">4×</option></select></label></div>
+<div class="subline" id="markers" aria-label="Jump to mission phase"></div>
+<section class="panel"><div class="cap"><b>Mission telemetry</b><select id="telemetryMode" aria-label="Telemetry signal"><option value="speed">Speed and speed request</option><option value="position">Position error and odometry drift</option><option value="scanAge">LiDAR delivery age</option></select></div>
+<canvas id="telemetry" width="1100" height="178" aria-label="Time series aligned with the mission timeline"></canvas><div class="cap" id="telemetryLegend"></div></section>
+<div class="section">
+<section class="panel"><h2>Decision history</h2><div class="history" id="history"></div></section>
+<section class="panel"><h2>Mission checks</h2><div class="notes"><p id="checks"></p><p id="position"></p><p id="bounds"></p></div></section>
+</div>
+<details class="panel campaign"><summary id="campaignTitle">Seeded course results</summary><div class="campaign-grid" id="layouts"></div></details>
+<details class="panel evidence"><summary>Compare the vehicle model with a physical corner</summary>
+<div class="notes"><p>Both forecasts begin at the same Optical Motion Tracking pose. The original model is amber and the field-fitted response is turquoise. Across 144 one-second navigation windows in eight later physical runs, the median of run medians fell from 146 mm to 56 mm. The fit worsened parking, so the mission uses it only for forward navigation.</p></div>
+<img class="evidence-frame" loading="lazy" src="field-corner.gif" alt="Original and fitted vehicle outlines over the physical robot at a corner">
+</details>
+</main>
+<script src="missions.js"></script><script src="mission-viewer.js"></script>
+</body></html>

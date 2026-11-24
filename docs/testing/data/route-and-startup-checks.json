@@ -1,0 +1,1635 @@
+{
+  "description": "Selected results from the 22 November closed-loop obstacle comparisons and the saved 30061 startup scans.",
+  "late_green": {
+    "variants": {
+      "original": {
+        "passing_offsets_m": [
+          0.048296195856176394,
+          -0.09565145156560173,
+          -0.09550544035135344
+        ],
+        "min_sign_clearance_m": 0.0,
+        "parked": true
+      },
+      "retreat": {
+        "passing_offsets_m": [
+          -0.1451533764575238,
+          -0.09607804949100152,
+          -0.09568528514122876
+        ],
+        "min_sign_clearance_m": 0.0,
+        "parked": true,
+        "closest_by_lap": {
+          "1": {
+            "distance_m": 0.0031361271471193053,
+            "x": 0.8037260928788529,
+            "y": 0.0003332745055468758,
+            "yaw_deg": 120.23408578688355
+          },
+          "2": {
+            "distance_m": 0.0,
+            "x": 0.9290006108026032,
+            "y": -0.18527642102513153,
+            "yaw_deg": 123.47711050304635
+          },
+          "3": {
+            "distance_m": 0.0,
+            "x": 0.9268212436249283,
+            "y": -0.18487988198474373,
+            "yaw_deg": 122.9723048708215
+          }
+        }
+      },
+      "retreat_and_approach": {
+        "passing_offsets_m": [
+          -0.1760513098260984,
+          -0.13374977963336465,
+          -0.13349790946121132
+        ],
+        "min_sign_clearance_m": 0.0192773888363971,
+        "parked": true,
+        "closest_by_lap": {
+          "1": {
+            "distance_m": 0.04988708324209965,
+            "x": 0.7859778261803612,
+            "y": -0.09603983278644461,
+            "yaw_deg": 129.17173971643226
+          },
+          "2": {
+            "distance_m": 0.0192773888363971,
+            "x": 0.8023944984776274,
+            "y": -0.06587481079073064,
+            "yaw_deg": 121.22189441737045
+          },
+          "3": {
+            "distance_m": 0.019666038581968588,
+            "x": 0.8041429188302472,
+            "y": -0.06952328789080535,
+            "yaw_deg": 120.94888735923226
+          }
+        }
+      }
+    },
+    "sign_centre_m": [
+      0.9,
+      0.0
+    ],
+    "sign_side_m": 0.05
+  },
+  "offset_cases": [
+    {
+      "direction": "COUNTER",
+      "sign_colour": "GREEN",
+      "outward_displacement_mm": -30.0,
+      "outward_yaw_deg": -6.0,
+      "passing_offsets_m": [
+        -0.18712284040154292,
+        -0.13292849401007745,
+        -0.13449427775058598
+      ],
+      "min_sign_clearance_m": 0.018847391961250768,
+      "parked": true
+    },
+    {
+      "direction": "COUNTER",
+      "sign_colour": "GREEN",
+      "outward_displacement_mm": 30.0,
+      "outward_yaw_deg": 6.0,
+      "passing_offsets_m": [
+        -0.15303051666290501,
+        -0.13386518450186302,
+        -0.13351201333795515
+      ],
+      "min_sign_clearance_m": 0.019375548935437074,
+      "parked": true
+    },
+    {
+      "direction": "CLOCK",
+      "sign_colour": "RED",
+      "outward_displacement_mm": -30.0,
+      "outward_yaw_deg": -6.0,
+      "passing_offsets_m": [
+        0.19340246201017974,
+        0.13325928024143485,
+        0.13435621228574124
+      ],
+      "min_sign_clearance_m": 0.01932725780776572,
+      "parked": true
+    },
+    {
+      "direction": "CLOCK",
+      "sign_colour": "RED",
+      "outward_displacement_mm": 30.0,
+      "outward_yaw_deg": 6.0,
+      "passing_offsets_m": [
+        0.1571206059704553,
+        0.13403299661219437,
+        0.1341087043230197
+      ],
+      "min_sign_clearance_m": 0.019972301401092078,
+      "parked": true
+    }
+  ],
+  "june_reconstruction": [
+    {
+      "run": "2026-06-14_18-03-41",
+      "direction": "COUNTER",
+      "ticks": 1671,
+      "mismatches": 0,
+      "middle_gate_lead_m": 0.15
+    },
+    {
+      "run": "2026-06-15_13-30-14",
+      "direction": "COUNTER",
+      "ticks": 1754,
+      "mismatches": 0,
+      "middle_gate_lead_m": 0.15
+    },
+    {
+      "run": "2026-06-15_23-45-41",
+      "direction": "CLOCK",
+      "ticks": 984,
+      "mismatches": 0,
+      "middle_gate_lead_m": 0.15
+    },
+    {
+      "run": "2026-06-15_23-21-57",
+      "direction": "CLOCK",
+      "ticks": 1389,
+      "mismatches": 0,
+      "middle_gate_lead_m": 0.15
+    }
+  ],
+  "bay_start": {
+    "drive": "30061",
+    "scan_count_for_decision": 10,
+    "sweeps": [
+      {
+        "time_from_original_first_drive_s": -4.958972635999089,
+        "window_scans": 1,
+        "recorded_result": null,
+        "virtual_panels_result": null,
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -4.8918576760006545,
+        "window_scans": 2,
+        "recorded_result": null,
+        "virtual_panels_result": null,
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -4.8263013510004384,
+        "window_scans": 3,
+        "recorded_result": null,
+        "virtual_panels_result": null,
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -4.754939942999044,
+        "window_scans": 4,
+        "recorded_result": null,
+        "virtual_panels_result": null,
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -4.692841533998944,
+        "window_scans": 5,
+        "recorded_result": null,
+        "virtual_panels_result": null,
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -4.626598677999937,
+        "window_scans": 6,
+        "recorded_result": null,
+        "virtual_panels_result": null,
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -4.557729824000489,
+        "window_scans": 7,
+        "recorded_result": null,
+        "virtual_panels_result": null,
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -4.492555865999748,
+        "window_scans": 8,
+        "recorded_result": null,
+        "virtual_panels_result": null,
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -4.4268588939994515,
+        "window_scans": 9,
+        "recorded_result": null,
+        "virtual_panels_result": null,
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -4.361276440000438,
+        "window_scans": 10,
+        "recorded_result": null,
+        "virtual_panels_result": {
+          "x": 0.21661690808082462,
+          "y": -1.386489657692079,
+          "h": -0.5171711019067686,
+          "direction": "COUNTER",
+          "mode": "obstacle",
+          "in_bay": true
+        },
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -4.285699566000403,
+        "window_scans": 10,
+        "recorded_result": null,
+        "virtual_panels_result": {
+          "x": 0.21662186025074615,
+          "y": -1.3864510154397083,
+          "h": -0.5361175018775839,
+          "direction": "COUNTER",
+          "mode": "obstacle",
+          "in_bay": true
+        },
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -4.227531088999967,
+        "window_scans": 10,
+        "recorded_result": null,
+        "virtual_panels_result": {
+          "x": 0.21661690808082462,
+          "y": -1.3864834277255242,
+          "h": -0.5171711019067686,
+          "direction": "COUNTER",
+          "mode": "obstacle",
+          "in_bay": true
+        },
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -4.161187140000038,
+        "window_scans": 10,
+        "recorded_result": null,
+        "virtual_panels_result": {
+          "x": 0.21661323619557538,
+          "y": -1.3864908741372521,
+          "h": -0.5030928750369554,
+          "direction": "COUNTER",
+          "mode": "obstacle",
+          "in_bay": true
+        },
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -4.091776994999236,
+        "window_scans": 10,
+        "recorded_result": null,
+        "virtual_panels_result": {
+          "x": 0.21718611487522194,
+          "y": -1.383060787589661,
+          "h": -2.5129971062117282,
+          "direction": "COUNTER",
+          "mode": "obstacle",
+          "in_bay": true
+        },
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -4.019866758000717,
+        "window_scans": 10,
+        "recorded_result": null,
+        "virtual_panels_result": {
+          "x": 0.21718611487522194,
+          "y": -1.3830517992964377,
+          "h": -2.5129971062117282,
+          "direction": "COUNTER",
+          "mode": "obstacle",
+          "in_bay": true
+        },
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -3.960473920998993,
+        "window_scans": 10,
+        "recorded_result": null,
+        "virtual_panels_result": {
+          "x": 0.21716127741409105,
+          "y": -1.3831641655090334,
+          "h": -2.4406457687977365,
+          "direction": "COUNTER",
+          "mode": "obstacle",
+          "in_bay": true
+        },
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -3.887134194999817,
+        "window_scans": 10,
+        "recorded_result": null,
+        "virtual_panels_result": {
+          "x": 0.2166431418755314,
+          "y": -1.386409556821277,
+          "h": -0.6024687114831977,
+          "direction": "COUNTER",
+          "mode": "obstacle",
+          "in_bay": true
+        },
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -3.8187554859996453,
+        "window_scans": 10,
+        "recorded_result": null,
+        "virtual_panels_result": {
+          "x": 0.21664357704326476,
+          "y": -1.3863692234224338,
+          "h": -0.6041473304545377,
+          "direction": "COUNTER",
+          "mode": "obstacle",
+          "in_bay": true
+        },
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -3.7527565540003707,
+        "window_scans": 10,
+        "recorded_result": null,
+        "virtual_panels_result": {
+          "x": 0.2168675325811868,
+          "y": -1.3848302431511141,
+          "h": -1.4243418923012143,
+          "direction": "COUNTER",
+          "mode": "obstacle",
+          "in_bay": true
+        },
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -3.6904498690000764,
+        "window_scans": 10,
+        "recorded_result": null,
+        "virtual_panels_result": {
+          "x": 0.21686933800660824,
+          "y": -1.3848138595256458,
+          "h": -1.4307538236195683,
+          "direction": "COUNTER",
+          "mode": "obstacle",
+          "in_bay": true
+        },
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -3.622396712999034,
+        "window_scans": 10,
+        "recorded_result": null,
+        "virtual_panels_result": {
+          "x": 0.21686149654541303,
+          "y": -1.384816459407446,
+          "h": -1.4026847674013396,
+          "direction": "COUNTER",
+          "mode": "obstacle",
+          "in_bay": true
+        },
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -3.555040736000592,
+        "window_scans": 10,
+        "recorded_result": null,
+        "virtual_panels_result": {
+          "x": 0.21685187839154785,
+          "y": -1.3848519499887142,
+          "h": -1.3678586191135338,
+          "direction": "COUNTER",
+          "mode": "obstacle",
+          "in_bay": true
+        },
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -3.491878705999625,
+        "window_scans": 10,
+        "recorded_result": null,
+        "virtual_panels_result": {
+          "x": 0.21685377881878626,
+          "y": -1.3847332985901215,
+          "h": -1.3750993114973653,
+          "direction": "COUNTER",
+          "mode": "obstacle",
+          "in_bay": true
+        },
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -3.423224535999907,
+        "window_scans": 10,
+        "recorded_result": null,
+        "virtual_panels_result": {
+          "x": 0.2168670361054127,
+          "y": -1.384659971004436,
+          "h": -1.4225778056514287,
+          "direction": "COUNTER",
+          "mode": "obstacle",
+          "in_bay": true
+        },
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -3.357486564998908,
+        "window_scans": 10,
+        "recorded_result": null,
+        "virtual_panels_result": {
+          "x": 0.21686869700315842,
+          "y": -1.3846178303385681,
+          "h": -1.428477876345639,
+          "direction": "COUNTER",
+          "mode": "obstacle",
+          "in_bay": true
+        },
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -3.291825443999187,
+        "window_scans": 10,
+        "recorded_result": null,
+        "virtual_panels_result": {
+          "x": 0.21686986660852525,
+          "y": -1.384631694577642,
+          "h": -1.4326302117952991,
+          "direction": "COUNTER",
+          "mode": "obstacle",
+          "in_bay": true
+        },
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -3.227573571999528,
+        "window_scans": 10,
+        "recorded_result": null,
+        "virtual_panels_result": {
+          "x": 0.21686894148927727,
+          "y": -1.3846454311013663,
+          "h": -1.4293460220415,
+          "direction": "COUNTER",
+          "mode": "obstacle",
+          "in_bay": true
+        },
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -3.1508057999999437,
+        "window_scans": 10,
+        "recorded_result": null,
+        "virtual_panels_result": {
+          "x": 0.21686700232284445,
+          "y": -1.384657242830341,
+          "h": -1.422457755279396,
+          "direction": "COUNTER",
+          "mode": "obstacle",
+          "in_bay": true
+        },
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -3.091992069999833,
+        "window_scans": 10,
+        "recorded_result": null,
+        "virtual_panels_result": {
+          "x": 0.21687208789080953,
+          "y": -1.3846585376634097,
+          "h": -1.440510540605601,
+          "direction": "COUNTER",
+          "mode": "obstacle",
+          "in_bay": true
+        },
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -3.025476492999587,
+        "window_scans": 10,
+        "recorded_result": null,
+        "virtual_panels_result": {
+          "x": 0.2168650153732259,
+          "y": -1.3847346140986252,
+          "h": -1.4153947265045588,
+          "direction": "COUNTER",
+          "mode": "obstacle",
+          "in_bay": true
+        },
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -2.96157858100014,
+        "window_scans": 10,
+        "recorded_result": null,
+        "virtual_panels_result": {
+          "x": 0.21686452513330523,
+          "y": -1.3847534614663861,
+          "h": -1.413655574166313,
+          "direction": "COUNTER",
+          "mode": "obstacle",
+          "in_bay": true
+        },
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -2.8854913039995154,
+        "window_scans": 10,
+        "recorded_result": null,
+        "virtual_panels_result": {
+          "x": 0.2168672380712673,
+          "y": -1.3847871845392083,
+          "h": -1.4232954793219434,
+          "direction": "COUNTER",
+          "mode": "obstacle",
+          "in_bay": true
+        },
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -2.8229477889999544,
+        "window_scans": 10,
+        "recorded_result": null,
+        "virtual_panels_result": {
+          "x": 0.21686894148927727,
+          "y": -1.3848067742366155,
+          "h": -1.4293460220415,
+          "direction": "COUNTER",
+          "mode": "obstacle",
+          "in_bay": true
+        },
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -2.759905295999488,
+        "window_scans": 10,
+        "recorded_result": null,
+        "virtual_panels_result": {
+          "x": 0.21664973790906375,
+          "y": -1.386127739945527,
+          "h": -0.6419212970079116,
+          "direction": "COUNTER",
+          "mode": "obstacle",
+          "in_bay": true
+        },
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -2.6935179039992363,
+        "window_scans": 10,
+        "recorded_result": null,
+        "virtual_panels_result": {
+          "x": 0.2166512296714097,
+          "y": -1.386174610450226,
+          "h": -0.6475428273821109,
+          "direction": "COUNTER",
+          "mode": "obstacle",
+          "in_bay": true
+        },
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -2.6232108949989197,
+        "window_scans": 10,
+        "recorded_result": null,
+        "virtual_panels_result": {
+          "x": 0.21665389835439686,
+          "y": -1.3861808295479476,
+          "h": -0.6575894294440019,
+          "direction": "COUNTER",
+          "mode": "obstacle",
+          "in_bay": true
+        },
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -2.561392188999889,
+        "window_scans": 10,
+        "recorded_result": null,
+        "virtual_panels_result": {
+          "x": 0.21665358781682276,
+          "y": -1.3861925716300751,
+          "h": -0.6564210299128348,
+          "direction": "COUNTER",
+          "mode": "obstacle",
+          "in_bay": true
+        },
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -2.4909597179994307,
+        "window_scans": 10,
+        "recorded_result": null,
+        "virtual_panels_result": {
+          "x": 0.2166533628480503,
+          "y": -1.3862862640370588,
+          "h": -0.6555744751702264,
+          "direction": "COUNTER",
+          "mode": "obstacle",
+          "in_bay": true
+        },
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -2.427451673000178,
+        "window_scans": 10,
+        "recorded_result": null,
+        "virtual_panels_result": {
+          "x": 0.21665331584921133,
+          "y": -1.3861948750676492,
+          "h": -0.6553976076134944,
+          "direction": "COUNTER",
+          "mode": "obstacle",
+          "in_bay": true
+        },
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -2.360947799999849,
+        "window_scans": 10,
+        "recorded_result": null,
+        "virtual_panels_result": {
+          "x": 0.21665315885494846,
+          "y": -1.38613638424339,
+          "h": -0.6548067728887617,
+          "direction": "COUNTER",
+          "mode": "obstacle",
+          "in_bay": true
+        },
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -2.294863887000247,
+        "window_scans": 10,
+        "recorded_result": null,
+        "virtual_panels_result": {
+          "x": 0.21663818693428838,
+          "y": -1.3863235427128813,
+          "h": -0.5982558814323511,
+          "direction": "COUNTER",
+          "mode": "obstacle",
+          "in_bay": true
+        },
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -2.2210459809994063,
+        "window_scans": 10,
+        "recorded_result": null,
+        "virtual_panels_result": {
+          "x": 0.21640095239179846,
+          "y": -1.3881124834095326,
+          "h": 0.35985478720330377,
+          "direction": "COUNTER",
+          "mode": "obstacle",
+          "in_bay": true
+        },
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -2.158800777999204,
+        "window_scans": 10,
+        "recorded_result": null,
+        "virtual_panels_result": {
+          "x": 0.21640278024944665,
+          "y": -1.3880990129980688,
+          "h": 0.3519603981352475,
+          "direction": "COUNTER",
+          "mode": "obstacle",
+          "in_bay": true
+        },
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -2.08826688299996,
+        "window_scans": 10,
+        "recorded_result": null,
+        "virtual_panels_result": {
+          "x": 0.21640497321575802,
+          "y": -1.3880776123954954,
+          "h": 0.3425011267820537,
+          "direction": "COUNTER",
+          "mode": "obstacle",
+          "in_bay": true
+        },
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -2.026906171999144,
+        "window_scans": 10,
+        "recorded_result": null,
+        "virtual_panels_result": {
+          "x": 0.21639743456608762,
+          "y": -1.3880702276593853,
+          "h": 0.3392366897246717,
+          "direction": "COUNTER",
+          "mode": "obstacle",
+          "in_bay": true
+        },
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -1.9624041539991595,
+        "window_scans": 10,
+        "recorded_result": null,
+        "virtual_panels_result": {
+          "x": 0.2164025329221663,
+          "y": -1.388065315070707,
+          "h": 0.31774209938789966,
+          "direction": "COUNTER",
+          "mode": "obstacle",
+          "in_bay": true
+        },
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -1.8950033450000774,
+        "window_scans": 10,
+        "recorded_result": null,
+        "virtual_panels_result": {
+          "x": 0.21640551871404368,
+          "y": -1.3879972568236376,
+          "h": 0.3051845526537562,
+          "direction": "COUNTER",
+          "mode": "obstacle",
+          "in_bay": true
+        },
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -1.8268226710006275,
+        "window_scans": 10,
+        "recorded_result": null,
+        "virtual_panels_result": {
+          "x": 0.21639986406101605,
+          "y": -1.3880359684852295,
+          "h": 0.32898575410233377,
+          "direction": "COUNTER",
+          "mode": "obstacle",
+          "in_bay": true
+        },
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -1.759138104000158,
+        "window_scans": 10,
+        "recorded_result": null,
+        "virtual_panels_result": {
+          "x": 0.21640420436089142,
+          "y": -1.3880449558957488,
+          "h": 0.3280640414921834,
+          "direction": "COUNTER",
+          "mode": "obstacle",
+          "in_bay": true
+        },
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -1.6948368070006836,
+        "window_scans": 10,
+        "recorded_result": null,
+        "virtual_panels_result": {
+          "x": 0.21660908542591784,
+          "y": -1.3866366614440426,
+          "h": -0.49550814122848413,
+          "direction": "COUNTER",
+          "mode": "obstacle",
+          "in_bay": true
+        },
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -1.6268243720005557,
+        "window_scans": 10,
+        "recorded_result": null,
+        "virtual_panels_result": {
+          "x": 0.21639486801252794,
+          "y": -1.3880605798435721,
+          "h": 0.3500822628107585,
+          "direction": "COUNTER",
+          "mode": "obstacle",
+          "in_bay": true
+        },
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -1.562431000998913,
+        "window_scans": 10,
+        "recorded_result": null,
+        "virtual_panels_result": {
+          "x": 0.21639053122637678,
+          "y": -1.3880525404774842,
+          "h": 0.36844672782700627,
+          "direction": "COUNTER",
+          "mode": "obstacle",
+          "in_bay": true
+        },
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -1.4957210749998922,
+        "window_scans": 10,
+        "recorded_result": null,
+        "virtual_panels_result": {
+          "x": 0.21638940827454356,
+          "y": -1.3880479906654761,
+          "h": 0.3732098505793715,
+          "direction": "COUNTER",
+          "mode": "obstacle",
+          "in_bay": true
+        },
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -1.4290429079992464,
+        "window_scans": 10,
+        "recorded_result": null,
+        "virtual_panels_result": {
+          "x": 0.21661526497303377,
+          "y": -1.3863795130343488,
+          "h": -0.5269664070634903,
+          "direction": "COUNTER",
+          "mode": "obstacle",
+          "in_bay": true
+        },
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -1.36124134199963,
+        "window_scans": 10,
+        "recorded_result": null,
+        "virtual_panels_result": {
+          "x": 0.216622620416762,
+          "y": -1.3863289382474193,
+          "h": -0.5545580628950688,
+          "direction": "COUNTER",
+          "mode": "obstacle",
+          "in_bay": true
+        },
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -1.2965263810001488,
+        "window_scans": 10,
+        "recorded_result": null,
+        "virtual_panels_result": {
+          "x": 0.21686852163373715,
+          "y": -1.3847948551260245,
+          "h": -1.4278551015580092,
+          "direction": "COUNTER",
+          "mode": "obstacle",
+          "in_bay": true
+        },
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -1.2300560090006911,
+        "window_scans": 10,
+        "recorded_result": null,
+        "virtual_panels_result": {
+          "x": 0.21638523702432855,
+          "y": -1.388053189639199,
+          "h": 0.40930530045570634,
+          "direction": "COUNTER",
+          "mode": "obstacle",
+          "in_bay": true
+        },
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -1.1619210570006544,
+        "window_scans": 10,
+        "recorded_result": null,
+        "virtual_panels_result": {
+          "x": 0.2166054519684804,
+          "y": -1.3864027734233053,
+          "h": -0.4804952229995934,
+          "direction": "COUNTER",
+          "mode": "obstacle",
+          "in_bay": true
+        },
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -1.096338454999568,
+        "window_scans": 10,
+        "recorded_result": null,
+        "virtual_panels_result": {
+          "x": 0.21660556314268037,
+          "y": -1.386379811615629,
+          "h": -0.49635224530975114,
+          "direction": "COUNTER",
+          "mode": "obstacle",
+          "in_bay": true
+        },
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -1.029510547999962,
+        "window_scans": 10,
+        "recorded_result": null,
+        "virtual_panels_result": {
+          "x": 0.2166007127715488,
+          "y": -1.3864043653483769,
+          "h": -0.48639978406082207,
+          "direction": "COUNTER",
+          "mode": "obstacle",
+          "in_bay": true
+        },
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -0.962405365999075,
+        "window_scans": 10,
+        "recorded_result": null,
+        "virtual_panels_result": {
+          "x": 0.21686634494887896,
+          "y": -1.3847908607218196,
+          "h": -1.420121355088412,
+          "direction": "COUNTER",
+          "mode": "obstacle",
+          "in_bay": true
+        },
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -0.89593880800021,
+        "window_scans": 10,
+        "recorded_result": null,
+        "virtual_panels_result": {
+          "x": 0.21686700232284445,
+          "y": -1.3847861594382478,
+          "h": -1.422457755279396,
+          "direction": "COUNTER",
+          "mode": "obstacle",
+          "in_bay": true
+        },
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -0.8298114699991856,
+        "window_scans": 10,
+        "recorded_result": null,
+        "virtual_panels_result": {
+          "x": 0.21686577477776908,
+          "y": -1.3847592322879374,
+          "h": -1.418094356504767,
+          "direction": "COUNTER",
+          "mode": "obstacle",
+          "in_bay": true
+        },
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -0.7640718879993074,
+        "window_scans": 10,
+        "recorded_result": null,
+        "virtual_panels_result": {
+          "x": 0.21688690460256527,
+          "y": -1.384630240527737,
+          "h": -1.4951577000787495,
+          "direction": "COUNTER",
+          "mode": "obstacle",
+          "in_bay": true
+        },
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -0.696200434000275,
+        "window_scans": 10,
+        "recorded_result": null,
+        "virtual_panels_result": {
+          "x": 0.2166416339070156,
+          "y": -1.3862929011924094,
+          "h": -0.6113117608516916,
+          "direction": "COUNTER",
+          "mode": "obstacle",
+          "in_bay": true
+        },
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -0.6290765479989204,
+        "window_scans": 10,
+        "recorded_result": null,
+        "virtual_panels_result": {
+          "x": 0.21665835766949912,
+          "y": -1.3861412871275935,
+          "h": -0.6667824479692825,
+          "direction": "COUNTER",
+          "mode": "obstacle",
+          "in_bay": true
+        },
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -0.5602686019992689,
+        "window_scans": 10,
+        "recorded_result": null,
+        "virtual_panels_result": {
+          "x": 0.21688577542078274,
+          "y": -1.3846394779737814,
+          "h": -1.4899683374456743,
+          "direction": "COUNTER",
+          "mode": "obstacle",
+          "in_bay": true
+        },
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -0.49039862700010417,
+        "window_scans": 10,
+        "recorded_result": null,
+        "virtual_panels_result": {
+          "x": 0.21666172451957333,
+          "y": -1.3861161394705355,
+          "h": -0.6738257170703861,
+          "direction": "COUNTER",
+          "mode": "obstacle",
+          "in_bay": true
+        },
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -0.4291904159999831,
+        "window_scans": 10,
+        "recorded_result": null,
+        "virtual_panels_result": {
+          "x": 0.2166554526828759,
+          "y": -1.3861711556364826,
+          "h": -0.6615855088593037,
+          "direction": "COUNTER",
+          "mode": "obstacle",
+          "in_bay": true
+        },
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -0.36408201399899554,
+        "window_scans": 10,
+        "recorded_result": null,
+        "virtual_panels_result": {
+          "x": 0.2166565966469171,
+          "y": -1.386205082043792,
+          "h": -0.6542006000523486,
+          "direction": "COUNTER",
+          "mode": "obstacle",
+          "in_bay": true
+        },
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -0.29643274400041264,
+        "window_scans": 10,
+        "recorded_result": null,
+        "virtual_panels_result": {
+          "x": 0.21664030849244095,
+          "y": -1.3864008097876066,
+          "h": -0.598982411073834,
+          "direction": "COUNTER",
+          "mode": "obstacle",
+          "in_bay": true
+        },
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -0.22440469399953145,
+        "window_scans": 10,
+        "recorded_result": null,
+        "virtual_panels_result": {
+          "x": 0.2166301062496465,
+          "y": -1.3864356700307368,
+          "h": -0.5675633089979115,
+          "direction": "COUNTER",
+          "mode": "obstacle",
+          "in_bay": true
+        },
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -0.1610656659995584,
+        "window_scans": 10,
+        "recorded_result": null,
+        "virtual_panels_result": {
+          "x": 0.21663225791274565,
+          "y": -1.386395314731288,
+          "h": -0.5757477082796925,
+          "direction": "COUNTER",
+          "mode": "obstacle",
+          "in_bay": true
+        },
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -0.0947735890003969,
+        "window_scans": 10,
+        "recorded_result": null,
+        "virtual_panels_result": {
+          "x": 0.21662732360290438,
+          "y": -1.3864398763485841,
+          "h": -0.5569660180995016,
+          "direction": "COUNTER",
+          "mode": "obstacle",
+          "in_bay": true
+        },
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      },
+      {
+        "time_from_original_first_drive_s": -0.028264717000638484,
+        "window_scans": 10,
+        "recorded_result": null,
+        "virtual_panels_result": {
+          "x": 0.2166306394889596,
+          "y": -1.3864126572859163,
+          "h": -0.5695924229397349,
+          "direction": "COUNTER",
+          "mode": "obstacle",
+          "in_bay": true
+        },
+        "recorded_return_counts_at_bay_ends": [
+          0,
+          0
+        ]
+      }
+    ],
+    "guarded_scan_check": {
+      "recorded": {
+        "locked": false,
+        "transitions": [
+          {
+            "scan": 60,
+            "since_first_sweep_s": 3.9295,
+            "state": [
+              "startup_classifying",
+              "waiting_for_outer_wall_and_end_walls",
+              null
+            ],
+            "classification": null,
+            "direction": null
+          }
+        ]
+      },
+      "same_scans_with_virtual_panels": {
+        "locked": true,
+        "transitions": [
+          {
+            "scan": 60,
+            "since_first_sweep_s": 3.9295,
+            "state": [
+              "startup_classifying",
+              "waiting_for_outer_wall_and_end_walls",
+              null
+            ],
+            "classification": null,
+            "direction": null
+          },
+          {
+            "scan": 69,
+            "since_first_sweep_s": 4.5298,
+            "state": [
+              "locked",
+              "",
+              "PARK_COUNTER"
+            ],
+            "classification": "obstacle",
+            "direction": "COUNTER"
+          }
+        ]
+      }
+    },
+    "replay_without_preload": {
+      "earlier": {
+        "mission_started": false,
+        "frames": 1799,
+        "accepted_fits": 1,
+        "transitions": [
+          {
+            "time_from_original_first_drive_s": -15.242,
+            "status": "collecting",
+            "reason": "",
+            "classification": null,
+            "direction": null,
+            "displayed_speed_mps": 0.0
+          },
+          {
+            "time_from_original_first_drive_s": -5.352,
+            "status": "collecting",
+            "reason": "competition_start_reset",
+            "classification": null,
+            "direction": null,
+            "displayed_speed_mps": 0.0
+          },
+          {
+            "time_from_original_first_drive_s": -1.002,
+            "status": "startup_classifying",
+            "reason": "waiting_for_outer_wall_and_end_walls",
+            "classification": null,
+            "direction": null,
+            "displayed_speed_mps": 0.003482883365024819
+          },
+          {
+            "time_from_original_first_drive_s": 2.148,
+            "status": "refining",
+            "reason": "",
+            "classification": "open",
+            "direction": "COUNTER",
+            "displayed_speed_mps": 0.08984524787815193
+          },
+          {
+            "time_from_original_first_drive_s": 2.328,
+            "status": "locked",
+            "reason": "",
+            "classification": "open",
+            "direction": "COUNTER",
+            "displayed_speed_mps": 0.1060042254209115
+          }
+        ]
+      },
+      "guarded": {
+        "mission_started": false,
+        "frames": 1799,
+        "accepted_fits": 0,
+        "transitions": [
+          {
+            "time_from_original_first_drive_s": -15.945,
+            "status": "collecting",
+            "reason": "",
+            "classification": null,
+            "direction": null,
+            "displayed_speed_mps": 0.0
+          },
+          {
+            "time_from_original_first_drive_s": -5.415,
+            "status": "collecting",
+            "reason": "competition_start_reset",
+            "classification": null,
+            "direction": null,
+            "displayed_speed_mps": 0.0
+          },
+          {
+            "time_from_original_first_drive_s": -1.004,
+            "status": "startup_classifying",
+            "reason": "waiting_for_outer_wall_and_end_walls",
+            "classification": null,
+            "direction": null,
+            "displayed_speed_mps": 0.003482883365024819
+          },
+          {
+            "time_from_original_first_drive_s": 0.718,
+            "status": "collecting",
+            "reason": "waiting_stationary_start",
+            "classification": null,
+            "direction": null,
+            "displayed_speed_mps": 0.06796672998912483
+          },
+          {
+            "time_from_original_first_drive_s": 33.725,
+            "status": "startup_classifying",
+            "reason": "waiting_for_outer_wall_and_end_walls",
+            "classification": null,
+            "direction": null,
+            "displayed_speed_mps": 0.02243093892230132
+          },
+          {
+            "time_from_original_first_drive_s": 34.355,
+            "status": "collecting",
+            "reason": "waiting_stationary_start",
+            "classification": null,
+            "direction": null,
+            "displayed_speed_mps": 0.09534020607475002
+          },
+          {
+            "time_from_original_first_drive_s": 37.638,
+            "status": "startup_classifying",
+            "reason": "waiting_for_outer_wall_and_end_walls",
+            "classification": null,
+            "direction": null,
+            "displayed_speed_mps": 0.013724430433208533
+          },
+          {
+            "time_from_original_first_drive_s": 37.905,
+            "status": "collecting",
+            "reason": "waiting_stationary_start",
+            "classification": null,
+            "direction": null,
+            "displayed_speed_mps": 0.043504678130034946
+          },
+          {
+            "time_from_original_first_drive_s": 39.615,
+            "status": "startup_classifying",
+            "reason": "waiting_for_outer_wall_and_end_walls",
+            "classification": null,
+            "direction": null,
+            "displayed_speed_mps": 0.03837001445160679
+          },
+          {
+            "time_from_original_first_drive_s": 39.705,
+            "status": "collecting",
+            "reason": "waiting_stationary_start",
+            "classification": null,
+            "direction": null,
+            "displayed_speed_mps": 0.04485487087269546
+          },
+          {
+            "time_from_original_first_drive_s": 39.795,
+            "status": "startup_classifying",
+            "reason": "waiting_for_outer_wall_and_end_walls",
+            "classification": null,
+            "direction": null,
+            "displayed_speed_mps": 0.02946961657078242
+          },
+          {
+            "time_from_original_first_drive_s": 40.066,
+            "status": "collecting",
+            "reason": "waiting_stationary_start",
+            "classification": null,
+            "direction": null,
+            "displayed_speed_mps": 0.13621988563037968
+          },
+          {
+            "time_from_original_first_drive_s": 42.225,
+            "status": "startup_classifying",
+            "reason": "waiting_for_outer_wall_and_end_walls",
+            "classification": null,
+            "direction": null,
+            "displayed_speed_mps": 0.010104268268520082
+          },
+          {
+            "time_from_original_first_drive_s": 42.765,
+            "status": "collecting",
+            "reason": "waiting_stationary_start",
+            "classification": null,
+            "direction": null,
+            "displayed_speed_mps": 0.05554974679994348
+          },
+          {
+            "time_from_original_first_drive_s": 44.296,
+            "status": "startup_classifying",
+            "reason": "waiting_for_outer_wall_and_end_walls",
+            "classification": null,
+            "direction": null,
+            "displayed_speed_mps": 0.040698368504813905
+          },
+          {
+            "time_from_original_first_drive_s": 44.385,
+            "status": "collecting",
+            "reason": "waiting_stationary_start",
+            "classification": null,
+            "direction": null,
+            "displayed_speed_mps": 0.04419151849293252
+          },
+          {
+            "time_from_original_first_drive_s": 44.568,
+            "status": "startup_classifying",
+            "reason": "waiting_for_outer_wall_and_end_walls",
+            "classification": null,
+            "direction": null,
+            "displayed_speed_mps": 0.02094181941442598
+          },
+          {
+            "time_from_original_first_drive_s": 47.235,
+            "status": "collecting",
+            "reason": "waiting_stationary_start",
+            "classification": null,
+            "direction": null,
+            "displayed_speed_mps": 0.0
+          }
+        ]
+      }
+    }
+  },
+  "source_sha256": {
+    "simulated-passages-before.json": "2aa80680c4f6f7ffb0683da26b43f7a272cfb9c9214b0c1d943fda5e5d55942b",
+    "late-case-retreat.json": "8e686c7b18c2ecec10de90776357485d74a374edcacca57060e448b04bb3cd52",
+    "simulated-passages.json": "d37818ef669b153a45243467c4cf60081a5a0be3796e082133b80a23976c6e40",
+    "offset-approaches.json": "c3d3f0fe22a242a978b0f6c911dd510836ecad6e98374f36a3e53efa42e26111",
+    "june-live-approach-comparison.json": "45eb8070550b04fe5694fead5c86dc2e1e374003f4fd6129f067ccab36e31bc0",
+    "recorded-bay-evidence.json": "8b7f77638099ca307c8c5f1aaeabcb0e8209239715def9dad3d85f173b533eca",
+    "recorded-start-comparison.json": "e7b3579ee1ab5f9429f454c44825b02ee345aacde686502d01da90e4b45e49a7"
+  }
+}

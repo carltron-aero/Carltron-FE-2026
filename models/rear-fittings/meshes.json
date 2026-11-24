@@ -1,0 +1,80 @@
+{
+  "units": "millimetres",
+  "assembly_export_date": "2026-10-29",
+  "assembly_glb_sha256": "3cc1f812b199ec4150f0e402442c3929ee463a20c3ede420d1374010639871b9",
+  "parts": {
+    "motor-and-bearing-cradle.stl": {
+      "sha256": "4988859833ade1642d4ba15d387600e1b4408f6aea4561e21fc9e701a79b6ae1",
+      "assembly_node": 171,
+      "cad_part": "Part 200",
+      "bounds_mm": [
+        53.054,
+        51.201,
+        26.1
+      ],
+      "triangles": 10756,
+      "oriented_two_face_edges": 16134,
+      "operation": "Export triangle surfaces of this GLB body directly as STL, scaled from metres to millimetres. Preserve vertex order and omit display edge primitives."
+    },
+    "axle-bearing-support-b.stl": {
+      "sha256": "c8be56ddf8b460eb7b9048f77286f374b19f5b051ddaf956255dd209e41d7650",
+      "assembly_node": 156,
+      "cad_part": "Part 201",
+      "bounds_mm": [
+        9.0,
+        26.681,
+        21.0
+      ],
+      "triangles": 3524,
+      "oriented_two_face_edges": 5286,
+      "original_filename": "Main Chassus - Part 201 (3).stl",
+      "operation": "Original STL bytes retained",
+      "maximum_sampled_surface_difference_mm": 1.3977439201051555e-05
+    },
+    "wheel-surround-a.stl": {
+      "sha256": "06a3eb69869b0d2cbcc4c1abe637e0a9a23d0ff38dc47c90c0a8bef2c043208f",
+      "assembly_node": 105,
+      "cad_part": "Part 204",
+      "bounds_mm": [
+        21.8,
+        48.636,
+        38.494
+      ],
+      "triangles": 2856,
+      "oriented_two_face_edges": 4284,
+      "original_filename": "Main Chassus - Part 204 (3).stl",
+      "operation": "Original STL bytes retained",
+      "maximum_sampled_surface_difference_mm": 0.005674030717937298
+    },
+    "wheel-surround-b.stl": {
+      "sha256": "cbc36c09f0b2c7e01da5deb1c2697b138933de3682b938c1144da2b43ba80859",
+      "assembly_node": 164,
+      "cad_part": "Part 203",
+      "bounds_mm": [
+        21.8,
+        48.636,
+        38.494
+      ],
+      "triangles": 2792,
+      "oriented_two_face_edges": 4188,
+      "original_filename": "Main Chassus - Part 203 (2).stl",
+      "operation": "Original STL bytes retained",
+      "maximum_sampled_surface_difference_mm": 0.004416817363367083
+    },
+    "rear-fan-carrier.stl": {
+      "sha256": "7ce264bef60ad9e0d863ddf0460f04e62a8477cdba267f4913ff0d923485fd5b",
+      "assembly_node": 57,
+      "cad_part": "Part 206",
+      "bounds_mm": [
+        76.746,
+        39.456,
+        6.0
+      ],
+      "triangles": 14938,
+      "oriented_two_face_edges": 22407,
+      "original_filename": "Main Chassus - Part 206 (4).stl",
+      "operation": "Original STL bytes retained",
+      "maximum_sampled_surface_difference_mm": 0.00040014259541898975
+    }
+  }
+}

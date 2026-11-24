@@ -1,5 +1,23 @@
 * text=auto eol=lf
+/competition/src/** -text
+/competition/tools/** -text
+/competition/priority_scope.py -text
+/competition/run_*.py -text
+/competition/run_clean_pair.sh -text
 /tools/experiments/data/*.json -text
+/docs/testing/data/*.csv -text
+/docs/testing/data/*.json -text
+/tools/experiments/sign-timing/*.json -text
+/schemes/maincarl/*.easyeda.json -text
+/models/simulink/**/*.csv -text
+/models/simulink/**/*.json -text
+/models/simulink/**/*.m -text
+/models/simulink/**/*.py -text
+/config/pi5/radio/competition-radio-off.service whitespace=-blank-at-eof
+/docs/testing/field-2225a/*.csv -text
+/docs/testing/field-2225a/source/*.py -text
+/docs/testing/field-2225a/source/*.json -text
+/docs/testing/field-2225a/b5c4d-rest.json -text
 *.png binary
 *.jpg binary
 *.jpeg binary
@@ -7,3 +25,4 @@
 *.stl binary
 *.step binary
 *.slx binary
+*.dtbo binary

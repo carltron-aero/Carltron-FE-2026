@@ -1,0 +1,37 @@
+{
+  "configuration": {
+    "mode": "Open Challenge clockwise development rehearsal",
+    "physical_island_width_m": 1.0,
+    "modeled_island_width_m": 1.4,
+    "initial_pose": "Stationary Optical Motion Tracking",
+    "moving_estimate": "Onboard LiDAR and OTOS yaw rate, with OTOS position and translation excluded"
+  },
+  "runs": {
+    "abcbf": {
+      "robot_archive_sha256": "44e6860acff97cc3a6b949d3a59efd2decf07e41d9a554fea06157180d34ac7d",
+      "target_speed_mps": 1.4,
+      "laps": 3,
+      "first_planner_request_above_0_20_mps_t_s": 8914.072122070,
+      "confirmed_rest_t_s": 8932.185140118,
+      "start_trigger_to_rest_s": 21.956384,
+      "planner_request_to_rest_s": 18.113018,
+      "propulsion_ticks": 1764,
+      "gyro_lidar_forward_ticks": 1764,
+      "peak_feedback_speed_mps": 1.424220,
+      "oldest_accepted_lidar_sweep_at_steering_ms": 150.865,
+      "maximum_safety_snapshot_age_ms": 22.332
+    },
+    "92304": {
+      "robot_archive_sha256": "3780266272b02c0de4e8056905ec4b45e160558c92fec78238bc3e07a4e2c9fa",
+      "target_speed_mps": 1.35,
+      "laps": 3,
+      "first_applied_localisation_brake_t_s": 11549.287620618,
+      "resumed_propulsion_t_s": 11549.717621131,
+      "brake_to_propulsion_s": 0.430001,
+      "rejected_wall_fit_p80_residual_mm": 43,
+      "wall_fit_p80_limit_mm": 35,
+      "rejected_fit_to_next_accepted_fit_ms": 66
+    }
+  },
+  "calculation": "The planner request is the first drive_debug.csv row with cmd_raw_target_mps > 0.20. The stop time is race_timing.free_final_stationary_t in clean-mission.json. Propulsion ticks are rows in drive_debug_commands.csv between those times with a positive target_mps and motion_applied_mode drive_brake. The feedback source, peak speed, sweep age and safety snapshot age are from the command trace. The applied brake and propulsion timestamps use motion_applied_mode transitions."
+}

@@ -1,0 +1,68 @@
+{
+  "source_report": "open-layout-motion.json",
+  "source_report_sha256": "38994975b0b5359e84b76327bb961d28082a1ba2661b6cee88f192f2744f1766",
+  "export": "open-layout-matching.csv",
+  "export_sha256": "b6f58651993dbd7a77e2b1c888c60cff42c77f43298927b35903123cffbd7dea",
+  "sweeps": 4608,
+  "layout_direction_profile_sequences": 64,
+  "summary": {
+    "False": {
+      "outer_only": {
+        "attempts": 2304,
+        "accepted": 2301,
+        "positions": 2301,
+        "median_xy_mm": 1.282299302245215,
+        "p95_xy_mm": 3.258949959802211,
+        "failed_or_over_20_mm": 6,
+        "failed_or_over_30_mm": 5
+      },
+      "fixed_nominal_inner": {
+        "attempts": 2304,
+        "accepted": 2106,
+        "positions": 2106,
+        "median_xy_mm": 3.3841187040768723,
+        "p95_xy_mm": 20.267219398601796,
+        "failed_or_over_20_mm": 310,
+        "failed_or_over_30_mm": 212
+      },
+      "confirmed_inner": {
+        "attempts": 2304,
+        "accepted": 2301,
+        "positions": 2301,
+        "median_xy_mm": 1.095532340276119,
+        "p95_xy_mm": 2.9274555012234647,
+        "failed_or_over_20_mm": 5,
+        "failed_or_over_30_mm": 5
+      }
+    },
+    "True": {
+      "outer_only": {
+        "attempts": 2304,
+        "accepted": 2296,
+        "positions": 2296,
+        "median_xy_mm": 2.4425557514341296,
+        "p95_xy_mm": 6.7832985007403,
+        "failed_or_over_20_mm": 8,
+        "failed_or_over_30_mm": 8
+      },
+      "fixed_nominal_inner": {
+        "attempts": 2304,
+        "accepted": 2074,
+        "positions": 2074,
+        "median_xy_mm": 5.139767461764684,
+        "p95_xy_mm": 23.346182593805175,
+        "failed_or_over_20_mm": 382,
+        "failed_or_over_30_mm": 254
+      },
+      "confirmed_inner": {
+        "attempts": 2304,
+        "accepted": 2296,
+        "positions": 2296,
+        "median_xy_mm": 2.3051086930278704,
+        "p95_xy_mm": 6.278044042280595,
+        "failed_or_over_20_mm": 8,
+        "failed_or_over_30_mm": 8
+      }
+    }
+  }
+}

@@ -10,7 +10,7 @@ One detail that stood out was that some high-duty runs had fewer OTOS readings a
 
 We drove four legs at 80% duty, with encoder acquisition on, off, off and on again. With it on, we got about 93 and 99 OTOS reads per second. With it off, both runs stayed near 150 Hz. The I²C calls themselves remained short, with a 95th percentile around 0.54–0.58 ms. Instead, the delay before Python continued rose to about 17 ms when the encoder was enabled. The program also used approximately one full CPU core in those stages, compared with about 15% with encoder acquisition off.
 
-We recorded roughly 16,000 encoder events per second, including many repeated-polarity transitions. Together with the timing measurements, this points to the event-processing load delaying the OTOS reader. We turned off GPIO acquisition, decoding, speed estimation and per-edge recording together, so this test doesn't tell us how much each part contributed. It also doesn't measure electrical noise on the bus. For that we would need a different measurement of the I²C signals. The [four-run comparison](../../tools/experiments/data/encoder-ab.json) includes the timing results and the protective stop on the last leg.
+We recorded roughly 16,000 encoder events per second, including many repeated-polarity transitions. Together with the timing measurements, this points to the event-processing load delaying the OTOS reader. The comparison disabled GPIO acquisition, decoding, speed estimation and per-edge recording as a group.
 
 Based on this, we left encoder acquisition off for the mounting sweeps. That brought the OTOS reader back to its requested rate without first changing the bus hardware. We could then investigate the missed movement separately.
 
@@ -18,17 +18,29 @@ Based on this, we left encoder acquisition off for the mounting sweeps. That bro
 
 In the faster straight runs, the OTOS speed sometimes flattened or dropped while Optical Motion Tracking still showed the robot accelerating. Even when the reported speed recovered, the missed distance could remain in its position. We therefore compared the reported velocity, changes in position and stationary start-to-finish displacement, rather than looking at the speed curve alone.
 
-The sensor's optical-tracking warning helped identify some of these cases, but didn't catch everything. In one later curve test, its position briefly moved backward while velocity still indicated forward motion. The status byte was 0x00. We needed consistency checks on the readings themselves as well as the status flags.
+The sensor's optical-tracking warning helped identify some of these cases. In one later curve test, its position briefly moved backward while velocity still indicated forward motion and the status byte was 0x00. We compared position increments with reported velocity and recent fused motion to check whether the translation was usable. [Curve failure and saved-input replay](localisation-development.md#otos-tracking-errors)
+
+## Checking motion near rest
+
+At parking speeds, the size of the velocity reading matters when deciding whether the car has moved or settled. A parking trial with a 20 mm/s reverse request ended with `rest_not_confirmed`. We inspected the final one-second measurement window at the sensor interface to see why a speed-based check could remain active.
+
+The 150 original transactions give identical X and Y position values. The median reported velocities were **−8.70 mm/s in X** and **−6.71 mm/s in Y**. Integrating the velocity registers over the 0.993 s sample span gives apparent movement of **−8.61 and −6.66 mm**, respectively. All nine diagnostic snapshots in the window reported status `0x00`. The discrepancy is present in the bytes returned by the module.
+
+![Recorded X and Y position register changes compared with the travel implied by integrating both OTOS velocity registers](../figures/otos-stationary-registers.svg)
+
+*The dashed line is the change in the native X and Y position values. The two solid lines integrate the corresponding native velocity values over the same timestamps. The axes here belong to the module's registered position, before the host's vehicle-frame processing.*
+
+Camera 2 reported 16 distinct rear-axle positions under the nominal reference-time allowance, spanning **2.1 mm in field X** and **4.8 mm in field Y**. This gives a separate check on the scale of the observed motion, with frame timing and optical position variation still present. For the later parking launch comparison, we required displacement as well as successive speed readings before counting movement. [Native bytes and camera calculation](REPRODUCING.md#checking-otos-registers-near-rest) · [Parking launch criterion](parallel-parking.md#launching-the-parking-legs)
 
 ## Sensor orientation and replacement
 
-We first tried rotating the sensor by 45°. The idea was to distribute straight-line movement across both sensor axes, instead of putting most of it on one axis. That could help if a per-axis limit was the main problem, but the test didn't give us a dependable improvement. The new mount also moved the window 1.9 mm forward and 39.9 mm left. It therefore observed a different strip of floor and had a different offset from the axle. We kept those changes in the [mounting record](../../tools/experiments/data/rotated-mount.json), since we couldn't attribute the result to orientation alone.
+We first tried rotating the sensor by 45°. The idea was to distribute straight-line movement across both sensor axes, instead of putting most of it on one axis. That could help if a per-axis limit was the main problem, but the test didn't give us a dependable improvement. The new mount also moved the window 1.9 mm forward and 39.9 mm left. It therefore observed a different strip of floor and had a different offset from the axle. Changing all three together prevents us from attributing the result to orientation alone.
 
 Next we tried the spare OTOS. Its straight-line measurements looked more promising, although we also had to correct the mounting direction in the software and repair the loose wheel mounting. We repeated the sweep after those corrections. With several changes involved, we couldn't conclude that the first sensor itself was defective. For the following height comparison, we used the replacement after the repair and kept its recorded position, orientation and unit scale factors the same.
 
 ## Mounting height
 
-We made mounts for different distances between the sensor window and the floor. The height refers to the window itself, not the PCB. We tested 10, 14 and 20 mm in the standard orientation, without encoder acquisition or onboard video. For each height, we planned two measurements per duty value from 55 to 100%. The 14 mm set came from several interrupted and continued runs and includes three shortened 100% attempts, so it wasn't one uninterrupted twenty-leg sweep.
+SparkFun gives a 10–27 mm working range for glossy surfaces and notes that the suitable height depends on the floor. We measured from the sensor window and tested 10, 14 and 20 mm on our mat in the standard orientation, without encoder acquisition or onboard video. For each height, we planned two measurements per duty value from 55 to 100%. The 14 mm set combines several interrupted and continued runs, including three shortened 100% attempts. [SparkFun mounting guidance](https://docs.sparkfun.com/SparkFun_Optical_Tracking_Odometry_Sensor/hardware_assembly/)
 
 ![Height comparison using matched powered intervals and stationary endpoints](images/mounting-heights.png)
 
@@ -46,4 +58,4 @@ We recorded no I²C errors or writer faults in any of the three sets. To count a
 
 These plots show the first 85% measurement at each height. The dotted line marks the brake decision, and the optical speed is calculated from the recorded positions. In the 14 mm measurement, the speed starts to recover after an earlier drop, but a distance error remains. We have included the stop in these plots so we can compare the final displacement as well. The powered-motion statistics above exclude that braking interval.
 
-At 20 mm, the highest observed 150 ms speed window was near 2.10 m/s, with no episode meeting our powered-motion-loss rule. This was the best of the tested mounts, so we kept it for control development. We had only tested short straight legs, with different batteries and camera registrations between sessions. We also measured about 25 mm median lateral endpoint difference in the matched 20 mm legs. The 9 mm longitudinal result therefore doesn't describe the full position error, and the observed peak doesn't establish a reliable 2.10 m/s operating limit. The [height comparison data](../../tools/experiments/data/mounting-heights.json) includes both error components, repeat identities and stop reasons.
+At 20 mm, the highest observed 150 ms speed window was near 2.10 m/s, with no episode meeting our powered-motion-loss rule. This was the best of the tested mounts, so we kept it for control development. We had only tested short straight legs, with different batteries and camera registrations between sessions. We also measured about 25 mm median lateral endpoint difference in the matched 20 mm legs. The 9 mm longitudinal result therefore doesn't describe the full position error, and the observed peak doesn't establish a reliable 2.10 m/s operating limit.

@@ -1,0 +1,216 @@
+{
+  "cases": [
+    {
+      "id": "depth-disabled",
+      "expected": 12,
+      "correct": 12,
+      "park": true,
+      "gap": 85.07,
+      "wall": 40.73,
+      "bayWall": 28.26,
+      "bayMargin": 5.59,
+      "success": true,
+      "votes": {
+        "correct": 277
+      },
+      "pillars": [
+        {
+          "id": "right_60_50",
+          "color": "RED",
+          "correct": 3,
+          "offsetMm": [
+            192.77,
+            192.03,
+            192.18
+          ],
+          "gapMm": 101.24
+        },
+        {
+          "id": "top_40_0",
+          "color": "GREEN",
+          "correct": 3,
+          "offsetMm": [
+            -207.53,
+            -244.84,
+            -244.23
+          ],
+          "gapMm": 104.12
+        },
+        {
+          "id": "top_60_100",
+          "color": "RED",
+          "correct": 3,
+          "offsetMm": [
+            179.83,
+            176.22,
+            176.25
+          ],
+          "gapMm": 85.07
+        },
+        {
+          "id": "left_60_100",
+          "color": "GREEN",
+          "correct": 3,
+          "offsetMm": [
+            -186.95,
+            -208.38,
+            -208.15
+          ],
+          "gapMm": 90.63
+        }
+      ],
+      "fixtureVerified": true,
+      "fixtureMessage": "",
+      "rawReserveInputS": 7.3,
+      "firstCapS": 7.3,
+      "capTicks": 10,
+      "depthRangeUses": 0,
+      "acceptedDepthFrames": 69,
+      "firstQualifiedArrivalS": 6.75,
+      "firstCommitS": 8.05,
+      "elapsedS": 55.48
+    },
+    {
+      "id": "depth-obscured",
+      "expected": 12,
+      "correct": 12,
+      "park": true,
+      "gap": 85.07,
+      "wall": 40.73,
+      "bayWall": 28.26,
+      "bayMargin": 5.59,
+      "success": true,
+      "votes": {
+        "correct": 277
+      },
+      "pillars": [
+        {
+          "id": "right_60_50",
+          "color": "RED",
+          "correct": 3,
+          "offsetMm": [
+            192.77,
+            192.03,
+            192.18
+          ],
+          "gapMm": 101.24
+        },
+        {
+          "id": "top_40_0",
+          "color": "GREEN",
+          "correct": 3,
+          "offsetMm": [
+            -207.53,
+            -244.84,
+            -244.23
+          ],
+          "gapMm": 104.12
+        },
+        {
+          "id": "top_60_100",
+          "color": "RED",
+          "correct": 3,
+          "offsetMm": [
+            179.83,
+            176.22,
+            176.25
+          ],
+          "gapMm": 85.07
+        },
+        {
+          "id": "left_60_100",
+          "color": "GREEN",
+          "correct": 3,
+          "offsetMm": [
+            -186.95,
+            -208.38,
+            -208.15
+          ],
+          "gapMm": 90.63
+        }
+      ],
+      "fixtureVerified": true,
+      "fixtureMessage": "",
+      "rawReserveInputS": 7.3,
+      "firstCapS": 7.3,
+      "capTicks": 10,
+      "depthRangeUses": 0,
+      "acceptedDepthFrames": 0,
+      "firstQualifiedArrivalS": null,
+      "firstCommitS": 8.05,
+      "elapsedS": 55.48
+    },
+    {
+      "id": "depth-reserve",
+      "expected": 12,
+      "correct": 12,
+      "park": true,
+      "gap": 85.04,
+      "wall": 40.73,
+      "bayWall": 23.84,
+      "bayMargin": 7.2,
+      "success": true,
+      "votes": {
+        "correct": 280
+      },
+      "pillars": [
+        {
+          "id": "right_60_50",
+          "color": "RED",
+          "correct": 3,
+          "offsetMm": [
+            192.76,
+            192.04,
+            192.17
+          ],
+          "gapMm": 101.25
+        },
+        {
+          "id": "top_40_0",
+          "color": "GREEN",
+          "correct": 3,
+          "offsetMm": [
+            -207.63,
+            -244.7,
+            -244.32
+          ],
+          "gapMm": 104.08
+        },
+        {
+          "id": "top_60_100",
+          "color": "RED",
+          "correct": 3,
+          "offsetMm": [
+            179.74,
+            176.24,
+            176.19
+          ],
+          "gapMm": 85.04
+        },
+        {
+          "id": "left_60_100",
+          "color": "GREEN",
+          "correct": 3,
+          "offsetMm": [
+            -187.05,
+            -208.27,
+            -208.27
+          ],
+          "gapMm": 90.68
+        }
+      ],
+      "fixtureVerified": true,
+      "fixtureMessage": "",
+      "rawReserveInputS": 6.75,
+      "firstCapS": 7.2,
+      "capTicks": 20,
+      "depthRangeUses": 11,
+      "acceptedDepthFrames": 67,
+      "firstQualifiedArrivalS": 6.75,
+      "firstCommitS": 8.05,
+      "elapsedS": 53.65
+    }
+  ],
+  "invalidDepthTrajectorySha256": "0fbadd4bdaac7158e975b0858cce0ed8a6f751a245c664fa8ca7b925774fa5c9",
+  "invalidDepthMatchesLidarOnly": true
+}

@@ -1,0 +1,26 @@
+{
+  "source": "October chassis study using Main Chassus Part Studio",
+  "step_sha256": "916c64a9dd4f8dc0d1e2bb9611c6939f8bcce3848bc92cbeaa5fab175a97d1be",
+  "axes": "Plan view. Side A is negative X; side B is positive X. Both angles use the same rotation sign.",
+  "kingpins_mm": [
+    [
+      -46.0,
+      0.0
+    ],
+    [
+      46.0,
+      0.0
+    ]
+  ],
+  "neutral_anchors_mm": [
+    [
+      -44.067256914428,
+      14.0
+    ],
+    [
+      44.067256914428,
+      14.0
+    ]
+  ],
+  "tie_rod_length_mm": 88.1345138288556
+}

@@ -1,0 +1,12 @@
+[Unit]
+Description=Carltron LiDAR driver
+Wants=carltron-pwm.service
+After=carltron-pwm.service
+
+[Service]
+Type=simple
+User=%i
+EnvironmentFile=/etc/carltron/robot.env
+ExecStart=/usr/local/libexec/carltron-start lidar
+Restart=on-failure
+RestartSec=3

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 390" role="img" aria-labelledby="title desc">
+  <title id="title">Pure Pursuit steering geometry at a corner entry</title>
+  <desc id="desc">The rear axle is at the start of the heading line. A selected point on the planned route is 0.30 metres away along the chord and 0.06 metres left of the heading line. A circular arc tangent to the heading joins the axle to the target.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L8 4L0 8Z" fill="#495765"/>
+    </marker>
+  </defs>
+  <rect width="820" height="390" fill="#fff"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M132 277H718" stroke="#9aa6b0" stroke-width="1.5" stroke-dasharray="6 7" marker-end="url(#arrow)"/>
+    <path d="M91 239C245 246 400 232 528.82 196C622 148 683 100 731 52" stroke="#184c70" stroke-width="4"/>
+    <path d="M132 277A1012.5 1012.5 0 0 0 528.82 196" stroke="#a64424" stroke-width="3.3" stroke-dasharray="9 6"/>
+    <path d="M132 277L528.82 196" stroke="#495765" stroke-width="1.7"/>
+    <path d="M529 199V272" stroke="#495765" stroke-width="1.4" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+    <path d="M518 277V267H528" stroke="#747f89" stroke-width="1.2"/>
+    <path d="M132 253V299M119 253H145M119 299H145" stroke="#172836" stroke-width="2.2"/>
+  </g>
+  <circle cx="132" cy="277" r="4.2" fill="#172836"/>
+  <circle cx="528.82" cy="196" r="5.5" fill="#184c70" stroke="white" stroke-width="1.8"/>
+  <g font-family="Arial, sans-serif" font-size="20" fill="#172836">
+    <text x="41" y="333">Rear axle midpoint</text>
+    <text x="585" y="307">Vehicle heading</text>
+    <text x="550" y="216">Lookahead target</text>
+    <text x="552" y="249">y = 0.06 m</text>
+    <text x="308" y="214" fill="#495765" transform="rotate(-11.54 308 214)">d = 0.30 m</text>
+    <text x="147" y="226" fill="#184c70">Planned route</text>
+    <text x="306" y="323" fill="#923f26">Commanded arc</text>
+    <path d="M380 304L407 241" fill="none" stroke="#923f26" stroke-width="1.2"/>
+  </g>
+</svg>

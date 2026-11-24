@@ -1,0 +1,226 @@
+{
+  "fixtures_sha256": "9e576c383e1a7932325dc34beb499243226f91910e60b3384c7659bef444e0da",
+  "simulated_minimum_gap_mm": 15.0,
+  "cases": [
+    {
+      "id": "boundary_240mm_90ms",
+      "outcome": "hold_without_passing",
+      "reveal_lead_mm": 240,
+      "camera_delay_ms": 90,
+      "metrics": {
+        "accepted": false,
+        "parked": false,
+        "correct_crossings": 0,
+        "total_crossings": 12,
+        "minimum_pillar_gap_mm": 146.41,
+        "target_gap_mm": 146.41,
+        "minimum_wall_gap_mm": 29.4,
+        "target_crossings": 0,
+        "target_commitments": [],
+        "first_delivered_visible_vote_s": null,
+        "unsupported_commitment": false,
+        "pre_reveal_registration_vetoes": 37,
+        "contact": [],
+        "final_speed_mps": 0.0,
+        "watchdog_ticks": 0,
+        "elapsed_s": 110.0,
+        "revealed": {
+          "lidar": {
+            "time_s": 8.540000000004369,
+            "axle_lead_m": 0.5284382198240146
+          },
+          "camera": []
+        },
+        "creep_requests": 9724,
+        "lowest_candidate_cap_mps": 0.049,
+        "target_hold": true
+      }
+    },
+    {
+      "id": "boundary_240mm_180ms",
+      "outcome": "hold_without_passing",
+      "reveal_lead_mm": 240,
+      "camera_delay_ms": 180,
+      "metrics": {
+        "accepted": false,
+        "parked": false,
+        "correct_crossings": 0,
+        "total_crossings": 12,
+        "minimum_pillar_gap_mm": 146.41,
+        "target_gap_mm": 146.41,
+        "minimum_wall_gap_mm": 29.4,
+        "target_crossings": 0,
+        "target_commitments": [],
+        "first_delivered_visible_vote_s": null,
+        "unsupported_commitment": false,
+        "pre_reveal_registration_vetoes": 37,
+        "contact": [],
+        "final_speed_mps": 0.0,
+        "watchdog_ticks": 0,
+        "elapsed_s": 110.0,
+        "revealed": {
+          "lidar": {
+            "time_s": 8.540000000004369,
+            "axle_lead_m": 0.5284382198240146
+          },
+          "camera": []
+        },
+        "creep_requests": 9724,
+        "lowest_candidate_cap_mps": 0.049,
+        "target_hold": true
+      }
+    },
+    {
+      "id": "boundary_280mm_90ms",
+      "outcome": "hold_without_passing",
+      "reveal_lead_mm": 280,
+      "camera_delay_ms": 90,
+      "metrics": {
+        "accepted": false,
+        "parked": false,
+        "correct_crossings": 0,
+        "total_crossings": 12,
+        "minimum_pillar_gap_mm": 146.41,
+        "target_gap_mm": 146.41,
+        "minimum_wall_gap_mm": 29.4,
+        "target_crossings": 0,
+        "target_commitments": [],
+        "first_delivered_visible_vote_s": null,
+        "unsupported_commitment": false,
+        "pre_reveal_registration_vetoes": 37,
+        "contact": [],
+        "final_speed_mps": 0.0,
+        "watchdog_ticks": 0,
+        "elapsed_s": 110.0,
+        "revealed": {
+          "lidar": {
+            "time_s": 8.540000000004369,
+            "axle_lead_m": 0.5284382198240146
+          },
+          "camera": []
+        },
+        "creep_requests": 9724,
+        "lowest_candidate_cap_mps": 0.049,
+        "target_hold": true
+      }
+    },
+    {
+      "id": "boundary_280mm_180ms",
+      "outcome": "hold_without_passing",
+      "reveal_lead_mm": 280,
+      "camera_delay_ms": 180,
+      "metrics": {
+        "accepted": false,
+        "parked": false,
+        "correct_crossings": 0,
+        "total_crossings": 12,
+        "minimum_pillar_gap_mm": 146.41,
+        "target_gap_mm": 146.41,
+        "minimum_wall_gap_mm": 29.4,
+        "target_crossings": 0,
+        "target_commitments": [],
+        "first_delivered_visible_vote_s": null,
+        "unsupported_commitment": false,
+        "pre_reveal_registration_vetoes": 37,
+        "contact": [],
+        "final_speed_mps": 0.0,
+        "watchdog_ticks": 0,
+        "elapsed_s": 110.0,
+        "revealed": {
+          "lidar": {
+            "time_s": 8.540000000004369,
+            "axle_lead_m": 0.5284382198240146
+          },
+          "camera": []
+        },
+        "creep_requests": 9724,
+        "lowest_candidate_cap_mps": 0.049,
+        "target_hold": true
+      }
+    },
+    {
+      "id": "boundary_320mm_90ms",
+      "outcome": "confirmed_pass_and_park",
+      "reveal_lead_mm": 320,
+      "camera_delay_ms": 90,
+      "metrics": {
+        "accepted": true,
+        "parked": true,
+        "correct_crossings": 12,
+        "total_crossings": 12,
+        "minimum_pillar_gap_mm": 45.27,
+        "target_gap_mm": 101.41,
+        "minimum_wall_gap_mm": 29.39,
+        "target_crossings": 3,
+        "target_commitments": [
+          [
+            14.4,
+            "GREEN"
+          ]
+        ],
+        "first_delivered_visible_vote_s": 13.79,
+        "unsupported_commitment": false,
+        "pre_reveal_registration_vetoes": 37,
+        "contact": [],
+        "final_speed_mps": 0.0,
+        "watchdog_ticks": 0,
+        "elapsed_s": 67.28,
+        "revealed": {
+          "lidar": {
+            "time_s": 8.540000000004369,
+            "axle_lead_m": 0.5284382198240146
+          },
+          "camera": {
+            "time_s": 13.700000000007009,
+            "axle_lead_m": 0.31800728560506525
+          }
+        },
+        "creep_requests": 104,
+        "lowest_candidate_cap_mps": 0.082,
+        "target_hold": false
+      }
+    },
+    {
+      "id": "boundary_320mm_180ms",
+      "outcome": "confirmed_pass_and_park",
+      "reveal_lead_mm": 320,
+      "camera_delay_ms": 180,
+      "metrics": {
+        "accepted": true,
+        "parked": true,
+        "correct_crossings": 12,
+        "total_crossings": 12,
+        "minimum_pillar_gap_mm": 43.87,
+        "target_gap_mm": 101.39,
+        "minimum_wall_gap_mm": 29.4,
+        "target_crossings": 3,
+        "target_commitments": [
+          [
+            14.6,
+            "GREEN"
+          ]
+        ],
+        "first_delivered_visible_vote_s": 13.88,
+        "unsupported_commitment": false,
+        "pre_reveal_registration_vetoes": 37,
+        "contact": [],
+        "final_speed_mps": 0.0,
+        "watchdog_ticks": 0,
+        "elapsed_s": 67.82,
+        "revealed": {
+          "lidar": {
+            "time_s": 8.540000000004369,
+            "axle_lead_m": 0.5284382198240146
+          },
+          "camera": {
+            "time_s": 13.700000000007009,
+            "axle_lead_m": 0.31800728560506525
+          }
+        },
+        "creep_requests": 114,
+        "lowest_candidate_cap_mps": 0.07,
+        "target_hold": false
+      }
+    }
+  ]
+}

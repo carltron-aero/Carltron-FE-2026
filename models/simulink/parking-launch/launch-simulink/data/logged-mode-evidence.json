@@ -1,0 +1,70 @@
+{
+  "run": "parking-precision-05f882fe50bb",
+  "slot": 1,
+  "firstRegulationRow": {
+    "timeS": 0.30319907299963234,
+    "mode": "regulate",
+    "requestedDuty": 0.0740062786800263,
+    "estimateForwardSpeedMps": 0.012499717408815456,
+    "estimatedForwardXChangeMm": 1.0091137783261317
+  },
+  "nearbyRows": [
+    {
+      "timeS": 0.2466791769993506,
+      "mode": "acquire",
+      "requestedDuty": 0.06602989068009264,
+      "estimateForwardSpeedMps": -0.0036830600374906596,
+      "estimatedForwardXChangeMm": 0.1440304067652498
+    },
+    {
+      "timeS": 0.2652755819999584,
+      "mode": "acquire",
+      "requestedDuty": 0.0671456749801291,
+      "estimateForwardSpeedMps": -0.00020130781826881083,
+      "estimatedForwardXChangeMm": 0.20684907128698526
+    },
+    {
+      "timeS": 0.28409409699997923,
+      "mode": "acquire",
+      "requestedDuty": 0.06827478588013036,
+      "estimateForwardSpeedMps": -0.00020130781826903184,
+      "estimatedForwardXChangeMm": 0.2041848047404926
+    },
+    {
+      "timeS": 0.30319907299963234,
+      "mode": "regulate",
+      "requestedDuty": 0.0740062786800263,
+      "estimateForwardSpeedMps": 0.012499717408815456,
+      "estimatedForwardXChangeMm": 1.0091137783261317
+    },
+    {
+      "timeS": 0.3217016449998482,
+      "mode": "regulate",
+      "requestedDuty": 0.07955705028009105,
+      "estimateForwardSpeedMps": 0.0011198691601761609,
+      "estimatedForwardXChangeMm": 0.7206001271602425
+    },
+    {
+      "timeS": 0.34025695899981656,
+      "mode": "regulate",
+      "requestedDuty": 0.08512364448008156,
+      "estimateForwardSpeedMps": 0.0011198691595474951,
+      "estimatedForwardXChangeMm": 0.7430523494953434
+    },
+    {
+      "timeS": 0.3699485150000328,
+      "mode": "regulate",
+      "requestedDuty": 0.09403111128014642,
+      "estimateForwardSpeedMps": 0.0011198691595474951,
+      "estimatedForwardXChangeMm": 0.7430523494953434
+    }
+  ],
+  "sourceHashes": {
+    "campaign.json": "eb85f75db709be61569fce5d70dd1dfc41aa689fc6d3cfa268d69de4b81455de",
+    "samples.jsonl": "594ea560632b55f79b13425666b22e0bd4e45c0ff0a376214e6f86b1c59f90e0"
+  },
+  "sourceControllerHashes": {
+    "parking_precision_core.py": "1b7677a80cd1d18e06d52f456d2efe09e52ad4a088ea39adb434b74db6aff3bd",
+    "parking_precision_live.py": "408d56eff22cd46ef29fb3b609db4202f8b75f040fea0b3635da3e8ce79ae2f9"
+  }
+}

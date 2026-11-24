@@ -14,7 +14,7 @@ We could get useful position estimates from some images, but getting them consis
 
 We also compared binned and full-resolution images with the robot stationary at the same nominal position. We looked at the original circular image, a forward-facing polar view and the full panorama. The saved examples used 1640 × 1232 and 3280 × 2464 sensor modes at about 8 ms exposure. They arrived at approximately 30 and 20 fps respectively, with output crops different from the sensor dimensions. These were the settings of those samples, rather than a test of every mode the camera supports.
 
-The full-resolution image showed more detail. Whether that would give us a better position during driving was still open, since the lower frame rate also means more movement between images. We kept this as an image comparison and didn't count it as a measured localisation improvement. The [camera mode data](../../tools/experiments/data/camera-modes.json) lists the settings used.
+The full-resolution image showed more detail. Whether that would give us a better position during driving was still open, since the lower frame rate also means more movement between images. We kept this as an image comparison and didn't count it as a measured localisation improvement.
 
 ## Machine learning tests
 
@@ -33,6 +33,8 @@ For the first attempt, we used a small set with a reduced frame rate. We then in
 | Broader full-rate kernel model | 126 / 224 mm | 3 |
 | Geometric observations, accepted subset | 15 / 54 mm on 47 accepted frames | 17 |
 
-The geometric method had extra information to guide its search and could reject a frame, while the learned models returned a position for all 162 images. Their error figures therefore need to be read together with availability. In the within-10-mm column, we count all 162 images, including the ones rejected by the geometric method. On the broader model's own 976-image test set, its median/P95 difference was about 105/340 mm. The [comparison data](../../tools/experiments/data/camera-learning.json) contains the results on the common test images.
+The geometric method had extra information to guide its search and could reject a frame, while the learned models returned a position for all 162 images. Their error figures therefore need to be read together with availability. In the within-10-mm column, we count all 162 images, including the ones rejected by the geometric method. On the broader model's own 976-image test set, its median/P95 difference was about 105/340 mm.
 
 Using more images reduced the typical error in the denser training test, but the large errors remained. None of the completed models met the combined improvement criteria we had set for the trial. We therefore decided to continue with the geometric methods instead of replacing localisation with image regression. The main problem was still getting a reliable measurement from enough of the images during a drive.
+
+[Measurement records and analysis method](REPRODUCING.md#test-runs)

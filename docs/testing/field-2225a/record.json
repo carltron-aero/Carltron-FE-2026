@@ -1,0 +1,60 @@
+{
+  "field_run": "international-west50-20261121T033352-2225a",
+  "build_directory": "architecture-parking-margin-20261121",
+  "archive_sha256": "afede8e5a53df636f013b0df7b7748924527e15c7747bb0cde6f92ab631265aa",
+  "source_command_log_sha256": "f35722c5dbe6c881199969c33b062cd4daed5d1c30d209ef274eed2a6da9bf48",
+  "run_manifest_sha256": "7fad8d9bbf43cc8ece631f71428e98586a1fd4ea44439fcca26f78fb85d5e1aa",
+  "mode": "counterclockwise Obstacle integration, west bay, known virtual signs and bay limits, external optical veto",
+  "cruise_request_mps": 0.7,
+  "watchdog_limit_ms": 60,
+  "drive_rate_hz": 100,
+  "otos_mount": {
+    "angular_scalar": 1.0,
+    "linear_scalar": 0.993,
+    "offset_h_deg": 0.9,
+    "offset_x_m": 0.1577,
+    "offset_y_m": -0.0161,
+    "profile": "otos-spare-h20-r180-straight-cal-v50"
+  },
+  "virtual_signs": [
+    {
+      "id": "bottom_60_100",
+      "colour": "GREEN"
+    },
+    {
+      "id": "right_60_50",
+      "colour": "RED"
+    },
+    {
+      "id": "top_40_50",
+      "colour": "GREEN"
+    },
+    {
+      "id": "left_60_50",
+      "colour": "RED"
+    }
+  ],
+  "source_modules": {
+    "competition_parking.py": {
+      "package": "build.tar",
+      "member": "src/prod/robot_core/competition_parking.py",
+      "package_sha256": "dcbd52290e23e80cf266c8c037f3efeb227f757a2bd80304c703a98e0bd1a38b",
+      "source_sha256": "1fb18b2fd0dbc8aebdfbdcd3b22eaa3f03b1d295cc01dfb880c5080b08b0a1a6"
+    },
+    "motion_process.py": {
+      "package": "shutdown-report-overlay.tar",
+      "member": "src/prod/robot_core/motion_process.py",
+      "package_sha256": "825e0e23aef836bf472d2332df4c4aa20a2411f8fddd0a39d0fa2a51ac0b0929",
+      "source_sha256": "6ac13693d4194dd1fad67559102f9654e3f7f1da2d418190c09e2c4e82e023c5"
+    }
+  },
+  "files_sha256": {
+    "commands.csv": "0f56de4f3117a6204d11520a67b3083f804296ff114b8c92bed945f5164d6ce3",
+    "height-windows.csv": "b3b4ed07a3f3768a31664036d548c43dab73e98ffe4fbf3eae8edfd62479554e",
+    "b5c4d-rest.json": "7e939c87d094afaae87e44affac949f28e98f03cb8c8eb130b109cc39bd38dac",
+    "source/parking_control.py": "d22f2b95de1622c0d3ce13f4efd68673c779b28449329ce4301883938f497902",
+    "source/parking_body.json": "c5c5b2af849fe30d567c80149a3a806562995edf0fcf4975d14e46ad4206583f"
+  },
+  "height_study": "Separate clockwise 1.10 m circle trials. Each row is a scored nonoverlapping 200 ms window. The run column identifies its physical recording.",
+  "support_files": "parking_control.py and parking_body.json accompany the recorded parking module for offline execution. Compared against the development worktree; no independent full installed-tree manifest."
+}

@@ -1,0 +1,226 @@
+[
+  {
+    "id": "red_reference_full_normal",
+    "target_slot": "right_60_50",
+    "recipe": {
+      "profile": {
+        "brightness": 1,
+        "chroma": 1,
+        "glare": 0,
+        "seed": 261123
+      },
+      "lidarOnsetS": 0,
+      "cameraOnsetS": 0
+    },
+    "correct_crossings": 12,
+    "expected_crossings": 12,
+    "parked": true,
+    "first_target_pillar_camera_query_s": 6.5,
+    "first_commitment_s": 7.2000000000036835,
+    "target_pass_offsets_mm": [
+      196.54,
+      200.21,
+      200.24
+    ],
+    "target_minimum_body_clearance_mm": 106.34,
+    "target_crossings": 3,
+    "all_pillars_minimum_body_clearance_mm": 85.18,
+    "geometry_success": true,
+    "harness_verified": true,
+    "simulated_contact": null,
+    "maximum_virtual_returns": 53
+  },
+  {
+    "id": "red_reference_full_late_camera",
+    "target_slot": "right_60_50",
+    "recipe": {
+      "profile": {
+        "brightness": 1,
+        "chroma": 1,
+        "glare": 0,
+        "seed": 261123
+      },
+      "lidarOnsetS": 0,
+      "cameraOnsetS": 7.9
+    },
+    "correct_crossings": 12,
+    "expected_crossings": 12,
+    "parked": true,
+    "first_target_pillar_camera_query_s": 6.5,
+    "first_commitment_s": 8.6000000000044,
+    "target_pass_offsets_mm": [
+      196.49,
+      200.21,
+      200.27
+    ],
+    "target_minimum_body_clearance_mm": 106.27,
+    "target_crossings": 3,
+    "all_pillars_minimum_body_clearance_mm": 85.2,
+    "geometry_success": true,
+    "harness_verified": true,
+    "simulated_contact": null,
+    "maximum_virtual_returns": 53
+  },
+  {
+    "id": "red_reference_full_late_both",
+    "target_slot": "right_60_50",
+    "recipe": {
+      "profile": {
+        "brightness": 1,
+        "chroma": 1,
+        "glare": 0,
+        "seed": 261123
+      },
+      "lidarOnsetS": 7.9,
+      "cameraOnsetS": 7.9
+    },
+    "correct_crossings": 4,
+    "expected_crossings": 12,
+    "parked": false,
+    "first_target_pillar_camera_query_s": 27.35,
+    "first_commitment_s": null,
+    "target_pass_offsets_mm": [
+      100.72
+    ],
+    "target_minimum_body_clearance_mm": 11.69,
+    "target_crossings": 1,
+    "all_pillars_minimum_body_clearance_mm": 11.69,
+    "geometry_success": false,
+    "harness_verified": false,
+    "simulated_contact": null,
+    "maximum_virtual_returns": 108
+  },
+  {
+    "id": "red_reference_limited_normal",
+    "target_slot": "right_60_50",
+    "recipe": {
+      "profile": {
+        "brightness": 1,
+        "chroma": 1,
+        "glare": 0,
+        "seed": 261123,
+        "max_returns": 8,
+        "range_noise_m": 0.006
+      },
+      "lidarOnsetS": 0,
+      "cameraOnsetS": 0
+    },
+    "correct_crossings": 12,
+    "expected_crossings": 12,
+    "parked": true,
+    "first_target_pillar_camera_query_s": 6.5,
+    "first_commitment_s": 7.2000000000036835,
+    "target_pass_offsets_mm": [
+      196.54,
+      200.21,
+      200.24
+    ],
+    "target_minimum_body_clearance_mm": 106.34,
+    "target_crossings": 3,
+    "all_pillars_minimum_body_clearance_mm": 85.18,
+    "geometry_success": true,
+    "harness_verified": true,
+    "simulated_contact": null,
+    "maximum_virtual_returns": 8
+  },
+  {
+    "id": "red_dark_matte_limited_late_camera",
+    "target_slot": "right_60_50",
+    "recipe": {
+      "profile": {
+        "brightness": 0.46,
+        "chroma": 0.82,
+        "glare": 0,
+        "seed": 261123,
+        "max_returns": 8,
+        "range_noise_m": 0.006
+      },
+      "lidarOnsetS": 0,
+      "cameraOnsetS": 7.9
+    },
+    "correct_crossings": 12,
+    "expected_crossings": 12,
+    "parked": true,
+    "first_target_pillar_camera_query_s": 6.5,
+    "first_commitment_s": 8.6000000000044,
+    "target_pass_offsets_mm": [
+      196.49,
+      200.21,
+      200.27
+    ],
+    "target_minimum_body_clearance_mm": 106.27,
+    "target_crossings": 3,
+    "all_pillars_minimum_body_clearance_mm": 85.2,
+    "geometry_success": true,
+    "harness_verified": true,
+    "simulated_contact": null,
+    "maximum_virtual_returns": 8
+  },
+  {
+    "id": "red_glare_full_normal",
+    "target_slot": "right_60_50",
+    "recipe": {
+      "profile": {
+        "brightness": 0.9,
+        "chroma": 0.88,
+        "glare": 0.85,
+        "seed": 261123
+      },
+      "lidarOnsetS": 0,
+      "cameraOnsetS": 0
+    },
+    "correct_crossings": 12,
+    "expected_crossings": 12,
+    "parked": true,
+    "first_target_pillar_camera_query_s": 6.5,
+    "first_commitment_s": 7.2000000000036835,
+    "target_pass_offsets_mm": [
+      196.54,
+      200.21,
+      200.24
+    ],
+    "target_minimum_body_clearance_mm": 106.34,
+    "target_crossings": 3,
+    "all_pillars_minimum_body_clearance_mm": 85.18,
+    "geometry_success": true,
+    "harness_verified": true,
+    "simulated_contact": null,
+    "maximum_virtual_returns": 53
+  },
+  {
+    "id": "green_off_colour_full_normal",
+    "target_slot": "right_60_50",
+    "recipe": {
+      "profile": {
+        "brightness": 1,
+        "chroma": 1,
+        "glare": 0,
+        "seed": 261123,
+        "rgb": [
+          86,
+          118,
+          70
+        ]
+      },
+      "lidarOnsetS": 0,
+      "cameraOnsetS": 0
+    },
+    "correct_crossings": 12,
+    "expected_crossings": 12,
+    "parked": true,
+    "first_target_pillar_camera_query_s": 6.5,
+    "first_commitment_s": 7.2000000000036835,
+    "target_pass_offsets_mm": [
+      -162.16,
+      -199.67,
+      -199.6
+    ],
+    "target_minimum_body_clearance_mm": 59.36,
+    "target_crossings": 3,
+    "all_pillars_minimum_body_clearance_mm": 58.8,
+    "geometry_success": true,
+    "harness_verified": true,
+    "simulated_contact": null,
+    "maximum_virtual_returns": 70
+  }
+]

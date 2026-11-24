@@ -1,0 +1,162 @@
+[
+  {
+    "id": "c4a32",
+    "name": "international-west50-20261120T010432-c4a32",
+    "role": "fit",
+    "parked": true,
+    "timing": "Saved PC\u2013Pi clock bracket 3.9 ms half-width. Camera exposure alignment is approximate.",
+    "camera": 2,
+    "frames": 1156,
+    "gridTicks": 5873,
+    "commands": 5984,
+    "provenance": {
+      "command": "db87f474d815d7d90c61d60a1e07265d607ce4f7d7623e1fa941b3fcfcc03fa0",
+      "planner": "4bb7050bc4b07cd26dff8152445884783cc8c029347de0261330fe25ab324335",
+      "optical": "d04f139273b7b212e2bfecdaa9df84d03f23cb686396dd5a5aff982634f2fd59"
+    }
+  },
+  {
+    "id": "2cf37",
+    "name": "international-west50-20261121T012323-2cf37",
+    "role": "fit",
+    "parked": true,
+    "timing": "Saved PC\u2013Pi clock bracket 3.9 ms half-width. Camera exposure alignment is approximate.",
+    "camera": 2,
+    "frames": 586,
+    "gridTicks": 6028,
+    "commands": 6171,
+    "provenance": {
+      "command": "ac4dd52383d4a53127ce139d393fbae4ec5d794b9323c89a92ca7cf0c75d781d",
+      "planner": "068eb28970e4e282b95434dbbc4af59c8179ca880c221cf3aef4ce81df6c10b4",
+      "optical": "c004cab9771f62f01345acb067d198f8d49fedb9acd7ab54ba92187320379cdd"
+    }
+  },
+  {
+    "id": "b5c4d",
+    "name": "international-west50-20261121T023339-b5c4d",
+    "role": "evaluation",
+    "parked": true,
+    "timing": "Saved PC\u2013Pi clock bracket 4.2 ms half-width. Camera exposure alignment is approximate.",
+    "camera": 2,
+    "frames": 880,
+    "gridTicks": 9497,
+    "commands": 9627,
+    "provenance": {
+      "command": "ce2f3d2bd3edc1f2c3ac91fb5ddbb6d2dd7c26307a44024a929a56574f28ace2",
+      "planner": "f2435a9c810b50fa346d3aca1d6e19f51113dbeb8d53aa220c96c98ee790a3da",
+      "optical": "309f9fbc78d7e9ce2e1ec052fd9fa0ee6cf9ca639baf3be1337cabce2550511f"
+    }
+  },
+  {
+    "id": "2225a",
+    "name": "international-west50-20261121T033352-2225a",
+    "role": "evaluation",
+    "parked": true,
+    "timing": "Saved PC\u2013Pi clock bracket 4.8 ms half-width. Camera exposure alignment is approximate.",
+    "camera": 2,
+    "frames": 434,
+    "gridTicks": 4581,
+    "commands": 4685,
+    "provenance": {
+      "command": "f35722c5dbe6c881199969c33b062cd4daed5d1c30d209ef274eed2a6da9bf48",
+      "planner": "61909ecad7dd4267dafd304628def2cfbe269cc57d640b57d707e57ba4152f06",
+      "optical": "0ad81af299e0caa73fd05e3a9aa6ac645cf89408eaf3d0b040b66e6e449f29da"
+    }
+  },
+  {
+    "id": "096f7",
+    "name": "international-west50-20261121T045525-096f7",
+    "role": "evaluation",
+    "parked": false,
+    "timing": "Saved PC\u2013Pi clock bracket 4.0 ms half-width. Camera exposure alignment is approximate.",
+    "camera": 2,
+    "frames": 787,
+    "gridTicks": 8809,
+    "commands": 8803,
+    "provenance": {
+      "command": "080736fcae29a0c6b557bdf912c3d408530c32d91855d5f8c7260d4e309ce40f",
+      "planner": "7b933dcf536ca1cdb9225fea6efc94829b3d076c23ee23aac25b72ceb4851103",
+      "optical": "19b022db81dd9045567c99f8d7ba81694ef41a12444639ab1b66f28fa4d254b9"
+    }
+  },
+  {
+    "id": "c286e",
+    "name": "international-west50-20261121T151617-c286e",
+    "role": "evaluation",
+    "parked": true,
+    "timing": "Saved PC\u2013Pi clock bracket 5.6 ms half-width. Camera exposure alignment is approximate.",
+    "camera": 2,
+    "frames": 199,
+    "gridTicks": 4333,
+    "commands": 4483,
+    "provenance": {
+      "command": "369eb0a3b57568bca37b6d84540d4b49784df79a2f9829d40594f878d2d24f8e",
+      "planner": "f5fa45f53a5f676806ecd7621ffe0daefa9c27b7f4166ca19447c11f49f8497b",
+      "optical": "c56cec92b4f75b9c0df5a675b0c0bfd7cb2b90df15f68db7519d63fda5ee4ff4"
+    }
+  },
+  {
+    "id": "2652f",
+    "name": "international-west50-20261121T151725-2652f",
+    "role": "evaluation",
+    "parked": true,
+    "timing": "Saved PC\u2013Pi clock bracket 4.8 ms half-width. Camera exposure alignment is approximate.",
+    "camera": 2,
+    "frames": 200,
+    "gridTicks": 4358,
+    "commands": 4510,
+    "provenance": {
+      "command": "79d32fbdf2e0e5f19d2bce621767ff3991f3c75d812f60e28595d475ef3d63a9",
+      "planner": "431c9fa75bc23254d70d2e5610713faf27d988b0c7fd10f16737c6246c8784e3",
+      "optical": "0a31429f7111015e294c9527e479ed138278397355c5345b075d12f6b496111e"
+    }
+  },
+  {
+    "id": "3ec98",
+    "name": "international-west50-20261121T155347-3ec98",
+    "role": "evaluation",
+    "parked": true,
+    "timing": "Saved PC\u2013Pi clock bracket 6.2 ms half-width. Camera exposure alignment is approximate.",
+    "camera": 2,
+    "frames": 193,
+    "gridTicks": 4360,
+    "commands": 4465,
+    "provenance": {
+      "command": "27907258f5f9c7443974019971ba2f52aa0497814c6d98b6e2b58a0e9f561bb2",
+      "planner": "98d7ae266f4094ffca807e7df6ad84e016e24e6efa2a63f137ec3033f7fb6365",
+      "optical": "3f16d039f86ce75f0e70fdf80577fe1f8c09b3e3920586e48921c2d01cac5fb4"
+    }
+  },
+  {
+    "id": "bc1c8",
+    "name": "international-west50-20261121T211047-bc1c8",
+    "role": "evaluation",
+    "parked": true,
+    "timing": "Saved PC\u2013Pi clock bracket 4.9 ms half-width. Camera exposure alignment is approximate.",
+    "camera": 2,
+    "frames": 169,
+    "gridTicks": 4177,
+    "commands": 4278,
+    "provenance": {
+      "command": "6d76ae774a72d1f3e571de4f06f4bdbc3bcc512bf6bacface150705acc5df898",
+      "planner": "726aa24e37ba9669db41a51d39c8d8d6632e61e2feb5f922f2c7c3d17148a9d7",
+      "optical": "e2025f5658e4f914003b3ce3403e15d23f3da4db11195a9ce1ea1ba390c7746a"
+    }
+  },
+  {
+    "id": "30061",
+    "name": "international-west50-20261121T215300-30061",
+    "role": "evaluation",
+    "parked": true,
+    "timing": "Saved PC\u2013Pi clock bracket 5.9 ms half-width. Camera exposure alignment is approximate.",
+    "camera": 2,
+    "frames": 448,
+    "gridTicks": 4587,
+    "commands": 4720,
+    "provenance": {
+      "command": "fd16807a9e47f6519849c27cfee56259238d137195a090bbeb313b6c6c29e14f",
+      "planner": "b13d076f9afa396513c7d121fdde3043e99cf6049866ad99c053f25d5ff5a4e4",
+      "optical": "1fad61285170240e5a00790903b0bf9d65b6728800eb3a4ff0fcbbd90c98a7d9"
+    }
+  }
+]

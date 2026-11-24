@@ -1,0 +1,1124 @@
+{
+  "schema": "carltron-optical-brake-holdout-v1",
+  "horizonMs": 120,
+  "referenceQueryOffsetsMs": [
+    -20,
+    -10,
+    0,
+    10,
+    20
+  ],
+  "maxBracketGapMs": 70,
+  "minimumPositionSamples": 3,
+  "camera": 2,
+  "candidateSelection": "Matching campaign SHA-256; most Camera 2 poses over the full run; first revision by name for ties.",
+  "fixtureSha256": "f7de5d5932ed785687e8c7630d8d7a149c0b89e8919df8aa5ecea41429cc9da3",
+  "predictionSha256": "75dceb4ed802f96858f79c556b692499ed9b9908cce6c69b5868241d6bcdd8a8",
+  "sources": {
+    "parking-precision-028b204239c1": {
+      "run": "parking-precision-028b204239c1",
+      "revision": "213c0ce7596a6258",
+      "replaySha256": "5c0d3d032036bdcffe9f0d39065a110807995a04b634ef1c234fb96630061ae0",
+      "camera": 2,
+      "usablePoseFrames": 2101,
+      "timeNote": "Camera alignment uses saved clock brackets (3.8 ms minimum half-width) and the existing provisional pipeline correction.",
+      "poseNote": "Optical poses use recorded live observations matched by camera and frame PTS. Fusion and OTOS traces show the available recorded pose; gaps remain empty."
+    },
+    "parking-precision-26684daf8e6e": {
+      "run": "parking-precision-26684daf8e6e",
+      "revision": "5db2c131eb0f8c65",
+      "replaySha256": "3e7e9a7c13e06013f29107afe2384df7333a87ee9f593950719782432038d2f2",
+      "camera": 2,
+      "usablePoseFrames": 3753,
+      "timeNote": "Camera alignment uses saved clock brackets (3.8 ms minimum half-width) and the existing provisional pipeline correction.",
+      "poseNote": "Optical poses use recorded live observations matched by camera and frame PTS. Fusion and OTOS traces show the available recorded pose; gaps remain empty."
+    },
+    "parking-precision-383f3d34b38a": {
+      "run": "parking-precision-383f3d34b38a",
+      "revision": "17f3dbcd89238d20",
+      "replaySha256": "9701c4a588d154293ff8aec14839e3bdd388f4b54d56e0e5b4ed0f0e3fc4304b",
+      "camera": 2,
+      "usablePoseFrames": 539,
+      "timeNote": "Camera alignment uses saved clock brackets (6.0 ms minimum half-width) and the existing provisional pipeline correction.",
+      "poseNote": "Optical poses match camera and frame PTS. Some poses were recovered offline from the verified footage using fixed tags. Fusion uses saved posteriors, control samples and stationary handoff snapshots. Native OTOS is aligned once to the initial onboard pose for display. LiDAR pose tracks show individual accepted fits at measurement time, before fusion. Reconstructed fits combine recorded fit offsets with an offline replay of the onboard prior. Midpoint poses are refitted offline from the same scans."
+    },
+    "parking-precision-71c1e723973c": {
+      "run": "parking-precision-71c1e723973c",
+      "revision": "1e545d3f5e2d3152",
+      "replaySha256": "54772ff5a43556d7f73899724c81ea6dce4f22632ec402b87a679045e9c106c3",
+      "camera": 2,
+      "usablePoseFrames": 627,
+      "timeNote": "Camera alignment uses saved clock brackets (4.9 ms minimum half-width) and the existing provisional pipeline correction.",
+      "poseNote": "Optical poses match camera and frame PTS. Some poses were recovered offline from the verified footage using fixed tags. Fusion uses saved posteriors, control samples and stationary handoff snapshots. Native OTOS is aligned once to the initial onboard pose for display. LiDAR pose tracks show individual accepted fits at measurement time, before fusion. Reconstructed fits combine recorded fit offsets with an offline replay of the onboard prior. Midpoint poses are refitted offline from the same scans. Midpoint fusion with X/Y agreement is the offline pose at publication time. Camera poses are used for comparison."
+    },
+    "parking-precision-c3259bea1b35": {
+      "run": "parking-precision-c3259bea1b35",
+      "revision": "1297bf0905996c48",
+      "replaySha256": "54343d149c4984514434f04de608a151d13c9ac311c22b3519901947e3f43965",
+      "camera": 2,
+      "usablePoseFrames": 603,
+      "timeNote": "Camera alignment uses saved clock brackets (3.6 ms minimum half-width) and the existing provisional pipeline correction.",
+      "poseNote": "Optical poses use recorded observations matched by camera and frame PTS. Fusion uses saved posteriors, control samples and stationary handoff snapshots. Native OTOS is aligned once to the initial onboard pose for display."
+    },
+    "parking-precision-debf41e260fb": null
+  },
+  "observations": [
+    {
+      "id": 1,
+      "campaign": "parking-precision-028b204239c1",
+      "cycle": 1,
+      "restart": 0,
+      "split": "evaluation",
+      "writeTimeS": 1739.895478623,
+      "startMps": 0.1831397198706654,
+      "priorDuty": 0.09736,
+      "laneHeadingRad": 3.141592653589793,
+      "laneHeadingSource": "cycle lane stop target",
+      "frames": [
+        {
+          "relativeMs": -67.68646599971362,
+          "xyMm": [
+            1741.4392956750933,
+            602.6213171903471
+          ],
+          "index": 857,
+          "segment": 0,
+          "provenance": "archived_pose"
+        },
+        {
+          "relativeMs": 44.29973400010567,
+          "xyMm": [
+            1724.6499334435985,
+            602.3807250182333
+          ],
+          "index": 860,
+          "segment": 0,
+          "provenance": "archived_pose"
+        },
+        {
+          "relativeMs": 108.31553400021221,
+          "xyMm": [
+            1721.6521717681505,
+            601.861633491734
+          ],
+          "index": 862,
+          "segment": 0,
+          "provenance": "archived_pose"
+        },
+        {
+          "relativeMs": 204.31363400030023,
+          "xyMm": [
+            1723.4407505984836,
+            601.5712177531466
+          ],
+          "index": 865,
+          "segment": 0,
+          "provenance": "archived_pose"
+        }
+      ],
+      "replayMissing": false
+    },
+    {
+      "id": 2,
+      "campaign": "parking-precision-028b204239c1",
+      "cycle": 2,
+      "restart": 0,
+      "split": "evaluation",
+      "writeTimeS": 1781.657684745,
+      "startMps": 0.18141132560762768,
+      "priorDuty": 0.09743999999999997,
+      "laneHeadingRad": 3.141592653589793,
+      "laneHeadingSource": "cycle lane stop target",
+      "frames": [
+        {
+          "relativeMs": -22.059787999978653,
+          "xyMm": [
+            1732.1412998945011,
+            595.1713029672901
+          ],
+          "index": 2113,
+          "segment": 0,
+          "provenance": "archived_pose"
+        },
+        {
+          "relativeMs": 41.94831199993132,
+          "xyMm": [
+            1721.111602669269,
+            598.3199908099922
+          ],
+          "index": 2115,
+          "segment": 0,
+          "provenance": "archived_pose"
+        },
+        {
+          "relativeMs": 74.29131200001393,
+          "xyMm": [
+            1714.121437624121,
+            599.7567503975301
+          ],
+          "index": 2116,
+          "segment": 0,
+          "provenance": "archived_pose"
+        },
+        {
+          "relativeMs": 169.94111200006046,
+          "xyMm": [
+            1716.6367334270574,
+            599.9069571657317
+          ],
+          "index": 2119,
+          "segment": 0,
+          "provenance": "archived_pose"
+        }
+      ],
+      "replayMissing": false
+    },
+    {
+      "id": 3,
+      "campaign": "parking-precision-028b204239c1",
+      "cycle": 3,
+      "restart": 0,
+      "split": "evaluation",
+      "writeTimeS": 1823.097995725,
+      "startMps": 0.18291373315852805,
+      "priorDuty": 0.09997999999999996,
+      "laneHeadingRad": 3.141592653589793,
+      "laneHeadingSource": "cycle lane stop target",
+      "frames": [
+        {
+          "relativeMs": -70.51116799971169,
+          "xyMm": [
+            1742.0385354475018,
+            600.6798962727602
+          ],
+          "index": 3357,
+          "segment": 0,
+          "provenance": "archived_pose"
+        },
+        {
+          "relativeMs": -6.477967999899192,
+          "xyMm": [
+            1729.464784551151,
+            603.9301556257744
+          ],
+          "index": 3359,
+          "segment": 0,
+          "provenance": "archived_pose"
+        },
+        {
+          "relativeMs": 57.514232000130505,
+          "xyMm": [
+            1719.5019836053716,
+            601.6209796779252
+          ],
+          "index": 3361,
+          "segment": 0,
+          "provenance": "archived_pose"
+        },
+        {
+          "relativeMs": 89.48543200017411,
+          "xyMm": [
+            1722.1743513505726,
+            603.5115414331881
+          ],
+          "index": 3362,
+          "segment": 0,
+          "provenance": "archived_pose"
+        },
+        {
+          "relativeMs": 169.4909320001443,
+          "xyMm": [
+            1721.3109262269056,
+            601.2511066906151
+          ],
+          "index": 3364,
+          "segment": 0,
+          "provenance": "archived_pose"
+        }
+      ],
+      "replayMissing": false
+    },
+    {
+      "id": 10,
+      "campaign": "parking-precision-26684daf8e6e",
+      "cycle": 1,
+      "restart": 0,
+      "split": "evaluation",
+      "writeTimeS": 8387.967169276,
+      "startMps": 0.16975674112462635,
+      "priorDuty": 0.19294,
+      "laneHeadingRad": 3.141592653589793,
+      "laneHeadingSource": "cycle lane stop target",
+      "frames": [
+        {
+          "relativeMs": -65.85413150060049,
+          "xyMm": [
+            1729.4344988275468,
+            605.2567276418989
+          ],
+          "index": 526,
+          "segment": 0,
+          "provenance": "archived_pose"
+        },
+        {
+          "relativeMs": -1.8500315018172842,
+          "xyMm": [
+            1720.4625571035008,
+            603.5351158669679
+          ],
+          "index": 528,
+          "segment": 0,
+          "provenance": "archived_pose"
+        },
+        {
+          "relativeMs": 62.16896849946352,
+          "xyMm": [
+            1711.626589295931,
+            604.1015128496178
+          ],
+          "index": 530,
+          "segment": 0,
+          "provenance": "archived_pose"
+        },
+        {
+          "relativeMs": 126.20356849947711,
+          "xyMm": [
+            1709.394966952927,
+            604.3137465624859
+          ],
+          "index": 532,
+          "segment": 0,
+          "provenance": "archived_pose"
+        },
+        {
+          "relativeMs": 190.16166849905858,
+          "xyMm": [
+            1710.0741821055083,
+            601.1619499053169
+          ],
+          "index": 534,
+          "segment": 0,
+          "provenance": "archived_pose"
+        }
+      ],
+      "replayMissing": false
+    },
+    {
+      "id": 11,
+      "campaign": "parking-precision-26684daf8e6e",
+      "cycle": 2,
+      "restart": 0,
+      "split": "evaluation",
+      "writeTimeS": 8433.078378079,
+      "startMps": 0.1540773049978641,
+      "priorDuty": 0.0887,
+      "laneHeadingRad": 3.141592653589793,
+      "laneHeadingSource": "cycle lane stop target",
+      "frames": [
+        {
+          "relativeMs": -89.22323450133263,
+          "xyMm": [
+            1745.0258181354443,
+            404.3992680765614
+          ],
+          "index": 1881,
+          "segment": 0,
+          "provenance": "archived_pose"
+        },
+        {
+          "relativeMs": -25.20793450094061,
+          "xyMm": [
+            1734.809305277952,
+            404.3578099250222
+          ],
+          "index": 1883,
+          "segment": 0,
+          "provenance": "archived_pose"
+        },
+        {
+          "relativeMs": 38.80966549877485,
+          "xyMm": [
+            1722.8464629464947,
+            402.6432450700843
+          ],
+          "index": 1885,
+          "segment": 0,
+          "provenance": "archived_pose"
+        },
+        {
+          "relativeMs": 103.01246549897769,
+          "xyMm": [
+            1717.938835243503,
+            402.65266847967575
+          ],
+          "index": 1887,
+          "segment": 0,
+          "provenance": "archived_pose"
+        },
+        {
+          "relativeMs": 134.8058654984925,
+          "xyMm": [
+            1721.0465107872324,
+            403.3315466358154
+          ],
+          "index": 1888,
+          "segment": 0,
+          "provenance": "archived_pose"
+        },
+        {
+          "relativeMs": 214.78156549892446,
+          "xyMm": [
+            1720.3599815594907,
+            405.56454177123175
+          ],
+          "index": 1890,
+          "segment": 0,
+          "provenance": "archived_pose"
+        }
+      ],
+      "replayMissing": false
+    },
+    {
+      "id": 12,
+      "campaign": "parking-precision-26684daf8e6e",
+      "cycle": 4,
+      "restart": 0,
+      "split": "evaluation",
+      "writeTimeS": 8525.659537675,
+      "startMps": 0.19743443352425377,
+      "priorDuty": 0.09041999999999994,
+      "laneHeadingRad": 3.141592653589793,
+      "laneHeadingSource": "cycle lane stop target",
+      "frames": [
+        {
+          "relativeMs": -94.6904305001226,
+          "xyMm": [
+            1743.693327038502,
+            403.8499742641896
+          ],
+          "index": 4662,
+          "segment": 0,
+          "provenance": "archived_pose"
+        },
+        {
+          "relativeMs": -30.692330499732634,
+          "xyMm": [
+            1730.8285428163053,
+            405.9193803677793
+          ],
+          "index": 4664,
+          "segment": 0,
+          "provenance": "archived_pose"
+        },
+        {
+          "relativeMs": 33.30136949989537,
+          "xyMm": [
+            1718.9316211822204,
+            401.1705275551138
+          ],
+          "index": 4666,
+          "segment": 0,
+          "provenance": "archived_pose"
+        },
+        {
+          "relativeMs": 113.32766949999495,
+          "xyMm": [
+            1717.634780505861,
+            403.0816749255896
+          ],
+          "index": 4668,
+          "segment": 0,
+          "provenance": "archived_pose"
+        },
+        {
+          "relativeMs": 177.3199694998766,
+          "xyMm": [
+            1718.8408050522107,
+            402.001444779783
+          ],
+          "index": 4670,
+          "segment": 0,
+          "provenance": "archived_pose"
+        }
+      ],
+      "replayMissing": false
+    },
+    {
+      "id": 13,
+      "campaign": "parking-precision-26684daf8e6e",
+      "cycle": 5,
+      "restart": 0,
+      "split": "evaluation",
+      "writeTimeS": 8655.64419397,
+      "startMps": 0.18716935872098586,
+      "priorDuty": 0.14749999999999996,
+      "laneHeadingRad": 3.141592653589793,
+      "laneHeadingSource": "cycle lane stop target",
+      "frames": [
+        {
+          "relativeMs": -29.939425499833305,
+          "xyMm": [
+            1731.8215858838778,
+            599.1076406165201
+          ],
+          "index": 5965,
+          "segment": 0,
+          "provenance": "archived_pose"
+        },
+        {
+          "relativeMs": 82.08477449989005,
+          "xyMm": [
+            1718.6084257050343,
+            603.3048033125094
+          ],
+          "index": 5968,
+          "segment": 0,
+          "provenance": "archived_pose"
+        },
+        {
+          "relativeMs": 178.04737450023822,
+          "xyMm": [
+            1719.6599679659948,
+            600.6947408361128
+          ],
+          "index": 5971,
+          "segment": 0,
+          "provenance": "archived_pose"
+        },
+        {
+          "relativeMs": 210.0519744999474,
+          "xyMm": [
+            1718.684712129413,
+            602.3897852030732
+          ],
+          "index": 5972,
+          "segment": 0,
+          "provenance": "archived_pose"
+        }
+      ],
+      "replayMissing": false
+    },
+    {
+      "id": 14,
+      "campaign": "parking-precision-26684daf8e6e",
+      "cycle": 6,
+      "restart": 0,
+      "split": "evaluation",
+      "writeTimeS": 8700.601078081,
+      "startMps": 0.19829224193889533,
+      "priorDuty": 0.09514,
+      "laneHeadingRad": 3.141592653589793,
+      "laneHeadingSource": "cycle lane stop target",
+      "frames": [
+        {
+          "relativeMs": -26.99233649946109,
+          "xyMm": [
+            1727.3920783010083,
+            798.4972306768874
+          ],
+          "index": 7316,
+          "segment": 0,
+          "provenance": "archived_pose"
+        },
+        {
+          "relativeMs": 37.01966349944996,
+          "xyMm": [
+            1717.3697749360774,
+            798.8531113631481
+          ],
+          "index": 7318,
+          "segment": 0,
+          "provenance": "archived_pose"
+        },
+        {
+          "relativeMs": 116.98926350072725,
+          "xyMm": [
+            1715.954463592292,
+            793.7869141058814
+          ],
+          "index": 7320,
+          "segment": 0,
+          "provenance": "archived_pose"
+        },
+        {
+          "relativeMs": 181.00056349976512,
+          "xyMm": [
+            1716.3901826487656,
+            795.2994154019093
+          ],
+          "index": 7322,
+          "segment": 0,
+          "provenance": "archived_pose"
+        }
+      ],
+      "replayMissing": false
+    },
+    {
+      "id": 27,
+      "campaign": "parking-precision-383f3d34b38a",
+      "cycle": 1,
+      "restart": 0,
+      "split": "evaluation",
+      "writeTimeS": 4923.277018607,
+      "startMps": 0.18049314281266726,
+      "priorDuty": 0.11517999999999995,
+      "laneHeadingRad": 0.0,
+      "laneHeadingSource": "cycle lane stop target",
+      "frames": [
+        {
+          "relativeMs": -79.37483650039212,
+          "xyMm": [
+            1935.8286355773362,
+            519.0408826632621
+          ],
+          "index": 612,
+          "segment": 0,
+          "provenance": "live"
+        },
+        {
+          "relativeMs": -47.371136500260036,
+          "xyMm": [
+            1943.2534597644594,
+            521.8180746957975
+          ],
+          "index": 613,
+          "segment": 0,
+          "provenance": "offline_fixed_tag_registration"
+        },
+        {
+          "relativeMs": -15.35703650006326,
+          "xyMm": [
+            1950.471617591304,
+            519.7187229552086
+          ],
+          "index": 614,
+          "segment": 0,
+          "provenance": "live"
+        },
+        {
+          "relativeMs": 16.603663500063703,
+          "xyMm": [
+            1957.6849726893117,
+            521.6995686780714
+          ],
+          "index": 615,
+          "segment": 0,
+          "provenance": "offline_fixed_tag_registration"
+        },
+        {
+          "relativeMs": 64.62126350015751,
+          "xyMm": [
+            1962.9886624887688,
+            522.3910289571184
+          ],
+          "index": 616,
+          "segment": 0,
+          "provenance": "offline_fixed_tag_registration"
+        },
+        {
+          "relativeMs": 96.64646350029216,
+          "xyMm": [
+            1964.0262895404412,
+            518.259974961688
+          ],
+          "index": 617,
+          "segment": 0,
+          "provenance": "live"
+        },
+        {
+          "relativeMs": 128.62246349959605,
+          "xyMm": [
+            1962.7497979258496,
+            522.7022153526768
+          ],
+          "index": 618,
+          "segment": 0,
+          "provenance": "offline_fixed_tag_registration"
+        },
+        {
+          "relativeMs": 160.61546350010758,
+          "xyMm": [
+            1961.5957620272802,
+            521.1460258489458
+          ],
+          "index": 619,
+          "segment": 0,
+          "provenance": "offline_fixed_tag_registration"
+        },
+        {
+          "relativeMs": 192.62466350028262,
+          "xyMm": [
+            1962.4761764880388,
+            522.8454353162891
+          ],
+          "index": 620,
+          "segment": 0,
+          "provenance": "offline_fixed_tag_registration"
+        },
+        {
+          "relativeMs": 224.62326349977957,
+          "xyMm": [
+            1963.123218462183,
+            520.1534892231368
+          ],
+          "index": 621,
+          "segment": 0,
+          "provenance": "live"
+        }
+      ],
+      "replayMissing": false
+    },
+    {
+      "id": 58,
+      "campaign": "parking-precision-71c1e723973c",
+      "cycle": 1,
+      "restart": 0,
+      "split": "evaluation",
+      "writeTimeS": 1759.62885203,
+      "startMps": 0.5905607470175782,
+      "priorDuty": 0.31106,
+      "laneHeadingRad": 0.0,
+      "laneHeadingSource": "cycle lane stop target",
+      "frames": [],
+      "replayMissing": false
+    },
+    {
+      "id": 59,
+      "campaign": "parking-precision-71c1e723973c",
+      "cycle": 1,
+      "restart": 1,
+      "split": "evaluation",
+      "writeTimeS": 1763.787886103,
+      "startMps": 0.1713676928748522,
+      "priorDuty": 0.10160000000000002,
+      "laneHeadingRad": 0.0,
+      "laneHeadingSource": "cycle lane stop target",
+      "frames": [],
+      "replayMissing": false
+    },
+    {
+      "id": 60,
+      "campaign": "parking-precision-71c1e723973c",
+      "cycle": 2,
+      "restart": 0,
+      "split": "evaluation",
+      "writeTimeS": 1780.991093766,
+      "startMps": 0.184042392221551,
+      "priorDuty": 0.11224,
+      "laneHeadingRad": 0.0,
+      "laneHeadingSource": "cycle lane stop target",
+      "frames": [
+        {
+          "relativeMs": -79.46407999975236,
+          "xyMm": [
+            1912.5657390994836,
+            802.9245884616134
+          ],
+          "index": 911,
+          "segment": 0,
+          "provenance": "live"
+        },
+        {
+          "relativeMs": -47.43507999978647,
+          "xyMm": [
+            1918.1399068007565,
+            802.799650311175
+          ],
+          "index": 912,
+          "segment": 0,
+          "provenance": "live"
+        },
+        {
+          "relativeMs": 16.553620000195224,
+          "xyMm": [
+            1932.4662599242783,
+            802.4671735415964
+          ],
+          "index": 914,
+          "segment": 0,
+          "provenance": "live"
+        },
+        {
+          "relativeMs": 80.62842000026649,
+          "xyMm": [
+            1941.6250422943126,
+            802.5633444328955
+          ],
+          "index": 916,
+          "segment": 0,
+          "provenance": "live"
+        },
+        {
+          "relativeMs": 144.5891200000915,
+          "xyMm": [
+            1940.6074724939258,
+            802.7986459802719
+          ],
+          "index": 918,
+          "segment": 0,
+          "provenance": "live"
+        },
+        {
+          "relativeMs": 224.57242000018596,
+          "xyMm": [
+            1940.418291784065,
+            802.3178681461472
+          ],
+          "index": 920,
+          "segment": 0,
+          "provenance": "live"
+        }
+      ],
+      "replayMissing": false
+    },
+    {
+      "id": 61,
+      "campaign": "parking-precision-71c1e723973c",
+      "cycle": 3,
+      "restart": 0,
+      "split": "evaluation",
+      "writeTimeS": 1804.271673426,
+      "startMps": 0.5836018556675012,
+      "priorDuty": 0.32167999999999997,
+      "laneHeadingRad": 0.0,
+      "laneHeadingSource": "cycle lane stop target",
+      "frames": [
+        {
+          "relativeMs": 191.89326000014262,
+          "xyMm": [
+            1251.0634125374272,
+            594.4665324993766
+          ],
+          "index": 1619,
+          "segment": 0,
+          "provenance": "live"
+        }
+      ],
+      "replayMissing": false
+    },
+    {
+      "id": 62,
+      "campaign": "parking-precision-71c1e723973c",
+      "cycle": 3,
+      "restart": 1,
+      "split": "evaluation",
+      "writeTimeS": 1806.760786693,
+      "startMps": 0.17077789897538895,
+      "priorDuty": 0.10750000000000004,
+      "laneHeadingRad": 0.0,
+      "laneHeadingSource": "cycle lane stop target",
+      "frames": [
+        {
+          "relativeMs": -57.20600699987699,
+          "xyMm": [
+            1919.090349099571,
+            606.9091269706241
+          ],
+          "index": 1686,
+          "segment": 0,
+          "provenance": "live"
+        },
+        {
+          "relativeMs": -25.208406999809085,
+          "xyMm": [
+            1925.4794268430287,
+            608.2412601549779
+          ],
+          "index": 1687,
+          "segment": 0,
+          "provenance": "live"
+        },
+        {
+          "relativeMs": 102.79099300009875,
+          "xyMm": [
+            1940.2671305764954,
+            607.2380415170991
+          ],
+          "index": 1691,
+          "segment": 0,
+          "provenance": "live"
+        },
+        {
+          "relativeMs": 134.78239300002315,
+          "xyMm": [
+            1939.8824189708434,
+            607.3616707353218
+          ],
+          "index": 1692,
+          "segment": 0,
+          "provenance": "live"
+        },
+        {
+          "relativeMs": 198.83989300001303,
+          "xyMm": [
+            1940.2233628154868,
+            607.8835214602592
+          ],
+          "index": 1694,
+          "segment": 0,
+          "provenance": "live"
+        }
+      ],
+      "replayMissing": false
+    },
+    {
+      "id": 63,
+      "campaign": "parking-precision-71c1e723973c",
+      "cycle": 4,
+      "restart": 0,
+      "split": "evaluation",
+      "writeTimeS": 1826.007494392,
+      "startMps": 0.18069505227722854,
+      "priorDuty": 0.11248000000000002,
+      "laneHeadingRad": 0.0,
+      "laneHeadingSource": "cycle lane stop target",
+      "frames": [
+        {
+          "relativeMs": -71.98900599973967,
+          "xyMm": [
+            1909.4476255535817,
+            506.52533331656207
+          ],
+          "index": 2264,
+          "segment": 0,
+          "provenance": "live"
+        },
+        {
+          "relativeMs": -8.000405999837312,
+          "xyMm": [
+            1922.9346297528114,
+            506.634325103075
+          ],
+          "index": 2266,
+          "segment": 0,
+          "provenance": "live"
+        },
+        {
+          "relativeMs": 87.99679400021887,
+          "xyMm": [
+            1939.2447783900748,
+            506.76889233534627
+          ],
+          "index": 2269,
+          "segment": 0,
+          "provenance": "live"
+        },
+        {
+          "relativeMs": 168.00149400023656,
+          "xyMm": [
+            1938.0255138958698,
+            507.1545269794431
+          ],
+          "index": 2271,
+          "segment": 0,
+          "provenance": "live"
+        }
+      ],
+      "replayMissing": false
+    },
+    {
+      "id": 77,
+      "campaign": "parking-precision-c3259bea1b35",
+      "cycle": 1,
+      "restart": 0,
+      "split": "evaluation",
+      "writeTimeS": 3528.398107501,
+      "startMps": 0.16653749816952787,
+      "priorDuty": 0.10897999999999997,
+      "laneHeadingRad": 3.141592653589793,
+      "laneHeadingSource": "cycle lane stop target",
+      "frames": [
+        {
+          "relativeMs": -47.74112250015605,
+          "xyMm": [
+            1738.592578266567,
+            503.02520264726195
+          ],
+          "index": 605,
+          "segment": 0,
+          "provenance": "archived_pose"
+        },
+        {
+          "relativeMs": 16.25227749991609,
+          "xyMm": [
+            1727.3983802295386,
+            502.3283130671229
+          ],
+          "index": 607,
+          "segment": 0,
+          "provenance": "archived_pose"
+        },
+        {
+          "relativeMs": 128.25447749992236,
+          "xyMm": [
+            1717.9724134144806,
+            502.3577059932454
+          ],
+          "index": 610,
+          "segment": 0,
+          "provenance": "archived_pose"
+        },
+        {
+          "relativeMs": 192.28107749995615,
+          "xyMm": [
+            1720.135093899255,
+            502.58949060939426
+          ],
+          "index": 612,
+          "segment": 0,
+          "provenance": "archived_pose"
+        }
+      ],
+      "replayMissing": false
+    },
+    {
+      "id": 78,
+      "campaign": "parking-precision-c3259bea1b35",
+      "cycle": 2,
+      "restart": 0,
+      "split": "evaluation",
+      "writeTimeS": 3548.912398608,
+      "startMps": 0.16920528527450446,
+      "priorDuty": 0.10826000000000002,
+      "laneHeadingRad": 3.141592653589793,
+      "laneHeadingSource": "cycle lane stop target",
+      "frames": [
+        {
+          "relativeMs": -98.10162949997903,
+          "xyMm": [
+            1744.0052348088689,
+            599.3905439173777
+          ],
+          "index": 1220,
+          "segment": 0,
+          "provenance": "archived_pose"
+        },
+        {
+          "relativeMs": -18.09792949961775,
+          "xyMm": [
+            1732.809674260955,
+            598.1851701016383
+          ],
+          "index": 1222,
+          "segment": 0,
+          "provenance": "archived_pose"
+        },
+        {
+          "relativeMs": 13.894970500132331,
+          "xyMm": [
+            1726.9120522214557,
+            599.6166023177859
+          ],
+          "index": 1223,
+          "segment": 0,
+          "provenance": "archived_pose"
+        },
+        {
+          "relativeMs": 77.89347050038486,
+          "xyMm": [
+            1717.0708794557318,
+            599.7239215569649
+          ],
+          "index": 1225,
+          "segment": 0,
+          "provenance": "archived_pose"
+        },
+        {
+          "relativeMs": 141.9499705002636,
+          "xyMm": [
+            1718.9970035184408,
+            600.7975930338695
+          ],
+          "index": 1227,
+          "segment": 0,
+          "provenance": "archived_pose"
+        }
+      ],
+      "replayMissing": false
+    },
+    {
+      "id": 104,
+      "campaign": "parking-precision-debf41e260fb",
+      "cycle": 1,
+      "restart": 0,
+      "split": "evaluation",
+      "writeTimeS": 5168.575363543,
+      "startMps": 0.16699390068713643,
+      "priorDuty": 0.10904000000000003,
+      "laneHeadingRad": 3.141592653589793,
+      "laneHeadingSource": "cycle lane stop target",
+      "frames": [],
+      "replayMissing": true
+    },
+    {
+      "id": 105,
+      "campaign": "parking-precision-debf41e260fb",
+      "cycle": 2,
+      "restart": 0,
+      "split": "evaluation",
+      "writeTimeS": 5209.767769108,
+      "startMps": 0.17142341909834813,
+      "priorDuty": 0.1089,
+      "laneHeadingRad": 3.141592653589793,
+      "laneHeadingSource": "cycle lane stop target",
+      "frames": [],
+      "replayMissing": true
+    },
+    {
+      "id": 106,
+      "campaign": "parking-precision-debf41e260fb",
+      "cycle": 3,
+      "restart": 0,
+      "split": "evaluation",
+      "writeTimeS": 5251.136340857,
+      "startMps": 0.174331107104141,
+      "priorDuty": 0.10694000000000004,
+      "laneHeadingRad": 3.141592653589793,
+      "laneHeadingSource": "cycle lane stop target",
+      "frames": [],
+      "replayMissing": true
+    },
+    {
+      "id": 107,
+      "campaign": "parking-precision-debf41e260fb",
+      "cycle": 4,
+      "restart": 1,
+      "split": "evaluation",
+      "writeTimeS": 5293.808391432,
+      "startMps": 0.17463923023742156,
+      "priorDuty": 0.10658000000000001,
+      "laneHeadingRad": 3.141592653589793,
+      "laneHeadingSource": "cycle lane stop target",
+      "frames": [],
+      "replayMissing": true
+    },
+    {
+      "id": 108,
+      "campaign": "parking-precision-debf41e260fb",
+      "cycle": 5,
+      "restart": 0,
+      "split": "evaluation",
+      "writeTimeS": 5341.913969367,
+      "startMps": 0.1735688524930768,
+      "priorDuty": 0.10718000000000005,
+      "laneHeadingRad": 3.141592653589793,
+      "laneHeadingSource": "cycle lane stop target",
+      "frames": [],
+      "replayMissing": true
+    },
+    {
+      "id": 109,
+      "campaign": "parking-precision-debf41e260fb",
+      "cycle": 6,
+      "restart": 0,
+      "split": "evaluation",
+      "writeTimeS": 5383.131838742,
+      "startMps": 0.17135874445613497,
+      "priorDuty": 0.10872000000000004,
+      "laneHeadingRad": 3.141592653589793,
+      "laneHeadingSource": "cycle lane stop target",
+      "frames": [],
+      "replayMissing": true
+    }
+  ]
+}
