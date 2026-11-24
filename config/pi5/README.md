@@ -61,7 +61,7 @@ Both floor sensors have I²C address `0x17`. The primary remains on I²C bus 1 o
 dtoverlay=i2c3-pi5,pins_22_23,baudrate=100000
 ```
 
-After reboot, use `i2cdetect -l` to identify the new adapter. Confirm address `0x17` on each adapter separately with the application stopped and the drive outputs disconnected. Use the Linux device number for the secondary in `--secondary-otos-bus`. The controller number in the overlay name can differ from the Linux device number. [Competition application settings](../../competition/#dual-floor-odometry)
+After reboot, use `i2cdetect -l` to identify the new adapter. Confirm address `0x17` on each adapter separately with the application stopped and the drive outputs disconnected. Use the Linux device number for the secondary in `--secondary-otos-bus`. The controller number in the overlay name can differ from the Linux device number. [Competition application settings](../../src/competition/#dual-floor-odometry)
 
 ## LiDAR driver
 

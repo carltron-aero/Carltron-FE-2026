@@ -98,7 +98,7 @@ http://<robot-ip>:8080/
 If you started a manual run with a different port:
 
 ```bash
-python3 src/tests/perception_web_test.py --port 8081
+python3 src/previous-version/src/tests/perception_web_test.py --port 8081
 ```
 
 If Wi-Fi is off because of competition mode, the web UI is only reachable over whatever wired/local network access is still available.
@@ -159,7 +159,7 @@ Do not delete logs while investigating a failure. If you need space, first copy 
 Fast practical check:
 
 ```bash
-python3 src/tests/perception_web_test.py --help | less
+python3 src/previous-version/src/tests/perception_web_test.py --help | less
 ```
 
 For the currently important defaults, use:

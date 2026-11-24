@@ -23,7 +23,7 @@ function sourceAtRevision(revision, file) {
     });
     if (result.status === 0) return result.stdout.replace(/\r\n/g, '\n');
   }
-  return readText(file);
+  return readText(file.replace(/^src\//, 'src/previous-version/src/'));
 }
 
 function loadEdition() {
@@ -69,7 +69,7 @@ function loadEdition() {
       throw new Error('Unlinked release source card: ' + chapter);
     for (const [, relative, first, last, listing] of cards) {
       const source = path.posix.normalize(path.posix.join(path.posix.dirname(chapter), relative));
-      if (!source.startsWith('competition/')) throw new Error('Expected release source: ' + source);
+      if (!source.startsWith('src/competition/')) throw new Error('Expected release source: ' + source);
       const lines = codeLines(readText(source).split('\n').slice(Number(first) - 1, Number(last)));
       const indent = Math.min(...lines.map(line => line.length - line.trimStart().length));
       const expected = lines.map(line => line.slice(indent)).join('\n');

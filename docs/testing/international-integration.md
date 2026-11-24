@@ -38,7 +38,7 @@ The speed trace exposed another problem with interpreting the total time. Both d
 
 ## Timing on the moving car
 
-Once the car could drive from bay to bay, we wanted to know how much processing time was left for additional perception while it was steering. We used the same west-bay route in both drives to isolate the change in workload. In both runs the car localised on board and used the 60 ms command watchdog. For the second drive we added workers processing recorded colour images at 37.5 frames/s and depth inputs at 25 pairs/s. [Competition build and test settings](../../competition/)
+Once the car could drive from bay to bay, we wanted to know how much processing time was left for additional perception while it was steering. We used the same west-bay route in both drives to isolate the change in workload. In both runs the car localised on board and used the 60 ms command watchdog. For the second drive we added workers processing recorded colour images at 37.5 frames/s and depth inputs at 25 pairs/s. [Competition build and test settings](../../src/competition/)
 
 | Observed on the car | Onboard workload | With image and depth workers |
 | --- | ---: | ---: |
@@ -49,7 +49,7 @@ Once the car could drive from bay to bay, we wanted to know how much processing 
 | Maximum age at steering of the last usable wall match, timed from its sweep midpoint | 133.2 ms | 138.2 ms |
 | Command watchdog expiries | 0 | 0 |
 
-Both drives parked on the first final turn. Even the oldest accepted sweep in the loaded run left 61.8 ms before the 200 ms coast threshold. At a 0.90 m/s request, the speed controller reached its 40% duty ceiling on 1,770 of 1,794 samples in the first drive and 1,781 of 1,803 in the second. Median estimated speed at that request was 0.645 and 0.639 m/s. Holding the route and speed request fixed let us measure the timing cost of processing recorded colour and depth inputs while the car drove and parked. [Settings and measured distributions](../../competition/field-results.json)
+Both drives parked on the first final turn. Even the oldest accepted sweep in the loaded run left 61.8 ms before the 200 ms coast threshold. At a 0.90 m/s request, the speed controller reached its 40% duty ceiling on 1,770 of 1,794 samples in the first drive and 1,781 of 1,803 in the second. Median estimated speed at that request was 0.645 and 0.639 m/s. Holding the route and speed request fixed let us measure the timing cost of processing recorded colour and depth inputs while the car drove and parked. [Settings and measured distributions](../../src/competition/field-results.json)
 
 ### Timing with full recording
 
@@ -120,7 +120,7 @@ For the second question, we added a check on displacement under continuous braki
 
 ## Qualifying the pose at startup
 
-The first steering decision depends on knowing the challenge, the direction of travel and where the car has been placed. The startup classifier uses stationary LiDAR sweeps to fit the outer side and end walls. The walls fix the car's position and which way it faces, while the bay panels identify the Obstacle configuration. We generated scans for 32 Open placements across four straights and both directions, and for four Obstacle starts in or near the bay. The Open cases cover four combinations of lateral position and corridor width with an initial heading offset of about 4.6°. Each test supplies three copies of one scan and requires the expected direction and both coordinates within 35 mm of the simulated pose. The test controls the geometry. The next comparison checks what happens when the bay panels are missing from a recorded start. [Packaged startup classifier](../../competition/src/prod/robot_core/international_start.py#L78)
+The first steering decision depends on knowing the challenge, the direction of travel and where the car has been placed. The startup classifier uses stationary LiDAR sweeps to fit the outer side and end walls. The walls fix the car's position and which way it faces, while the bay panels identify the Obstacle configuration. We generated scans for 32 Open placements across four straights and both directions, and for four Obstacle starts in or near the bay. The Open cases cover four combinations of lateral position and corridor width with an initial heading offset of about 4.6°. Each test supplies three copies of one scan and requires the expected direction and both coordinates within 35 mm of the simulated pose. The test controls the geometry. The next comparison checks what happens when the bay panels are missing from a recorded start. [Packaged startup classifier](../../src/competition/src/prod/robot_core/international_start.py#L78)
 
 ### Isolating the bay geometry
 

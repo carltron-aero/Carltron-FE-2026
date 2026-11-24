@@ -149,7 +149,7 @@ The 3MF preserves the short-shell print project's vertices and face indices in m
 
 ## Linkage geometry
 
-The table gives parameters from the later chassis CAD export used in the steering geometry study. It includes the 104 mm wheelbase used in the [competition source](../src/prod/robot_core/navigation_global.py#L33). The remaining dimensions describe the CAD model.
+The table gives parameters from the later chassis CAD export used in the steering geometry study. It includes the 104 mm wheelbase used in the [competition source](../src/previous-version/src/prod/robot_core/navigation_global.py#L33). The remaining dimensions describe the CAD model.
 
 | Dimension | Value | Reference |
 | --- | ---: | --- |

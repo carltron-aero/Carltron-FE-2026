@@ -5,7 +5,7 @@ from pathlib import Path
 import sys
 
 ROOT = Path(__file__).resolve().parents[2]
-sys.path.insert(0, str(ROOT / 'competition/src/prod/robot_core'))
+sys.path.insert(0, str(ROOT / 'src/competition/src/prod/robot_core'))
 import navigation_global as nav
 
 

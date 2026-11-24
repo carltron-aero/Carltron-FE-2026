@@ -282,7 +282,7 @@ def set_drive(throttle):
 
 The freshness window is 80 ms in those defaults. The PWM path clears the inactive drive channel before setting the active one. Braking uses a separate function.
 
-In the packaged competition build, DriveBase checks optical or bridged onboard speed even at low requests, uses the rolling target model in forward motion and can switch out of Drive/Brake for a deliberate coast. The [measured calibration](testing/drivetrain.md#competition-speed-feedforward) gives the fit and field results. [Competition velocity and PWM policy](../competition/src/prod/robot_core/drivebase.py#L1427-L1519)
+In the packaged competition build, DriveBase checks optical or bridged onboard speed even at low requests, uses the rolling target model in forward motion and can switch out of Drive/Brake for a deliberate coast. The [measured calibration](testing/drivetrain.md#competition-speed-feedforward) gives the fit and field results. [Competition velocity and PWM policy](../src/competition/src/prod/robot_core/drivebase.py#L1427-L1519)
 
 ## Protective stops and recovery
 

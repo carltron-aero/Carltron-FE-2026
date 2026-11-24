@@ -1,9 +1,9 @@
 * text=auto eol=lf
-/competition/src/** -text
-/competition/tools/** -text
-/competition/priority_scope.py -text
-/competition/run_*.py -text
-/competition/run_clean_pair.sh -text
+/src/competition/src/** -text
+/src/competition/tools/** -text
+/src/competition/priority_scope.py -text
+/src/competition/run_*.py -text
+/src/competition/run_clean_pair.sh -text
 /tools/experiments/data/*.json -text
 /docs/testing/data/*.csv -text
 /docs/testing/data/*.json -text

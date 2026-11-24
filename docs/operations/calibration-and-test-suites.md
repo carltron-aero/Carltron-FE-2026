@@ -34,15 +34,15 @@ The OTOS-only suite takes the same values with shorter offset flag names.
 --offset-h 181
 ```
 
-The encoder-off field build uses the [v50 OTOS profile](../../competition/tools/measurement/profiles/otos-spare-h20-r180-straight-cal-v50.json) and the [replacement motor's Drive/Brake calibration](../testing/drivetrain.md#competition-speed-feedforward). The [relocated primary OTOS](../hardware.md#measuring-motion) has a stationary check and needs a new optical-point and heading check before its geometry can be used for driving.
+The encoder-off field build uses the [v50 OTOS profile](../../src/competition/tools/measurement/profiles/otos-spare-h20-r180-straight-cal-v50.json) and the [replacement motor's Drive/Brake calibration](../testing/drivetrain.md#competition-speed-feedforward). The [relocated primary OTOS](../hardware.md#measuring-motion) has a stationary check and needs a new optical-point and heading check before its geometry can be used for driving.
 
 ## Camera and LiDAR alignment
 
-Check the alignment after disturbing the lens holder, scanner or camera mount. With both actuators disconnected and the LiDAR driver active, run `python3 competition/commission.py preview --camera-alignment` in the [prepared Pi environment](../setup.md#checking-the-sensors-before-driving). Place the car by hand where a traffic sign in a legal slot is visible to both sensors. Wait for the initial position to lock and for the map to report the sign. Repeat with red and green signs at several unobstructed bearings and distances within 1.70 m. The rear 60° sector is excluded in the validation setup.
+Check the alignment after disturbing the lens holder, scanner or camera mount. With both actuators disconnected and the LiDAR driver active, run `python3 src/competition/commission.py preview --camera-alignment` in the [prepared Pi environment](../setup.md#checking-the-sensors-before-driving). Place the car by hand where a traffic sign in a legal slot is visible to both sensors. Wait for the initial position to lock and for the map to report the sign. Repeat with red and green signs at several unobstructed bearings and distances within 1.70 m. The rear 60° sector is excluded in the validation setup.
 
-Use **Cam Exact** to inspect a query. A zero display delta indicates that the preview found the frame used for classification. With display mirroring disabled, use the tinted pixels to inspect the sampled sector. The legacy preview draws the direction line with the opposite horizontal convention, so use the tint when checking alignment. The measured bearings and pixel counts are also written to the per-query camera CSV. Use a stationary car and a stationary pillar for this check. If the sector consistently misses the pillar, check the geometry. If the sector crosses the pillar and few pixels pass the brightness and saturation filters, inspect illumination and camera gain before changing the geometry. [Preview drawing](../../src/prod/robot_core/cammanager.py#L752)
+Use **Cam Exact** to inspect a query. A zero display delta indicates that the preview found the frame used for classification. With display mirroring disabled, use the tinted pixels to inspect the sampled sector. The legacy preview draws the direction line with the opposite horizontal convention, so use the tint when checking alignment. The measured bearings and pixel counts are also written to the per-query camera CSV. Use a stationary car and a stationary pillar for this check. If the sector consistently misses the pillar, check the geometry. If the sector crosses the pillar and few pixels pass the brightness and saturation filters, inspect illumination and camera gain before changing the geometry. [Preview drawing](../../src/previous-version/src/prod/robot_core/cammanager.py#L752)
 
-In the recorded colour-query setup the image ring has a radius of 502 pixels and is four pixels thick. On a 1100 × 1100 centre crop its centre is at column 562, row 544, with both indices starting at zero. Ring angle starts at the bottom of the image and increases toward the left. The normal query mapping is `(LiDAR bearing + 178.4°) modulo 360°`. If several bearings show a consistent angular bias, set `--camera-bearing-offset-deg` on the preview and repeat the stationary checks. Carry the confirmed value into the field command with the same option. If the ring misses the sign vertically in some directions, check the lens and mount against the [ring constants](../../src/prod/robot_core/cammanager.py#L66). The [classifier](../../src/prod/robot_core/cammanager.py#L280) tests the pixels after selecting that geometry.
+In the recorded colour-query setup the image ring has a radius of 502 pixels and is four pixels thick. On a 1100 × 1100 centre crop its centre is at column 562, row 544, with both indices starting at zero. Ring angle starts at the bottom of the image and increases toward the left. The normal query mapping is `(LiDAR bearing + 178.4°) modulo 360°`. If several bearings show a consistent angular bias, set `--camera-bearing-offset-deg` on the preview and repeat the stationary checks. Carry the confirmed value into the field command with the same option. If the ring misses the sign vertically in some directions, check the lens and mount against the [ring constants](../../src/previous-version/src/prod/robot_core/cammanager.py#L66). The [classifier](../../src/previous-version/src/prod/robot_core/cammanager.py#L280) tests the pixels after selecting that geometry.
 
 ## OTOS calibration
 
@@ -51,7 +51,7 @@ This suite reads and configures the sensor. Move or rotate the robot by hand for
 Live readout:
 
 ```bash
-python3 src/tests/otos_calibration_suite.py live \
+python3 src/previous-version/src/tests/otos_calibration_suite.py live \
   --linear-scalar 1.028 \
   --angular-scalar 0.99582 \
   --offset-x 0.1261 \
@@ -62,7 +62,7 @@ python3 src/tests/otos_calibration_suite.py live \
 Measure angular scale before linear scale. For a new angular calibration, apply an angular scalar of 1.0 and turn through a known signed angle. Start and finish at rest, and save the samples so the measured change can be checked independently of the last wrapped heading.
 
 ```bash
-python3 src/tests/otos_calibration_suite.py angular \
+python3 src/previous-version/src/tests/otos_calibration_suite.py angular \
   --actual-deg 360 \
   --linear-scalar 1.028 \
   --angular-scalar 1.0 \
@@ -78,7 +78,7 @@ The tool unwraps the sampled headings and divides the reference rotation by the 
 For linear calibration, leave the linear scalar at 1.0 and use the calibrated angular scalar. Measure a straight displacement of the rear axle on the competition surface. The example retains the validation-build angular value. Replace it if a new angular calibration supplies a different value.
 
 ```bash
-python3 src/tests/otos_calibration_suite.py linear \
+python3 src/previous-version/src/tests/otos_calibration_suite.py linear \
   --actual-m 1.0 \
   --linear-scalar 1.0 \
   --angular-scalar 0.99582 \
@@ -93,11 +93,11 @@ The tool uses the straight displacement between the first and last poses by defa
 
 ### Floor-sensor profiles for the competition application
 
-Measure the projected centre of each optical window relative to the rear-axle midpoint with the car on its tyres. Use metres, with forward and left positive. Align the chassis with a marked straight, move it by hand in the forward direction and use the sensor's reported direction to check the mounting angle. After applying the angle, forward travel should be positive and repeat with little lateral drift. Pivot about the axle midpoint to check that a rotation does not appear as translation there. Record the mount's `offset_x_m`, `offset_y_m` and signed `offset_h_deg`, then measure `angular_scalar` and `linear_scalar` as above. Use `rear_axle_midpoint` as the JSON `reference`. The [v50 profile](../../competition/tools/measurement/profiles/otos-spare-h20-r180-straight-cal-v50.json) shows the file format and describes its measured installation.
+Measure the projected centre of each optical window relative to the rear-axle midpoint with the car on its tyres. Use metres, with forward and left positive. Align the chassis with a marked straight, move it by hand in the forward direction and use the sensor's reported direction to check the mounting angle. After applying the angle, forward travel should be positive and repeat with little lateral drift. Pivot about the axle midpoint to check that a rotation does not appear as translation there. Record the mount's `offset_x_m`, `offset_y_m` and signed `offset_h_deg`, then measure `angular_scalar` and `linear_scalar` as above. Use `rear_axle_midpoint` as the JSON `reference`. The [v50 profile](../../src/competition/tools/measurement/profiles/otos-spare-h20-r180-straight-cal-v50.json) shows the file format and describes its measured installation.
 
 The manual calibration suite uses bus 1. To measure the secondary independently, leave it mounted, power down and connect only its cable to the bus 1 connector for the manual calibration. Power down again and restore the separate adapters before previewing both sensors.
 
-Use `--primary-profile PATH` on `competition/commission.py check`, `preview` and `field` to apply the primary calibration. For two sensors, add the adapter number with `--secondary-bus N` and the calibrated secondary file with `--secondary-profile PATH`. Without that second file, the motion process mirrors the selected primary position and heading and sets the secondary scales to one. With the actuators disconnected, check both source identities in the preview before running under the calibrated configuration.
+Use `--primary-profile PATH` on `src/competition/commission.py check`, `preview` and `field` to apply the primary calibration. For two sensors, add the adapter number with `--secondary-bus N` and the calibrated secondary file with `--secondary-profile PATH`. Without that second file, the motion process mirrors the selected primary position and heading and sets the secondary scales to one. With the actuators disconnected, check both source identities in the preview before running under the calibrated configuration.
 
 Useful options:
 
@@ -122,7 +122,7 @@ The suite defaults to unit OTOS scalars and zero mounting offsets. Pass the vali
 Basic speed sweep:
 
 ```bash
-python3 src/tests/drivebase_speed_calibration_suite.py speed-sweep \
+python3 src/previous-version/src/tests/drivebase_speed_calibration_suite.py speed-sweep \
   --directions both \
   --distance-m 2.0 \
   --speeds 0.2,0.4,0.6,0.8,1.0 \
@@ -137,7 +137,7 @@ python3 src/tests/drivebase_speed_calibration_suite.py speed-sweep \
 Duty sweep:
 
 ```bash
-python3 src/tests/drivebase_speed_calibration_suite.py duty-sweep \
+python3 src/previous-version/src/tests/drivebase_speed_calibration_suite.py duty-sweep \
   --directions both \
   --distance-m 2.0 \
   --duties 0.2,0.3,0.4,0.5,0.6,0.8,1.0 \
@@ -152,7 +152,7 @@ For speed-dependent OTOS scale, record stationary LiDAR observations at both end
 
 ```bash
 calibration_dir=$(mktemp -d /tmp/carltron-speed-cal.XXXXXX)
-python3 src/tests/drivebase_speed_calibration_suite.py speed-sweep \
+python3 src/previous-version/src/tests/drivebase_speed_calibration_suite.py speed-sweep \
   --directions both \
   --distance-m 2.0 \
   --speeds 0.2,0.3,0.4,0.5,0.6,0.8,1.0 \
@@ -168,7 +168,7 @@ python3 src/tests/drivebase_speed_calibration_suite.py speed-sweep \
 Open the endpoint index and use Manual Alignment to align the captured endpoints against the field walls. Save the alignment next to the index. On another machine, copy the CSV, index, and referenced NPZ chunks together and set `calibration_dir` to their directory.
 
 ```bash
-python3 src/tests/lidar_deskew_viewer.py \
+python3 src/previous-version/src/tests/lidar_deskew_viewer.py \
   "$calibration_dir/drive_lidar_endpoint_index.json" \
   --port 8765
 ```
@@ -176,7 +176,7 @@ python3 src/tests/lidar_deskew_viewer.py \
 After saving the alignment, run the analysis. The analyzer reads `drive_lidar_endpoint_index_manual_alignment.json` beside the index by default. Use `--annotations` if you saved it elsewhere. The command writes CSV and JSON. With Matplotlib available, omit `--no-plot` to include a PNG.
 
 ```bash
-python3 src/tests/analyze_otos_speed_scale_calibration.py \
+python3 src/previous-version/src/tests/analyze_otos_speed_scale_calibration.py \
   "$calibration_dir/drive.csv" \
   "$calibration_dir/drive_lidar_endpoint_index.json" \
   --no-plot
@@ -204,7 +204,7 @@ If a calibration run keeps drifting laterally, reduce speed/duty first and verif
 Use this suite when the robot consistently drifts left or right with a straight steering command. It drives at the same speed for each candidate so that the trim values can be compared.
 
 ```bash
-python3 src/tests/drivebase_steering_center_suite.py \
+python3 src/previous-version/src/tests/drivebase_steering_center_suite.py \
   --trims=-0.04,-0.02,0.0,0.02,0.04 \
   --speed 0.12 \
   --duration-s 2.5 \
@@ -223,7 +223,7 @@ Modes:
 Example straight low-speed check:
 
 ```bash
-python3 src/tests/drivebase_creep_suite.py straight \
+python3 src/previous-version/src/tests/drivebase_creep_suite.py straight \
   --speeds 0.05,0.08,0.10,0.12 \
   --duration-s 2.0 \
   --pause-s 1.0
@@ -232,7 +232,7 @@ python3 src/tests/drivebase_creep_suite.py straight \
 Example repeated hold:
 
 ```bash
-python3 src/tests/drivebase_creep_suite.py hold \
+python3 src/previous-version/src/tests/drivebase_creep_suite.py hold \
   --speed 0.08 \
   --hold-repeats 5
 ```

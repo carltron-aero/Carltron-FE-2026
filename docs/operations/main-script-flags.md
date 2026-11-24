@@ -3,23 +3,23 @@
 Original-motor application
 
 ```bash
-python3 src/tests/perception_web_test.py
+python3 src/previous-version/src/tests/perception_web_test.py
 ```
 
-This file lists the validation-campaign application's tuning flags and defaults, which also provide context for reproducing the earlier validation runs. For the packaged field build, use the [competition launcher](../../competition/run_clean_pair.py) and its [field arguments](../../competition/tools/measurement/competition_integration_run.py#L68-L94). Those arguments select the replacement motor and encoder-off configuration among other changes.
+This file lists the validation-campaign application's tuning flags and defaults, which also provide context for reproducing the earlier validation runs. For the packaged field build, use the [competition launcher](../../src/competition/run_clean_pair.py) and its [field arguments](../../src/competition/tools/measurement/competition_integration_run.py#L68-L94). Those arguments select the replacement motor and encoder-off configuration among other changes.
 
 ## Command Pattern
 
 Use defaults:
 
 ```bash
-python3 src/tests/perception_web_test.py
+python3 src/previous-version/src/tests/perception_web_test.py
 ```
 
 Override only what you are actively testing:
 
 ```bash
-python3 src/tests/perception_web_test.py \
+python3 src/previous-version/src/tests/perception_web_test.py \
   --navigation-first-lap-cruise-speed-mps 0.70 \
   --navigation-caution-speed-mps 0.35
 ```
@@ -148,7 +148,7 @@ If localization holds trigger too often, first inspect logs. Do not blindly disa
 
 ## Open Challenge
 
-The table lists the recorded validation application's defaults. The packaged field profile uses a 0.90 m/s Open speed cap and places its conservative line 0.25 m from the outer wall. It exposes adaptive lane selection through `--free-race-adaptive-inner-route`. [Packaged arguments](../../competition/src/prod/robot_core/perception.py#L18225-L18234)
+The table lists the recorded validation application's defaults. The packaged field profile uses a 0.90 m/s Open speed cap and places its conservative line 0.25 m from the outer wall. It exposes adaptive lane selection through `--free-race-adaptive-inner-route`. [Packaged arguments](../../src/competition/src/prod/robot_core/perception.py#L18225-L18234)
 
 | Flag | Default | Use |
 | --- | ---: | --- |

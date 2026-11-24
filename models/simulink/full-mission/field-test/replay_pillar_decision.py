@@ -16,7 +16,7 @@ import numpy as np
 
 FIXTURE = Path(__file__).resolve().parent
 ROOT = FIXTURE.parents[3]
-PRODUCTION = ROOT / "competition/src/prod"
+PRODUCTION = ROOT / "src/competition/src/prod"
 SLOT = "right_40_100"
 DIRECTION = "COUNTER"
 LATE_ONSET_S = 7.220
@@ -183,7 +183,7 @@ def main():
                for name, variant in variants.items()}
     output.parent.mkdir(parents=True, exist_ok=True)
     provenance = dict(fixture_run=metadata["run"], package_manifest_sha256=hashlib.sha256(
-        (ROOT / "competition/source-manifest.json").read_bytes()).hexdigest())
+        (ROOT / "src/competition/source-manifest.json").read_bytes()).hexdigest())
     output.write_text(json.dumps(dict(provenance=provenance, slot=SLOT, variants=variants, results=results,
                                       evaluation="fixed trajectory and isolated colour confirmation window"),
                                  indent=2, allow_nan=False)+"\n", encoding="utf-8")

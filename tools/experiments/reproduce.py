@@ -47,7 +47,7 @@ def run_setup(run_id):
 def check_recorded_gate():
     # Import the hardware-free planner directly. Loading the package as a whole
     # also loads perception and its Pi-side dependencies.
-    sys.path.insert(0, str(ROOT / 'competition' / 'src' / 'prod' / 'robot_core'))
+    sys.path.insert(0, str(ROOT / 'src/competition/src/prod/robot_core'))
     from navigation_global import _gate_decisions
 
     record = read_json('obstacle-decision-june.json')
@@ -123,8 +123,8 @@ def summary():
     print(check_script('docs/testing/field-2225a/check.py', '--control-only'))
 
     print('\nWest-bay source and recorded field results:')
-    print(check_script('competition/verify.py'))
-    field = json.loads((ROOT / 'competition/field-results.json').read_bytes())
+    print(check_script('src/competition/verify.py'))
+    field = json.loads((ROOT / 'src/competition/field-results.json').read_bytes())
     for condition in ('clean', 'loaded'):
         run = field[condition]
         settings = run['settings']

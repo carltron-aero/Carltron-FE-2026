@@ -9,7 +9,7 @@ Edition 1.2 brings together the challenge videos, the moving Matrix audit and th
 | What you want to do | Which files to use |
 | --- | --- |
 | Build and set up the car | Use the [fitted parts list](docs/components.md), [assembly sequence](docs/operations/chassis-assembly.md), [CAD](models/) and [mainboard files](schemes/). The [Pi setup](config/pi5/) covers drivers and connections. |
-| Start with the onboard sensors | Use the [Open or Obstacle commissioning procedure](docs/setup.md#commissioning-on-a-live-field) with the [packaged planner and controller](competition/). The Pi detects the mode and receives the start signal locally. |
+| Start with the onboard sensors | Use the [Open or Obstacle commissioning procedure](docs/setup.md#commissioning-on-a-live-field) with the [packaged planner and controller](src/competition/). The Pi detects the mode and receives the start signal locally. |
 | Repeat the west-bay timing drive | Use the [west-bay reference procedure](docs/setup.md#repeating-the-unloaded-west-bay-trial). The reference drive completes three laps and parallel-parks in 46.24 s. |
 | Trace the 103 finishes from 105 physical live-sign drives | Use the [validation records](docs/testing/german-final.md) and [recorded launch settings](docs/testing/REPRODUCING.md#matching-the-validation-settings). This profile uses the original motor and perpendicular parking. |
 | Check parking repeatability and the third-lap handoff | Use the [119 standalone parking trials](docs/testing/parallel-parking.md#recorded-bay-test-outcomes) and the [full-run parking examples](docs/testing/international-integration.md#full-run-validation). |

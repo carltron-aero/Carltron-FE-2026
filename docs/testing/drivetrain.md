@@ -71,14 +71,14 @@ We fitted the current motor's rolling response to completed PWM writes and OTOS 
 
 In a separate Simulink replay, the same recorded speed caps drove each controller. Across 504 terminal samples per controller, the 95th-percentile speed error was 0.089 m/s for the baseline and 0.013–0.021 m/s with the target model across three assumptions about short brake pulses. This measures speed tracking with the recorded caps held fixed. [Replay setup, controller and traces](../../models/simulink/parking-control/)
 
-The west-bay launcher selected the target model and applied its 40% forward duty limit in the active Drive/Brake controller. The controller adds bounded proportional and integral feedback. When the car exceeds the forward request it can switch to coasting or braking. Reverse uses the low-speed baseline controller, and dedicated parking phases use their own calibrated effort. [Field launch arguments](../../competition/tools/measurement/competition_integration_run.py#L68-L77) · [Feedforward calculation](../../competition/src/prod/robot_core/parking_control.py#L68-L79) · [DriveBase policy and output limits](../../competition/src/prod/robot_core/drivebase.py#L1427-L1519)
+The west-bay launcher selected the target model and applied its 40% forward duty limit in the active Drive/Brake controller. The controller adds bounded proportional and integral feedback. When the car exceeds the forward request it can switch to coasting or braking. Reverse uses the low-speed baseline controller, and dedicated parking phases use their own calibrated effort. [Field launch arguments](../../src/competition/tools/measurement/competition_integration_run.py#L68-L77) · [Feedforward calculation](../../src/competition/src/prod/robot_core/parking_control.py#L68-L79) · [DriveBase policy and output limits](../../src/competition/src/prod/robot_core/drivebase.py#L1427-L1519)
 
 | West-bay run | Lap speed request | Median onboard speed at that request | Command samples at 40% duty |
 | --- | ---: | ---: | ---: |
 | Onboard workload | 0.90 m/s | 0.645 m/s | 1,770 of 1,794 |
 | Added recorded image and depth processing | 0.90 m/s | 0.639 m/s | 1,781 of 1,803 |
 
-Both runs completed all three laps and parked on their first final turn. They used onboard speed estimates with the encoder and Optical Motion Tracking off. The frequent saturation explains why the requested ceiling alone is a poor description of the speed achieved. The earlier fresh-pack comparison above measured a different controller, with a different duty limit and independent optical speed. [Saved field distributions](../../competition/field-results.json) · [Integration settings and run timings](international-integration.md#timing-on-the-moving-car)
+Both runs completed all three laps and parked on their first final turn. They used onboard speed estimates with the encoder and Optical Motion Tracking off. The frequent saturation explains why the requested ceiling alone is a poor description of the speed achieved. The earlier fresh-pack comparison above measured a different controller, with a different duty limit and independent optical speed. [Saved field distributions](../../src/competition/field-results.json) · [Integration settings and run timings](international-integration.md#timing-on-the-moving-car)
 
 ## Low-speed validation with the current motor
 

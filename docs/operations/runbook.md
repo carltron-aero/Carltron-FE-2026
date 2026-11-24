@@ -7,12 +7,12 @@ These are the commands we use on the installed robot for field testing, radio mo
 The original-motor application starts with:
 
 ```bash
-python3 src/tests/perception_web_test.py
+python3 src/previous-version/src/tests/perception_web_test.py
 ```
 
 The manual command uses the validation-build defaults. To reproduce a run, read the additional flags from `argv` in its manifest and apply them to the matching source revision. That revision supplies the defaults for omitted flags.
 
-The [west-bay field launcher](../../competition/run_clean_pair.py) starts the replacement-motor build with the tested bay configuration. Its [setup and run modes](../setup.md#competition-configuration) are documented separately from the earlier service below.
+The [west-bay field launcher](../../src/competition/run_clean_pair.py) starts the replacement-motor build with the tested bay configuration. Its [setup and run modes](../setup.md#competition-configuration) are documented separately from the earlier service below.
 
 ## Systemd Service
 
@@ -66,7 +66,7 @@ ExecStart=/usr/local/bin/run_midcmbfol.sh
 The wrapper activated the robot virtual environment, sourced ROS Jazzy, selected the local camera libraries and passed the following arguments to the runner.
 
 ```bash
-python3 src/tests/perception_web_test.py --navigation-party-mode
+python3 src/previous-version/src/tests/perception_web_test.py --navigation-party-mode
 ```
 
 Party Mode changes obstacle confirmation and corner holds. Check the unit and wrapper on the robot before comparing a service run with a manual run. The [flag guide](main-script-flags.md#startup-mode-and-deadman) covers the physical start input.

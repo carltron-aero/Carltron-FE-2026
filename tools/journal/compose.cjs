@@ -87,7 +87,7 @@ function compose() {
   const rows = chapters.map(c => '| [' + c.title + '](#' + c.id + ') | ' + c.description + ' |');
   const contents = ['## Journal contents', '', '| Chapter | Inside the chapter |', '| --- | --- |', ...rows,
     '', 'For the five engineering criteria, follow [mobility and mechanical design](#1-chassis-drivetrain-and-steering), [power and sensor architecture](#2-power-distribution-and-sensor-installation), [software and obstacle strategy](#4-route-planning-and-steering), [systems decisions on the field](#three-passes-and-a-first-attempt-park) and [reproducing the build and measurements](#12-software-installation-and-startup).',
-    '', '**Build and test files** · [Vehicle bill of materials](#vehicle-bill-of-materials) · [Competition source and build](competition/) · [Mechanical models](models/) · [Mainboard files](schemes/) · [Experimental records](docs/testing/README.md)',
+    '', '**Build and test files** · [Vehicle bill of materials](#vehicle-bill-of-materials) · [Source code guide](src/) · [Mechanical models](models/) · [Mainboard files](schemes/) · [Experimental records](docs/testing/README.md)',
     '', '**Photographs** · [Vehicle photographs](v-photos/) · [Team photograph](t-photos/)'].join('\n');
   const videoPage = 'video/README.md';
   const video = mapProse(readText(videoPage).split(/^## /m, 1)[0].trimEnd()

@@ -1,6 +1,6 @@
 # Control timing on the Pi
 
-At 1 m/s the car travels about 13 mm in one period of a 75 Hz control schedule. An occasional long pause can leave a speed or steering command in use for longer than the median rate suggests. The validation-build command adapter checks the age of each request it fetches for DriveBase. During normal forward navigation, a request older than 80 ms can trigger a 0.70 m/s speed ceiling for 0.20 s. Command age and the interval between two calls measure different parts of that path. [Command-age check](../../src/prod/robot_core/perception.py#L5647)
+At 1 m/s the car travels about 13 mm in one period of a 75 Hz control schedule. An occasional long pause can leave a speed or steering command in use for longer than the median rate suggests. The validation-build command adapter checks the age of each request it fetches for DriveBase. During normal forward navigation, a request older than 80 ms can trigger a 0.70 m/s speed ceiling for 0.20 s. Command age and the interval between two calls measure different parts of that path. [Command-age check](../../src/previous-version/src/prod/robot_core/perception.py#L5647)
 
 ## Recording load
 

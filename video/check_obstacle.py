@@ -7,7 +7,7 @@ import sys
 
 
 ROOT = Path(__file__).resolve().parent
-sys.path.insert(0, str(ROOT.parent / 'competition/src/prod/robot_core'))
+sys.path.insert(0, str(ROOT.parent / 'src/competition/src/prod/robot_core'))
 from international_rules import sign_passing_color
 
 

@@ -3,11 +3,11 @@
   "files": {
     ".gitattributes": {
       "lf": true,
-      "sha256": "036bcabf723646a3882abc3f8c281f72996f4139b18d127d0d41608895e3aca0"
+      "sha256": "1d9239b8ead2fff8883e97d14451e60ed50e42bfed70246be650e9717974186e"
     },
     ".github/workflows/check.yml": {
       "lf": true,
-      "sha256": "687a30a5d0ab0e5546ccb647d405bf6473d4dbbab517cf7b337c6a1e291c7fdb"
+      "sha256": "8266be8fdb98c74af81bb74d0f4a6f267c26f332a50053e54d4ebfa5d583b68e"
     },
     ".gitignore": {
       "lf": true,
@@ -15,375 +15,19 @@
     },
     "README.md": {
       "lf": true,
-      "sha256": "5e10b355ce011cd3670e93381d4965f3bfe71ce5d256c57f5121ee9fd4081f1a"
+      "sha256": "59451e3a6c3ba58368ce9882716bef0efe97c4375fe99afed330d554d7488a8a"
     },
     "RELEASE.md": {
       "lf": true,
-      "sha256": "f72df9551be094487378a315f840517b071d06668008cea3e3a58a11f335ff67"
+      "sha256": "a1bfd9d2503a6a3ac703caaa266a64c58685793c5d4209dbc7724db1192f442e"
     },
     "REPRODUCE.md": {
       "lf": true,
-      "sha256": "f250ad85d6bcc826936a1ef448d4d1d84763d710d1364ad2e4c5500d6772eef0"
-    },
-    "competition/README.md": {
-      "lf": true,
-      "sha256": "1a72cc0bf788475f92dcb16562bb12e501681887fdd8b74965ec75ab1e391641"
-    },
-    "competition/check_map_support.py": {
-      "lf": true,
-      "sha256": "5d32dc7cae20356dfae01c9fecf7463f35b56983ffcb9614005060ccfd07638c"
-    },
-    "competition/commission.py": {
-      "lf": true,
-      "sha256": "f559da0df43b301d9eabc59f68ba0a1d91bef1bb26455e8db41690526b8afd6b"
-    },
-    "competition/dual-otos-manifest.json": {
-      "lf": true,
-      "sha256": "99fb124cb5c94c30b22f9826f7513580d7b08de9b2c82d9e9d8528248edc9ff1"
-    },
-    "competition/field-results.json": {
-      "lf": true,
-      "sha256": "00e90af3a67aa648fbecf3f81489ae8e130ab54bed0380eaa01ad224c72a7544"
-    },
-    "competition/priority_scope.py": {
-      "lf": false,
-      "sha256": "a45ff1a71560b3afe72b217536ae1046bd085d236e11a20f503c7136aece13e8"
-    },
-    "competition/run_clean_pair.py": {
-      "lf": false,
-      "sha256": "62ec31135d9b95301e880c1d5642847a06ade06f17d588d99397c5de93fda3a8"
-    },
-    "competition/run_clean_pair.sh": {
-      "lf": false,
-      "sha256": "09cb226c600ef85081479b4393ba363c6cfc6708e0a9b04e7c1c503dcc217ada"
-    },
-    "competition/run_loaded_field.py": {
-      "lf": false,
-      "sha256": "40da870dc4796d79a32ab1bc664c6076e7c2fb5f5f5a289fa35d52ab4d7e5ad6"
-    },
-    "competition/run_west_bay.py": {
-      "lf": false,
-      "sha256": "9d27b458805ae4fb2f930272cecb0dda5e07301aeae8ca5ef1dc54c025645a05"
-    },
-    "competition/source-manifest.json": {
-      "lf": true,
-      "sha256": "be6182892cc1408c597a3e46d590818fd1ebdd9d1b2741698663075d69917fd1"
-    },
-    "competition/src/prod/robot_core/__init__.py": {
-      "lf": false,
-      "sha256": "480e89232e88935a89e26ed1385af21bc188c19e88717da3cf3cb4a7ce71e578"
-    },
-    "competition/src/prod/robot_core/cammanager.py": {
-      "lf": false,
-      "sha256": "6cf486622a6248a945e26865f5b3ca866f722fabb416d1157a7248a0989d1c50"
-    },
-    "competition/src/prod/robot_core/clean_field.py": {
-      "lf": false,
-      "sha256": "15575bbb3f8a870faff7c51b99461dadcdc9cdff52055c14f0a849fe1b1cc1b4"
-    },
-    "competition/src/prod/robot_core/competition_estimator.py": {
-      "lf": false,
-      "sha256": "73742f375d5e1fd580eb4b558590eb11ac5b02c9d19d690b49e4f973a330d163"
-    },
-    "competition/src/prod/robot_core/competition_parking.py": {
-      "lf": false,
-      "sha256": "c434a98eaf7cfe7b9ea34816c95eed428814eb396da87d486a5af44a7d4c2a7f"
-    },
-    "competition/src/prod/robot_core/corner_waypoints.json": {
-      "lf": false,
-      "sha256": "dd9c6ba089e606e4cfdf11b325abc6dfcceb22bbf859d3c0dbde0f12439a6985"
-    },
-    "competition/src/prod/robot_core/drivebase.py": {
-      "lf": false,
-      "sha256": "5110ae84c34d8ec5ab482ecedaf0796f97fe945d517cb5ea8264e9674a62ee01"
-    },
-    "competition/src/prod/robot_core/dual_otos.py": {
-      "lf": false,
-      "sha256": "1444fb30f8cb668b69b3f9a30de671b63fa0acc4f08c364e4636a9274f02e493"
-    },
-    "competition/src/prod/robot_core/hw_pwm.py": {
-      "lf": false,
-      "sha256": "506e32ad825fd26e9e877b082851607601740956f2e78953aa4af04accfc78d2"
-    },
-    "competition/src/prod/robot_core/international_rules.py": {
-      "lf": false,
-      "sha256": "d8434a3478dc44b8cbcb8a010e8698a4fdaef1a1d1dcc01f97dd528c818e0c2b"
-    },
-    "competition/src/prod/robot_core/international_start.py": {
-      "lf": false,
-      "sha256": "eff31bf87a6e9e8c5924435f9a5f5c1f9fb18100a933b4c25b43f6288b9cd594"
-    },
-    "competition/src/prod/robot_core/lidar_source_process.py": {
-      "lf": false,
-      "sha256": "3621741a49a8931a1a467af3158fbfa48d31b814610b93c3adcbff02df8bebfe"
-    },
-    "competition/src/prod/robot_core/localization_process.py": {
-      "lf": false,
-      "sha256": "cb6f65dc99125817b32bbabe7c9a4cbc8d243f652da76e4237fa568e516e2f45"
-    },
-    "competition/src/prod/robot_core/localization_schedule.py": {
-      "lf": false,
-      "sha256": "7e7107f877e8fd9d28d54d007356ede33b71de0ebf76ad785cddc7373c397222"
-    },
-    "competition/src/prod/robot_core/midpoint_translation.py": {
-      "lf": false,
-      "sha256": "8a343dbc7e24f20954e3d32cb1f8d4f9b721c3fb0c348ae521dc7dabc270dd0a"
-    },
-    "competition/src/prod/robot_core/motion_process.py": {
-      "lf": false,
-      "sha256": "601d2d19ec585c612eb3f3247c492eacc92eafe2c7cad01fe5f6bebd134b5416"
-    },
-    "competition/src/prod/robot_core/navigation.py": {
-      "lf": false,
-      "sha256": "6a43f6c2609710e1692d7d52400a5dd0154b43333a5cb52da73238196c1907d7"
-    },
-    "competition/src/prod/robot_core/navigation_global.py": {
-      "lf": false,
-      "sha256": "9e9e3fcfa7c3d4507d94404f4b1b441636f7f263423baa847a3e4211337948a2"
-    },
-    "competition/src/prod/robot_core/navigation_steering.py": {
-      "lf": false,
-      "sha256": "a4d709ac059c4cc47e7b97d1066207fd57eec795cfa7bfda8617779fa1cd5964"
-    },
-    "competition/src/prod/robot_core/optical_veto.py": {
-      "lf": false,
-      "sha256": "13c70ab11aa7295a705a5124364eed7e00cc95c421e2a4694fcf1a00fd1ffb63"
-    },
-    "competition/src/prod/robot_core/otos_acquisition.py": {
-      "lf": false,
-      "sha256": "a173e386fc5f0c4a4651825543a559c17697d26fd7b48023afba66e00286cf4f"
-    },
-    "competition/src/prod/robot_core/parking_body.json": {
-      "lf": false,
-      "sha256": "c5c5b2af849fe30d567c80149a3a806562995edf0fcf4975d14e46ad4206583f"
-    },
-    "competition/src/prod/robot_core/parking_control.py": {
-      "lf": false,
-      "sha256": "d22f2b95de1622c0d3ce13f4efd68673c779b28449329ce4301883938f497902"
-    },
-    "competition/src/prod/robot_core/perception.py": {
-      "lf": false,
-      "sha256": "a4db60ed59a766f8a69deb610b9cb395e8b8bb206fd8af817bb6f51f88ac0c60"
-    },
-    "competition/src/prod/robot_core/sign_timing.py": {
-      "lf": false,
-      "sha256": "55d035e270e6dd8d6e0bf206f0f822309d6b1e1543165b726f6387b91c2df78b"
-    },
-    "competition/src/tests/competition_international_simulation.py": {
-      "lf": false,
-      "sha256": "b9b5571d303eeee5a361826c9f1efa9e980dc1e20954fcb737f7319b1e5ef45b"
-    },
-    "competition/src/tests/competition_localization_transport_test.py": {
-      "lf": false,
-      "sha256": "5558939347c7377befc3661cee3303f09fa75529eb864a28b8cb306bd288da71"
-    },
-    "competition/src/tests/competition_parking_simulation.py": {
-      "lf": false,
-      "sha256": "60d509294a527021b85bef39180c78b9d2e6e8e2f5077bc8336ae8ee7aa4618a"
-    },
-    "competition/src/tests/perception_web_test.py": {
-      "lf": false,
-      "sha256": "4eb1c6816ab76ca8eba46d97b68033c26c6ae5b739edde71d0ccf730931d074b"
-    },
-    "competition/src/tests/test_clean_field_pair.py": {
-      "lf": false,
-      "sha256": "19e0612da49d5b1e4e0eedd9580b8316cfab24b122de2ef280808847e456ba87"
-    },
-    "competition/src/tests/test_encoder_off_field.py": {
-      "lf": false,
-      "sha256": "536e703fee133c6220bb98a6a20d06a0977145e4a29480699666ed3495237a01"
-    },
-    "competition/src/tests/test_mission_status_endpoint.py": {
-      "lf": false,
-      "sha256": "e34501abeac8715a4867e50865078ac0d344a54065b1d9706efc0592d0cbb7a8"
-    },
-    "competition/test_commission.py": {
-      "lf": true,
-      "sha256": "a5235a554d9b995a99ae1ecce13092991a833e1b352ef5daf9c7b73e4c2eb5e2"
-    },
-    "competition/test_run_west_bay.py": {
-      "lf": true,
-      "sha256": "cf9fb39724131a4a863ab43143c02d8acc394ad9297a8cd4c0986e09215a1188"
-    },
-    "competition/tools/localization/continuous_vehicle_motion.py": {
-      "lf": false,
-      "sha256": "d5ebe63cbec0a47ed3cca4b80ed324b577e9f98b8ec97182fb300ac7c1a29300"
-    },
-    "competition/tools/localization/lidar_calibration_models_v3.py": {
-      "lf": false,
-      "sha256": "ac7ce4b0180ecb93083b5204d826c4c75dbc32ee888043c9faa2ddfdf4d95534"
-    },
-    "competition/tools/localization/lidar_joint_motion_fit.py": {
-      "lf": false,
-      "sha256": "969cb64845d540729dfd30d6a188306b2c60e2cdc31ab95a37464712ca69ffad"
-    },
-    "competition/tools/localization/lidar_near_wall_fit.py": {
-      "lf": false,
-      "sha256": "7f244841e12328d0e32c1811f95310b8d16f25208c0d3caf51b98a50886138e2"
-    },
-    "competition/tools/localization/lidar_otos_causal_core.py": {
-      "lf": false,
-      "sha256": "f8f3ed62504a29270443a413bfe75a035337163230685851663e6f3f11c20da5"
-    },
-    "competition/tools/localization/lidar_sector_registration.py": {
-      "lf": false,
-      "sha256": "692136ac64e40ce8ee7ede64e493c89882ff85a3ad1b0801fd629052944c44f9"
-    },
-    "competition/tools/localization/lidar_wall_consensus.py": {
-      "lf": false,
-      "sha256": "f09fb8159b6106e9fe2091788275759969f937e7b3eb8bf14975cf0611d04cef"
-    },
-    "competition/tools/localization/lidar_wall_integrity.py": {
-      "lf": false,
-      "sha256": "d95935c0e525bd9cf7cf23f938933cf32b2bdc6174ec927e3ac80953552dea4e"
-    },
-    "competition/tools/localization/lidar_wall_template.py": {
-      "lf": false,
-      "sha256": "79337194374b5263b3103d41ffb70b8e87090fc76c918987d39f5cb327498e27"
-    },
-    "competition/tools/localization/lidar_weighted_fit_v3.py": {
-      "lf": false,
-      "sha256": "721ed57451d9ada3090327282798c5063ea7099174411cc28106c128eeef3e18"
-    },
-    "competition/tools/localization/localized_pose_output.py": {
-      "lf": false,
-      "sha256": "50a44b9710507601dcc59b33e71ae5cbc5ea07c6939a868a16766336635d9a56"
-    },
-    "competition/tools/localization/planar_fixed_lag.py": {
-      "lf": false,
-      "sha256": "7b2fa719bd5b232cb8f7a46362f80f054be5169de0b84298eddf16a34b672de8"
-    },
-    "competition/tools/measurement/adapters.py": {
-      "lf": false,
-      "sha256": "db9568b21de195902da4563eff1ff78d800d110d70c1f063dd07d74e861eaaf6"
-    },
-    "competition/tools/measurement/calibration_tracking.py": {
-      "lf": false,
-      "sha256": "ee08016921afec668941dc099886520d67486e403352cf98589822dcf7646d00"
-    },
-    "competition/tools/measurement/clean_field_logging.py": {
-      "lf": false,
-      "sha256": "dcb65a9babb337fa7444d3abad4606be246138a13fecee3b59a2c95b92b6482e"
-    },
-    "competition/tools/measurement/competition_authority_trials.py": {
-      "lf": false,
-      "sha256": "569dcf636478871ae02066473e9b261f2581e6d2d5c0519f133186a60f45ac9c"
-    },
-    "competition/tools/measurement/competition_camera_replay.py": {
-      "lf": false,
-      "sha256": "e601c6bf4ed9dc0d0bc657ad95cc2bcd83dc1c4c45c1d35fea7d870c946c91c4"
-    },
-    "competition/tools/measurement/competition_integration_run.py": {
-      "lf": false,
-      "sha256": "ae2b402686922d05a3d57cb85c2a6998dfcfc5d00a2e17dcd6074b6b98aa9924"
-    },
-    "competition/tools/measurement/competition_sensor_replay.py": {
-      "lf": false,
-      "sha256": "da7bac6d4cb30fefffb395ecd1610ed3041dd1376e590f22c32d0d0cf030459b"
-    },
-    "competition/tools/measurement/control_odometry.py": {
-      "lf": false,
-      "sha256": "de2b3fb803de32408af2ade69df0002e33b0abf0c3f780103136a4e892ba4d2b"
-    },
-    "competition/tools/measurement/curve_async_map.py": {
-      "lf": false,
-      "sha256": "30321ef6fb5ebdd8f518e8647777d5778fbf8e653ccf0dc3f22b59c252d51bc5"
-    },
-    "competition/tools/measurement/curve_causal_speed.py": {
-      "lf": false,
-      "sha256": "499a336043ef79692cec31c642a7f0a0e40e68eb58d349cccf0d03057fa304c6"
-    },
-    "competition/tools/measurement/curve_map_backed_translation.py": {
-      "lf": false,
-      "sha256": "a2df7d428481457fe21367de5fd9ecc1851606203ea9683718e29efca262b248"
-    },
-    "competition/tools/measurement/curve_runtime_timing.py": {
-      "lf": false,
-      "sha256": "50cce150c7a9290bceb74b7b7d2415d3ece0ccd65dfe89e53c5e82ef2a0d194b"
-    },
-    "competition/tools/measurement/curve_shadow.py": {
-      "lf": false,
-      "sha256": "6f21d9e7661aa713fbce3e29f630e813723906511d8ee3141885e3076cbec4d3"
-    },
-    "competition/tools/measurement/curve_translation_quality.py": {
-      "lf": false,
-      "sha256": "4f6371a69c441d9c5030b6f6ee79238e52b6603ffbb02f72f6bc6a28969a2edd"
-    },
-    "competition/tools/measurement/curve_translation_timing.py": {
-      "lf": false,
-      "sha256": "86907e199e60f45e62e7e460437d1a7a0f4580f767fc2adfd35e0d0fa59a65a0"
-    },
-    "competition/tools/measurement/curve_wall_aware_shadow.py": {
-      "lf": false,
-      "sha256": "4c23abb11f0f2fdec462c374a6def28dec57b34e3db0180c4332972631bab962"
-    },
-    "competition/tools/measurement/field_timing_observer.py": {
-      "lf": false,
-      "sha256": "e3363e0b2a9367ba4cd8c4d72b09981e877a44af15e9e346638c1793d1e337c2"
-    },
-    "competition/tools/measurement/frame_predictor.py": {
-      "lf": false,
-      "sha256": "f4869c5741f289cb02bde3502b56952dc39c4873216e0f75e4b38cef97c30451"
-    },
-    "competition/tools/measurement/integrated_localization.py": {
-      "lf": false,
-      "sha256": "afd85f4ee2570679c3045cc1f65f024af96510a44978c7a704aa660470346f98"
-    },
-    "competition/tools/measurement/motion_feedback.py": {
-      "lf": false,
-      "sha256": "d7e7763305c716bcd9d8fd84ec07ae71a51b5c6f15f3967c952081d0931ed989"
-    },
-    "competition/tools/measurement/native_zstd.py": {
-      "lf": false,
-      "sha256": "55ab3bcf99d1daff25b861dc95ab4f334c979fa47dc184d997d21a876f77a643"
-    },
-    "competition/tools/measurement/parking_precision_core.py": {
-      "lf": false,
-      "sha256": "0053f740ee505d02db3fe890d84be50426006f4ef73d894169194ff54d51b411"
-    },
-    "competition/tools/measurement/parking_wall_consensus_replay.py": {
-      "lf": false,
-      "sha256": "55d0ef666c28b37058ca849a487e622f76e5f0b21d1a616d9a4a18f20d90dd66"
-    },
-    "competition/tools/measurement/process_parent_lifetime.py": {
-      "lf": false,
-      "sha256": "03ea21fd8b5491e10becf657d10c7d18b129bdf64cb3dba1309ce3a9023966f3"
-    },
-    "competition/tools/measurement/process_writer.py": {
-      "lf": false,
-      "sha256": "d272c71562f139dd33e4bf06d093f725186341e1cb23ea74166d83456fd0f106"
-    },
-    "competition/tools/measurement/profiles/curve-fusion-v52.json": {
-      "lf": false,
-      "sha256": "611d835e4f8e898efc88e0021738e8de10789eaecdfa9b615a109ed3bc36bfc2"
-    },
-    "competition/tools/measurement/profiles/lidar-frozen-curve-v51.json": {
-      "lf": false,
-      "sha256": "8f5f411670890df723ad95e95016f6a5afa76bf723fbfb111fa8afabc6d9bb8e"
-    },
-    "competition/tools/measurement/profiles/otos-spare-h20-r180-straight-cal-v50.json": {
-      "lf": false,
-      "sha256": "600dceb562b11b5864ced4a77a2126399d99f1b41521aed694965ec4a65065f3"
-    },
-    "competition/tools/measurement/safety.py": {
-      "lf": false,
-      "sha256": "bd749bbfb1ca81596346a5723c4703abe2d84ff6671093737a0a313d1f39039a"
-    },
-    "competition/tools/measurement/session.py": {
-      "lf": false,
-      "sha256": "93c908a0fe31ec250d0ab7ea8ee335dc80ef75771f232da8edd278f3ba7ce879"
-    },
-    "competition/tools/measurement/test_process_writer.py": {
-      "lf": false,
-      "sha256": "476e3d5d5d846e1005924c03a1d5b1e95009288f091930b8f2fb949b35e29eca"
-    },
-    "competition/verify.py": {
-      "lf": true,
-      "sha256": "ed0efa4c101e1ccd7a2c95ac09e087e2f190332df7a4bab00a3e67b75f356ff9"
+      "sha256": "fcd66e758ecc8e228fa20f96fc18993e498d1e4b7c000d1ed7e6a8f696727426"
     },
     "config/pi5/README.md": {
       "lf": true,
-      "sha256": "9ded753138fade117c7e41e6f915869b97438761029ad2604cba7a1955bfc2ea"
+      "sha256": "3fd7882edac59366833676f971d5208ed66765249c24f1f7a9e10065efc3d30d"
     },
     "config/pi5/pwm-pi5-overlay.dts": {
       "lf": true,
@@ -423,7 +67,7 @@
     },
     "config/pi5/start.sh": {
       "lf": true,
-      "sha256": "894438a96e01215afe60a625e83231cd99877c7e82ed7b18c5b7ae454df27b7c"
+      "sha256": "fe59e9e913b843669d8b60dc7fd238adcee5433c1eb3357979239e603894fd03"
     },
     "config/pi5/systemd/carltron-lidar@.service": {
       "lf": true,
@@ -439,11 +83,11 @@
     },
     "docs/Carltron-Engineering-Journal-2026.pdf": {
       "lf": false,
-      "sha256": "322f49a3d4b98d80513aa74636e314cabc2ed3102a5cc3d1e7e3cc783d2049d3"
+      "sha256": "4fea4b970a758c1c5969a48c401c3f5dc72dadb64899de28134861e574c778a4"
     },
     "docs/architecture.md": {
       "lf": true,
-      "sha256": "f21d14117853f2a13151cce71b55aca8b2ba3baa68b811db7acdb7202c4051f5"
+      "sha256": "cd07c0b5ffb19079cfe8d04085f0fd0fe241d453ebb760549165c8ba2104ab7f"
     },
     "docs/components.md": {
       "lf": true,
@@ -451,11 +95,11 @@
     },
     "docs/control-source.md": {
       "lf": true,
-      "sha256": "9af5875014e74aa941c6142aa4c6ebb10a5d3d22176c74bd2fd1e200d0797e30"
+      "sha256": "17986227e62922871dd943d7760aa1f7e61255125a8e70483af58222d41c3130"
     },
     "docs/driving-strategy.md": {
       "lf": true,
-      "sha256": "103a8818fc412194cb654b59b112792592cfeabce50ff52687bf42c6cf35c649"
+      "sha256": "1883c6a26ad6f4a75efb62be116b993e3c73961b7a3810533ddda84bfeb28180"
     },
     "docs/engineering-approach.md": {
       "lf": true,
@@ -803,15 +447,15 @@
     },
     "docs/hardware.md": {
       "lf": true,
-      "sha256": "bc6114e06dd96d02ca5edf1df7324c33564adfe43eb7f4782177eb96730b40ac"
+      "sha256": "1a92e8ca011618978436612e59cc92841c6eb99bd39aaee9b4fdab70ef1bb6a4"
     },
     "docs/mobility.md": {
       "lf": true,
-      "sha256": "436908cb4caf8f2ea888da1462dfd7730d3df8aa650204473e3212e310ca9792"
+      "sha256": "e01674d378966ed4f10a4719aeeada525f20c8a2927daa410966013e28408153"
     },
     "docs/operations/calibration-and-test-suites.md": {
       "lf": true,
-      "sha256": "1613f652992f9805ed6e605bef5da593ce7add02c5e988b1f5765b8e4a67b2c7"
+      "sha256": "6cdc54d9cc249b7a32b9ae1e10b8a78bf6015b7651eb32a96d9ef6915c18e809"
     },
     "docs/operations/chassis-assembly.md": {
       "lf": true,
@@ -819,19 +463,19 @@
     },
     "docs/operations/main-script-flags.md": {
       "lf": true,
-      "sha256": "9d76eb70d7d82fce904d2d85d683b43ada3970905c56160bf34f5a28fcf81310"
+      "sha256": "d5674978d2101971eddd4ed5494dc22db7dddcdd116562926953951c85c3e89c"
     },
     "docs/operations/runbook.md": {
       "lf": true,
-      "sha256": "d1b779de34657766c2bf81cd39b57625205b85d96007906142d50e5eefafdf61"
+      "sha256": "3063492f33338586c4dbbf4de1f8510a9e30aec94d6f5613737e01da4a67e86b"
     },
     "docs/operations/troubleshooting.md": {
       "lf": true,
-      "sha256": "0960c0c375beafbf3edb3cde6d4e26f7e946036cc59845614a3822d7ad419214"
+      "sha256": "deba8097d8a7797c96f2ac6afe7d6e217cfcace05b6113c3773bd71c310d7771"
     },
     "docs/setup.md": {
       "lf": true,
-      "sha256": "087988af4cb106d3a823b89d00e84920b701f80b89db047168910b4a65202b26"
+      "sha256": "d826481ceb706e1dd0794bd886d6a82d5d7b29d7d66bc8c8b2d8f0c9eba8fef7"
     },
     "docs/testing/README.md": {
       "lf": true,
@@ -839,7 +483,7 @@
     },
     "docs/testing/REPRODUCING.md": {
       "lf": true,
-      "sha256": "2a64f05200bfe5207176df919d1acbba0b70a5042d95797605e82c76f2f86cbe"
+      "sha256": "c8976081365aa1eb57e31529862ba79affeb1d3d5145e2a61df05bd3b028a319"
     },
     "docs/testing/camera-localisation.md": {
       "lf": true,
@@ -851,7 +495,7 @@
     },
     "docs/testing/control-timing.md": {
       "lf": true,
-      "sha256": "1924c3a324a0517e7794e778d21a76b2a2485d397e576107ee15c284015afc57"
+      "sha256": "3b37e86d69b034c7c73d862f1d52f06e34ce36a553c4cf748432f8779093fc79"
     },
     "docs/testing/data/battery-controller-windows.json": {
       "lf": false,
@@ -1023,7 +667,7 @@
     },
     "docs/testing/drivetrain.md": {
       "lf": true,
-      "sha256": "a03e7075fd7575814d17663fc7da957b0eb7680ae8e544ce376d20d845aeb72e"
+      "sha256": "a4804d95f765c8a14ab9ca868d70ed30232e210eeaff9b544262d108b73f242c"
     },
     "docs/testing/field-2225a/README.md": {
       "lf": true,
@@ -1123,7 +767,7 @@
     },
     "docs/testing/international-integration.md": {
       "lf": true,
-      "sha256": "7cfef441b9e6bff8493f3bce37189b538dc1f150bc45cb650ccffede188828ea"
+      "sha256": "49cf121e2c0ea69d635ce5c57739bf1f7fa15aa8c4d4af0961d2dd5bda784e90"
     },
     "docs/testing/lidar-motion.md": {
       "lf": true,
@@ -1135,7 +779,7 @@
     },
     "docs/testing/localisation-development.md": {
       "lf": true,
-      "sha256": "f9bfdbf7fdb1370233762a4f11b86f8b45975f07ad17151207faf204359f207d"
+      "sha256": "afd25fa3b2a2cdbd6125f2baa7a69199dd5d4565aa850a9bc61c4a7b59bb555a"
     },
     "docs/testing/measurement-system.md": {
       "lf": true,
@@ -1143,11 +787,11 @@
     },
     "docs/testing/obstacle-decision.md": {
       "lf": true,
-      "sha256": "935b6902e9cadfaa880a9bfdd2f971d3a21d321e2a56ef57e849151d996df4d6"
+      "sha256": "3e3f59ffec522dd3796b416c5ba9fccb339575f148fa98be10a8157646c39ec9"
     },
     "docs/testing/open-layout-matching.md": {
       "lf": true,
-      "sha256": "6cb608ebd3dff3899a86de252ec8abd9f477e030a1cd921f8969dff7f5832225"
+      "sha256": "483c8c5a70b147960486f8112b7d4edb32082d502f97ddcda232d6c294551c05"
     },
     "docs/testing/otos.md": {
       "lf": true,
@@ -1231,7 +875,7 @@
     },
     "models/README.md": {
       "lf": true,
-      "sha256": "4feba4c9e56e40849784ff4cc4c62e53d0ea3c1e0899c4cc3f9eb8f30398a46e"
+      "sha256": "550510ad241692d2b80ed0e25fb1905e11f3b79aa11b6313e7ba0b03bbd4f73f"
     },
     "models/chassis-fittings/battery-mainboard-carrier.stl": {
       "lf": false,
@@ -1375,7 +1019,7 @@
     },
     "models/simulink/README.md": {
       "lf": true,
-      "sha256": "73557fcb2080656dede0820e6383c0517a82808ec55ac8c04522f0d6dc25814f"
+      "sha256": "053406ec9f16a92bb5c0d75429a479c2ae189eb40829a1e91f38b1b9107e264e"
     },
     "models/simulink/REPRODUCE.md": {
       "lf": true,
@@ -2907,7 +2551,7 @@
     },
     "models/simulink/full-mission/field-test/replay_pillar_decision.py": {
       "lf": false,
-      "sha256": "356456bf60c2b1e58e76486e3ec88c748fefee9e2b7bea23c634cbc830c6574f"
+      "sha256": "e84e1b8bec50d53fbbda12c64d0d7a52ed55b22c26af12fe8a8e1c9d6e0224f4"
     },
     "models/simulink/full-mission/field-test/results/approach-reveal-scores.json": {
       "lf": false,
@@ -4295,7 +3939,7 @@
     },
     "schemes/README.md": {
       "lf": true,
-      "sha256": "fe50940931641d52b6f5fcd28c2b927e8933d3303f3f0f59b6c78eb0490571c0"
+      "sha256": "8508861be5c3b5829b29eb1829917586bba64353ddbd8101a01ba2a090b7059c"
     },
     "schemes/competition-power-flow.svg": {
       "lf": true,
@@ -4325,99 +3969,463 @@
       "lf": false,
       "sha256": "c9f5b8c67cf9776bae0cb9b0ba43aa1b84ce27fc5ba111ecc8cafb088fbe21f8"
     },
-    "src/prod/robot_core/__init__.py": {
+    "src/README.md": {
+      "lf": true,
+      "sha256": "7df417e2533140a1910e2802d1aff79db8db5a6aaa6b3f143fd2c66d0451e30a"
+    },
+    "src/competition/README.md": {
+      "lf": true,
+      "sha256": "88dbc3e5267074d29886926ae49d1c15c7d3bc9d23c32266e166c7dca329256f"
+    },
+    "src/competition/check_map_support.py": {
+      "lf": true,
+      "sha256": "5d32dc7cae20356dfae01c9fecf7463f35b56983ffcb9614005060ccfd07638c"
+    },
+    "src/competition/commission.py": {
+      "lf": true,
+      "sha256": "f559da0df43b301d9eabc59f68ba0a1d91bef1bb26455e8db41690526b8afd6b"
+    },
+    "src/competition/dual-otos-manifest.json": {
+      "lf": true,
+      "sha256": "99fb124cb5c94c30b22f9826f7513580d7b08de9b2c82d9e9d8528248edc9ff1"
+    },
+    "src/competition/field-results.json": {
+      "lf": true,
+      "sha256": "00e90af3a67aa648fbecf3f81489ae8e130ab54bed0380eaa01ad224c72a7544"
+    },
+    "src/competition/priority_scope.py": {
+      "lf": false,
+      "sha256": "a45ff1a71560b3afe72b217536ae1046bd085d236e11a20f503c7136aece13e8"
+    },
+    "src/competition/run_clean_pair.py": {
+      "lf": false,
+      "sha256": "62ec31135d9b95301e880c1d5642847a06ade06f17d588d99397c5de93fda3a8"
+    },
+    "src/competition/run_clean_pair.sh": {
+      "lf": false,
+      "sha256": "09cb226c600ef85081479b4393ba363c6cfc6708e0a9b04e7c1c503dcc217ada"
+    },
+    "src/competition/run_loaded_field.py": {
+      "lf": false,
+      "sha256": "40da870dc4796d79a32ab1bc664c6076e7c2fb5f5f5a289fa35d52ab4d7e5ad6"
+    },
+    "src/competition/run_west_bay.py": {
+      "lf": false,
+      "sha256": "9d27b458805ae4fb2f930272cecb0dda5e07301aeae8ca5ef1dc54c025645a05"
+    },
+    "src/competition/source-manifest.json": {
+      "lf": true,
+      "sha256": "be6182892cc1408c597a3e46d590818fd1ebdd9d1b2741698663075d69917fd1"
+    },
+    "src/competition/src/prod/robot_core/__init__.py": {
+      "lf": false,
+      "sha256": "480e89232e88935a89e26ed1385af21bc188c19e88717da3cf3cb4a7ce71e578"
+    },
+    "src/competition/src/prod/robot_core/cammanager.py": {
+      "lf": false,
+      "sha256": "6cf486622a6248a945e26865f5b3ca866f722fabb416d1157a7248a0989d1c50"
+    },
+    "src/competition/src/prod/robot_core/clean_field.py": {
+      "lf": false,
+      "sha256": "15575bbb3f8a870faff7c51b99461dadcdc9cdff52055c14f0a849fe1b1cc1b4"
+    },
+    "src/competition/src/prod/robot_core/competition_estimator.py": {
+      "lf": false,
+      "sha256": "73742f375d5e1fd580eb4b558590eb11ac5b02c9d19d690b49e4f973a330d163"
+    },
+    "src/competition/src/prod/robot_core/competition_parking.py": {
+      "lf": false,
+      "sha256": "c434a98eaf7cfe7b9ea34816c95eed428814eb396da87d486a5af44a7d4c2a7f"
+    },
+    "src/competition/src/prod/robot_core/corner_waypoints.json": {
+      "lf": false,
+      "sha256": "dd9c6ba089e606e4cfdf11b325abc6dfcceb22bbf859d3c0dbde0f12439a6985"
+    },
+    "src/competition/src/prod/robot_core/drivebase.py": {
+      "lf": false,
+      "sha256": "5110ae84c34d8ec5ab482ecedaf0796f97fe945d517cb5ea8264e9674a62ee01"
+    },
+    "src/competition/src/prod/robot_core/dual_otos.py": {
+      "lf": false,
+      "sha256": "1444fb30f8cb668b69b3f9a30de671b63fa0acc4f08c364e4636a9274f02e493"
+    },
+    "src/competition/src/prod/robot_core/hw_pwm.py": {
+      "lf": false,
+      "sha256": "506e32ad825fd26e9e877b082851607601740956f2e78953aa4af04accfc78d2"
+    },
+    "src/competition/src/prod/robot_core/international_rules.py": {
+      "lf": false,
+      "sha256": "d8434a3478dc44b8cbcb8a010e8698a4fdaef1a1d1dcc01f97dd528c818e0c2b"
+    },
+    "src/competition/src/prod/robot_core/international_start.py": {
+      "lf": false,
+      "sha256": "eff31bf87a6e9e8c5924435f9a5f5c1f9fb18100a933b4c25b43f6288b9cd594"
+    },
+    "src/competition/src/prod/robot_core/lidar_source_process.py": {
+      "lf": false,
+      "sha256": "3621741a49a8931a1a467af3158fbfa48d31b814610b93c3adcbff02df8bebfe"
+    },
+    "src/competition/src/prod/robot_core/localization_process.py": {
+      "lf": false,
+      "sha256": "cb6f65dc99125817b32bbabe7c9a4cbc8d243f652da76e4237fa568e516e2f45"
+    },
+    "src/competition/src/prod/robot_core/localization_schedule.py": {
+      "lf": false,
+      "sha256": "7e7107f877e8fd9d28d54d007356ede33b71de0ebf76ad785cddc7373c397222"
+    },
+    "src/competition/src/prod/robot_core/midpoint_translation.py": {
+      "lf": false,
+      "sha256": "8a343dbc7e24f20954e3d32cb1f8d4f9b721c3fb0c348ae521dc7dabc270dd0a"
+    },
+    "src/competition/src/prod/robot_core/motion_process.py": {
+      "lf": false,
+      "sha256": "601d2d19ec585c612eb3f3247c492eacc92eafe2c7cad01fe5f6bebd134b5416"
+    },
+    "src/competition/src/prod/robot_core/navigation.py": {
+      "lf": false,
+      "sha256": "6a43f6c2609710e1692d7d52400a5dd0154b43333a5cb52da73238196c1907d7"
+    },
+    "src/competition/src/prod/robot_core/navigation_global.py": {
+      "lf": false,
+      "sha256": "9e9e3fcfa7c3d4507d94404f4b1b441636f7f263423baa847a3e4211337948a2"
+    },
+    "src/competition/src/prod/robot_core/navigation_steering.py": {
+      "lf": false,
+      "sha256": "a4d709ac059c4cc47e7b97d1066207fd57eec795cfa7bfda8617779fa1cd5964"
+    },
+    "src/competition/src/prod/robot_core/optical_veto.py": {
+      "lf": false,
+      "sha256": "13c70ab11aa7295a705a5124364eed7e00cc95c421e2a4694fcf1a00fd1ffb63"
+    },
+    "src/competition/src/prod/robot_core/otos_acquisition.py": {
+      "lf": false,
+      "sha256": "a173e386fc5f0c4a4651825543a559c17697d26fd7b48023afba66e00286cf4f"
+    },
+    "src/competition/src/prod/robot_core/parking_body.json": {
+      "lf": false,
+      "sha256": "c5c5b2af849fe30d567c80149a3a806562995edf0fcf4975d14e46ad4206583f"
+    },
+    "src/competition/src/prod/robot_core/parking_control.py": {
+      "lf": false,
+      "sha256": "d22f2b95de1622c0d3ce13f4efd68673c779b28449329ce4301883938f497902"
+    },
+    "src/competition/src/prod/robot_core/perception.py": {
+      "lf": false,
+      "sha256": "a4db60ed59a766f8a69deb610b9cb395e8b8bb206fd8af817bb6f51f88ac0c60"
+    },
+    "src/competition/src/prod/robot_core/sign_timing.py": {
+      "lf": false,
+      "sha256": "55d035e270e6dd8d6e0bf206f0f822309d6b1e1543165b726f6387b91c2df78b"
+    },
+    "src/competition/src/tests/competition_international_simulation.py": {
+      "lf": false,
+      "sha256": "b9b5571d303eeee5a361826c9f1efa9e980dc1e20954fcb737f7319b1e5ef45b"
+    },
+    "src/competition/src/tests/competition_localization_transport_test.py": {
+      "lf": false,
+      "sha256": "5558939347c7377befc3661cee3303f09fa75529eb864a28b8cb306bd288da71"
+    },
+    "src/competition/src/tests/competition_parking_simulation.py": {
+      "lf": false,
+      "sha256": "60d509294a527021b85bef39180c78b9d2e6e8e2f5077bc8336ae8ee7aa4618a"
+    },
+    "src/competition/src/tests/perception_web_test.py": {
+      "lf": false,
+      "sha256": "4eb1c6816ab76ca8eba46d97b68033c26c6ae5b739edde71d0ccf730931d074b"
+    },
+    "src/competition/src/tests/test_clean_field_pair.py": {
+      "lf": false,
+      "sha256": "19e0612da49d5b1e4e0eedd9580b8316cfab24b122de2ef280808847e456ba87"
+    },
+    "src/competition/src/tests/test_encoder_off_field.py": {
+      "lf": false,
+      "sha256": "536e703fee133c6220bb98a6a20d06a0977145e4a29480699666ed3495237a01"
+    },
+    "src/competition/src/tests/test_mission_status_endpoint.py": {
+      "lf": false,
+      "sha256": "e34501abeac8715a4867e50865078ac0d344a54065b1d9706efc0592d0cbb7a8"
+    },
+    "src/competition/test_commission.py": {
+      "lf": true,
+      "sha256": "a5235a554d9b995a99ae1ecce13092991a833e1b352ef5daf9c7b73e4c2eb5e2"
+    },
+    "src/competition/test_run_west_bay.py": {
+      "lf": true,
+      "sha256": "cf9fb39724131a4a863ab43143c02d8acc394ad9297a8cd4c0986e09215a1188"
+    },
+    "src/competition/tools/localization/continuous_vehicle_motion.py": {
+      "lf": false,
+      "sha256": "d5ebe63cbec0a47ed3cca4b80ed324b577e9f98b8ec97182fb300ac7c1a29300"
+    },
+    "src/competition/tools/localization/lidar_calibration_models_v3.py": {
+      "lf": false,
+      "sha256": "ac7ce4b0180ecb93083b5204d826c4c75dbc32ee888043c9faa2ddfdf4d95534"
+    },
+    "src/competition/tools/localization/lidar_joint_motion_fit.py": {
+      "lf": false,
+      "sha256": "969cb64845d540729dfd30d6a188306b2c60e2cdc31ab95a37464712ca69ffad"
+    },
+    "src/competition/tools/localization/lidar_near_wall_fit.py": {
+      "lf": false,
+      "sha256": "7f244841e12328d0e32c1811f95310b8d16f25208c0d3caf51b98a50886138e2"
+    },
+    "src/competition/tools/localization/lidar_otos_causal_core.py": {
+      "lf": false,
+      "sha256": "f8f3ed62504a29270443a413bfe75a035337163230685851663e6f3f11c20da5"
+    },
+    "src/competition/tools/localization/lidar_sector_registration.py": {
+      "lf": false,
+      "sha256": "692136ac64e40ce8ee7ede64e493c89882ff85a3ad1b0801fd629052944c44f9"
+    },
+    "src/competition/tools/localization/lidar_wall_consensus.py": {
+      "lf": false,
+      "sha256": "f09fb8159b6106e9fe2091788275759969f937e7b3eb8bf14975cf0611d04cef"
+    },
+    "src/competition/tools/localization/lidar_wall_integrity.py": {
+      "lf": false,
+      "sha256": "d95935c0e525bd9cf7cf23f938933cf32b2bdc6174ec927e3ac80953552dea4e"
+    },
+    "src/competition/tools/localization/lidar_wall_template.py": {
+      "lf": false,
+      "sha256": "79337194374b5263b3103d41ffb70b8e87090fc76c918987d39f5cb327498e27"
+    },
+    "src/competition/tools/localization/lidar_weighted_fit_v3.py": {
+      "lf": false,
+      "sha256": "721ed57451d9ada3090327282798c5063ea7099174411cc28106c128eeef3e18"
+    },
+    "src/competition/tools/localization/localized_pose_output.py": {
+      "lf": false,
+      "sha256": "50a44b9710507601dcc59b33e71ae5cbc5ea07c6939a868a16766336635d9a56"
+    },
+    "src/competition/tools/localization/planar_fixed_lag.py": {
+      "lf": false,
+      "sha256": "7b2fa719bd5b232cb8f7a46362f80f054be5169de0b84298eddf16a34b672de8"
+    },
+    "src/competition/tools/measurement/adapters.py": {
+      "lf": false,
+      "sha256": "db9568b21de195902da4563eff1ff78d800d110d70c1f063dd07d74e861eaaf6"
+    },
+    "src/competition/tools/measurement/calibration_tracking.py": {
+      "lf": false,
+      "sha256": "ee08016921afec668941dc099886520d67486e403352cf98589822dcf7646d00"
+    },
+    "src/competition/tools/measurement/clean_field_logging.py": {
+      "lf": false,
+      "sha256": "dcb65a9babb337fa7444d3abad4606be246138a13fecee3b59a2c95b92b6482e"
+    },
+    "src/competition/tools/measurement/competition_authority_trials.py": {
+      "lf": false,
+      "sha256": "569dcf636478871ae02066473e9b261f2581e6d2d5c0519f133186a60f45ac9c"
+    },
+    "src/competition/tools/measurement/competition_camera_replay.py": {
+      "lf": false,
+      "sha256": "e601c6bf4ed9dc0d0bc657ad95cc2bcd83dc1c4c45c1d35fea7d870c946c91c4"
+    },
+    "src/competition/tools/measurement/competition_integration_run.py": {
+      "lf": false,
+      "sha256": "ae2b402686922d05a3d57cb85c2a6998dfcfc5d00a2e17dcd6074b6b98aa9924"
+    },
+    "src/competition/tools/measurement/competition_sensor_replay.py": {
+      "lf": false,
+      "sha256": "da7bac6d4cb30fefffb395ecd1610ed3041dd1376e590f22c32d0d0cf030459b"
+    },
+    "src/competition/tools/measurement/control_odometry.py": {
+      "lf": false,
+      "sha256": "de2b3fb803de32408af2ade69df0002e33b0abf0c3f780103136a4e892ba4d2b"
+    },
+    "src/competition/tools/measurement/curve_async_map.py": {
+      "lf": false,
+      "sha256": "30321ef6fb5ebdd8f518e8647777d5778fbf8e653ccf0dc3f22b59c252d51bc5"
+    },
+    "src/competition/tools/measurement/curve_causal_speed.py": {
+      "lf": false,
+      "sha256": "499a336043ef79692cec31c642a7f0a0e40e68eb58d349cccf0d03057fa304c6"
+    },
+    "src/competition/tools/measurement/curve_map_backed_translation.py": {
+      "lf": false,
+      "sha256": "a2df7d428481457fe21367de5fd9ecc1851606203ea9683718e29efca262b248"
+    },
+    "src/competition/tools/measurement/curve_runtime_timing.py": {
+      "lf": false,
+      "sha256": "50cce150c7a9290bceb74b7b7d2415d3ece0ccd65dfe89e53c5e82ef2a0d194b"
+    },
+    "src/competition/tools/measurement/curve_shadow.py": {
+      "lf": false,
+      "sha256": "6f21d9e7661aa713fbce3e29f630e813723906511d8ee3141885e3076cbec4d3"
+    },
+    "src/competition/tools/measurement/curve_translation_quality.py": {
+      "lf": false,
+      "sha256": "4f6371a69c441d9c5030b6f6ee79238e52b6603ffbb02f72f6bc6a28969a2edd"
+    },
+    "src/competition/tools/measurement/curve_translation_timing.py": {
+      "lf": false,
+      "sha256": "86907e199e60f45e62e7e460437d1a7a0f4580f767fc2adfd35e0d0fa59a65a0"
+    },
+    "src/competition/tools/measurement/curve_wall_aware_shadow.py": {
+      "lf": false,
+      "sha256": "4c23abb11f0f2fdec462c374a6def28dec57b34e3db0180c4332972631bab962"
+    },
+    "src/competition/tools/measurement/field_timing_observer.py": {
+      "lf": false,
+      "sha256": "e3363e0b2a9367ba4cd8c4d72b09981e877a44af15e9e346638c1793d1e337c2"
+    },
+    "src/competition/tools/measurement/frame_predictor.py": {
+      "lf": false,
+      "sha256": "f4869c5741f289cb02bde3502b56952dc39c4873216e0f75e4b38cef97c30451"
+    },
+    "src/competition/tools/measurement/integrated_localization.py": {
+      "lf": false,
+      "sha256": "afd85f4ee2570679c3045cc1f65f024af96510a44978c7a704aa660470346f98"
+    },
+    "src/competition/tools/measurement/motion_feedback.py": {
+      "lf": false,
+      "sha256": "d7e7763305c716bcd9d8fd84ec07ae71a51b5c6f15f3967c952081d0931ed989"
+    },
+    "src/competition/tools/measurement/native_zstd.py": {
+      "lf": false,
+      "sha256": "55ab3bcf99d1daff25b861dc95ab4f334c979fa47dc184d997d21a876f77a643"
+    },
+    "src/competition/tools/measurement/parking_precision_core.py": {
+      "lf": false,
+      "sha256": "0053f740ee505d02db3fe890d84be50426006f4ef73d894169194ff54d51b411"
+    },
+    "src/competition/tools/measurement/parking_wall_consensus_replay.py": {
+      "lf": false,
+      "sha256": "55d0ef666c28b37058ca849a487e622f76e5f0b21d1a616d9a4a18f20d90dd66"
+    },
+    "src/competition/tools/measurement/process_parent_lifetime.py": {
+      "lf": false,
+      "sha256": "03ea21fd8b5491e10becf657d10c7d18b129bdf64cb3dba1309ce3a9023966f3"
+    },
+    "src/competition/tools/measurement/process_writer.py": {
+      "lf": false,
+      "sha256": "d272c71562f139dd33e4bf06d093f725186341e1cb23ea74166d83456fd0f106"
+    },
+    "src/competition/tools/measurement/profiles/curve-fusion-v52.json": {
+      "lf": false,
+      "sha256": "611d835e4f8e898efc88e0021738e8de10789eaecdfa9b615a109ed3bc36bfc2"
+    },
+    "src/competition/tools/measurement/profiles/lidar-frozen-curve-v51.json": {
+      "lf": false,
+      "sha256": "8f5f411670890df723ad95e95016f6a5afa76bf723fbfb111fa8afabc6d9bb8e"
+    },
+    "src/competition/tools/measurement/profiles/otos-spare-h20-r180-straight-cal-v50.json": {
+      "lf": false,
+      "sha256": "600dceb562b11b5864ced4a77a2126399d99f1b41521aed694965ec4a65065f3"
+    },
+    "src/competition/tools/measurement/safety.py": {
+      "lf": false,
+      "sha256": "bd749bbfb1ca81596346a5723c4703abe2d84ff6671093737a0a313d1f39039a"
+    },
+    "src/competition/tools/measurement/session.py": {
+      "lf": false,
+      "sha256": "93c908a0fe31ec250d0ab7ea8ee335dc80ef75771f232da8edd278f3ba7ce879"
+    },
+    "src/competition/tools/measurement/test_process_writer.py": {
+      "lf": false,
+      "sha256": "476e3d5d5d846e1005924c03a1d5b1e95009288f091930b8f2fb949b35e29eca"
+    },
+    "src/competition/verify.py": {
+      "lf": true,
+      "sha256": "ed0efa4c101e1ccd7a2c95ac09e087e2f190332df7a4bab00a3e67b75f356ff9"
+    },
+    "src/previous-version/README.md": {
+      "lf": true,
+      "sha256": "53379756213a737fae9bb68f8e1afa7c1e2e24f6ecdb149131778ce950e21239"
+    },
+    "src/previous-version/src/prod/robot_core/__init__.py": {
       "lf": true,
       "sha256": "480e89232e88935a89e26ed1385af21bc188c19e88717da3cf3cb4a7ce71e578"
     },
-    "src/prod/robot_core/cammanager.py": {
+    "src/previous-version/src/prod/robot_core/cammanager.py": {
       "lf": true,
       "sha256": "efdd0a85de7e52099d2c36e6e0a9e0b478e81905a07762fe40a359dc40c92bd2"
     },
-    "src/prod/robot_core/corner_waypoints.json": {
+    "src/previous-version/src/prod/robot_core/corner_waypoints.json": {
       "lf": true,
       "sha256": "dd9c6ba089e606e4cfdf11b325abc6dfcceb22bbf859d3c0dbde0f12439a6985"
     },
-    "src/prod/robot_core/drivebase.py": {
+    "src/previous-version/src/prod/robot_core/drivebase.py": {
       "lf": true,
       "sha256": "0efbb34c162d9b57f289b29139fe73352b11cf73c1402a8a88a1b2a3ead8c789"
     },
-    "src/prod/robot_core/hw_pwm.py": {
+    "src/previous-version/src/prod/robot_core/hw_pwm.py": {
       "lf": true,
       "sha256": "5649bff4f1bac92704cc84b7f66bffc9524eb7fdc59e78b07c2e91bfa02e7cd6"
     },
-    "src/prod/robot_core/navigation.py": {
+    "src/previous-version/src/prod/robot_core/navigation.py": {
       "lf": true,
       "sha256": "6a43f6c2609710e1692d7d52400a5dd0154b43333a5cb52da73238196c1907d7"
     },
-    "src/prod/robot_core/navigation_global.py": {
+    "src/previous-version/src/prod/robot_core/navigation_global.py": {
       "lf": true,
       "sha256": "2f6a51dbf365d185a84cde82d7cccca138f5b33c8729885bd941c9ac4a906b29"
     },
-    "src/prod/robot_core/perception.py": {
+    "src/previous-version/src/prod/robot_core/perception.py": {
       "lf": true,
       "sha256": "23a0df65fe3d7280a304743e330006716fc9a98f6ca1fce8d7355d09b9436b13"
     },
-    "src/tests/analyze_camera_color_log.py": {
+    "src/previous-version/src/tests/analyze_camera_color_log.py": {
       "lf": true,
       "sha256": "ecb0863373c7779a53f2987a0accf880a07f7d6cdcb0f7e6c8b260d03d346a1d"
     },
-    "src/tests/analyze_drive_timing_log.py": {
+    "src/previous-version/src/tests/analyze_drive_timing_log.py": {
       "lf": true,
       "sha256": "a91f0454633924f5a4955b53eb380e989fa8f1c9ced7a2d6d0b1fca5f9bf7ab0"
     },
-    "src/tests/analyze_lidar_deskew_debug.py": {
+    "src/previous-version/src/tests/analyze_lidar_deskew_debug.py": {
       "lf": true,
       "sha256": "cbcb74cea5c601df30937e337636aa7dab9791bae3b929dd62d1495fed738ebb"
     },
-    "src/tests/analyze_otos_speed_scale_calibration.py": {
+    "src/previous-version/src/tests/analyze_otos_speed_scale_calibration.py": {
       "lf": true,
       "sha256": "81d5942d43aa382bdaeb9a3a4af4c6c6a751ee8ae3f0d76b295c5f621e9cc4c1"
     },
-    "src/tests/analyze_pose_bias_log.py": {
+    "src/previous-version/src/tests/analyze_pose_bias_log.py": {
       "lf": true,
       "sha256": "91862b374948383fd29d52ff11ac85dc93350fd4e9d76a69639ad278b7ee8d85"
     },
-    "src/tests/analyze_turn_coupled_pose_error.py": {
+    "src/previous-version/src/tests/analyze_turn_coupled_pose_error.py": {
       "lf": true,
       "sha256": "7533e888579105dda21d2a5913e3d4efa662bb1599dc16206af0d79811dad780"
     },
-    "src/tests/cammanager_classifier_synthetic.py": {
+    "src/previous-version/src/tests/cammanager_classifier_synthetic.py": {
       "lf": true,
       "sha256": "8c44a06c05503ebc4bb4373794b50bf72e921d5db416d39362f5530833ad78c8"
     },
-    "src/tests/corner_waypoint_editor.py": {
+    "src/previous-version/src/tests/corner_waypoint_editor.py": {
       "lf": true,
       "sha256": "8cfb965e6b56900eca271d628e604bcbb85c82c526682cfc55d1512b8eb4b20b"
     },
-    "src/tests/drivebase_creep_suite.py": {
+    "src/previous-version/src/tests/drivebase_creep_suite.py": {
       "lf": true,
       "sha256": "ff531d407d039c712aac5390e1a4aabc69d86ec761762eba483f509839e7544a"
     },
-    "src/tests/drivebase_led_suite.py": {
+    "src/previous-version/src/tests/drivebase_led_suite.py": {
       "lf": true,
       "sha256": "f869f8c11e5fc235868d0bef1fd2106621b0c41952e159078b7322111a17367c"
     },
-    "src/tests/drivebase_speed_calibration_suite.py": {
+    "src/previous-version/src/tests/drivebase_speed_calibration_suite.py": {
       "lf": true,
       "sha256": "decdcdac3643664c979d46d51402a98c9e5160709632a7190c01ad698f8debd5"
     },
-    "src/tests/drivebase_steering_center_suite.py": {
+    "src/previous-version/src/tests/drivebase_steering_center_suite.py": {
       "lf": true,
       "sha256": "b3def0cbcbdd635f541feab29f327d5a9f3e7ca4e90a6fd61adfbd34b792de89"
     },
-    "src/tests/lidar_deskew_viewer.py": {
+    "src/previous-version/src/tests/lidar_deskew_viewer.py": {
       "lf": true,
       "sha256": "35e9e7343974cf746019a97e856fe28ceb5090ab602c1427e0cf78079369bcb9"
     },
-    "src/tests/otos_calibration_suite.py": {
+    "src/previous-version/src/tests/otos_calibration_suite.py": {
       "lf": true,
       "sha256": "7ec31c6d50e469cbcc363c7baa1862968dee78b2038ffe59bed48b16e8581d07"
     },
-    "src/tests/perception_web_test.py": {
+    "src/previous-version/src/tests/perception_web_test.py": {
       "lf": true,
       "sha256": "aa6d35506aecee9e081ea9d570cdece06808168d3d4ab2434987ce4c2741a29b"
     },
-    "src/tests/telemetry_map_server.py": {
+    "src/previous-version/src/tests/telemetry_map_server.py": {
       "lf": true,
       "sha256": "c2e1711ecaded2ba2eb39b14f693648c48288a97e1d7db7cbbe40289924c3389"
     },
@@ -4611,11 +4619,11 @@
     },
     "tools/experiments/render_route_geometry.py": {
       "lf": true,
-      "sha256": "8d99f69cef136c19a3f5f693924606a74bf9ccc125f7c7f10a54fc832ead6939"
+      "sha256": "3965a9ec8eeca3ce2f756e62d399cd0cbc5bc134e1f983457b473ba7197f48fb"
     },
     "tools/experiments/reproduce.py": {
       "lf": true,
-      "sha256": "f80844ce494e780e52f85dcc1e92bc9e42a5ad8c85627101f54b613d0419f82f"
+      "sha256": "82481e9e9972e2c69825b1e386f4adbd423fe71df5c3da6d9c1fc40ff5107fe9"
     },
     "tools/experiments/requirements.txt": {
       "lf": true,
@@ -4647,7 +4655,7 @@
     },
     "tools/journal/build.cjs": {
       "lf": true,
-      "sha256": "49e7b641d03e4fb06037b8f2906b7d6b4034f694dde86745e0117683e2a75fd0"
+      "sha256": "aca66f3e69094148952ad3c6e4a8d5bdc2bdea9519ca74e5cbfd2abf9f889c10"
     },
     "tools/journal/chapters.json": {
       "lf": true,
@@ -4655,11 +4663,11 @@
     },
     "tools/journal/compose.cjs": {
       "lf": true,
-      "sha256": "673fc356c5de6988650b7c8098c5153adb57a4f4597d17bbc5f56335068d48a2"
+      "sha256": "0c059b86b12f1dad7abbeacf7b5bbbf7b2478a33cc1b1e621a213ab0b27fb5d9"
     },
     "tools/journal/edition.json": {
       "lf": true,
-      "sha256": "47dff597bc33d676ce04a4a99fa2144fe4a0a928cbe005f3e74c6a4e236b5c8b"
+      "sha256": "692f23ac0681d92266e5d287193945b3ca04a3649e746959b1e418351e5b9982"
     },
     "tools/journal/package.json": {
       "lf": true,
@@ -4975,7 +4983,7 @@
     },
     "video/check_obstacle.py": {
       "lf": true,
-      "sha256": "52e864e0d01eb4cc65cab426c7adbef82e104898d0ef3227dbef405f8a34de3c"
+      "sha256": "4e9095156957df6d2b434e9de850a3ae2fcbe21a46f2f06a27b59106be4d44e6"
     },
     "video/obstacle-challenge.jpg": {
       "lf": false,

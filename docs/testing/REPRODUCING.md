@@ -49,7 +49,7 @@ The [segment export](data/june-duty-sweep-segments.csv) retains 53 forward segme
 
 *The previous 25GA-371 motor with the 21:60 gears. Markers are segment medians and whiskers show the 10th to 90th percentiles of retained samples.*
 
-The original calibration normalised the reduced-charge readings by multiplying their speeds by `0.937667 / 0.8675`. The factor uses the two observed medians at 100% duty, so the agreement at 100% is a consequence of the normalisation. The separate overlap checks are at 75% and 85%. For the [49-point curve](data/june-duty-speed-curve.csv), the calibration took the median of the full-charge segment medians wherever a direct measurement was available. Elsewhere it took the median of the adjusted segment medians. `journal_results.py` checks all 49 values against that rule. The stored [original speed profile](../../src/prod/robot_core/drivebase.py#L79) begins at 57% duty and uses the resulting values through full duty.
+The original calibration normalised the reduced-charge readings by multiplying their speeds by `0.937667 / 0.8675`. The factor uses the two observed medians at 100% duty, so the agreement at 100% is a consequence of the normalisation. The separate overlap checks are at 75% and 85%. For the [49-point curve](data/june-duty-speed-curve.csv), the calibration took the median of the full-charge segment medians wherever a direct measurement was available. Elsewhere it took the median of the adjusted segment medians. `journal_results.py` checks all 49 values against that rule. The stored [original speed profile](../../src/previous-version/src/prod/robot_core/drivebase.py#L79) begins at 57% duty and uses the resulting values through full duty.
 
 With Matplotlib installed from the [figure requirements](../../tools/experiments/requirements.txt), regenerate the figure from the repository root.
 
@@ -164,7 +164,7 @@ python tools/experiments/render_pursuit_feedback_lead.py
 
 The [recorded colour query export](data/obstacle-decision-june.json) records the LiDAR bearing and range, sector width, sampled and valid pixel counts, and the classifier output before the confidence check. We match these fields to the archived CSV by the exact measurement ID. The frame delta is the used camera timestamp minus the requested camera timestamp. The brightness count comes from the logged ratio of pixels flagged by the brightness check multiplied by the sector pixel count, rounded to an integer.
 
-The script uses the recorded camera crop and ring centre at column 562, row 544. It includes pixels 500 to 504 px from the centre. On this ring, 0° points down and 90° points left. It adds 178.4° to the cluster bearing and wraps the result to one revolution. The width is `2.22 / max(range_m, 0.05)` degrees, limited to 1.2–10°. The minimum valid-pixel count is one quarter of the sampled area rounded up, limited to 4–25 pixels. The script reconstructs the mask coordinates and minimum count from geometry and reads the recorded valid-pixel counts and colour results from the query export. [Recorded query geometry](../../src/prod/robot_core/perception.py#L12826) · [Ring mask and classification](../../src/prod/robot_core/cammanager.py#L131)
+The script uses the recorded camera crop and ring centre at column 562, row 544. It includes pixels 500 to 504 px from the centre. On this ring, 0° points down and 90° points left. It adds 178.4° to the cluster bearing and wraps the result to one revolution. The width is `2.22 / max(range_m, 0.05)` degrees, limited to 1.2–10°. The minimum valid-pixel count is one quarter of the sampled area rounded up, limited to 4–25 pixels. The script reconstructs the mask coordinates and minimum count from geometry and reads the recorded valid-pixel counts and colour results from the query export. [Recorded query geometry](../../src/previous-version/src/prod/robot_core/perception.py#L12826) · [Ring mask and classification](../../src/previous-version/src/prod/robot_core/cammanager.py#L131)
 
 With Matplotlib installed, regenerate the reconstruction from the repository root.
 
@@ -174,7 +174,7 @@ python tools/experiments/render_june_camera_sector.py
 
 ## Reconstructing steering delivery
 
-The [saved gate record](data/obstacle-decision-june.json) includes 12 consecutive DriveBase snapshots between 16.65 s and 16.80 s. The command section checks the ±40° normalisation, write deadband, centre trim and association between each submitted sequence number and the driver's recorded applied target. The first snapshot establishes the previous applied value and the first queued value. The pulse calculation uses the validation-build servo driver's 1,500 µs midpoint and 500 µs half-span over the normalised range, with nanosecond truncation. It has no electrical pulse probe or independent wheel-angle measurement. [Servo output driver](../../src/prod/robot_core/hw_pwm.py#L375)
+The [saved gate record](data/obstacle-decision-june.json) includes 12 consecutive DriveBase snapshots between 16.65 s and 16.80 s. The command section checks the ±40° normalisation, write deadband, centre trim and association between each submitted sequence number and the driver's recorded applied target. The first snapshot establishes the previous applied value and the first queued value. The pulse calculation uses the validation-build servo driver's 1,500 µs midpoint and 500 µs half-span over the normalised range, with nanosecond truncation. It has no electrical pulse probe or independent wheel-angle measurement. [Servo output driver](../../src/previous-version/src/prod/robot_core/hw_pwm.py#L375)
 
 With Matplotlib installed, regenerate the steering plot from the repository root.
 
@@ -400,12 +400,12 @@ On Linux, run `npx playwright install chromium` from `tools/journal` after insta
 
 | Driving decision | Source |
 | --- | --- |
-| Open Challenge corridor | [Side probes and validity checks](../../src/prod/robot_core/perception.py#L10983) · [Width consensus](../../src/prod/robot_core/perception.py#L575) · [Startup vote weighting](../../src/prod/robot_core/perception.py#L6505) · [Lane selection and application](../../src/prod/robot_core/navigation_global.py#L365) · [Finish trigger](../../src/prod/robot_core/navigation_global.py#L695) |
-| Finding and confirming pillars | [Confirmation logic](../../src/prod/robot_core/navigation_global.py#L1013) · [Camera classifier](../../src/prod/robot_core/cammanager.py) |
-| Building a route | [Release gate and lane selection](../../competition/src/prod/robot_core/navigation_global.py#L1993-L2148) · [Release gate and corner waypoint construction](../../competition/src/prod/robot_core/navigation_global.py#L2923-L3002) |
-| Following the route | [Target selection](../../src/prod/robot_core/navigation_global.py#L4990) · [Curvature calculation](../../src/prod/robot_core/navigation_global.py#L5188) · [Speed-dependent lookahead](../../src/prod/robot_core/navigation_global.py#L5030) · [Configuration defaults](../../src/prod/robot_core/perception.py#L18224) |
-| Speed, recovery and parking | [Corner transition speed logic](../../src/prod/robot_core/navigation_global.py#L5453) |
-| Corner geometry | [Release waypoint and heading settings](../../competition/src/prod/robot_core/corner_waypoints.json) · [Editor source](../../src/tests/corner_waypoint_editor.py) |
+| Open Challenge corridor | [Side probes and validity checks](../../src/previous-version/src/prod/robot_core/perception.py#L10983) · [Width consensus](../../src/previous-version/src/prod/robot_core/perception.py#L575) · [Startup vote weighting](../../src/previous-version/src/prod/robot_core/perception.py#L6505) · [Lane selection and application](../../src/previous-version/src/prod/robot_core/navigation_global.py#L365) · [Finish trigger](../../src/previous-version/src/prod/robot_core/navigation_global.py#L695) |
+| Finding and confirming pillars | [Confirmation logic](../../src/previous-version/src/prod/robot_core/navigation_global.py#L1013) · [Camera classifier](../../src/previous-version/src/prod/robot_core/cammanager.py) |
+| Building a route | [Release gate and lane selection](../../src/competition/src/prod/robot_core/navigation_global.py#L1993-L2148) · [Release gate and corner waypoint construction](../../src/competition/src/prod/robot_core/navigation_global.py#L2923-L3002) |
+| Following the route | [Target selection](../../src/previous-version/src/prod/robot_core/navigation_global.py#L4990) · [Curvature calculation](../../src/previous-version/src/prod/robot_core/navigation_global.py#L5188) · [Speed-dependent lookahead](../../src/previous-version/src/prod/robot_core/navigation_global.py#L5030) · [Configuration defaults](../../src/previous-version/src/prod/robot_core/perception.py#L18224) |
+| Speed, recovery and parking | [Corner transition speed logic](../../src/previous-version/src/prod/robot_core/navigation_global.py#L5453) |
+| Corner geometry | [Release waypoint and heading settings](../../src/competition/src/prod/robot_core/corner_waypoints.json) · [Editor source](../../src/previous-version/src/tests/corner_waypoint_editor.py) |
 
 ### Editing a corner transition
 
@@ -413,10 +413,10 @@ The editor is a standalone browser tool. It needs no robot, GPIO or camera conne
 
 ```bash
 scratch=$(mktemp -d)
-cp competition/src/prod/robot_core/corner_waypoints.json "$scratch/corner_waypoints.json"
-python3 src/tests/corner_waypoint_editor.py --host 127.0.0.1 --config "$scratch/corner_waypoints.json"
+cp src/competition/src/prod/robot_core/corner_waypoints.json "$scratch/corner_waypoints.json"
+python3 src/previous-version/src/tests/corner_waypoint_editor.py --host 127.0.0.1 --config "$scratch/corner_waypoints.json"
 ```
 
-Open `http://127.0.0.1:8090/`, select **normal corners**, **counter**, and **outer_pass → inner_pass**. Drag a handle or edit its coordinates and relative heading. **Save JSON** writes the scratch file. **Mirror Current** transfers this transition into the other direction by mirroring the local geometry. **Reload** reopens the last saved configuration. The position axes run along the incoming and outgoing straights, and headings are in degrees relative to the incoming straight. The preview is useful for editing the approach and departure, while the runtime uses its own Hermite tangent scale and clearance checks. [Preview and editor controls](../../src/tests/corner_waypoint_editor.py#L147-L259) · [Runtime path sampling](../../competition/src/prod/robot_core/navigation_global.py#L3399-L3458)
+Open `http://127.0.0.1:8090/`, select **normal corners**, **counter**, and **outer_pass → inner_pass**. Drag a handle or edit its coordinates and relative heading. **Save JSON** writes the scratch file. **Mirror Current** transfers this transition into the other direction by mirroring the local geometry. **Reload** reopens the last saved configuration. The position axes run along the incoming and outgoing straights, and headings are in degrees relative to the incoming straight. The preview is useful for editing the approach and departure, while the runtime uses its own Hermite tangent scale and clearance checks. [Preview and editor controls](../../src/previous-version/src/tests/corner_waypoint_editor.py#L147-L259) · [Runtime path sampling](../../src/competition/src/prod/robot_core/navigation_global.py#L3399-L3458)
 
 Run `python3 tools/experiments/render_route_geometry.py` to reproduce the journal's reference drawing from the unchanged release configuration. The left panel uses a defined two-sign example and the right panel uses the two relevant signs from the west-bay layout. The drawing calls the release planner to resolve the gates and sample the waypoints. [Drawing generator](../../tools/experiments/render_route_geometry.py)

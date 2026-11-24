@@ -21,9 +21,9 @@ case "$component" in
         export LD_LIBRARY_PATH="/usr/local/lib/aarch64-linux-gnu:/usr/local/lib:/usr/lib/aarch64-linux-gnu${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
         source "$CARLTRON_VENV/bin/activate"
         if [[ $component == competition ]]; then
-            exec python3 competition/commission.py "$@"
+            exec python3 src/competition/commission.py "$@"
         fi
-        exec python3 src/tests/perception_web_test.py "$@"
+        exec python3 src/previous-version/src/tests/perception_web_test.py "$@"
         ;;
     *)
         printf 'Unknown Carltron component: %s\n' "$component" >&2
