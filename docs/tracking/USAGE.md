@@ -32,7 +32,7 @@ For a measurement, we set the framing, zoom and focus, then leave them fixed dur
 
 The normal web preview is displayed at 15 fps while native capture is nominally 30 fps. Use it to frame the scene before recording the native stream. The controller's usage file explains the image controls, bounded pan/tilt pulses, presets and programmatic access. Use the fixed field references to check the registration after a camera move.
 
-We keep both capture streams open between measurements because closing and reopening them can cause standby or driver resets. To capture simultaneously, we also had to separate the cameras across USB connections. After a reset, we check the framing and settings again. The tools below work on saved clips. The persistent paired-capture service used locally isn't included here.
+We keep both capture streams open between measurements because closing and reopening them can cause standby or driver resets. To capture simultaneously, we also had to separate the cameras across USB connections. After a reset, we check the framing and settings again. The published analysis starts with saved clips from the capture session.
 
 For each recording we retain the original images, camera identities, optical settings, frame timing information, fixed-marker geometry, mounting assumptions and matching robot logs. We do not replace a missing detection with a predicted position and then label it as a measurement.
 

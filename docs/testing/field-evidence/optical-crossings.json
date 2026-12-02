@@ -1,0 +1,223 @@
+{
+  "run": "a373b6",
+  "definition": "Signed rear-axle offset from the traffic-sign centre at the crossing plane. Positive is toward the outer wall.",
+  "slots": {
+    "G": "bottom_60_100",
+    "B": "left_40_0",
+    "C": "left_60_100",
+    "D": "top_60_0",
+    "H": "top_40_100",
+    "E": "right_60_100",
+    "F": "right_60_0",
+    "A": "bottom_60_0"
+  },
+  "crossings": [
+    {
+      "sign": "G",
+      "lap": 1,
+      "before": 109,
+      "expected_side": "outer",
+      "offset_mm": 180.6
+    },
+    {
+      "sign": "G",
+      "lap": 2,
+      "before": 141,
+      "expected_side": "outer",
+      "offset_mm": 187.0
+    },
+    {
+      "sign": "G",
+      "lap": 3,
+      "before": 173,
+      "expected_side": "outer",
+      "offset_mm": 186.7
+    },
+    {
+      "sign": "A",
+      "lap": 1,
+      "before": 81,
+      "expected_side": "outer",
+      "offset_mm": 177.6
+    },
+    {
+      "sign": "A",
+      "lap": 2,
+      "before": 114,
+      "expected_side": "outer",
+      "offset_mm": 177.7
+    },
+    {
+      "sign": "A",
+      "lap": 3,
+      "before": 146,
+      "expected_side": "outer",
+      "offset_mm": 167.8
+    },
+    {
+      "sign": "B",
+      "lap": 1,
+      "before": 85,
+      "expected_side": "inner",
+      "offset_mm": -224.7
+    },
+    {
+      "sign": "B",
+      "lap": 2,
+      "before": 118,
+      "expected_side": "inner",
+      "offset_mm": -232.2
+    },
+    {
+      "sign": "B",
+      "lap": 3,
+      "before": 150,
+      "expected_side": "inner",
+      "offset_mm": -232.0
+    },
+    {
+      "sign": "C",
+      "lap": 1,
+      "before": 89,
+      "expected_side": "inner",
+      "offset_mm": -209.1
+    },
+    {
+      "sign": "C",
+      "lap": 2,
+      "before": 122,
+      "expected_side": "inner",
+      "offset_mm": -199.7
+    },
+    {
+      "sign": "C",
+      "lap": 3,
+      "before": 154,
+      "expected_side": "inner",
+      "offset_mm": -209.0
+    },
+    {
+      "sign": "D",
+      "lap": 1,
+      "before": 91,
+      "expected_side": "inner",
+      "offset_mm": -184.6
+    },
+    {
+      "sign": "D",
+      "lap": 2,
+      "before": 124,
+      "expected_side": "inner",
+      "offset_mm": -185.5
+    },
+    {
+      "sign": "D",
+      "lap": 3,
+      "before": 156,
+      "expected_side": "inner",
+      "offset_mm": -173.7
+    },
+    {
+      "sign": "H",
+      "lap": 1,
+      "before": 98,
+      "expected_side": "inner",
+      "offset_mm": -289.4
+    },
+    {
+      "sign": "H",
+      "lap": 2,
+      "before": 130,
+      "expected_side": "inner",
+      "offset_mm": -298.8
+    },
+    {
+      "sign": "H",
+      "lap": 3,
+      "before": 162,
+      "expected_side": "inner",
+      "offset_mm": -299.6
+    },
+    {
+      "sign": "E",
+      "lap": 1,
+      "before": 100,
+      "expected_side": "inner",
+      "offset_mm": -202.6
+    },
+    {
+      "sign": "E",
+      "lap": 2,
+      "before": 132,
+      "expected_side": "inner",
+      "offset_mm": -205.9
+    },
+    {
+      "sign": "E",
+      "lap": 3,
+      "before": 164,
+      "expected_side": "inner",
+      "offset_mm": -210.5
+    },
+    {
+      "sign": "F",
+      "lap": 1,
+      "before": 105,
+      "expected_side": "outer",
+      "offset_mm": 167.8
+    },
+    {
+      "sign": "F",
+      "lap": 2,
+      "before": 137,
+      "expected_side": "outer",
+      "offset_mm": 164.7
+    },
+    {
+      "sign": "F",
+      "lap": 3,
+      "before": 169,
+      "expected_side": "outer",
+      "offset_mm": 189.0
+    }
+  ],
+  "sources_sha256": {
+    "live-score-optical.json": "eeece063589554e8b09e5128f24cbcbf27a7c41d39b3e387ffbb4aa2fb1e3933",
+    "optical-wall-guard.jsonl": "cd84d6d28e86c6cef85d4baa226e0e647695d0bceaebb0d8414d5b79157814bc",
+    "optical-crossings.json": "0b29174484a19f9f81123d6e71fe5540a318e30ec6a95958b20a448373c0f196"
+  },
+  "signs": {
+    "G": [
+      "red",
+      150
+    ],
+    "B": [
+      "red",
+      100
+    ],
+    "C": [
+      "green",
+      150
+    ],
+    "D": [
+      "red",
+      100
+    ],
+    "H": [
+      "green",
+      50
+    ],
+    "E": [
+      "red",
+      100
+    ],
+    "F": [
+      "red",
+      50
+    ],
+    "A": [
+      "green",
+      100
+    ]
+  }
+}

@@ -85,6 +85,8 @@ addpath("models/simulink/matrix-project")
 matrixAuditMovingTransfer(fullfile(tempdir,"carltron-moving-transfer"))
 ~~~
 
+For a separate numerical check from the repository root, run `python -B models/simulink/full-mission/field-test/verify_moving_transfer.py`. It interpolates each crossing from the saved optical positions, checks the availability times of the camera votes and prints the archived Simulink reveal results.
+
 ## Reproduce the desktop experiments
 
 Open `models/simulink/full-mission/field-test` in MATLAB R2026b. Use an available Python 3.12 executable with NumPy and OpenCV, as in the [mission lab setup](SENSOR-MISSION.md#reproduce). The recorded replay reads the included `30061` camera and scan fixtures and calls the packaged production perception and planner code. The closed-loop stage uses the native model runner and its archived competition controller bridge.

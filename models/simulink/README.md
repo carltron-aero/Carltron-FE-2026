@@ -12,6 +12,27 @@ For a virtual pillar, we set its position and size on the mat. As the car moves,
 
 We use MATLAB to define the cases and check the recorded decisions and trajectories. In Simulink we can repeat a whole mission with the archived planner and a proposed change on the same course. Simulink advances the car after each command, so a decision to brake changes the next scan and camera view. We use the physical car for selected tests where we need its actual sensor pipeline and motion. [Model and sensor signals](full-mission/field-test/SENSOR-MISSION.md)
 
+We used two tests to decide how to handle a colour reading that may belong to another pillar. The first varied both the colour reader and the approach in a closed-loop model. The second exercised the revised colour reader on the moving car, with the existing approach.
+
+| Test | Result |
+| --- | --- |
+| Matched Simulink missions | The combined policy met **6 of 6** required pass or hold outcomes, compared with **1 of 6** for the original controller. On the clockwise course, correct passes rose from **9 of 12 to 12 of 12**. The drive took 5.17 s longer. Clearance at the affected pillar rose from 87 to 101 mm, while the smallest gap across all pillars fell from 76 to 44 mm. [Rerun the comparison](REPRODUCE.md#rerun-the-headline-pair-in-simulink) |
+| Moving car with injected observations | The revised reader rejected **33 false red readings**, kept **38 green readings** and supplied the **12 observations** the planner used for confirmation. The optical record confirmed three left-side passages around the virtual green pillar. [Recorded readings and passes](full-mission/field-test/SIGHTLINE.md#paired-colour-readings-on-the-moving-car) |
+
+The native trajectories let us check when the car committed to a passing side, how close it came to the signs and whether it held without passing when colour stayed unavailable. We regenerated all six matched missions with both policies from a clean download in MATLAB R2026b. The six visibility cases also reproduced four holds and two passes followed by parking. The same command audited the five saved moving-car drives against their optical and camera records. [Editable MATLAB project](Carltron-Matrix-MATLAB-Project.zip) · [One-command verification](REPRODUCE.md#regenerate-the-result-in-matlab) · [Regenerated scores](native-award-checks.json)
+
+### Model checks against field measurements
+
+The moving Matrix test checked the colour reader with the car's existing approach controller. For localisation and parking, we could also compare a modelled design choice directly with motion observed on the field.
+
+| Design decision | Field evidence |
+| --- | --- |
+| Use the beam midpoint as the time of a LiDAR fit. | Against the camera reference on four recorded missions, propagating from the beam midpoint reduced median position disagreement from **20–23 mm to 7.5–11 mm**. The production estimator retained the native beam clock. [Matched steering observations](localization-timing/) |
+| Start the parking launch ramp below the measured breakaway duty. | Two matched starts reached 5 mm of travel in **161 and 168 ms**, down from 632 and 531 ms. Logs from 12 later starts show the preload reached the first PWM update. [Parking launch and PWM records](parking-launch/) |
+| Use different turning radii and signed endpoint offsets for the reverse parking turn. | Against optical measurements of nine later turns, median endpoint prediction error fell from **17.66 to 7.46 mm**. The calibrated forecast was closer in eight turns. [Reverse-turn model and recorded missions](parking-arc/mission-transfer/) |
+
+We regenerated the localisation and reverse-turn comparisons in MATLAB R2026b. Both reproduced the archived summaries, including the optical clock shifts used to test sensitivity. [Native field-model run record](native-field-transfer.json) · [Run both comparisons](REPRODUCE.md#rerun-the-models-against-field-motion)
+
 ### A colour reading from the wrong pillar
 
 Our car uses LiDAR to locate a pillar and looks for its colour in the corresponding sector of the fisheye image. We wanted to know what would happen if LiDAR saw a near green pillar before the camera could see its face, while a farther red object was already visible in the same sector. That combination is difficult to stage repeatedly at the same point on a physical approach. In the Matrix we could keep the target, the background object and the reveal conditions fixed as we compared the two versions of the software.
@@ -26,9 +47,11 @@ On the matched clockwise course, the revised policy confirmed green, made **12 o
 
 ### Checking the correction on the moving car
 
-We then ran the revised colour reader on the moving car, using its existing approach policy. We injected the near pillar into LiDAR and the farther red object into the live camera data. We delayed the near pillar's green face in the camera. Both readers processed the same modified exposures. Before the green face appeared, the original reader returned red on **33 exposures**. The revised reader rejected all 33 and retained all **38 green readings** once the face was visible.
+We then ran the revised colour reader on the moving car, using its existing approach policy. The Pi projected measured LiDAR returns into the camera image at the time of exposure and used the same lower-face check as in Simulink. We injected the near pillar into LiDAR and the farther red object into the live camera data. We delayed the near pillar's green face in the camera. Both readers processed the same modified exposures. Before the green face appeared, the original reader returned red on **33 exposures**. The revised reader rejected all 33 and retained all **38 green readings** once the face was visible.
 
 The onboard planner used 12 of those green readings for its first confirmation. Optical Motion Tracking measured the rear axle about **200 mm to the left of the virtual pillar on each of three laps**, and the car parked. MATLAB can reconstruct the decision from the timestamped observations and the passes from the optical positions. This drive checked the colour reader in the isolated Pi build. We measured the effect of the new approach behaviour and its clearance trade-off in the matched Simulink test above. [Onboard source and recipe](full-mission/field-test/onboard/README.md) · [Recorded exposures and passes](full-mission/field-test/SIGHTLINE.md#paired-colour-readings-on-the-moving-car) · [Verify the drive in MATLAB](REPRODUCE.md#verify-the-moving-car-result)
+
+During the physical Obstacle campaign, one short sign could also appear in two nearby image regions. Candidate 55 resolved that field case using the distribution of colour and the depth returns at the two possible sign positions. The route selected the required lane and the car confirmed a park on both repeats with the physical bay dividers in place. The field record traces the position choice and lane lock in the competition application. [Candidate 55 field comparison](../../docs/testing/combined-field-release.md#resolving-one-short-sign-assigned-to-two-positions)
 
 ![Original and revised colour readings on the same onboard exposures, with the three measured passes beside the virtual pillar](full-mission/field-test/results/live-sightline-decision.png)
 
@@ -47,6 +70,8 @@ On the physical mat we first had to verify the test setup itself. One attempt st
 With that setup checked, we moved the red camera reveal line from **95 to 62 cm** and kept the LiDAR reveal fixed. The first usable red exposure was captured **0.39 s later** relative to the first LiDAR hit. The planner still confirmed red with the rear axle about 0.56 m before the pillar line and the car passed correctly on each lap before parking. The recorded timestamps let us check the time of the first usable exposure, the images used by the planner and the passage on the same drive. [Normal and delayed red runs](full-mission/field-test/PILLAR-MATRIX.md#moving-car-with-a-virtual-pillar)
 
 ![First LiDAR detection, usable camera exposure, colour confirmation and first crossing in the two moving red runs](full-mission/field-test/results/moving-transfer-timing.png)
+
+The same optical scoring method gives **0 of 3** correct passes for the original red injection and **3 of 3** for each of the two revised runs. All three runs parked. Checking the side of the measured crossing exposes the failure that the finish alone would miss. The desktop audit reconstructs those crossings from the saved positions and checks which camera votes were available at commitment. [Reproduce the audit](../../REPRODUCE.md#check-the-published-results-on-a-desktop)
 
 ### Camera timing on the car
 
@@ -70,7 +95,7 @@ We also tested errors that affect localisation. In Simulink we altered LiDAR ran
 
 [Camera and LiDAR delay results](full-mission/field-test/results/pillar-matrix-missions.json) · [Scene disturbance results](full-mission/field-test/results/matrix-scene-disturbances.json) · [MATLAB runner](full-mission/field-test/runPillarMatrix.m)
 
-We plan to use the Matrix on more layouts and arrival angles before the International Final. When a case exposes a problem, we can repeat the same inputs after a software change and check the decision time, passing side, clearance and recovery. Selected moving tests can then show how the change behaves on the physical car.
+The Matrix lets us repeat the same observations after a software change and compare decision time, passing side, clearance and recovery. The moving-car test above checks which colour readings reach the actual planner. The closed-loop simulations let us compare approach policies on the same course and under the same reveal conditions.
 
 ## Vehicle model and physical validation
 
@@ -96,9 +121,11 @@ Finally, we used two recorded LiDAR processing schedules to deliver simulated sc
 
 If a pillar comes into view late, stopping before contact may still leave too little room to back up and change sides. We used Simulink to test a lower speed limit while the colour was unknown. The speed calculation reserved distance for observation and command delays as well as braking. In one late-sighting case, it increased the chassis gap at the side decision from **36.0 to 73.7 mm**. The car had room to retreat, passed correctly on three laps and parked. With the shortest tested sighting distance, it held position and left the mission incomplete. [Braking reserve and failure cases](full-mission/envelope/)
 
+On the physical car, Optical Motion Tracking measured median travel from the brake decision to rest of **159 mm at 1.01 m/s** and **202 mm at 1.24 m/s** in the two straight-line full-brake groups. There were two stops per group. These measurements give the scale of the braking term. In the Simulink study the speed cap also reserves travel before braking and applies a separate allowance for the body and sign geometry. [Physical braking tests](../../docs/testing/drivetrain.md#braking-tests)
+
 We then asked whether the SEN0581 depth sensor could provide a range before LiDAR did. We verified 3,238 frames from six recordings and used the observed USB arrival intervals in Simulink. The depth model casts a 100 × 100 range image and applies the sensor's distance quantisation. Two consecutive fresh frames need to agree on a small cluster above the floor before the estimate can affect speed. The fisheye camera still determines colour.
 
-With LiDAR deliberately delayed, a qualified depth estimate arrived at 6.75 s. The speed cap first applied at 7.20 s, **100 ms earlier** than with LiDAR alone. Both simulated cars passed all 12 pillars correctly and parked, with about 101 mm minimum clearance at the first pillar. Making all the depth pixels invalid reproduced the LiDAR-only trajectory exactly. We verified continuous USB delivery from the mounted sensor with the car stationary. The clearance effect during a physical approach remains to be measured. [Depth model, recorded data and comparisons](full-mission/field-test/DEPTH-RESERVE.md) · [Stationary sensor check](../../README.md#measuring-the-height-of-a-sign)
+With LiDAR deliberately delayed in Simulink, a qualified depth estimate arrived at 6.75 s. The speed cap first applied at 7.20 s, **100 ms earlier** than with LiDAR alone. Both simulated cars passed all 12 pillars correctly and parked, with about 101 mm minimum clearance at the first pillar. Making all the depth pixels invalid reproduced the LiDAR-only trajectory exactly. The mounted sensor also delivered frames continuously during the stationary USB check. [Depth model, recorded data and comparisons](full-mission/field-test/DEPTH-RESERVE.md) · [Stationary sensor check](../../README.md#measuring-the-height-of-a-sign)
 
 ![Recorded and modelled depth returns alongside the two simulated speed requests for the same approach](full-mission/field-test/depth-reserve.png)
 
@@ -116,7 +143,7 @@ The new timestamp fixes one source of pose error. In one run, the published pose
 
 A scan can arrive on time and still wait too long to become a usable position correction. For steering, we measure the age of the latest accepted fit from the beam midpoint. The lap controller asks to coast at 200 ms and to brake at 300 ms. A separate watchdog checks the age of the safety data and expires at 60 ms.
 
-To find where the delay occurred, we drove the same preloaded course twice with recording and extra image and depth processing active. We disabled encoder acquisition and encoder velocity processing for the second drive. OTOS supplied speed and steering feedback in both. Scans still arrived about every 67 ms, but the 95th-percentile wait from arrival to submission for fitting fell from **85 to 13 ms**. At steering, the 95th-percentile age of the accepted fit fell from **228 to 143 ms**. Recorded lap coast requests fell from 389 to zero. Both drives parked and each recorded a watchdog expiry at a different stage. This sequential comparison points to a delay after scan receipt under the tested workload. We kept encoder acquisition off in that configuration. [Run settings and timing breakdown](mission-timing/)
+To find where the delay occurred, we made two passes on the same fixed test course with recording and extra image and depth processing active. We disabled encoder acquisition and encoder velocity processing for the second drive. OTOS supplied speed and steering feedback in both. Scans still arrived about every 67 ms, but the 95th-percentile wait from arrival to submission for fitting fell from **85 to 13 ms**. At steering, the 95th-percentile age of the accepted fit fell from **228 to 143 ms**. Recorded lap coast requests fell from 389 to zero. Both drives parked and each recorded a watchdog expiry at a different stage. This sequential comparison points to a delay after scan receipt under the tested workload. We kept encoder acquisition off in that configuration. [Run settings and timing breakdown](mission-timing/)
 
 Simulink reproduced the recorded coast requests on the lap updates that had correction-age data. Making each correction appear 34 ms younger reduced the number of updates above the coast threshold from 389 to 134 in the encoder-on replay. In a separate comparison we added 100 ms to correction age while keeping the watchdog input fixed. These comparisons isolate the effect of correction age on the commands issued along a recorded drive. A different command on the car can change the next pose and sensor observations. [Threshold replay and model](mission-timing/)
 
@@ -126,7 +153,7 @@ Parking requires us to get the car moving promptly and then control it at low sp
 
 Once the car is moving, the lane controller must follow a falling speed limit into the stop. In Simulink we replayed the same recorded speed limits through the archived Python controller and a version that starts slowing down based on the fitted motor response. Across three assumptions about the response at zero duty, the 95th-percentile speed error near the end fell from **0.089 m/s to 0.013–0.021 m/s**. The estimate of physical braking distance remained sensitive to the timing of the optical positions. [Lane-control comparison and braking measurements](parking-control/)
 
-The 22 November field build used the model-based controller for forward Drive/Brake. Both drives on the preloaded west-bay course completed three laps and parked on the first final turn. At a request of 0.90 m/s, onboard median speeds were 0.645 and 0.639 m/s. The controller reached its 40% duty ceiling on about 99% of samples at that request. The field test shows where the controller reached the configured limit. The reduction in speed error above comes from the matched Simulink comparison. [Controller choice and applied duty](../../docs/testing/drivetrain.md#competition-speed-feedforward) · [Field run settings](../../src/competition/field-results.json)
+The field comparison used the model-based controller for forward Drive/Brake. Both drives on the fixed west-bay test course completed three laps and parked on the first final turn. At a request of 0.90 m/s, onboard median speeds were 0.645 and 0.639 m/s. The controller reached its 40% duty ceiling on about 99% of samples at that request. The field test shows where the controller reached the configured limit. The reduction in speed error above comes from the matched Simulink comparison. [Controller choice and applied duty](../../docs/testing/drivetrain.md#competition-speed-feedforward) · [Field run settings](../../src/competition/field-results.json)
 
 For the reverse turn, we wanted a better estimate of where the chassis would end up. We compared the earlier symmetric arc with a forecast that uses separate effective radii and signed endpoint offsets. Both started from the same onboard pose before reversing. Across nine later turns with qualified optical tracking, the median endpoint disagreement fell from **17.66 to 7.46 mm**, with improvement in eight of the nine turns. [Reverse-arc model and field validation](parking-arc/mission-transfer/)
 
@@ -137,7 +164,7 @@ The MATLAB Project includes the editable Simulink model, the saved input cases a
 | What to reproduce | Evidence | Procedure |
 | --- | --- | --- |
 | Compare the two passing policies on the same simulated course | [Frozen cases](full-mission/field-test/results/sightline-frozen-fixtures.json) · [Decision and trajectory scores](full-mission/field-test/results/sightline-requirements-ledger.csv) | [Run the paired mission](REPRODUCE.md#run-the-paired-simulink-mission) |
-| Check which colour readings the moving car used and where it passed | [Pi build aaf83e95 and test recipe](full-mission/field-test/onboard/source-manifest.json) · [Timestamped observations and axle positions](full-mission/field-test/results/moving-transfer/) | [Verify the moving drive in MATLAB](REPRODUCE.md#verify-the-moving-car-result) |
+| Check which colour readings the moving car used and where it passed | [Recorded Pi build, reader source and test recipe](full-mission/field-test/onboard/README.md) · [Timestamped observations and axle positions](full-mission/field-test/results/moving-transfer/) | [Verify the moving drive in MATLAB](REPRODUCE.md#verify-the-moving-car-result) |
 | Recheck the physical LiDAR timing and parking launch decisions | [LiDAR timing comparison](localization-timing/) · [Measured launch response](parking-launch/launch/) | [Replay the recorded studies](REPRODUCE.md#reproduce-the-other-recorded-studies) |
 
 ### MathWorks product feedback

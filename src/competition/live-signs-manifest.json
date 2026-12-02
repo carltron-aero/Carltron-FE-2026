@@ -1,0 +1,281 @@
+{
+  "update": "live height and colour commissioning profile",
+  "files": {
+    "commission.py": {
+      "sha256": "1ba108ecc017d326379127c723e74f82d81aa7503ff72721edf8fc0f19133002",
+      "normalize_lf": true
+    },
+    "sign-detector/calibration.json": {
+      "sha256": "659059d168f3149791956060393a0e41f559202400f3b6b70e01f52c618896cf",
+      "normalize_lf": true
+    },
+    "sign-detector/README.md": {
+      "sha256": "bfd260395ca66e240e0169da8fc930e07026dddacb70013a0d913bdddef7064c",
+      "normalize_lf": true
+    },
+    "sign-detector/tools/depth_bench/sen0581.py": {
+      "sha256": "d24b5d650a2f3dea00cd434be622645afe5c650386a804f6f71e0cd7743e32f4",
+      "normalize_lf": true
+    },
+    "sign-detector/tools/localization/continuous_vehicle_motion.py": {
+      "sha256": "d5ebe63cbec0a47ed3cca4b80ed324b577e9f98b8ec97182fb300ac7c1a29300",
+      "normalize_lf": true
+    },
+    "sign-detector/tools/localization/lidar_calibration_models_v3.py": {
+      "sha256": "ac7ce4b0180ecb93083b5204d826c4c75dbc32ee888043c9faa2ddfdf4d95534",
+      "normalize_lf": true
+    },
+    "sign-detector/tools/localization/lidar_otos_causal_core.py": {
+      "sha256": "f8f3ed62504a29270443a413bfe75a035337163230685851663e6f3f11c20da5",
+      "normalize_lf": true
+    },
+    "sign-detector/tools/localization/native_colour.py": {
+      "sha256": "acf03b67b3b42afa1946a02d618d68f959025c7bcf88b44f9973081bfca194a7",
+      "normalize_lf": true
+    },
+    "sign-detector/tools/localization/optics.py": {
+      "sha256": "971c59837e97d15c47ef06d8da5a4be083dad2e3e0d3f6cf019d9c70cec739a5",
+      "normalize_lf": true
+    },
+    "sign-detector/tools/localization/sign_height_observation.py": {
+      "sha256": "44047ffe2d56dd6c8bf8dafc2b4fcd8baacf5e8a3d449cbc4d61aefc192b4e87",
+      "normalize_lf": true
+    },
+    "sign-detector/tools/measurement/analyze_obstacle_height.py": {
+      "sha256": "41f014ad256971dadfd4fe283e1373174a8cbfd427686edcde45fb97493fbcf2",
+      "normalize_lf": true
+    },
+    "sign-detector/tools/measurement/frame_predictor.py": {
+      "sha256": "f4869c5741f289cb02bde3502b56952dc39c4873216e0f75e4b38cef97c30451",
+      "normalize_lf": true
+    },
+    "sign-detector/tools/measurement/laserscan_cdr.py": {
+      "sha256": "474ecf33175022a13c3d36c918da715fb025b7020093d11c0f16736e755e2eb1",
+      "normalize_lf": true
+    },
+    "sign-detector/tools/measurement/native_zstd.py": {
+      "sha256": "55ab3bcf99d1daff25b861dc95ab4f334c979fa47dc184d997d21a876f77a643",
+      "normalize_lf": true
+    },
+    "sign-detector/tools/measurement/observation_replay/export.py": {
+      "sha256": "3a1d4e9955590c891ff868baf6c500ce9b3ade86d843ffa67344fd66967ee6b6",
+      "normalize_lf": true
+    },
+    "sign-detector/tools/measurement/obstacle_bench/accepted_lidar_geometry.py": {
+      "sha256": "0fd8a1637a0bc6bfdf415a452ae539902749470b6a1c767159a8eb1c69e859fe",
+      "normalize_lf": true
+    },
+    "sign-detector/tools/measurement/obstacle_bench/accepted_lidar_trial.py": {
+      "sha256": "2b6e30f4de54bba2e67bd0bcd1dc8dd4d62708464a5f3f47c983ea82c5c72ebe",
+      "normalize_lf": true
+    },
+    "sign-detector/tools/measurement/obstacle_bench/analyze_station.py": {
+      "sha256": "bdad408966ee26a26ae5a3c9f1e3e5ee73005550b474c964ee80d59532c9b2d5",
+      "normalize_lf": true
+    },
+    "sign-detector/tools/measurement/obstacle_bench/benchmark_arrival_slots.py": {
+      "sha256": "066b71c45bea78ce5bf901cc0424d91764a764b8f6c75c0e617b87d4d2ae7160",
+      "normalize_lf": true
+    },
+    "sign-detector/tools/measurement/obstacle_bench/benchmark_blind_slots.py": {
+      "sha256": "2234232f4ab47cb6f3402d8977624fa39bc274d2f9a0944507107522502d0301",
+      "normalize_lf": true
+    },
+    "sign-detector/tools/measurement/obstacle_bench/benchmark_sign_deadline.py": {
+      "sha256": "4a63014c80bf46ee912227be5c93c480f78f466c83c0263492f4815507445ef8",
+      "normalize_lf": true
+    },
+    "sign-detector/tools/measurement/obstacle_bench/body_frame_presence.py": {
+      "sha256": "950275419f1989e694ec3698e0e1833271afbc4a2d621d38021b2a22ca653842",
+      "normalize_lf": true
+    },
+    "sign-detector/tools/measurement/obstacle_bench/causal_pose.py": {
+      "sha256": "16f2cc96b4aceae2fbcd31d1c2d9f3d2e6f6ef79df889fd9599fd6acdea79095",
+      "normalize_lf": true
+    },
+    "sign-detector/tools/measurement/obstacle_bench/compare_depth_area_shape.py": {
+      "sha256": "ce05e41b36fe88143cb61daae9c60c1c2bcf1b8ec3fa3c25357c13daa50f0e6d",
+      "normalize_lf": true
+    },
+    "sign-detector/tools/measurement/obstacle_bench/compare_depth_contrast.py": {
+      "sha256": "8d87f316cb3aaf8cdf8fdcdc09244afe1ea2f77129552c5d39eed86b1eebac66",
+      "normalize_lf": true
+    },
+    "sign-detector/tools/measurement/obstacle_bench/compare_depth_profiles.py": {
+      "sha256": "dff8ec1fcfe1e4910502df05160eda6f2d62aac504ef0f725040c8620cb545b6",
+      "normalize_lf": true
+    },
+    "sign-detector/tools/measurement/obstacle_bench/compare_survey_decisions.py": {
+      "sha256": "6c70786180512c98d28bf342fc15e61c7b766f2e814891891012059ed9bf5d03",
+      "normalize_lf": true
+    },
+    "sign-detector/tools/measurement/obstacle_bench/depth_area_shape.py": {
+      "sha256": "bcfa8ee05ca06fa829103d6f238f6fed8139a3d1318944e6a7834d07c13e1402",
+      "normalize_lf": true
+    },
+    "sign-detector/tools/measurement/obstacle_bench/depth_contrast_shape.py": {
+      "sha256": "30f5504f9130fbf347f3331c45a9cc8bbd94c74263692827a1441bc67137121f",
+      "normalize_lf": true
+    },
+    "sign-detector/tools/measurement/obstacle_bench/depth_face_fit.py": {
+      "sha256": "1a9fa7aeb3178849f03ac54e3c9f765b9f94c4f7af832330e7ccee2690f65cf0",
+      "normalize_lf": true
+    },
+    "sign-detector/tools/measurement/obstacle_bench/depth_height_templates.py": {
+      "sha256": "eaa1be2da69d2316d58f50996f7901c66b1346dae3547ac25d44caa91ca8126f",
+      "normalize_lf": true
+    },
+    "sign-detector/tools/measurement/obstacle_bench/depth_slot_cluster.py": {
+      "sha256": "62be1921e9dcbd97ac53d9c39833a74aca3e840965aded3778880edede578600",
+      "normalize_lf": true
+    },
+    "sign-detector/tools/measurement/obstacle_bench/export_perception_inspector.py": {
+      "sha256": "19d9c9fb5a1cfa9e8488f3791d02a83b01abf66413240c520a4b949c5cbd2690",
+      "normalize_lf": true
+    },
+    "sign-detector/tools/measurement/obstacle_bench/field_depth_input.py": {
+      "sha256": "f09a7b99ad18c959e01dc3a7086b88d6b53fb2684a754024809bc67278206a50",
+      "normalize_lf": true
+    },
+    "sign-detector/tools/measurement/obstacle_bench/field_sign_events.py": {
+      "sha256": "56b2dcdb92c91f919cee5aa59f15dda1262d80b3e722b2bff41ac032afd0c1cb",
+      "normalize_lf": true
+    },
+    "sign-detector/tools/measurement/obstacle_bench/field_sign_worker.py": {
+      "sha256": "9f8bdf309bb3433beff735f4046001de3266c1fb4e20dcf0b5756e36b26d12b4",
+      "normalize_lf": true
+    },
+    "sign-detector/tools/measurement/obstacle_bench/lidar_led_perception.py": {
+      "sha256": "0ec1401a46a7e45e2ccb9d8346bcd1c143a5a6a8072311f71c80a13e4b9c0039",
+      "normalize_lf": true
+    },
+    "sign-detector/tools/measurement/obstacle_bench/localization_pose_trace.py": {
+      "sha256": "05f671d37bf59a408e3e7e17572abaa8b4e85c47933524705b3852716b9d0c4f",
+      "normalize_lf": true
+    },
+    "sign-detector/tools/measurement/obstacle_bench/native_slot_kernels.cpp": {
+      "sha256": "2283ee2a552fd4ded9c8694d674aa84da95259dd119aa2229a7e092605ddc107",
+      "normalize_lf": true
+    },
+    "sign-detector/tools/measurement/obstacle_bench/native_slot_kernels.py": {
+      "sha256": "287861a569f304d64eb1683eb7c73fec0beaaeb59d9ff1a828a1b8e03949cbe7",
+      "normalize_lf": true
+    },
+    "sign-detector/tools/measurement/obstacle_bench/replay_approach_evidence.py": {
+      "sha256": "6472406791b51a1eedc75350344694685388f1a4c2380e7ab328cb44b3e9b07d",
+      "normalize_lf": true
+    },
+    "sign-detector/tools/measurement/obstacle_bench/replay_edge_geometry.py": {
+      "sha256": "6cf0443c76cf15fccce66fc15d6a37e6dc13a687501e91982401e5e2282521f8",
+      "normalize_lf": true
+    },
+    "sign-detector/tools/measurement/obstacle_bench/replay_perception_policy.py": {
+      "sha256": "d3fa9529cf620e7afef0325934a8bd93ce1e3dd11f8e8cc50d3a8877145cf47b",
+      "normalize_lf": true
+    },
+    "sign-detector/tools/measurement/obstacle_bench/score_approach_evidence.py": {
+      "sha256": "2897726aa395da06acc858222fc177cc8fd7f36d2e4b8266bfefca02bd525df6",
+      "normalize_lf": true
+    },
+    "sign-detector/tools/measurement/obstacle_bench/score_survey_frames.py": {
+      "sha256": "3ebd7cf97ab9e6f3a7b23733da7fc61a2cb1899f16dfcda1787e59dc2b09c475",
+      "normalize_lf": true
+    },
+    "sign-detector/tools/measurement/obstacle_bench/serve_full_perception.py": {
+      "sha256": "91c77751c8aae95c1b9ce08da9bd33fc731a1a7d0e39850f482b8724b173ab0f",
+      "normalize_lf": true
+    },
+    "sign-detector/tools/measurement/obstacle_bench/shadow_transport.py": {
+      "sha256": "5601051f184325dae98bb626a83137cb5c3f7003a11fab27b752d9269be2fa51",
+      "normalize_lf": true
+    },
+    "sign-detector/tools/measurement/obstacle_bench/slot_evidence.py": {
+      "sha256": "04e4982c80638fc6b969f26a190ec02b20a25f4031f2bf56fdcd9aa46cb46a7e",
+      "normalize_lf": true
+    },
+    "sign-detector/tools/measurement/obstacle_bench/sparse_camera_colour.py": {
+      "sha256": "7d65d10a7c21c9734bf3b34bf3cf7ba6727e8373542c0fabf6896a05d1a47349",
+      "normalize_lf": true
+    },
+    "sign-detector/tools/measurement/obstacle_bench/stationary_stage_timing.py": {
+      "sha256": "5c44a604b1d38d54b4b288c332570d5b89b8c6b870d86cc770b97eb7d17a42e1",
+      "normalize_lf": true
+    },
+    "sign-detector/tools/measurement/obstacle_bench/survey_appearance_replay.py": {
+      "sha256": "49d8084bc58508999393c538754a43a692990010a62be3b92e8e01894034db2b",
+      "normalize_lf": true
+    },
+    "sign-detector/tools/measurement/obstacle_bench/survey_floor_contrast.py": {
+      "sha256": "8d2e11c77b4371cccad1366a067141afc26883479d67e7c0278b1d1e4e924e07",
+      "normalize_lf": true
+    },
+    "sign-detector/tools/measurement/obstacle_bench/survey_fusion_benchmark.py": {
+      "sha256": "1b8e6bdffa211cddd513424a8ef169dfca2c430372a74f5b46b21c084236ef17",
+      "normalize_lf": true
+    },
+    "sign-detector/tools/measurement/obstacle_bench/survey_perception_models.py": {
+      "sha256": "93a931ff42a9019a88f13247344d02b63d8b6ff99ec11b1ef9c5cdb259a57792",
+      "normalize_lf": true
+    },
+    "sign-detector/tools/measurement/obstacle_bench/survey_spatial_replay.py": {
+      "sha256": "6beb5f13e4a02ed0971399ad69049b19cd9983f1a2d2055df224ffdad3b49b7a",
+      "normalize_lf": true
+    },
+    "sign-detector/tools/measurement/obstacle_bench/sweep_slot_geometry.py": {
+      "sha256": "9a183f555a88b1aed479c9f426b7a76b1d2744f32ae0deade4469f3df7620003",
+      "normalize_lf": true
+    },
+    "sign-detector/tools/measurement/obstacle_section_evidence.py": {
+      "sha256": "1885a7f47769cc8b2678d53086ae7c2c7ab6f1655c3d44a6ec1e675ed7537e6e",
+      "normalize_lf": true
+    },
+    "sign-detector/tools/measurement/process_writer.py": {
+      "sha256": "efe047b9e1d64fc21735e9781c97032960129a3c5a1417be5207b779c14152b2",
+      "normalize_lf": true
+    },
+    "sign-detector/tools/measurement/safety.py": {
+      "sha256": "bd749bbfb1ca81596346a5723c4703abe2d84ff6671093737a0a313d1f39039a",
+      "normalize_lf": true
+    },
+    "sign-detector/tools/measurement/score_obstacle_holds.py": {
+      "sha256": "c7a42a8f3c53d939708dde0947b13625d58ce93d8734d5d75b181dd69a7f0be4",
+      "normalize_lf": true
+    },
+    "sign-detector/tools/measurement/session.py": {
+      "sha256": "ca4ca4cf64ae2f9ac4bcd85880f3f094c6b94edabb78a5eab03b9e3d75b06bbf",
+      "normalize_lf": true
+    },
+    "src/prod/robot_core/cammanager.py": {
+      "sha256": "59997062e4a89893c62a014015be3ed5a6e865f6ebcfc4718f0fedd48fd156fa",
+      "normalize_lf": false
+    },
+    "src/prod/robot_core/live_signs.py": {
+      "sha256": "b42c696fb5d62e0638764506330f71e37ae29ed72f3108683b788b88f40c4286",
+      "normalize_lf": false
+    },
+    "src/prod/robot_core/localization_process.py": {
+      "sha256": "c4c28cf3a93dcc99088e293338f358aa1a444fdbfe1d37c68785c196f649abde",
+      "normalize_lf": false
+    },
+    "src/prod/robot_core/perception.py": {
+      "sha256": "e28511263a2342d7f5252473f2ac8c735097b958f3ae260477c1ed09444b751d",
+      "normalize_lf": false
+    },
+    "src/tests/perception_web_test.py": {
+      "sha256": "b61e9d1f12561eb552b9b02bb44233b0a69b5fe866403b688fe51b68f1d31105",
+      "normalize_lf": false
+    },
+    "test_live_signs.py": {
+      "sha256": "a8885387bb8771dd95fe609fb59286364bd6f8cbabde888c419b80eed0c5b500",
+      "normalize_lf": true
+    },
+    "verify.py": {
+      "sha256": "8fe7517995ba6821afcb0cfe3db839cad961f79e2f9332a29d709413536d40b1",
+      "normalize_lf": true
+    },
+    "test_commission.py": {
+      "sha256": "985d67d8c7338259392a8ce43f9b32713ca3cb8c3b21695c4b9180e0c00e626e",
+      "normalize_lf": true
+    }
+  }
+}

@@ -481,7 +481,8 @@ class CamManager:
                  analog_gain: float = ANALOG_GAIN,
                  debug_save_dir: str = "/tmp/cammanager_debug",
                  debug_max_previews: int = 100,
-                 frame_observer=None):
+                 frame_observer=None,
+                 exposure_usec=None):
         """Create and start a camera manager.
 
         preview_on controls a desktop live preview window from the capture
@@ -551,7 +552,7 @@ class CamManager:
             r.set_control(lc.controls.FrameDurationLimits, (FRAME_USEC, FRAME_USEC))
             r.set_control(lc.controls.AeEnable, False)
             r.set_control(lc.controls.AnalogueGainMode, int(1))
-            r.set_control(lc.controls.ExposureTime, int(EXPOSURE_USEC))
+            r.set_control(lc.controls.ExposureTime, int(EXPOSURE_USEC if exposure_usec is None else exposure_usec))
             r.set_control(lc.controls.AnalogueGain, float(self.active_analog_gain))
             self.reqs.append(r)
 

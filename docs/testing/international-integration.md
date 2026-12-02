@@ -4,10 +4,13 @@
 
 A successful parking test starts from a known approach. In a complete run the car has to create that approach for itself. Its bay departure determines how it joins the first lane, and its speed and position after the last lap determine which reverse paths remain possible. We timed each handoff on the motor-command clock. That let us find where two missions diverged even when both eventually reported *parked*.
 
-We validated the system with full Obstacle runs and repeated parking trials. The live-sign campaign exercised recognition and route selection across layouts. Repeating the same six-sign course let us measure how changes to braking and staging affected the transition from the third lap to a parallel park. We also held the route fixed when comparing how recording and perception loads affected command timing. [Live-decision model](../../models/simulink/#closed-loop-mission-simulation)
+We varied the Open field to test whether the same startup and wall-discovery approach works from different starting positions and corridor widths. For Obstacle, we repeated one physical course while changing the launch and parking sequence. Holding the course fixed let us compare the time spent in each part of the run.
 
 | Test | What the car or controller had to do |
 | --- | --- |
+| [Open field qualification](#open-field-qualification) | Finish all 64 planned placements across six physical barrier arrangements and both directions. |
+| [Surprise Rule field qualification](#surprise-rule-field-qualification) | Exercise short and tall signs of both colours, both travel directions and two positions of the parking bay. |
+| [Obstacle from the button to the bay](#obstacle-from-the-button-to-the-bay) | Identify the mode and direction, find seven physical signs including a 50 mm surprise sign, complete three laps and parallel-park. |
 | [Live-sign field campaign](german-final.md) | The car found the physical signs and chose its passing sides on board. It completed three laps and parked in 103 of 105 trials. |
 | [Open Challenge with the larger physical island](#three-open-laps-around-the-14-m-island) | The car completed three laps and confirmed rest in 16.97 s in one drive. In a separate 18.31 s drive, floor odometry carried the estimate through a rejected LiDAR fit. |
 | [Matched west-bay trials](#timing-on-the-moving-car) | The current car localised on board, drove the same test course twice and parallel-parked. The second drive added colour and depth processing. |
@@ -17,6 +20,51 @@ We validated the system with full Obstacle runs and repeated parking trials. The
 | [Startup replay](#isolating-the-bay-geometry) and [late-sign simulation](../driving-strategy.md#leaving-room-for-the-front-of-the-car) | Replay added bay-panel returns to the same recorded beams. Simulation changed the time of a sign observation and checked the resulting route and clearance. |
 
 The archived v98 package also passed ten startup, obstacle and estimator checks and fourteen parking simulation checks. These exercise missed lane stops, loss of a fresh sample and stalled reverse arcs. Our repeated parking trials measured the complete manoeuvre on the mat. [Standalone parking trials](parallel-parking.md#recorded-bay-test-outcomes)
+
+## Open field qualification
+
+Different wall extensions make the first lap harder in different places. A wall alongside the starting box can be measured at rest, while an extension on the opposite side may stay hidden until the car rounds a corner. We built six physical barrier arrangements that cover the combinations of 0.60 m and 1.00 m corridors up to rotation. Across those arrangements we chose 64 starts, covering both directions and the applicable inner, middle and outer starting rows. The car reads its direction from LiDAR at the physical start, then checks the other corridors as they come into view. [Layout discovery and lane selection](../driving-strategy.md#open-challenge-corridor)
+
+| Inner barrier | Positions finished | Three-lap time from the physical start |
+| --- | ---: | ---: |
+| 1.0 × 1.0 m, centred | 6 of 6 | 15.49–15.98 s |
+| 1.0 × 1.4 m, one narrow corridor | 20 of 20 | 17.03–18.83 s |
+| 1.0 × 1.8 m, opposite narrow corridors | 8 of 8 | 18.59–21.25 s |
+| 1.4 × 1.4 m, adjacent narrow corridors | 16 of 16 | 18.67–19.49 s |
+| 1.4 × 1.8 m, three narrow corridors | 12 of 12 | 20.11–20.46 s |
+| 1.8 × 1.8 m, all narrow corridors | 2 of 2 | 21.93–21.99 s |
+
+All 64 planned placements recorded a finish over the course of development. The ledger preserves stops and retries. The final six used the same identified Open build and confirmed the correct direction and all four corridor widths on each start. They finished with a median of 15.79 s and no unplanned braking or localisation coasts. In the 20-start mixed-width block, all 80 first-lap corridor decisions were ready before the point where the route committed to a lane. Six runs braked during the race and recovered to finish. Those events let us trace how a suspect floor-odometry reading passes from the motion controller to the estimator. [Run-by-run results, build fingerprint and offline check](current-field-results.md#open-placement-campaign)
+
+## Obstacle from the button to the bay
+
+On the seven-sign clockwise course, the car starts between the physical parking dividers. We start the sign worker and its cameras before the ready signal, so the Pi can process the first fresh observations while LiDAR determines the mode, direction and start pose. We also shortened the initial brake release. With these changes, the first measured movement came at about 1.14 s from the accepted start, compared with 2.06 s in the preceding run. [Layout and launch timing](current-field-results.md#clockwise-obstacle-repeats)
+
+In both repeats of the parking revision, the detector reported the west-side sign as green and 50 mm tall. Its height reverses the passing rule, so the planner locked the inner lane for a right-side pass. The car completed three laps on each run. After braking in the lane, it made a single reverse staging move and then the final reverse turn. From the physical input to confirmed parking, the two runs took **28.24 s and 28.29 s**. The parking sequence saved 0.7–1.0 s from the onset of the lane slowdown compared with the preceding revision on the same layout. [Short-sign decision and parking timings](current-field-results.md#clockwise-obstacle-repeats)
+
+## Surprise Rule field qualification
+
+The 105-run campaign established the car's ability to find physical signs and choose a route over repeated full drives. For the International Final, the Surprise Rule adds a decision: a sign can look red but still require a left-side pass because its height identifies it as originally green. We varied both sign heights and both visible colours, drove in both directions and placed the parking bay on two different sides of the mat. The campaign recorded **32 three-lap finishes with parking across 11 layouts**. [Field layouts and outcomes](b53/#full-obstacle-field-campaign)
+
+Within the eight-layout block on fixed software and calibration, all **15 checked decisions at modified signs** and all **74 at standard signs** matched the required side. On Layout 07, for example, the 50 mm red sign required a left-side pass in both directions. The car locked the lane 40 cm from the outer wall clockwise and 80 cm counterclockwise, so the two approaches passed opposite sides of the same field position. We checked physical passing sides trackside and on video. On a separate eight-sign course, Optical Motion Tracking confirmed all 24 crossings on the required side. Placing the body outline at the 224 recorded poses gave a minimum sampled sign gap of about **41 mm**. [Passing-side audit](b53/#modified-sign-decisions) · [Optical clearance check](field-evidence/#physical-passing-sides)
+
+![Eight Obstacle layouts with the sign positions, bay position, and Candidate 53 times by direction](../figures/b53-layout-campaign.png)
+
+*The cards show the physical arrangements we used for the same-build block. The highlighted signs are 50 or 150 mm tall. Each displayed time runs from the physical button to the onboard parked confirmation.*
+
+Four clockwise drives recovered from a LiDAR hard brake during the join out of the bay and finished. In the counterclockwise Layout 11 trial, the planner held at the gate when two observations placed the same short sign in different rows. We ended the drive during that hold. Candidate 55 resolved the same ambiguity on the repeat by checking where the green colour was centred and where depth returns passed through the competing position. It selected the 40 cm seat **1.68 s before the required lane lock** and confirmed parked at **38.67 s**, with the physical bay dividers in place. On Layout 03 clockwise it made the corresponding decision and confirmed parked at **34.99 s**. We checked the required passing sides in the footage. The field markers gave video-based estimates of **about 47 mm to the nearest sign and 86 mm to the nearest wall** at the closest observed points. [Paired short-sign field records](combined-field-release.md#resolving-one-short-sign-assigned-to-two-positions) · [Video review](field-evidence/#candidate-55-video-review)
+
+To check where the car drove after choosing a lane, we reconstructed its path from the logged rear-axle estimates. Both runs passed seven signs on each of three laps. In the reconstruction, **all 42 crossings** were on the required side. The modified sign appears green in both runs. Its reduced height identifies it as originally red, so the path passes it on the right in each direction of travel. [Pose samples, layout geometry and per-sign results](field-evidence/#candidate-55-video-review)
+
+![Logged rear-axle routes on the two seven-sign layouts, with the modified signs circled](../figures/candidate55-logged-routes.png)
+
+*The paths show the onboard rear-axle estimates from navigation handoff through the final lane stop. The squares show each sign's visible colour. The parking manoeuvre follows the part shown here.*
+
+### Time available for a passing decision
+
+The planner has to know which side to pass before it commits to the lane. In all 15 checked modified-sign cases, the observation with the matching height and visible colour arrived before the planner locked that gate. The shortest interval was **1.03 s** and the median was **1.94 s**. We use both timestamps because observation and commitment are different events in the route planner.
+
+We also checked the logs from the same qualification build at the motor controller. Across **67,108 sampled powered commands**, the control loop still had at least **34.28 ms** before the command's authority expired. Separately, **34,031 recorded nonzero-duty motor updates** took at most **33.1 ms** from local submission to software completion, with 95% within **2.86 ms**. Those timings show how much time is spent issuing motor updates while the rest of the Pi processes the field. [Timing definitions and verification](b53/#decision-and-motor-timing)
 
 ## From bay departure to parked
 
@@ -88,7 +136,7 @@ After the third lap, navigation brings the car to a stop alongside the bay. The 
 
 ## Physical signs and bay dividers
 
-We used the physical bay dividers to check the handoff from the third-lap stop to the reverse entry. On both drives, the car estimated its motion and controlled steering, braking and parking on board. The six-sign course includes the short red sign shown in the walkthrough, where the depth view explains how its height changes the required passing side. [Film and sensor evidence](../../video/#obstacle-film-and-sensor-evidence) · [Field layout and run records](field-recipes/)
+We used the physical bay dividers to check the handoff from the third-lap stop to the reverse entry. On both drives, the car estimated its motion and controlled steering, braking and parking on board. In the walkthrough, a recorded depth frame shows why the short red sign requires a left pass. The timing comparison below measures the parking handoff. The [live-sign campaign](german-final.md) records automatic startup and passing decisions. [Film and sensor evidence](../../video/#obstacle-film-and-sensor-evidence)
 
 | Selected clockwise runs with dividers | First drive command to confirmed park | Lane stop to parked | Final turn attempts |
 | --- | ---: | ---: | ---: |
@@ -96,6 +144,10 @@ We used the physical bay dividers to check the handoff from the third-lap stop t
 | `8eb24` | 40.09 s | 8.60 s | 1 |
 
 The car completed four observation holds and three laps in each run. In `8eb24` the first pull-forward command logged a pose 13.6 mm to the side of the staging target. The controller allows a short straight trim only within 12 mm of lateral error. A direct reverse connector reconstructed from that pose exceeds the controller's 3.0 m⁻¹ curvature limit. The car moved forward to create space, then reversed to a staging pose from which it could complete the final turn. The [parking trace](parallel-parking.md#parking-sequence-and-handoffs) shows where that extra time went. [Recorded pose, reconstruction and archive hashes](data/obstacle-physical-rehearsals-2026-11-24.json)
+
+## Live height and colour during driving
+
+We drove a separate fixed eight-sign course to check the joint detector. We started each trial with an empty sign map. The course included both colours at both 50 and 150 mm, so the car had to associate four modified signs with their slots and apply the reverse-colour rule. The planner selected the required side on **all 48 passes across two three-lap trials**. Optical Motion Tracking verified **24 of 24 correct-side crossings** in the second trial. Interpolating the measured rear-axle path at each sign line gave a smallest absolute lateral offset of 165 mm. That measures which side the axle took. [Optical samples, crossing brackets and checker](field-evidence/#physical-passing-sides)
 
 ## Three Open laps around the 1.4 m island
 
@@ -120,13 +172,13 @@ For the second question, we added a check on displacement under continuous braki
 
 ## Qualifying the pose at startup
 
-The first steering decision depends on knowing the challenge, the direction of travel and where the car has been placed. The startup classifier uses stationary LiDAR sweeps to fit the outer side and end walls. The walls fix the car's position and which way it faces, while the bay panels identify the Obstacle configuration. We generated scans for 32 Open placements across four straights and both directions, and for four Obstacle starts in or near the bay. The Open cases cover four combinations of lateral position and corridor width with an initial heading offset of about 4.6°. Each test supplies three copies of one scan and requires the expected direction and both coordinates within 35 mm of the simulated pose. The test controls the geometry. The next comparison checks what happens when the bay panels are missing from a recorded start. [Packaged startup classifier](../../src/competition/src/prod/robot_core/international_start.py#L78)
+The first steering decision depends on knowing the challenge, the direction of travel and where the car has been placed. The startup classifier uses stationary LiDAR sweeps to fit the outer side and end walls. The walls fix the car's position and which way it faces, while the bay panels identify the Obstacle configuration. In the physical live-sign campaign the classifier selected Obstacle mode and the direction on all 105 starts. We also tested the current classifier with generated LiDAR sweeps. Across 32 Open placements, the classifier selected the expected direction and found both coordinates within 35 mm. The four Obstacle cases checked mode, bay presence and position, with tolerances of 50 mm across one axis and 45 mm across the other. [Physical startup results](data/physical-start-campaign.json) · [Packaged startup tests](../../src/competition/src/tests/competition_international_simulation.py)
 
 ### Isolating the bay geometry
 
-The west-bay drive `30061` used a preloaded start. We had removed the two physical bay-end panels to leave room for the rear Optical Motion Tracking marker. When we replayed the 75 stationary sweeps without that preload, neither expected panel position had a median return count above zero. The original sweeps classified the bay in **0 of 66** overlapping ten-sweep windows. We then cast rays against the two missing panels along the original beam directions, retaining the nearer of the measured and simulated return for each beam. That single change produced the counterclockwise Obstacle bay classification in **66 of 66** of the same windows. Each window uses most of the previous window's sweeps, so the result isolates the missing geometry in one recorded start. [Window data and reproduction](REPRODUCING.md#checking-the-late-sign-and-bay-start-comparisons)
+To isolate the effect of the bay-end panels on startup classification, we replayed 75 stationary LiDAR sweeps from a west-bay trial. The two panels were removed to leave room for the rear Optical Motion Tracking marker. Neither expected panel position had a median return count above zero. The original sweeps classified the bay in **0 of 66** overlapping ten-sweep windows. We then cast rays against the two missing panels along the original beam directions, retaining the nearer of the measured and simulated return for each beam. That single change produced the counterclockwise Obstacle bay classification in **66 of 66** of the same windows. Each window uses most of the previous window's sweeps, so the result isolates the missing geometry in one recorded start. [Window data and reproduction](REPRODUCING.md#checking-the-late-sign-and-bay-start-comparisons)
 
-We replayed the same recording with the automatic start classifier enabled and the preset layout removed. The earlier candidate kept counting scans after the recorded car began to move. It selected Open 2.33 s into that motion, when the displayed speed was 0.106 m/s. These were offline replays with propulsion disabled. The revised classifier saves the pose where the car is waiting to start. It compares both the pose when a scan was measured and the newest floor-odometry pose with that saved start. Movement beyond 3 mm or 1°, stale odometry, or a tracking fault discards the accumulated evidence. On the original tape it kept waiting. In the panel intervention it locked the bay after 0.60 s of usable scans. [Stationary qualification and reset](../../models/simulink/full-mission/runtime/src/prod/robot_core/perception.py#L7481-L7506) · [Recorded startup results](data/route-and-startup-checks.json)
+We also used the recording to check that the automatic start classifier waits for stationary evidence. The earlier candidate kept counting scans after the recorded car began to move. It selected Open 2.33 s into that motion, when the displayed speed was 0.106 m/s. These were offline replays with propulsion disabled. The revised classifier saves the pose where the car is waiting to start. It compares both the pose when a scan was measured and the newest floor-odometry pose with that saved start. Movement beyond 3 mm or 1°, stale odometry, or a tracking fault discards the accumulated evidence. On the original tape it kept waiting. In the panel intervention it locked the bay after 0.60 s of usable scans. [Stationary qualification and reset](../../models/simulink/full-mission/runtime/src/prod/robot_core/perception.py#L7481-L7506) · [Recorded startup results](data/route-and-startup-checks.json)
 
 ### Recovering a qualified pose
 

@@ -10,7 +10,7 @@ Start with the [vehicle bill of materials](components.md) and the [assembly guid
 
 | If you want to reproduce | Start here | Configuration that matters |
 | --- | --- | --- |
-| The west-bay timing drives | [Competition source, manifest and field results](../src/competition/) | The launcher used the current motor's Drive/Brake model, a 0.90 m/s maximum request and a 40% forward duty ceiling. Encoder acquisition was off and the sign layout was preloaded. |
+| The west-bay timing drives | [Competition source, manifest and field results](../src/competition/) | The launcher used the current motor's Drive/Brake model, a 0.90 m/s maximum request and a 40% forward duty ceiling. Encoder acquisition was off. The fixed-course trials measure drivetrain and controller timing. |
 | The parked-clearance calculation from run 2225a | [Recorded controller and optical measurements](testing/field-2225a/) | The calculation places the body outline at each camera's estimate of the stopped rear-axle position. |
 | The 105-drive live-sign campaign | [Original-motor source](../src/previous-version/) and [recorded launch arguments](testing/REPRODUCING.md#matching-the-validation-settings) | The car detected live signs and parked perpendicular to the wall. The saved launch arguments identify each run's controller settings. |
 
@@ -131,6 +131,8 @@ The [systemd examples](../config/pi5/#optional-systemd-setup-on-a-separate-pi) g
 
 ## Competition configuration
 
+The [combined application](../src/competition/current/) uses one launcher for Open and Obstacle and can be supervised by the dedicated systemd unit. The live-field procedure below exercises the earlier commissioning adapter. Its saved launch settings remain useful for reproducing the associated experiments.
+
 ### Commissioning on a live field
 
 The [live-field launcher](../src/competition/commission.py) uses the current-motor profile and a 0.90 m/s command ceiling. It keeps the physical start input, automatic mode and direction detection, onboard sign observations and the 60 ms command watchdog. Run `python3 src/competition/commission.py check` with the calibration arguments you intend to use. It needs NumPy and prints the resolved settings without opening devices. Check that preview reports `drive_enabled: false` and field reports `start_source: physical`, `start_gate: true`, automatic mode and direction, and `virtual_signs: false`. Pass the same calibration arguments to `preview` and `field`.
@@ -138,6 +140,8 @@ The [live-field launcher](../src/competition/commission.py) uses the current-mot
 After the raised-wheel checks in [assembly](operations/chassis-assembly.md#first-powered-checks), use a local Pi terminal and [check that Wi-Fi and Bluetooth are blocked](operations/runbook.md#competition-and-development-radio-modes). The official-run profile checks this at startup. Start `python3 src/competition/commission.py field` in that foreground terminal for a supervised field check. Keep the main power switch accessible. In an empty Open layout, confirm that the car detects the direction, completes three laps and stops in the finish section. In an Obstacle layout, start in the bay with physical red and green traffic signs. Check the passing side at every sign, the three lap crossings and the parked footprint inside the bay.
 
 Keep the timestamped `logs/<run-id>/run_manifest.json` from the repository root with the field layout. It records the launch arguments, the active camera offset, the effective floor-sensor settings and the SHA-256 of a supplied primary profile. Record the observed start, passing sides and finish alongside the layout in the [FE Test Suite](https://carltron-aero.github.io/fe-test-suite/).
+
+The [Surprise Rule procedure](../src/competition/sign-detector/#prepare-the-pi-and-check-the-profile) adds the two calibrated depth feeds to this same launch sequence. Its local sign profile record identifies the detector binary and calibration used for the run.
 
 The packaged field profile uses the conservative Open line. The adaptive option chooses between the inside and outside lines using the corridor measurements. [Open route logic](driving-strategy.md#open-challenge-corridor) · [Open profile settings](operations/main-script-flags.md#open-challenge)
 

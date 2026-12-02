@@ -1,0 +1,17 @@
+{
+  "path": "docs/testing/Carltron-Pi-combined-profile.zip",
+  "sha256": "5fb5edde3b91b4ffc461007ec10104aaddb8c3809ebbf96bf296c9fd6ee3c14a",
+  "files": 171,
+  "configuration": [
+    "start.sh",
+    "robot.env.example",
+    "rplidar-s3-uart.yaml",
+    "setup-pwm.sh",
+    "requirements-cp312-arm64.txt",
+    "pwm-pi5-overlay.dts",
+    "pwm-pi5.dtbo",
+    "systemd/carltron-competition@.service",
+    "systemd/carltron-lidar@.service",
+    "systemd/carltron-pwm.service"
+  ]
+}

@@ -1,0 +1,18 @@
+[Unit]
+Description=Carltron combined competition controller
+Requires=carltron-pwm.service carltron-lidar@%i.service
+After=carltron-pwm.service carltron-lidar@%i.service
+Conflicts=carltron-robot@%i.service
+
+[Service]
+Type=simple
+User=%i
+EnvironmentFile=/etc/carltron/robot.env
+ExecStartPre=/usr/local/libexec/carltron-start combined --check
+ExecStart=/usr/local/libexec/carltron-start combined
+Restart=no
+KillSignal=SIGINT
+KillMode=mixed
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,13 @@
+{
+  "source": "Physical live-sign campaign reported in june-obstacle-runs.csv",
+  "counting_method": "The initial drive trace records the physical GPIO start input. The trace moves through start delay and initialization before entering active navigation. Count the locked startup mode and the selected navigation direction, then use the outcome record for completion.",
+  "finish_definition": "Three laps followed by confirmed perpendicular parking",
+  "attempts": 105,
+  "physical_start_input": 105,
+  "onboard_obstacle_mode_selected": 105,
+  "onboard_direction_selected": 105,
+  "directions": {
+    "clockwise": {"attempts": 61, "finished": 60},
+    "counterclockwise": {"attempts": 44, "finished": 43}
+  }
+}

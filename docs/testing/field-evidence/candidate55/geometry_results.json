@@ -1,0 +1,2196 @@
+{
+  "model": "Onboard rear-axle estimates and nominal planar geometry",
+  "course_window": "Navigation handoff through the lane stop before reverse parking",
+  "crossing_method": "Directional sign centre plane, interpolated from adjacent qualified raw pose epochs",
+  "bracket_limits": {
+    "duration_s": 0.05,
+    "displacement_m": 0.1,
+    "yaw_change_rad": 0.3
+  },
+  "runs": [
+    {
+      "run": "obstacle-validation-20261202T105025Z-03-CW.Y6OUan",
+      "layout": "03",
+      "direction": "CLOCK",
+      "trigger_pi_s": 1776.659303904,
+      "parked_pi_s": 1811.646552425,
+      "course_window": {
+        "bounds_pi_s": [
+          1778.721573841,
+          1806.903303708
+        ],
+        "distinct_pose_count": 2321,
+        "equal_pose_repeats": 22,
+        "first_pose_s": 1778.726977697,
+        "last_pose_s": 1806.895520718,
+        "uncovered_at_start_s": 0.005403855999929874,
+        "uncovered_at_end_s": 0.007782990000123391,
+        "unqualified_polls_by_reason": {},
+        "median_sample_gap_s": 0.01306316049999623,
+        "max_sample_gap_s": 0.03545581999992464,
+        "discontinuities": []
+      },
+      "geometry_crossings": {
+        "directional_plane_crossings": 21,
+        "laps_counted_from_sign_sequence": 3,
+        "matching_sides": 21,
+        "shortest_absolute_axle_offset_mm": 153.929,
+        "largest_crossing_bracket_s": 0.02060044800009564,
+        "crossings": [
+          {
+            "sign": "bottom-1-60",
+            "section": "bottom",
+            "plane_m": 1.0,
+            "field_axis": "x",
+            "direction_along": -1,
+            "bracket_pose_s": [
+              1780.026832309,
+              1780.047432757
+            ],
+            "bracket_lines": [
+              903,
+              904
+            ],
+            "bracket_duration_s": 0.02060044800009564,
+            "bracket_xy_sigma_m": [
+              0.04658656875391702,
+              0.029442479313627958
+            ],
+            "plane_crossing_pi_s": 1780.028208904045,
+            "elapsed_s": 3.368905,
+            "outward_signed_axle_offset_mm": 196.211,
+            "expected_side": "outer",
+            "estimated_side": "outer",
+            "side_matches": true,
+            "lap": 1
+          },
+          {
+            "sign": "left-3-40",
+            "section": "left",
+            "plane_m": 1.0,
+            "field_axis": "y",
+            "direction_along": 1,
+            "bracket_pose_s": [
+              1781.013673673,
+              1781.021429107
+            ],
+            "bracket_lines": [
+              984,
+              985
+            ],
+            "bracket_duration_s": 0.007755433999818706,
+            "bracket_xy_sigma_m": [
+              0.04738255818727707,
+              0.05298250586485735
+            ],
+            "plane_crossing_pi_s": 1781.0151494957656,
+            "elapsed_s": 4.355846,
+            "outward_signed_axle_offset_mm": -180.922,
+            "expected_side": "inner",
+            "estimated_side": "inner",
+            "side_matches": true,
+            "lap": 1
+          },
+          {
+            "sign": "left-1-60",
+            "section": "left",
+            "plane_m": 2.0,
+            "field_axis": "y",
+            "direction_along": 1,
+            "bracket_pose_s": [
+              1783.453524532,
+              1783.466998153
+            ],
+            "bracket_lines": [
+              1187,
+              1188
+            ],
+            "bracket_duration_s": 0.013473621000002822,
+            "bracket_xy_sigma_m": [
+              0.027885416658055977,
+              0.03547419012030375
+            ],
+            "plane_crossing_pi_s": 1783.466467665996,
+            "elapsed_s": 6.807164,
+            "outward_signed_axle_offset_mm": 192.547,
+            "expected_side": "outer",
+            "estimated_side": "outer",
+            "side_matches": true,
+            "lap": 1
+          },
+          {
+            "sign": "top-2-60",
+            "section": "top",
+            "plane_m": 1.5,
+            "field_axis": "x",
+            "direction_along": 1,
+            "bracket_pose_s": [
+              1789.058247153,
+              1789.071573608
+            ],
+            "bracket_lines": [
+              1649,
+              1650
+            ],
+            "bracket_duration_s": 0.013326455000196802,
+            "bracket_xy_sigma_m": [
+              0.036532197505866226,
+              0.04480832724613637
+            ],
+            "plane_crossing_pi_s": 1789.0625444285072,
+            "elapsed_s": 12.403241,
+            "outward_signed_axle_offset_mm": -193.51,
+            "expected_side": "inner",
+            "estimated_side": "inner",
+            "side_matches": true,
+            "lap": 1
+          },
+          {
+            "sign": "right-3-40",
+            "section": "right",
+            "plane_m": 2.0,
+            "field_axis": "y",
+            "direction_along": -1,
+            "bracket_pose_s": [
+              1790.764768424,
+              1790.775305193
+            ],
+            "bracket_lines": [
+              1786,
+              1787
+            ],
+            "bracket_duration_s": 0.010536768999827473,
+            "bracket_xy_sigma_m": [
+              0.051175137491491045,
+              0.029300008871961738
+            ],
+            "plane_crossing_pi_s": 1790.7711656053968,
+            "elapsed_s": 14.111862,
+            "outward_signed_axle_offset_mm": -227.852,
+            "expected_side": "inner",
+            "estimated_side": "inner",
+            "side_matches": true,
+            "lap": 1
+          },
+          {
+            "sign": "right-1-40",
+            "section": "right",
+            "plane_m": 1.0,
+            "field_axis": "y",
+            "direction_along": -1,
+            "bracket_pose_s": [
+              1792.037958384,
+              1792.05338479
+            ],
+            "bracket_lines": [
+              1890,
+              1891
+            ],
+            "bracket_duration_s": 0.015426406000187853,
+            "bracket_xy_sigma_m": [
+              0.028974678649464604,
+              0.030095248691064242
+            ],
+            "plane_crossing_pi_s": 1792.0423704383732,
+            "elapsed_s": 15.383067,
+            "outward_signed_axle_offset_mm": -204.251,
+            "expected_side": "inner",
+            "estimated_side": "inner",
+            "side_matches": true,
+            "lap": 1
+          },
+          {
+            "sign": "bottom-3-60",
+            "section": "bottom",
+            "plane_m": 2.0,
+            "field_axis": "x",
+            "direction_along": -1,
+            "bracket_pose_s": [
+              1792.80530351,
+              1792.818828298
+            ],
+            "bracket_lines": [
+              1949,
+              1950
+            ],
+            "bracket_duration_s": 0.013524788000040644,
+            "bracket_xy_sigma_m": [
+              0.05234039879487435,
+              0.06139385049255862
+            ],
+            "plane_crossing_pi_s": 1792.8059263535924,
+            "elapsed_s": 16.146622,
+            "outward_signed_axle_offset_mm": 208.86,
+            "expected_side": "outer",
+            "estimated_side": "outer",
+            "side_matches": true,
+            "lap": 1
+          },
+          {
+            "sign": "bottom-1-60",
+            "section": "bottom",
+            "plane_m": 1.0,
+            "field_axis": "x",
+            "direction_along": -1,
+            "bracket_pose_s": [
+              1793.694234283,
+              1793.71231321
+            ],
+            "bracket_lines": [
+              2024,
+              2025
+            ],
+            "bracket_duration_s": 0.018078927000033218,
+            "bracket_xy_sigma_m": [
+              0.02570518202299846,
+              0.03410593528791468
+            ],
+            "plane_crossing_pi_s": 1793.7117077495016,
+            "elapsed_s": 17.052404,
+            "outward_signed_axle_offset_mm": 197.663,
+            "expected_side": "outer",
+            "estimated_side": "outer",
+            "side_matches": true,
+            "lap": 2
+          },
+          {
+            "sign": "left-3-40",
+            "section": "left",
+            "plane_m": 1.0,
+            "field_axis": "y",
+            "direction_along": 1,
+            "bracket_pose_s": [
+              1794.558077562,
+              1794.571508017
+            ],
+            "bracket_lines": [
+              2097,
+              2098
+            ],
+            "bracket_duration_s": 0.013430454999934227,
+            "bracket_xy_sigma_m": [
+              0.02479301740799028,
+              0.030987465508323698
+            ],
+            "plane_crossing_pi_s": 1794.5652156344709,
+            "elapsed_s": 17.905912,
+            "outward_signed_axle_offset_mm": -153.929,
+            "expected_side": "inner",
+            "estimated_side": "inner",
+            "side_matches": true,
+            "lap": 2
+          },
+          {
+            "sign": "left-1-60",
+            "section": "left",
+            "plane_m": 2.0,
+            "field_axis": "y",
+            "direction_along": 1,
+            "bracket_pose_s": [
+              1795.418300735,
+              1795.431797022
+            ],
+            "bracket_lines": [
+              2171,
+              2172
+            ],
+            "bracket_duration_s": 0.013496286999952645,
+            "bracket_xy_sigma_m": [
+              0.05090987047842125,
+              0.060932518014686125
+            ],
+            "plane_crossing_pi_s": 1795.4252687083908,
+            "elapsed_s": 18.765965,
+            "outward_signed_axle_offset_mm": 184.415,
+            "expected_side": "outer",
+            "estimated_side": "outer",
+            "side_matches": true,
+            "lap": 2
+          },
+          {
+            "sign": "top-2-60",
+            "section": "top",
+            "plane_m": 1.5,
+            "field_axis": "x",
+            "direction_along": 1,
+            "bracket_pose_s": [
+              1796.618022094,
+              1796.6249747
+            ],
+            "bracket_lines": [
+              2271,
+              2272
+            ],
+            "bracket_duration_s": 0.00695260599991343,
+            "bracket_xy_sigma_m": [
+              0.05269009655104197,
+              0.029601759104587295
+            ],
+            "plane_crossing_pi_s": 1796.6220833998439,
+            "elapsed_s": 19.962779,
+            "outward_signed_axle_offset_mm": -186.149,
+            "expected_side": "inner",
+            "estimated_side": "inner",
+            "side_matches": true,
+            "lap": 2
+          },
+          {
+            "sign": "right-3-40",
+            "section": "right",
+            "plane_m": 2.0,
+            "field_axis": "y",
+            "direction_along": -1,
+            "bracket_pose_s": [
+              1797.551698061,
+              1797.564837443
+            ],
+            "bracket_lines": [
+              2352,
+              2353
+            ],
+            "bracket_duration_s": 0.013139381999963007,
+            "bracket_xy_sigma_m": [
+              0.05462906041449607,
+              0.029711333573173022
+            ],
+            "plane_crossing_pi_s": 1797.5624143536468,
+            "elapsed_s": 20.90311,
+            "outward_signed_axle_offset_mm": -193.172,
+            "expected_side": "inner",
+            "estimated_side": "inner",
+            "side_matches": true,
+            "lap": 2
+          },
+          {
+            "sign": "right-1-40",
+            "section": "right",
+            "plane_m": 1.0,
+            "field_axis": "y",
+            "direction_along": -1,
+            "bracket_pose_s": [
+              1798.431616671,
+              1798.44476472
+            ],
+            "bracket_lines": [
+              2428,
+              2429
+            ],
+            "bracket_duration_s": 0.0131480489999376,
+            "bracket_xy_sigma_m": [
+              0.03044105210194775,
+              0.030311388009034563
+            ],
+            "plane_crossing_pi_s": 1798.433875499537,
+            "elapsed_s": 21.774572,
+            "outward_signed_axle_offset_mm": -208.652,
+            "expected_side": "inner",
+            "estimated_side": "inner",
+            "side_matches": true,
+            "lap": 2
+          },
+          {
+            "sign": "bottom-3-60",
+            "section": "bottom",
+            "plane_m": 2.0,
+            "field_axis": "x",
+            "direction_along": -1,
+            "bracket_pose_s": [
+              1799.17882187,
+              1799.191291664
+            ],
+            "bracket_lines": [
+              2493,
+              2494
+            ],
+            "bracket_duration_s": 0.01246979399979864,
+            "bracket_xy_sigma_m": [
+              0.04299204458361078,
+              0.04086744712989894
+            ],
+            "plane_crossing_pi_s": 1799.1832799307301,
+            "elapsed_s": 22.523976,
+            "outward_signed_axle_offset_mm": 198.671,
+            "expected_side": "outer",
+            "estimated_side": "outer",
+            "side_matches": true,
+            "lap": 2
+          },
+          {
+            "sign": "bottom-1-60",
+            "section": "bottom",
+            "plane_m": 1.0,
+            "field_axis": "x",
+            "direction_along": -1,
+            "bracket_pose_s": [
+              1800.0461063,
+              1800.051377194
+            ],
+            "bracket_lines": [
+              2567,
+              2568
+            ],
+            "bracket_duration_s": 0.005270893999977488,
+            "bracket_xy_sigma_m": [
+              0.03140980436117195,
+              0.03448820528708936
+            ],
+            "plane_crossing_pi_s": 1800.0477841137752,
+            "elapsed_s": 23.38848,
+            "outward_signed_axle_offset_mm": 188.132,
+            "expected_side": "outer",
+            "estimated_side": "outer",
+            "side_matches": true,
+            "lap": 3
+          },
+          {
+            "sign": "left-3-40",
+            "section": "left",
+            "plane_m": 1.0,
+            "field_axis": "y",
+            "direction_along": 1,
+            "bracket_pose_s": [
+              1800.885468808,
+              1800.89136118
+            ],
+            "bracket_lines": [
+              2636,
+              2637
+            ],
+            "bracket_duration_s": 0.005892372000062096,
+            "bracket_xy_sigma_m": [
+              0.02705141015184566,
+              0.029512304648031305
+            ],
+            "plane_crossing_pi_s": 1800.8881507449366,
+            "elapsed_s": 24.228847,
+            "outward_signed_axle_offset_mm": -163.865,
+            "expected_side": "inner",
+            "estimated_side": "inner",
+            "side_matches": true,
+            "lap": 3
+          },
+          {
+            "sign": "left-1-60",
+            "section": "left",
+            "plane_m": 2.0,
+            "field_axis": "y",
+            "direction_along": 1,
+            "bracket_pose_s": [
+              1801.744686178,
+              1801.758434687
+            ],
+            "bracket_lines": [
+              2711,
+              2712
+            ],
+            "bracket_duration_s": 0.013748509000151898,
+            "bracket_xy_sigma_m": [
+              0.044311101136498665,
+              0.026829862597623922
+            ],
+            "plane_crossing_pi_s": 1801.7501161252956,
+            "elapsed_s": 25.090812,
+            "outward_signed_axle_offset_mm": 183.494,
+            "expected_side": "outer",
+            "estimated_side": "outer",
+            "side_matches": true,
+            "lap": 3
+          },
+          {
+            "sign": "top-2-60",
+            "section": "top",
+            "plane_m": 1.5,
+            "field_axis": "x",
+            "direction_along": 1,
+            "bracket_pose_s": [
+              1803.165308199,
+              1803.185444965
+            ],
+            "bracket_lines": [
+              2828,
+              2829
+            ],
+            "bracket_duration_s": 0.020136765999950512,
+            "bracket_xy_sigma_m": [
+              0.06713500743357612,
+              0.041848090815066394
+            ],
+            "plane_crossing_pi_s": 1803.1758515452887,
+            "elapsed_s": 26.516548,
+            "outward_signed_axle_offset_mm": -188.264,
+            "expected_side": "inner",
+            "estimated_side": "inner",
+            "side_matches": true,
+            "lap": 3
+          },
+          {
+            "sign": "right-3-40",
+            "section": "right",
+            "plane_m": 2.0,
+            "field_axis": "y",
+            "direction_along": -1,
+            "bracket_pose_s": [
+              1804.135481709,
+              1804.150904226
+            ],
+            "bracket_lines": [
+              2908,
+              2909
+            ],
+            "bracket_duration_s": 0.015422516999933578,
+            "bracket_xy_sigma_m": [
+              0.04252128090220412,
+              0.05293695295269245
+            ],
+            "plane_crossing_pi_s": 1804.1450884859146,
+            "elapsed_s": 27.485785,
+            "outward_signed_axle_offset_mm": -168.409,
+            "expected_side": "inner",
+            "estimated_side": "inner",
+            "side_matches": true,
+            "lap": 3
+          },
+          {
+            "sign": "right-1-40",
+            "section": "right",
+            "plane_m": 1.0,
+            "field_axis": "y",
+            "direction_along": -1,
+            "bracket_pose_s": [
+              1805.010552281,
+              1805.022432153
+            ],
+            "bracket_lines": [
+              2980,
+              2981
+            ],
+            "bracket_duration_s": 0.011879872000008618,
+            "bracket_xy_sigma_m": [
+              0.0547665823459866,
+              0.024761852521064248
+            ],
+            "plane_crossing_pi_s": 1805.0170534377314,
+            "elapsed_s": 28.35775,
+            "outward_signed_axle_offset_mm": -200.709,
+            "expected_side": "inner",
+            "estimated_side": "inner",
+            "side_matches": true,
+            "lap": 3
+          },
+          {
+            "sign": "bottom-3-60",
+            "section": "bottom",
+            "plane_m": 2.0,
+            "field_axis": "x",
+            "direction_along": -1,
+            "bracket_pose_s": [
+              1805.868813531,
+              1805.885241968
+            ],
+            "bracket_lines": [
+              3052,
+              3053
+            ],
+            "bracket_duration_s": 0.016428437000058693,
+            "bracket_xy_sigma_m": [
+              0.046835097571159334,
+              0.027189650215284855
+            ],
+            "plane_crossing_pi_s": 1805.880837008141,
+            "elapsed_s": 29.221533,
+            "outward_signed_axle_offset_mm": 215.877,
+            "expected_side": "outer",
+            "estimated_side": "outer",
+            "side_matches": true,
+            "lap": 3
+          }
+        ],
+        "rejected_brackets": []
+      },
+      "course_gaps": {
+        "outer": {
+          "minimum_mm": 150.297,
+          "wall": "south",
+          "sample": {
+            "pose_s": 1778.726977697,
+            "trigger_relative_s": 2.067674,
+            "source_line": 795,
+            "normalized_pose_m_m_rad": [
+              1.841366199050184,
+              0.20535005516128294,
+              2.061730530781345
+            ],
+            "available_s": 1778.7308331,
+            "source_s": 1778.726785884,
+            "published_s": 1778.728173394,
+            "map_age_s": 0.07420780539632688,
+            "xy_sigma_m": 0.03799536180091868,
+            "parking_state": null,
+            "parking_leg": null
+          }
+        },
+        "inner_island": {
+          "minimum_mm": 134.13,
+          "sampled_model_contact_or_overlap_count": 0,
+          "sample": {
+            "pose_s": 1803.625812317,
+            "trigger_relative_s": 26.966508,
+            "source_line": 2864,
+            "normalized_pose_m_m_rad": [
+              1.9711355410423006,
+              2.2015769803770393,
+              -0.0907781676719952
+            ],
+            "available_s": 1803.630857193,
+            "source_s": 1803.622069191,
+            "published_s": 1803.62721653,
+            "map_age_s": 0.05149127447475621,
+            "xy_sigma_m": 0.024935280751335356,
+            "parking_state": null,
+            "parking_leg": null
+          }
+        },
+        "minimum_sign": "right-3-40",
+        "signs": {
+          "bottom-1-60": {
+            "minimum_mm": 96.17,
+            "sampled_model_contact_or_overlap_count": 0,
+            "sample": {
+              "pose_s": 1799.952240447,
+              "trigger_relative_s": 23.292937,
+              "source_line": 2559,
+              "normalized_pose_m_m_rad": [
+                1.1045685921218102,
+                0.40670493264628665,
+                3.07722588753448
+              ],
+              "available_s": 1799.95708988,
+              "source_s": 1799.952096818,
+              "published_s": 1799.953793974,
+              "map_age_s": 0.11643343270202422,
+              "xy_sigma_m": 0.048062768960114285,
+              "parking_state": null,
+              "parking_leg": null
+            }
+          },
+          "bottom-3-60": {
+            "minimum_mm": 98.281,
+            "sampled_model_contact_or_overlap_count": 0,
+            "sample": {
+              "pose_s": 1799.113014586,
+              "trigger_relative_s": 22.453711,
+              "source_line": 2487,
+              "normalized_pose_m_m_rad": [
+                2.0713293242192186,
+                0.4193883560494168,
+                -2.8205887384661423
+              ],
+              "available_s": 1799.117917723,
+              "source_s": 1799.112908106,
+              "published_s": 1799.114380245,
+              "map_age_s": 0.0703951213495202,
+              "xy_sigma_m": 0.03347951806020607,
+              "parking_state": null,
+              "parking_leg": null
+            }
+          },
+          "right-1-40": {
+            "minimum_mm": 106.311,
+            "sampled_model_contact_or_overlap_count": 0,
+            "sample": {
+              "pose_s": 1791.892235386,
+              "trigger_relative_s": 15.232931,
+              "source_line": 1878,
+              "normalized_pose_m_m_rad": [
+                2.407177757931517,
+                1.1507145370792158,
+                -1.5908655340940239
+              ],
+              "available_s": 1791.895899937,
+              "source_s": 1791.892094868,
+              "published_s": 1791.893559804,
+              "map_age_s": 0.11401056392674036,
+              "xy_sigma_m": 0.06252697460326292,
+              "parking_state": null,
+              "parking_leg": null
+            }
+          },
+          "right-3-40": {
+            "minimum_mm": 42.941,
+            "sampled_model_contact_or_overlap_count": 0,
+            "sample": {
+              "pose_s": 1804.089238824,
+              "trigger_relative_s": 27.429935,
+              "source_line": 2904,
+              "normalized_pose_m_m_rad": [
+                2.4018133464340052,
+                2.0443467401896034,
+                -0.953771300583282
+              ],
+              "available_s": 1804.094028073,
+              "source_s": 1804.089159417,
+              "published_s": 1804.091158516,
+              "map_age_s": 0.11706378837811826,
+              "xy_sigma_m": 0.046821001400432743,
+              "parking_state": null,
+              "parking_leg": null
+            }
+          },
+          "top-2-60": {
+            "minimum_mm": 92.895,
+            "sampled_model_contact_or_overlap_count": 0,
+            "sample": {
+              "pose_s": 1796.55801546,
+              "trigger_relative_s": 19.898712,
+              "source_line": 2266,
+              "normalized_pose_m_m_rad": [
+                1.4076642949534597,
+                2.222423321804678,
+                -0.06967878799605387
+              ],
+              "available_s": 1796.562887653,
+              "source_s": 1796.557887128,
+              "published_s": 1796.559052991,
+              "map_age_s": 0.056172856863895504,
+              "xy_sigma_m": 0.03026171162981075,
+              "parking_state": null,
+              "parking_leg": null
+            }
+          },
+          "left-1-60": {
+            "minimum_mm": 89.503,
+            "sampled_model_contact_or_overlap_count": 0,
+            "sample": {
+              "pose_s": 1801.812332062,
+              "trigger_relative_s": 25.153028,
+              "source_line": 2717,
+              "normalized_pose_m_m_rad": [
+                0.426537704934134,
+                2.0664833400285367,
+                1.3898828692132632
+              ],
+              "available_s": 1801.823175088,
+              "source_s": 1801.812233581,
+              "published_s": 1801.813547277,
+              "map_age_s": 0.1095227778514527,
+              "xy_sigma_m": 0.04887363178917692,
+              "parking_state": null,
+              "parking_leg": null
+            }
+          },
+          "left-3-40": {
+            "minimum_mm": 62.065,
+            "sampled_model_contact_or_overlap_count": 0,
+            "sample": {
+              "pose_s": 1794.498550815,
+              "trigger_relative_s": 17.839247,
+              "source_line": 2092,
+              "normalized_pose_m_m_rad": [
+                0.5517984079896057,
+                0.930831877608479,
+                1.578543714810687
+              ],
+              "available_s": 1794.505374125,
+              "source_s": 1794.498456204,
+              "published_s": 1794.501057096,
+              "map_age_s": 0.06167918515166093,
+              "xy_sigma_m": 0.03239275271917649,
+              "parking_state": null,
+              "parking_leg": null
+            }
+          }
+        }
+      },
+      "bay_gaps": {
+        "parking_owner_poses": {
+          "first_pose_s": 1806.895408533,
+          "last_pose_s": 1811.662329403,
+          "sample_count": 466,
+          "rows_without_pose": 11,
+          "parked_sample_count": 3,
+          "outer_wall_normalized": {
+            "minimum_mm": 49.519,
+            "wall": "south",
+            "sample": {
+              "pose_s": 1811.102177277,
+              "trigger_relative_s": 34.442873,
+              "source_line": 3743,
+              "normalized_pose_m_m_rad": [
+                1.9288489804897944,
+                0.1170471414774803,
+                2.9339531196150292
+              ],
+              "available_s": 1811.109704027,
+              "source_s": null,
+              "published_s": null,
+              "map_age_s": null,
+              "xy_sigma_m": null,
+              "parking_state": "parking_final",
+              "parking_leg": "final"
+            }
+          },
+          "dividers": {
+            "bottom-left": {
+              "minimum_mm": 64.556,
+              "sampled_model_contact_or_overlap_count": 0,
+              "sample": {
+                "pose_s": 1810.628841067,
+                "trigger_relative_s": 33.969537,
+                "source_line": 3696,
+                "normalized_pose_m_m_rad": [
+                  1.8731085177022553,
+                  0.13926186366107784,
+                  2.4258219836279107
+                ],
+                "available_s": 1810.639307855,
+                "source_s": null,
+                "published_s": null,
+                "map_age_s": null,
+                "xy_sigma_m": null,
+                "parking_state": "parking_final",
+                "parking_leg": "final"
+              }
+            },
+            "bottom-right": {
+              "minimum_mm": 25.685,
+              "sampled_model_contact_or_overlap_count": 0,
+              "sample": {
+                "pose_s": 1811.149197194,
+                "trigger_relative_s": 34.489893,
+                "source_line": 3748,
+                "normalized_pose_m_m_rad": [
+                  1.9334963199981599,
+                  0.11695269982848089,
+                  2.9756582222856705
+                ],
+                "available_s": 1811.159295984,
+                "source_s": null,
+                "published_s": null,
+                "map_age_s": null,
+                "xy_sigma_m": null,
+                "parking_state": "parking_final",
+                "parking_leg": "final"
+              }
+            }
+          },
+          "park_confirmation_dividers": {
+            "bottom-left": {
+              "minimum_mm": 86.966,
+              "sampled_model_contact_or_overlap_count": 0,
+              "sample": {
+                "pose_s": 1811.642111452,
+                "trigger_relative_s": 34.982808,
+                "source_line": 3797,
+                "normalized_pose_m_m_rad": [
+                  1.938765629877149,
+                  0.11747749316401768,
+                  -3.140323179014381
+                ],
+                "available_s": 1811.649594314,
+                "source_s": null,
+                "published_s": null,
+                "map_age_s": null,
+                "xy_sigma_m": null,
+                "parking_state": "parked",
+                "parking_leg": "final"
+              }
+            },
+            "bottom-right": {
+              "minimum_mm": 27.682,
+              "sampled_model_contact_or_overlap_count": 0,
+              "sample": {
+                "pose_s": 1811.642111452,
+                "trigger_relative_s": 34.982808,
+                "source_line": 3797,
+                "normalized_pose_m_m_rad": [
+                  1.938765629877149,
+                  0.11747749316401768,
+                  -3.140323179014381
+                ],
+                "available_s": 1811.649594314,
+                "source_s": null,
+                "published_s": null,
+                "map_age_s": null,
+                "xy_sigma_m": null,
+                "parking_state": "parked",
+                "parking_leg": "final"
+              }
+            }
+          }
+        },
+        "departure_fused_posterior": {
+          "sample_window": {
+            "bounds_pi_s": [
+              1776.659303904,
+              1778.721573841
+            ],
+            "distinct_pose_count": 53,
+            "equal_pose_repeats": 2,
+            "first_pose_s": 1778.097727219,
+            "last_pose_s": 1778.711105109,
+            "uncovered_at_start_s": 1.4384233150001364,
+            "uncovered_at_end_s": 0.010468731999935699,
+            "unqualified_polls_by_reason": {
+              "waiting for localization seed": 127,
+              "Fusion state stale": 6,
+              "Fusion map support stale": 3,
+              "Fusion covariance exceeds pilot bound": 1
+            },
+            "median_sample_gap_s": 0.012050583500126777,
+            "max_sample_gap_s": 0.025940081999806353,
+            "discontinuities": [
+              {
+                "before_pose_s": 1778.097727219,
+                "after_pose_s": 1778.117756726,
+                "before_line": 739,
+                "after_line": 741,
+                "unqualified_polls_between": 1
+              }
+            ]
+          },
+          "outer_wall_normalized": {
+            "minimum_mm": 69.856,
+            "wall": "south",
+            "sample": {
+              "pose_s": 1778.117756726,
+              "trigger_relative_s": 1.458453,
+              "source_line": 741,
+              "normalized_pose_m_m_rad": [
+                1.9047949751069668,
+                0.13834207822086994,
+                2.825077937398735
+              ],
+              "available_s": 1778.122503401,
+              "source_s": 1778.113584974,
+              "published_s": 1778.12210644,
+              "map_age_s": 0.06327552107472911,
+              "xy_sigma_m": 0.03274874523841315,
+              "parking_state": null,
+              "parking_leg": null
+            }
+          },
+          "dividers": {
+            "bottom-left": {
+              "minimum_mm": 60.073,
+              "sampled_model_contact_or_overlap_count": 0,
+              "sample": {
+                "pose_s": 1778.181848833,
+                "trigger_relative_s": 1.522545,
+                "source_line": 747,
+                "normalized_pose_m_m_rad": [
+                  1.8967900618568945,
+                  0.14100125311607223,
+                  2.7449697870810184
+                ],
+                "available_s": 1778.186299713,
+                "source_s": 1778.181747167,
+                "published_s": 1778.184757334,
+                "map_age_s": 0.05953684032238016,
+                "xy_sigma_m": 0.03152280896959616,
+                "parking_state": null,
+                "parking_leg": null
+              }
+            },
+            "bottom-right": {
+              "minimum_mm": 43.796,
+              "sampled_model_contact_or_overlap_count": 0,
+              "sample": {
+                "pose_s": 1778.097727219,
+                "trigger_relative_s": 1.438423,
+                "source_line": 739,
+                "normalized_pose_m_m_rad": [
+                  1.9090300158818314,
+                  0.13853242595509635,
+                  2.8386324637053857
+                ],
+                "available_s": 1778.100911255,
+                "source_s": 1778.093505893,
+                "published_s": 1778.098895842,
+                "map_age_s": 0.10936623637667253,
+                "xy_sigma_m": 0.07278337720967978,
+                "parking_state": null,
+                "parking_leg": null
+              }
+            }
+          }
+        },
+        "parking_fused_posterior": {
+          "sample_window": {
+            "bounds_pi_s": [
+              1806.903303708,
+              1811.646552425
+            ],
+            "distinct_pose_count": 375,
+            "equal_pose_repeats": 27,
+            "first_pose_s": 1806.915662484,
+            "last_pose_s": 1811.30893261,
+            "uncovered_at_start_s": 0.012358775999928184,
+            "uncovered_at_end_s": 0.33761981499992544,
+            "unqualified_polls_by_reason": {
+              "Fusion covariance exceeds pilot bound": 29
+            },
+            "median_sample_gap_s": 0.012886995500025478,
+            "max_sample_gap_s": 0.0334539999998924,
+            "discontinuities": []
+          },
+          "outer_wall_normalized": {
+            "minimum_mm": 47.617,
+            "wall": "south",
+            "sample": {
+              "pose_s": 1811.288856232,
+              "trigger_relative_s": 34.629552,
+              "source_line": 3537,
+              "normalized_pose_m_m_rad": [
+                1.9476736502351382,
+                0.1126248171384915,
+                3.0947918245112795
+              ],
+              "available_s": 1811.296426446,
+              "source_s": 1811.288745974,
+              "published_s": 1811.290435778,
+              "map_age_s": 0.1252326633705252,
+              "xy_sigma_m": 0.06854041794811586,
+              "parking_state": null,
+              "parking_leg": null
+            }
+          },
+          "dividers": {
+            "bottom-left": {
+              "minimum_mm": 55.204,
+              "sampled_model_contact_or_overlap_count": 0,
+              "sample": {
+                "pose_s": 1810.891329061,
+                "trigger_relative_s": 34.232025,
+                "source_line": 3501,
+                "normalized_pose_m_m_rad": [
+                  1.8916164127666792,
+                  0.11880512681163695,
+                  2.73298188097994
+                ],
+                "available_s": 1810.897039341,
+                "source_s": 1810.888982482,
+                "published_s": 1810.893688176,
+                "map_age_s": 0.05881059835951419,
+                "xy_sigma_m": 0.0339215246173452,
+                "parking_state": null,
+                "parking_leg": null
+              }
+            },
+            "bottom-right": {
+              "minimum_mm": 15.805,
+              "sampled_model_contact_or_overlap_count": 0,
+              "sample": {
+                "pose_s": 1811.30893261,
+                "trigger_relative_s": 34.649629,
+                "source_line": 3539,
+                "normalized_pose_m_m_rad": [
+                  1.9494629123718812,
+                  0.11282294035051123,
+                  3.1111428953503673
+                ],
+                "available_s": 1811.317378799,
+                "source_s": 1811.30877463,
+                "published_s": 1811.312231035,
+                "map_age_s": 0.1461850163705094,
+                "xy_sigma_m": 0.07166533580750561,
+                "parking_state": null,
+                "parking_leg": null
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "run": "obstacle-validation-20261202T114927Z-11-CCW.PbJYYm",
+      "layout": "11",
+      "direction": "COUNTER",
+      "trigger_pi_s": 5317.273174666,
+      "parked_pi_s": 5355.938688907,
+      "course_window": {
+        "bounds_pi_s": [
+          5319.913104876,
+          5350.377700222
+        ],
+        "distinct_pose_count": 2449,
+        "equal_pose_repeats": 26,
+        "first_pose_s": 5319.922015003,
+        "last_pose_s": 5350.368959648,
+        "uncovered_at_start_s": 0.008910126999580825,
+        "uncovered_at_end_s": 0.008740574000512424,
+        "unqualified_polls_by_reason": {},
+        "median_sample_gap_s": 0.012950260500019795,
+        "max_sample_gap_s": 0.04068824499972834,
+        "discontinuities": []
+      },
+      "geometry_crossings": {
+        "directional_plane_crossings": 21,
+        "laps_counted_from_sign_sequence": 3,
+        "matching_sides": 21,
+        "shortest_absolute_axle_offset_mm": 157.671,
+        "largest_crossing_bracket_s": 0.026063167000756948,
+        "crossings": [
+          {
+            "sign": "top-3-60",
+            "section": "top",
+            "plane_m": 1.0,
+            "field_axis": "x",
+            "direction_along": -1,
+            "bracket_pose_s": [
+              5322.10934026,
+              5322.122449055
+            ],
+            "bracket_lines": [
+              939,
+              940
+            ],
+            "bracket_duration_s": 0.013108795000334794,
+            "bracket_xy_sigma_m": [
+              0.028984879357299393,
+              0.03627819846657446
+            ],
+            "plane_crossing_pi_s": 5322.116657940176,
+            "elapsed_s": 4.843483,
+            "outward_signed_axle_offset_mm": 194.604,
+            "expected_side": "outer",
+            "estimated_side": "outer",
+            "side_matches": true,
+            "lap": 1
+          },
+          {
+            "sign": "left-2-60",
+            "section": "left",
+            "plane_m": 1.5,
+            "field_axis": "y",
+            "direction_along": -1,
+            "bracket_pose_s": [
+              5325.258897616,
+              5325.270697681
+            ],
+            "bracket_lines": [
+              1187,
+              1188
+            ],
+            "bracket_duration_s": 0.011800064999988535,
+            "bracket_xy_sigma_m": [
+              0.032829254425590294,
+              0.040233441422100155
+            ],
+            "plane_crossing_pi_s": 5325.267588819426,
+            "elapsed_s": 7.994414,
+            "outward_signed_axle_offset_mm": -202.722,
+            "expected_side": "inner",
+            "estimated_side": "inner",
+            "side_matches": true,
+            "lap": 1
+          },
+          {
+            "sign": "bottom-1-40",
+            "section": "bottom",
+            "plane_m": 1.0,
+            "field_axis": "x",
+            "direction_along": 1,
+            "bracket_pose_s": [
+              5327.926260086,
+              5327.938778923
+            ],
+            "bracket_lines": [
+              1396,
+              1397
+            ],
+            "bracket_duration_s": 0.012518837000243366,
+            "bracket_xy_sigma_m": [
+              0.03549832054477679,
+              0.04363782748558945
+            ],
+            "plane_crossing_pi_s": 5327.931308300293,
+            "elapsed_s": 10.658134,
+            "outward_signed_axle_offset_mm": 157.671,
+            "expected_side": "outer",
+            "estimated_side": "outer",
+            "side_matches": true,
+            "lap": 1
+          },
+          {
+            "sign": "bottom-3-40",
+            "section": "bottom",
+            "plane_m": 2.0,
+            "field_axis": "x",
+            "direction_along": 1,
+            "bracket_pose_s": [
+              5329.400287979,
+              5329.419510092
+            ],
+            "bracket_lines": [
+              1512,
+              1513
+            ],
+            "bracket_duration_s": 0.01922211300006893,
+            "bracket_xy_sigma_m": [
+              0.041993234041372646,
+              0.04372848613055659
+            ],
+            "plane_crossing_pi_s": 5329.41314216613,
+            "elapsed_s": 12.139968,
+            "outward_signed_axle_offset_mm": -200.212,
+            "expected_side": "inner",
+            "estimated_side": "inner",
+            "side_matches": true,
+            "lap": 1
+          },
+          {
+            "sign": "right-1-40",
+            "section": "right",
+            "plane_m": 1.0,
+            "field_axis": "y",
+            "direction_along": 1,
+            "bracket_pose_s": [
+              5331.01372648,
+              5331.026651611
+            ],
+            "bracket_lines": [
+              1636,
+              1637
+            ],
+            "bracket_duration_s": 0.012925130999974499,
+            "bracket_xy_sigma_m": [
+              0.04756095811425439,
+              0.0573162520924995
+            ],
+            "plane_crossing_pi_s": 5331.024747208966,
+            "elapsed_s": 13.751573,
+            "outward_signed_axle_offset_mm": 181.182,
+            "expected_side": "outer",
+            "estimated_side": "outer",
+            "side_matches": true,
+            "lap": 1
+          },
+          {
+            "sign": "right-3-60",
+            "section": "right",
+            "plane_m": 2.0,
+            "field_axis": "y",
+            "direction_along": 1,
+            "bracket_pose_s": [
+              5332.767217865,
+              5332.787266953
+            ],
+            "bracket_lines": [
+              1776,
+              1777
+            ],
+            "bracket_duration_s": 0.02004908799972327,
+            "bracket_xy_sigma_m": [
+              0.02993734260160432,
+              0.04104612514535597
+            ],
+            "plane_crossing_pi_s": 5332.7696354083655,
+            "elapsed_s": 15.496461,
+            "outward_signed_axle_offset_mm": -191.853,
+            "expected_side": "inner",
+            "estimated_side": "inner",
+            "side_matches": true,
+            "lap": 1
+          },
+          {
+            "sign": "top-1-60",
+            "section": "top",
+            "plane_m": 2.0,
+            "field_axis": "x",
+            "direction_along": -1,
+            "bracket_pose_s": [
+              5333.741507995,
+              5333.767571162
+            ],
+            "bracket_lines": [
+              1854,
+              1855
+            ],
+            "bracket_duration_s": 0.026063167000756948,
+            "bracket_xy_sigma_m": [
+              0.044940453253759956,
+              0.06559753675089261
+            ],
+            "plane_crossing_pi_s": 5333.745143741553,
+            "elapsed_s": 16.471969,
+            "outward_signed_axle_offset_mm": 178.782,
+            "expected_side": "outer",
+            "estimated_side": "outer",
+            "side_matches": true,
+            "lap": 1
+          },
+          {
+            "sign": "top-3-60",
+            "section": "top",
+            "plane_m": 1.0,
+            "field_axis": "x",
+            "direction_along": -1,
+            "bracket_pose_s": [
+              5334.755035866,
+              5334.767270632
+            ],
+            "bracket_lines": [
+              1936,
+              1937
+            ],
+            "bracket_duration_s": 0.012234765999892261,
+            "bracket_xy_sigma_m": [
+              0.03386982796920669,
+              0.03918858652394766
+            ],
+            "plane_crossing_pi_s": 5334.7574917551665,
+            "elapsed_s": 17.484317,
+            "outward_signed_axle_offset_mm": 182.952,
+            "expected_side": "outer",
+            "estimated_side": "outer",
+            "side_matches": true,
+            "lap": 2
+          },
+          {
+            "sign": "left-2-60",
+            "section": "left",
+            "plane_m": 1.5,
+            "field_axis": "y",
+            "direction_along": -1,
+            "bracket_pose_s": [
+              5335.913647112,
+              5335.928115748
+            ],
+            "bracket_lines": [
+              2034,
+              2035
+            ],
+            "bracket_duration_s": 0.014468635999946855,
+            "bracket_xy_sigma_m": [
+              0.03412415200898552,
+              0.04159447163690534
+            ],
+            "plane_crossing_pi_s": 5335.91995583069,
+            "elapsed_s": 18.646781,
+            "outward_signed_axle_offset_mm": -212.792,
+            "expected_side": "inner",
+            "estimated_side": "inner",
+            "side_matches": true,
+            "lap": 2
+          },
+          {
+            "sign": "bottom-1-40",
+            "section": "bottom",
+            "plane_m": 1.0,
+            "field_axis": "x",
+            "direction_along": 1,
+            "bracket_pose_s": [
+              5337.259936241,
+              5337.267749248
+            ],
+            "bracket_lines": [
+              2147,
+              2148
+            ],
+            "bracket_duration_s": 0.007813006999640493,
+            "bracket_xy_sigma_m": [
+              0.04630928665466547,
+              0.0412390329403767
+            ],
+            "plane_crossing_pi_s": 5337.262238368432,
+            "elapsed_s": 19.989064,
+            "outward_signed_axle_offset_mm": 171.114,
+            "expected_side": "outer",
+            "estimated_side": "outer",
+            "side_matches": true,
+            "lap": 2
+          },
+          {
+            "sign": "bottom-3-40",
+            "section": "bottom",
+            "plane_m": 2.0,
+            "field_axis": "x",
+            "direction_along": 1,
+            "bracket_pose_s": [
+              5338.22037631,
+              5338.229856211
+            ],
+            "bracket_lines": [
+              2228,
+              2229
+            ],
+            "bracket_duration_s": 0.00947990100030438,
+            "bracket_xy_sigma_m": [
+              0.05615732280886829,
+              0.03253563008058393
+            ],
+            "plane_crossing_pi_s": 5338.227375865381,
+            "elapsed_s": 20.954201,
+            "outward_signed_axle_offset_mm": -195.607,
+            "expected_side": "inner",
+            "estimated_side": "inner",
+            "side_matches": true,
+            "lap": 2
+          },
+          {
+            "sign": "right-1-40",
+            "section": "right",
+            "plane_m": 1.0,
+            "field_axis": "y",
+            "direction_along": 1,
+            "bracket_pose_s": [
+              5339.193624753,
+              5339.199811349
+            ],
+            "bracket_lines": [
+              2308,
+              2309
+            ],
+            "bracket_duration_s": 0.006186595999679412,
+            "bracket_xy_sigma_m": [
+              0.039686332268471694,
+              0.04365293816284323
+            ],
+            "plane_crossing_pi_s": 5339.194034093018,
+            "elapsed_s": 21.920859,
+            "outward_signed_axle_offset_mm": 165.051,
+            "expected_side": "outer",
+            "estimated_side": "outer",
+            "side_matches": true,
+            "lap": 2
+          },
+          {
+            "sign": "right-3-60",
+            "section": "right",
+            "plane_m": 2.0,
+            "field_axis": "y",
+            "direction_along": 1,
+            "bracket_pose_s": [
+              5340.29320764,
+              5340.307118558
+            ],
+            "bracket_lines": [
+              2401,
+              2402
+            ],
+            "bracket_duration_s": 0.013910917999965022,
+            "bracket_xy_sigma_m": [
+              0.02649606442391105,
+              0.0338873102292775
+            ],
+            "plane_crossing_pi_s": 5340.305043033119,
+            "elapsed_s": 23.031868,
+            "outward_signed_axle_offset_mm": -177.052,
+            "expected_side": "inner",
+            "estimated_side": "inner",
+            "side_matches": true,
+            "lap": 2
+          },
+          {
+            "sign": "top-1-60",
+            "section": "top",
+            "plane_m": 2.0,
+            "field_axis": "x",
+            "direction_along": -1,
+            "bracket_pose_s": [
+              5341.233250183,
+              5341.247590894
+            ],
+            "bracket_lines": [
+              2480,
+              2481
+            ],
+            "bracket_duration_s": 0.014340710999931616,
+            "bracket_xy_sigma_m": [
+              0.03511456852066168,
+              0.043060860127834985
+            ],
+            "plane_crossing_pi_s": 5341.247141490299,
+            "elapsed_s": 23.973967,
+            "outward_signed_axle_offset_mm": 185.218,
+            "expected_side": "outer",
+            "estimated_side": "outer",
+            "side_matches": true,
+            "lap": 2
+          },
+          {
+            "sign": "top-3-60",
+            "section": "top",
+            "plane_m": 1.0,
+            "field_axis": "x",
+            "direction_along": -1,
+            "bracket_pose_s": [
+              5342.16020734,
+              5342.180114448
+            ],
+            "bracket_lines": [
+              2559,
+              2561
+            ],
+            "bracket_duration_s": 0.019907107999642903,
+            "bracket_xy_sigma_m": [
+              0.03556722057133819,
+              0.037443429252091084
+            ],
+            "plane_crossing_pi_s": 5342.166729001964,
+            "elapsed_s": 24.893554,
+            "outward_signed_axle_offset_mm": 185.337,
+            "expected_side": "outer",
+            "estimated_side": "outer",
+            "side_matches": true,
+            "lap": 3
+          },
+          {
+            "sign": "left-2-60",
+            "section": "left",
+            "plane_m": 1.5,
+            "field_axis": "y",
+            "direction_along": -1,
+            "bracket_pose_s": [
+              5343.340117584,
+              5343.353752708
+            ],
+            "bracket_lines": [
+              2659,
+              2660
+            ],
+            "bracket_duration_s": 0.013635123999847565,
+            "bracket_xy_sigma_m": [
+              0.050667670284168596,
+              0.03119104274398646
+            ],
+            "plane_crossing_pi_s": 5343.352170925359,
+            "elapsed_s": 26.078996,
+            "outward_signed_axle_offset_mm": -213.145,
+            "expected_side": "inner",
+            "estimated_side": "inner",
+            "side_matches": true,
+            "lap": 3
+          },
+          {
+            "sign": "bottom-1-40",
+            "section": "bottom",
+            "plane_m": 1.0,
+            "field_axis": "x",
+            "direction_along": 1,
+            "bracket_pose_s": [
+              5344.679923764,
+              5344.68684452
+            ],
+            "bracket_lines": [
+              2771,
+              2772
+            ],
+            "bracket_duration_s": 0.006920755999999528,
+            "bracket_xy_sigma_m": [
+              0.060165903750099045,
+              0.028026666451717877
+            ],
+            "plane_crossing_pi_s": 5344.681813587608,
+            "elapsed_s": 27.408639,
+            "outward_signed_axle_offset_mm": 166.255,
+            "expected_side": "outer",
+            "estimated_side": "outer",
+            "side_matches": true,
+            "lap": 3
+          },
+          {
+            "sign": "bottom-3-40",
+            "section": "bottom",
+            "plane_m": 2.0,
+            "field_axis": "x",
+            "direction_along": 1,
+            "bracket_pose_s": [
+              5345.64017329,
+              5345.653234901
+            ],
+            "bracket_lines": [
+              2851,
+              2852
+            ],
+            "bracket_duration_s": 0.013061611000011908,
+            "bracket_xy_sigma_m": [
+              0.034374888583378074,
+              0.042455819906343804
+            ],
+            "plane_crossing_pi_s": 5345.64449665577,
+            "elapsed_s": 28.371322,
+            "outward_signed_axle_offset_mm": -201.149,
+            "expected_side": "inner",
+            "estimated_side": "inner",
+            "side_matches": true,
+            "lap": 3
+          },
+          {
+            "sign": "right-1-40",
+            "section": "right",
+            "plane_m": 1.0,
+            "field_axis": "y",
+            "direction_along": 1,
+            "bracket_pose_s": [
+              5346.620388702,
+              5346.627377143
+            ],
+            "bracket_lines": [
+              2932,
+              2933
+            ],
+            "bracket_duration_s": 0.006988440999521117,
+            "bracket_xy_sigma_m": [
+              0.057318185969940046,
+              0.035312037740575786
+            ],
+            "plane_crossing_pi_s": 5346.621206488598,
+            "elapsed_s": 29.348032,
+            "outward_signed_axle_offset_mm": 171.731,
+            "expected_side": "outer",
+            "estimated_side": "outer",
+            "side_matches": true,
+            "lap": 3
+          },
+          {
+            "sign": "right-3-60",
+            "section": "right",
+            "plane_m": 2.0,
+            "field_axis": "y",
+            "direction_along": 1,
+            "bracket_pose_s": [
+              5347.720443874,
+              5347.733386264
+            ],
+            "bracket_lines": [
+              3025,
+              3026
+            ],
+            "bracket_duration_s": 0.012942389999807347,
+            "bracket_xy_sigma_m": [
+              0.040672980255492173,
+              0.04968361421292943
+            ],
+            "plane_crossing_pi_s": 5347.728034637596,
+            "elapsed_s": 30.45486,
+            "outward_signed_axle_offset_mm": -179.126,
+            "expected_side": "inner",
+            "estimated_side": "inner",
+            "side_matches": true,
+            "lap": 3
+          },
+          {
+            "sign": "top-1-60",
+            "section": "top",
+            "plane_m": 2.0,
+            "field_axis": "x",
+            "direction_along": -1,
+            "bracket_pose_s": [
+              5348.69317902,
+              5348.713206979
+            ],
+            "bracket_lines": [
+              3105,
+              3106
+            ],
+            "bracket_duration_s": 0.02002795899988996,
+            "bracket_xy_sigma_m": [
+              0.03827726069317754,
+              0.0418354344834573
+            ],
+            "plane_crossing_pi_s": 5348.697754103641,
+            "elapsed_s": 31.424579,
+            "outward_signed_axle_offset_mm": 185.717,
+            "expected_side": "outer",
+            "estimated_side": "outer",
+            "side_matches": true,
+            "lap": 3
+          }
+        ],
+        "rejected_brackets": []
+      },
+      "course_gaps": {
+        "outer": {
+          "minimum_mm": 129.283,
+          "wall": "south",
+          "sample": {
+            "pose_s": 5337.246840075,
+            "trigger_relative_s": 19.973665,
+            "source_line": 2146,
+            "normalized_pose_m_m_rad": [
+              2.0134253269691897,
+              2.766435069871187,
+              2.805423652845379
+            ],
+            "available_s": 5337.253548351,
+            "source_s": 5337.246756779,
+            "published_s": 5337.24794025,
+            "map_age_s": 0.08316226569058927,
+            "xy_sigma_m": 0.03803982480186345,
+            "parking_state": null,
+            "parking_leg": null
+          }
+        },
+        "inner_island": {
+          "minimum_mm": 118.004,
+          "sampled_model_contact_or_overlap_count": 0,
+          "sample": {
+            "pose_s": 5336.02756427,
+            "trigger_relative_s": 18.75439,
+            "source_line": 2044,
+            "normalized_pose_m_m_rad": [
+              2.1827755455857476,
+              1.6417028247698955,
+              1.535566178080928
+            ],
+            "available_s": 5336.033239758,
+            "source_s": 5336.027280161,
+            "published_s": 5336.032284174,
+            "map_age_s": 0.05846389587077283,
+            "xy_sigma_m": 0.02964080126339354,
+            "parking_state": null,
+            "parking_leg": null
+          }
+        },
+        "minimum_sign": "bottom-1-40",
+        "signs": {
+          "bottom-1-40": {
+            "minimum_mm": 46.871,
+            "sampled_model_contact_or_overlap_count": 0,
+            "sample": {
+              "pose_s": 5327.492240905,
+              "trigger_relative_s": 10.219066,
+              "source_line": 1360,
+              "normalized_pose_m_m_rad": [
+                2.0678071662430755,
+                2.727605452207927,
+                2.67208523643019
+              ],
+              "available_s": 5327.498312334,
+              "source_s": 5327.491999407,
+              "published_s": 5327.494377201,
+              "map_age_s": 0.1209380602613237,
+              "xy_sigma_m": 0.05106606989056504,
+              "parking_state": null,
+              "parking_leg": null
+            }
+          },
+          "bottom-3-40": {
+            "minimum_mm": 97.195,
+            "sampled_model_contact_or_overlap_count": 0,
+            "sample": {
+              "pose_s": 5338.026924497,
+              "trigger_relative_s": 20.75375,
+              "source_line": 2211,
+              "normalized_pose_m_m_rad": [
+                1.187695901997446,
+                2.4500771145435856,
+                -2.8923499630883285
+              ],
+              "available_s": 5338.031128183,
+              "source_s": 5338.026802479,
+              "published_s": 5338.028841203,
+              "map_age_s": 0.11914156968759926,
+              "xy_sigma_m": 0.0521500594836334,
+              "parking_state": null,
+              "parking_leg": null
+            }
+          },
+          "right-1-40": {
+            "minimum_mm": 74.087,
+            "sampled_model_contact_or_overlap_count": 0,
+            "sample": {
+              "pose_s": 5339.140698223,
+              "trigger_relative_s": 21.867524,
+              "source_line": 2304,
+              "normalized_pose_m_m_rad": [
+                0.23913060853349669,
+                2.05041568425878,
+                -1.7108297237068575
+              ],
+              "available_s": 5339.148834339,
+              "source_s": 5339.140511817,
+              "published_s": 5339.142521337,
+              "map_age_s": 0.1124829498157851,
+              "xy_sigma_m": 0.05310530092037313,
+              "parking_state": null,
+              "parking_leg": null
+            }
+          },
+          "right-3-60": {
+            "minimum_mm": 83.151,
+            "sampled_model_contact_or_overlap_count": 0,
+            "sample": {
+              "pose_s": 5340.259944256,
+              "trigger_relative_s": 22.98677,
+              "source_line": 2398,
+              "normalized_pose_m_m_rad": [
+                0.7720360311537381,
+                1.035470731313069,
+                -1.440622971767196
+              ],
+              "available_s": 5340.264492995,
+              "source_s": 5340.259722055,
+              "published_s": 5340.261066802,
+              "map_age_s": 0.09368230525069521,
+              "xy_sigma_m": 0.04141080877720557,
+              "parking_state": null,
+              "parking_leg": null
+            }
+          },
+          "top-1-60": {
+            "minimum_mm": 71.639,
+            "sampled_model_contact_or_overlap_count": 0,
+            "sample": {
+              "pose_s": 5341.06746717,
+              "trigger_relative_s": 23.794293,
+              "source_line": 2466,
+              "normalized_pose_m_m_rad": [
+                0.8857945992811002,
+                0.4728094355977913,
+                -0.7058088475608635
+              ],
+              "available_s": 5341.07284118,
+              "source_s": 5341.067099396,
+              "published_s": 5341.069451635,
+              "map_age_s": 0.10662217619938019,
+              "xy_sigma_m": 0.051042154136498326,
+              "parking_state": null,
+              "parking_leg": null
+            }
+          },
+          "top-3-60": {
+            "minimum_mm": 76.16,
+            "sampled_model_contact_or_overlap_count": 0,
+            "sample": {
+              "pose_s": 5321.918829667,
+              "trigger_relative_s": 4.645655,
+              "source_line": 924,
+              "normalized_pose_m_m_rad": [
+                1.9381497458566488,
+                0.38046980204530984,
+                0.47671828837272345
+              ],
+              "available_s": 5321.922328729,
+              "source_s": 5321.918682946,
+              "published_s": 5321.92037695,
+              "map_age_s": 0.07339529543151002,
+              "xy_sigma_m": 0.030170266713591718,
+              "parking_state": null,
+              "parking_leg": null
+            }
+          },
+          "left-2-60": {
+            "minimum_mm": 108.345,
+            "sampled_model_contact_or_overlap_count": 0,
+            "sample": {
+              "pose_s": 5325.157825702,
+              "trigger_relative_s": 7.884651,
+              "source_line": 1180,
+              "normalized_pose_m_m_rad": [
+                2.208169162801133,
+                1.4228964017554782,
+                1.7064604312643805
+              ],
+              "available_s": 5325.166459961,
+              "source_s": 5325.157609907,
+              "published_s": 5325.161546448,
+              "map_age_s": 0.11924548924071132,
+              "xy_sigma_m": 0.05678089200000939,
+              "parking_state": null,
+              "parking_leg": null
+            }
+          }
+        }
+      },
+      "bay_gaps": {
+        "parking_owner_poses": {
+          "first_pose_s": 5350.36865591,
+          "last_pose_s": 5355.928483531,
+          "sample_count": 546,
+          "rows_without_pose": 11,
+          "parked_sample_count": 1,
+          "outer_wall_normalized": {
+            "minimum_mm": 51.562,
+            "wall": "south",
+            "sample": {
+              "pose_s": 5355.361329372,
+              "trigger_relative_s": 38.088155,
+              "source_line": 4108,
+              "normalized_pose_m_m_rad": [
+                1.7483615047959287,
+                0.11876681066596273,
+                0.18175437843554768
+              ],
+              "available_s": 5355.375687768,
+              "source_s": null,
+              "published_s": null,
+              "map_age_s": null,
+              "xy_sigma_m": null,
+              "parking_state": "parking_final",
+              "parking_leg": "final"
+            }
+          },
+          "dividers": {
+            "bottom-left": {
+              "minimum_mm": 37.858,
+              "sampled_model_contact_or_overlap_count": 0,
+              "sample": {
+                "pose_s": 5355.928483531,
+                "trigger_relative_s": 38.655309,
+                "source_line": 4165,
+                "normalized_pose_m_m_rad": [
+                  1.7266120415579203,
+                  0.11858890311241588,
+                  0.006209452021884597
+                ],
+                "available_s": 5355.945415517,
+                "source_s": null,
+                "published_s": null,
+                "map_age_s": null,
+                "xy_sigma_m": null,
+                "parking_state": "parked",
+                "parking_leg": "final"
+              }
+            },
+            "bottom-right": {
+              "minimum_mm": 45.25,
+              "sampled_model_contact_or_overlap_count": 0,
+              "sample": {
+                "pose_s": 5355.021237541,
+                "trigger_relative_s": 37.748063,
+                "source_line": 4074,
+                "normalized_pose_m_m_rad": [
+                  1.7842991258511782,
+                  0.12965302997558137,
+                  0.5377337950242592
+                ],
+                "available_s": 5355.035417994,
+                "source_s": null,
+                "published_s": null,
+                "map_age_s": null,
+                "xy_sigma_m": null,
+                "parking_state": "parking_final",
+                "parking_leg": "final"
+              }
+            }
+          },
+          "park_confirmation_dividers": {
+            "bottom-left": {
+              "minimum_mm": 37.858,
+              "sampled_model_contact_or_overlap_count": 0,
+              "sample": {
+                "pose_s": 5355.928483531,
+                "trigger_relative_s": 38.655309,
+                "source_line": 4165,
+                "normalized_pose_m_m_rad": [
+                  1.7266120415579203,
+                  0.11858890311241588,
+                  0.006209452021884597
+                ],
+                "available_s": 5355.945415517,
+                "source_s": null,
+                "published_s": null,
+                "map_age_s": null,
+                "xy_sigma_m": null,
+                "parking_state": "parked",
+                "parking_leg": "final"
+              }
+            },
+            "bottom-right": {
+              "minimum_mm": 76.591,
+              "sampled_model_contact_or_overlap_count": 0,
+              "sample": {
+                "pose_s": 5355.928483531,
+                "trigger_relative_s": 38.655309,
+                "source_line": 4165,
+                "normalized_pose_m_m_rad": [
+                  1.7266120415579203,
+                  0.11858890311241588,
+                  0.006209452021884597
+                ],
+                "available_s": 5355.945415517,
+                "source_s": null,
+                "published_s": null,
+                "map_age_s": null,
+                "xy_sigma_m": null,
+                "parking_state": "parked",
+                "parking_leg": "final"
+              }
+            }
+          }
+        },
+        "departure_fused_posterior": {
+          "sample_window": {
+            "bounds_pi_s": [
+              5317.273174666,
+              5319.913104876
+            ],
+            "distinct_pose_count": 113,
+            "equal_pose_repeats": 7,
+            "first_pose_s": 5318.495358375,
+            "last_pose_s": 5319.909546443,
+            "uncovered_at_start_s": 1.2221837090000918,
+            "uncovered_at_end_s": 0.003558432999852812,
+            "unqualified_polls_by_reason": {
+              "waiting for localization seed": 110,
+              "Fusion state stale": 2,
+              "Fusion map support stale": 2,
+              "Fusion covariance exceeds pilot bound": 2
+            },
+            "median_sample_gap_s": 0.012546864999421814,
+            "max_sample_gap_s": 0.045363057000031404,
+            "discontinuities": [
+              {
+                "before_pose_s": 5319.335574964,
+                "after_pose_s": 5319.355463553,
+                "before_line": 716,
+                "after_line": 718,
+                "unqualified_polls_between": 1
+              }
+            ]
+          },
+          "outer_wall_normalized": {
+            "minimum_mm": 74.242,
+            "wall": "south",
+            "sample": {
+              "pose_s": 5319.209139416,
+              "trigger_relative_s": 1.935965,
+              "source_line": 705,
+              "normalized_pose_m_m_rad": [
+                1.7223457032913787,
+                0.14115053233238997,
+                0.15979744832343146
+              ],
+              "available_s": 5319.213772376,
+              "source_s": 5319.208878307,
+              "published_s": 5319.213531138,
+              "map_age_s": 0.09872539406842407,
+              "xy_sigma_m": 0.04640040391941662,
+              "parking_state": null,
+              "parking_leg": null
+            }
+          },
+          "dividers": {
+            "bottom-left": {
+              "minimum_mm": 5.833,
+              "sampled_model_contact_or_overlap_count": 0,
+              "sample": {
+                "pose_s": 5318.495358375,
+                "trigger_relative_s": 1.222184,
+                "source_line": 647,
+                "normalized_pose_m_m_rad": [
+                  1.6946965044331153,
+                  0.14030140275710215,
+                  0.008900544388009024
+                ],
+                "available_s": 5318.503584952,
+                "source_s": 5318.495241394,
+                "published_s": 5318.50215815,
+                "map_age_s": 0.11982123425877944,
+                "xy_sigma_m": 0.06369338699660376,
+                "parking_state": null,
+                "parking_leg": null
+              }
+            },
+            "bottom-right": {
+              "minimum_mm": 73.428,
+              "sampled_model_contact_or_overlap_count": 0,
+              "sample": {
+                "pose_s": 5319.355463553,
+                "trigger_relative_s": 2.082289,
+                "source_line": 718,
+                "normalized_pose_m_m_rad": [
+                  1.741899941853321,
+                  0.14451352084560498,
+                  0.35616397746641315
+                ],
+                "available_s": 5319.362579992,
+                "source_s": 5319.355358887,
+                "published_s": 5319.361903109,
+                "map_age_s": 0.11374119380343473,
+                "xy_sigma_m": 0.049931919779846165,
+                "parking_state": null,
+                "parking_leg": null
+              }
+            }
+          }
+        },
+        "parking_fused_posterior": {
+          "sample_window": {
+            "bounds_pi_s": [
+              5350.377700222,
+              5355.938688907
+            ],
+            "distinct_pose_count": 469,
+            "equal_pose_repeats": 31,
+            "first_pose_s": 5350.381364228,
+            "last_pose_s": 5355.921487294,
+            "uncovered_at_start_s": 0.003664005999780784,
+            "uncovered_at_end_s": 0.01720161299999745,
+            "unqualified_polls_by_reason": {},
+            "median_sample_gap_s": 0.012860594500125444,
+            "max_sample_gap_s": 0.03403498799980298,
+            "discontinuities": []
+          },
+          "outer_wall_normalized": {
+            "minimum_mm": 33.71,
+            "wall": "south",
+            "sample": {
+              "pose_s": 5355.921487294,
+              "trigger_relative_s": 38.648313,
+              "source_line": 3741,
+              "normalized_pose_m_m_rad": [
+                1.7445133997484064,
+                0.09825858859679944,
+                0.024241126653703038
+              ],
+              "available_s": 5355.932707588,
+              "source_s": 5355.921341185,
+              "published_s": 5355.922763839,
+              "map_age_s": 0.10846810815201025,
+              "xy_sigma_m": 0.04505340402813959,
+              "parking_state": null,
+              "parking_leg": null
+            }
+          },
+          "dividers": {
+            "bottom-left": {
+              "minimum_mm": 46.42,
+              "sampled_model_contact_or_overlap_count": 0,
+              "sample": {
+                "pose_s": 5355.554649228,
+                "trigger_relative_s": 38.281475,
+                "source_line": 3707,
+                "normalized_pose_m_m_rad": [
+                  1.7353749391849043,
+                  0.10505155939026423,
+                  0.011159039947957972
+                ],
+                "available_s": 5355.562164942,
+                "source_s": 5355.554554155,
+                "published_s": 5355.557261021,
+                "map_age_s": 0.06847340220974729,
+                "xy_sigma_m": 0.032431632699692986,
+                "parking_state": null,
+                "parking_leg": null
+              }
+            },
+            "bottom-right": {
+              "minimum_mm": 55.789,
+              "sampled_model_contact_or_overlap_count": 0,
+              "sample": {
+                "pose_s": 5355.211765847,
+                "trigger_relative_s": 37.938591,
+                "source_line": 3676,
+                "normalized_pose_m_m_rad": [
+                  1.7584584320260113,
+                  0.11378223097914214,
+                  0.34316110511822506
+                ],
+                "available_s": 5355.214278603,
+                "source_s": 5355.209321664,
+                "published_s": 5355.212690635,
+                "map_age_s": 0.05280358187519596,
+                "xy_sigma_m": 0.02377163872700569,
+                "parking_state": null,
+                "parking_leg": null
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

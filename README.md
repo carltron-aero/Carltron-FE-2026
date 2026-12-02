@@ -6,17 +6,28 @@ We are Team Carltron from Germany. For WRO Future Engineers 2026 we built a rear
 
 Our Raspberry Pi 5 builds a map as the car drives. A 360° LiDAR scanner measures the direction and distance to walls and possible traffic signs. For a sign, the Pi checks its colour in the corresponding part of an upward-facing fisheye camera image. A sensor looking down at the mat measures how the car moves between scans. With its position and the passing sides on the same map, the car can plan through the next corner. Pure Pursuit turns that plan into steering by aiming at a point ahead on the curve.
 
-For our MathWorks Modeling Award entry, we built the Matrix to inject simulated observations into the car's live camera and LiDAR data as it drives. In a matched Simulink test, the revised controller went from 9 to 12 correct passes out of 12. On the moving car, the corrected colour reader rejected 33 false red readings, and the planner confirmed the virtual pillar as green using 12 registered observations. Optical Motion Tracking verified all three passes on the correct side before the car parked. [MATLAB and Simulink](#9-matlab-and-simulink) · [Download the MATLAB project](models/simulink/Carltron-Matrix-MATLAB-Project.zip)
+In our main Obstacle validation campaign, **103 of 105 runs completed three laps and a perpendicular park** after finding physical signs and choosing passing sides on board. We then qualified the International Final's Surprise Rule, which changes a sign's height and visible colour. That campaign recorded **32 three-lap finishes with parking across 11 layouts**. All 15 checked decisions at modified signs in the fixed-build block matched the required passing side. In the Open development campaign, we completed **all 64 planned placements** across six barrier arrangements. [Obstacle validation](#6-open-and-obstacle-validation) · [Surprise Rule qualification](#surprise-rule-field-qualification) · [Open qualification](#open-field-qualification)
+
+**Candidate 55 is our current Obstacle build.** It resolved a short-sign position conflict and completed three laps and parallel parking with the bay dividers in place, clockwise on Layout 03 and counterclockwise on Layout 11. We checked the passing sides in the field footage. [Candidate 55 downloads and field results](RELEASE.md)
+
+For our MathWorks Modeling Award entry, we built the Matrix to inject simulated observations into the car's live camera and LiDAR data as it drives. In a matched Simulink test, changing both the colour reader and the approach policy improved the result from 9 to 12 correct passes out of 12. On the moving car with its existing approach policy, the revised reader rejected 33 false red readings, and the planner confirmed the virtual pillar as green using 12 registered observations. Optical Motion Tracking verified all three passes on the correct side before the car parked. [MATLAB and Simulink](#9-matlab-and-simulink) · [Download the MATLAB project](models/simulink/Carltron-Matrix-MATLAB-Project.zip)
 
 To find out where the car actually went, we built Optical Motion Tracking. Two field cameras measure its motion independently, so we can distinguish a position error from a steering error. To choose what to drive next, we developed the FE Test Suite. It records which layouts and starts we have tried and identifies corner transitions we still need to exercise. Any team can use it in the browser. [Use the FE Test Suite](https://carltron-aero.github.io/fe-test-suite/)
 
-[Download the PDF version of this documentation](docs/Carltron-Engineering-Journal-2026.pdf) · [Verify the results or build the car](REPRODUCE.md) · [Build and field configurations](RELEASE.md) · [Vehicle bill of materials](#vehicle-bill-of-materials) · [Challenge videos](#challenge-videos) · [International Final source](src/competition/)
+[Vehicle and CAD](#1-chassis-drivetrain-and-steering) · [Power and wiring](#2-power-distribution-and-sensor-installation) · [Route planning](#4-route-planning-and-steering) · [Field validation](#6-open-and-obstacle-validation) · [Rebuild the car](docs/operations/rebuild-and-acceptance.md) · [Reproduce the results](REPRODUCE.md)
 
-The live-sign Obstacle campaign finished **103 of 105 full drives** with the original motor and perpendicular parking. With the current motor, **112 of 119 parallel-parking trials** finished inside the bay. The six-sign demonstration shows the car completing three laps and parallel-parking. [Field results and test configurations](#engineering-approach)
+[Download the PDF version of this documentation](docs/Carltron-Engineering-Journal-2026.pdf) · [Vehicle bill of materials](#vehicle-bill-of-materials) · [Challenge videos](#challenge-videos) · [Download Candidate 55](docs/testing/b53/candidate-55.tgz)
 
-> **Documentation status · International Final edition 1.2**
+> **Documentation status · International Final edition 1.4**
 >
-> This is the edition of our engineering journal we are submitting for judging at the 2026 WRO International Final. Last updated on 24 November 2026 at 13:55 CET. We may add clarifications and supporting material over the coming days.
+> This is the edition of our engineering journal for judging at the 2026 WRO International Final. Last updated on 2 December 2026 at 20:33 CET. We may add clarifications and supporting material over the coming days.
+
+> **What’s new since the main submission**
+>
+> - **Surprise Rule.** Field results across 11 layouts and the downloadable Candidate 53 package used for the fixed-build qualification. [Field qualification](#surprise-rule-field-qualification)
+> - **Obstacle software.** Candidate 55’s correction for ambiguous short-sign positions, with 42 reconstructed crossings from two field runs with the parking dividers installed. [Field results and crossing records](docs/testing/field-evidence/#candidate-55-video-review)
+> - **MathWorks.** Fresh Simulink runs from the downloadable project and a repeat of the saved moving-car audit. [Reproduction and results](models/simulink/REPRODUCE.md#regenerate-the-result-in-matlab)
+> - **Rebuild.** Assembly, setup and first-drive checks in one guide, with fitting and separate check captures for the two depth modules and the fisheye camera. [Rebuild and acceptance](docs/operations/rebuild-and-acceptance.md)
 
 <!-- journal -->
 
@@ -68,12 +79,15 @@ We design for repeatable autonomous runs. That means being able to explain a mis
 
 One early decision was where to put the sensors. We looked at which walls, signs and bay dividers a single scan plane could see before settling the axle, battery and board positions. Later, when the car stopped short of its target speed, we repeated the same requests with charged packs before changing the controller. In each case, a specific observation guided the next decision. [Sensor layout](#laying-out-the-sensors-and-chassis) · [Matched pack test](#pack-voltage-and-drive-response)
 
-| What we demonstrated | How we checked it |
+| Engineering area | What we measured or checked |
 | --- | --- |
-| **103 of 105 live-sign Obstacle drives completed three laps and parked.** | The car found physical signs, identified their colours and chose its passing sides on board. This campaign used the original motor and perpendicular parking. The two timeouts informed our localisation recovery changes. [Field campaign](#6-open-and-obstacle-validation) |
-| **112 of 119 parallel-parking trials finished inside the bay with the current motor.** | Each trial ran the approach and parking manoeuvre on the mat. We checked the stopped footprint and used the results to refine braking and the reverse entry. [Parking campaign](#recorded-bay-test-outcomes) |
-| **The packaged planner makes the same inside-lane decision for a recorded red sign.** | We give the planner the slot and colour the car committed during the physical pass. It returns the same gate and lane recorded on the field. [Recorded pass and check](docs/testing/obstacle-decision.md#checking-the-same-decision-in-the-release) |
-| **The moving car made three correct passes and parked after a delayed virtual red observation.** | We changed the camera reveal distance while leaving the LiDAR trigger fixed. MATLAB traced the planner's camera votes and scored each pass from Optical Motion Tracking. [Moving Matrix experiment](models/simulink/full-mission/field-test/PILLAR-MATRIX.md#moving-car-with-a-virtual-pillar) |
+| Drive and steering | The current drivetrain sustained **2.19 m/s** on two measured circle laps and can creep at about **0.15 m/s** for parking. The assembled car has about 3 mm of rolling free play with the ball differential. [Gearing and drive tests](#choosing-the-gear-ratio) · [Differential](#limited-slip-ball-differential) |
+| Power and sensing | Repeating the same speed requests with charged packs reduced median speed error from **0.085 to 0.019 m/s**. We size the logic and steering supplies separately so steering transients stay off the Pi's regulator. [Battery comparison](#pack-voltage-and-drive-response) · [Supply design and wiring](#custom-main-board) |
+| Autonomous driving | **103 of 105** live-sign runs completed three laps and parked. International Final Surprise Rule qualification added **32 three-lap finishes with parking across 11 layouts**. [Main validation](#validation-runs) · [Surprise Rule qualification](#surprise-rule-field-qualification) |
+| Integration and recovery | The main-campaign timeouts exposed a localisation hold that could end before a fresh wall fit. In the later Surprise Rule tests, four runs recovered from a LiDAR hard brake during departure and finished. The same qualification build also provided **34,031** timed motor updates. [Localisation diagnosis](#otos-contamination) · [Control timing](docs/testing/b53/#decision-and-motor-timing) |
+| Build and verification | One guide links the tested application, installation, calibration and field cards. Its desktop check reproduces the run counts and passing-side decisions from the retained data. [Build files and reproduction](REPRODUCE.md) |
+
+For the moving Matrix test, we changed the camera reveal distance while keeping the LiDAR trigger fixed. MATLAB traced the planner's camera votes and Optical Motion Tracking measured three correct-side passes before the car parked. [Moving Matrix experiment](models/simulink/full-mission/field-test/PILLAR-MATRIX.md#moving-car-with-a-virtual-pillar)
 
 ## 1. Chassis, drivetrain and steering
 
@@ -285,11 +299,13 @@ We chose LP-E6-format packs for their capacity, integrated protection and standa
 
 #### Pack voltage and drive response
 
+After about 2.5 hours of testing on one pair of packs, the car fell short of its speed targets. Before changing the controller, we repeated the same speed requests with freshly charged packs. Optical Motion Tracking measured 0.624–0.632 m/s with the first pair and 0.707–0.711 m/s with the charged pair at a 0.70 m/s request. Across the four matched trials at 0.70 and 0.90 m/s, median absolute speed error fell from **0.085 to 0.019 m/s**. With the earlier packs, the feedback correction reached its four-percentage-point limit for 59–94% of the steady samples while total duty stayed below its 75% ceiling. That is why we checked the packs before changing the gains. [Matched speed and duty traces](docs/testing/drivetrain.md#battery-comparison)
+
+During one Open test session we measured about **8.4 V per LP-E6 pack at the start and 6.6 V per pack at shutdown**, after roughly three hours with the Pi powered. From those endpoints and the recorded Pi uptime, we estimate that the two packs in series fell from about **15.1 to 14.3 V** over the 16 starts on the same layout. The settled clockwise duty rose from **71.2% to 76.0%** while the measured corner-entry speed fell by 0.07 m/s. The later runs spent 61–73% of their settled driving time at the duty ceiling. [Measured endpoints, estimate and matched Open runs](docs/testing/current-field-results.md#pack-voltage-and-open-drive-response)
+
 The battery packs feed the DRV8871 H-bridge through the main power switch. The bridge sets motor direction and applies the brake. Pulse-width modulation (PWM) controls how long it applies battery voltage to the 12 V motor in each cycle, saving the space and losses of a high-current converter. At the motor's maximum-efficiency point, Pololu specifies 1.2 A at 12 V, or 12 V × 1.2 A = 14.4 W of electrical input. Pololu extrapolates a stall current of 5.0 A at 12 V, and Texas Instruments rates the bridge chip for 3.6 A peak. [Pololu motor specifications](https://www.pololu.com/product/4841/specs) · [DRV8871 datasheet](https://www.ti.com/lit/ds/symlink/drv8871.pdf)
 
-These are three different operating conditions. The 14.4 W figure is one point on the current motor's data sheet. At stall the current would be much higher if the motor received 12 V continuously. In our circuit the bridge regulates current according to its limit setting, and the motor controller applies a separate duty ceiling. The battery sees the switched motor branch alongside the two regulated supplies. The chip's peak rating therefore describes the bridge, while the pack comparison below establishes how the assembled car responds to different states of charge.
-
-After roughly 2.5 hours of testing on one pair of packs, the car fell short of its speed targets. Before changing the gains, we repeated the same requests with freshly charged packs. At a 0.70 m/s request, Optical Motion Tracking measured 0.624–0.632 m/s with the first pair and 0.707–0.711 m/s with the charged pair. Across four matched trials at 0.70 and 0.90 m/s, median absolute speed error fell from 0.085 to 0.019 m/s. With the first pair, the controller spent 59–94% of each steady window at its four-percentage-point correction limit while overall duty stayed below the 75% ceiling. The controller could still command more duty overall, but the feedback correction had reached its own limit. It could add only four percentage points to the initial duty to make up the speed shortfall. [Matched speed and duty traces](docs/testing/drivetrain.md#battery-comparison)
+These are three different operating conditions. The 14.4 W figure is one point on the current motor's data sheet. At stall the current would be much higher if the motor received 12 V continuously. In our circuit the bridge regulates current according to its limit setting, and the motor controller applies a separate duty ceiling. The battery sees the switched motor branch alongside the two regulated supplies. The chip's peak rating describes the bridge, while the matched drive comparison shows how pack condition affects speed control on the assembled car.
 
 ### Custom main board
 
@@ -336,7 +352,7 @@ The RP1 keeps generating pulses at the configured frequency. A new speed command
 
 #### Running the sensors under load
 
-The Pi has to keep processing sensor data while the motor and steering are working. We drove the same course twice to see how much extra perception work the installed computer could handle on the move. In the second run it processed recorded colour images at 37.5 frames/s and depth data at 25 pairs/s. Both runs completed three laps and parked, and the Pi reported no thermal throttling. Lap time changed from 31.30 to 31.37 s. We also measured how old the route plan was when the steering process read it. In 95% of sampled checks, the plan was at most **20.1 ms** old in the first run and **21.2 ms** old in the second. The drive controller kept receiving valid commands before its 60 ms timeout in both runs. [Moving-car test and timing traces](#timing-on-the-moving-car)
+The Pi has to keep processing sensor data while the motor and steering are working. We drove the same course twice to see how much extra perception work the installed computer could handle on the move. In the second run it processed recorded colour images at 37.5 frames/s and depth data at 25 pairs/s. Both runs completed three laps and parked. Lap time changed from 31.30 to 31.37 s. We also measured how old the route plan was when the steering process read it. In 95% of sampled checks, the plan was at most **20.1 ms** old in the first run and **21.2 ms** old in the second. The drive controller kept receiving valid commands before its 60 ms timeout in both runs. [Moving-car test and timing traces](#timing-on-the-moving-car)
 
 ### Seeing the field
 
@@ -739,7 +755,7 @@ A height decision needs a foreground return associated with the sign, a floor re
 | [DEPZ VL53L9CX USB](https://depz.ai/product/tof-sensor-module-vl53l9cx-usb) | Compact time-of-flight array with a higher advertised update rate | The supplier quoted about two months' lead time. We had no verified frame rate or format on the host. |
 | Second forward colour camera | Clearer silhouette of a sign facing the robot | Inferring height from the image still requires calibrated rays and a range or other geometric reference. We considered it as a complement to depth. |
 
-The classes are 50 mm apart, so a 25 mm error can reach the decision boundary. A 1° pitch error on its own shifts the inferred height by about 26 mm at 1.5 m. That makes the sensor's pitch, the floor reference and the range scale at least as important as resolution. The height input in the packaged planner accepts a class only when the whole uncertainty interval fits within it. It also requires two agreeing observations before it projects the visible colour into the passing colour. We exercised that interface offline with a short red sign and no LiDAR candidate for its slot. [Packaged height and passing logic](src/competition/src/prod/robot_core/international_rules.py) · [Planner input test](src/competition/src/tests/competition_international_simulation.py#L196)
+The classes are 50 mm apart, so a 25 mm error can reach the decision boundary. A 1° pitch error shifts the inferred height by about 26 mm at 1.5 m. That makes sensor pitch, the floor reference and the range scale as important as resolution. The live detector estimates the floor in the depth image and registers successive foreground observations against the car's timestamped pose. The planner receives a height only after the detector has associated the sign with a slot and qualified its visible colour. A short sign can qualify from repeated depth evidence and colour at the same slot even when the horizontal scan passes over it. [Onboard detector](src/competition/sign-detector/) · [Recorded passing-side results](#live-height-and-colour-during-driving)
 
 We pointed the two housings outwards to cover both sides of the nose. The right receiving lens sits 174.1 mm ahead and 22.75 mm right of the rear axle midpoint, with its housing angled about 29° outwards. With a mirrored left unit and the nominal 70° horizontal field of view, the 58° difference in pointing gives 12° of angular overlap. The spacing of the lenses puts the start of that overlap about 216 mm ahead of them on the vehicle centreline. These coverage values are calculated from the housing geometry and the nominal field of view.
 
@@ -871,9 +887,9 @@ The setup guide covers the replay, camera registration and the detection overlay
 
 ## 6. Open and Obstacle validation
 
-The car completed **103 of 105 full Obstacle drives** across the live-sign validation campaign. It found the physical signs, identified their colours and chose its own passing sides. We counted a finish after three laps and a confirmed park. The two timeouts showed that the car could stop safely after losing its position but needed a better way to resume. The current controller retains the colour-to-lane decision and resumes once it qualifies a fresh LiDAR reference.
+The car completed **103 of 105 full Obstacle drives** in the live-sign validation campaign. Every drive used the physical start switch. The onboard LiDAR classifier selected Obstacle mode and determined the driving direction. The car then found the signs, identified their colours and chose its own passing sides. It finished 60 of 61 clockwise drives and 43 of 44 counterclockwise drives, counting a finish after three laps and a confirmed park. The two timeouts showed that the car could stop safely after losing its position but needed a better way to resume. The current controller retains the colour-to-lane decision and resumes once it qualifies a fresh LiDAR reference. [Startup and completion tally](docs/testing/data/physical-start-campaign.json)
 
-The programme also established the parallel finish. We repeated the approach-to-park manoeuvre 119 times with the current motor and logged full three-lap missions through the same handoff. In either parking sequence, navigation brings the car to a stop alongside the bay. The current parking controller uses that stopped pose to plan the reverse entry. [Recorded passing decision](docs/testing/obstacle-decision.md) · [Full-run and parking evidence](#full-run-validation)
+For the International Final, we then added the Surprise Rule's modified-height signs and a parallel finish. That field campaign recorded **32 three-lap finishes with parking across 11 layouts**. We also repeated the approach-to-park manoeuvre 119 times with the current motor. In both parking sequences, navigation brings the car to a stop alongside the bay. The parallel-parking controller uses that stopped pose to plan its reverse entry. [Surprise Rule qualification](#surprise-rule-field-qualification) · [Full-run parking evidence](#full-run-validation)
 
 We also wanted to know what the car had faced on the way. Passing outside the last sign on one straight and inside the first sign on the next can require a lane change through the corner. Moving a sign on the opposite side of the mat leaves that corner unchanged. We therefore tracked which transitions we exercised as well as how often the car finished.
 
@@ -922,7 +938,7 @@ For Open, the planner tracks corridor widths, the width pairs before and after a
 
 ### Validation runs
 
-All 32 Open validation runs finished. The car measured corridor widths on lap one and changed lanes where it had space. In Obstacle, **103 of 105 runs** completed three laps and parked after choosing a route from live sign detections. Median recorded driving time was **36.4 s**. The other two runs hit the time limit. [Check the results from the saved runs](REPRODUCE.md#check-the-published-results-on-a-desktop)
+All 32 Open validation runs in this campaign finished. The car measured corridor widths on lap one and changed lanes where it had space. In Obstacle, **103 of 105 runs** completed three laps and parked after choosing a route from live sign detections. The median time to the three-lap stop command was **36.4 s**. The other two runs hit the time limit. [Check the results from the saved runs](REPRODUCE.md#check-the-published-results-on-a-desktop) · [64-placement Open qualification](#open-field-qualification)
 
 ![Recorded driving times for individual Obstacle runs, grouped by test phase, with confirmed finishes marked](docs/figures/june-obstacle-validation.svg)
 
@@ -1206,6 +1222,27 @@ For a virtual pillar, we set its position and size on the mat. As the car moves,
 
 We use MATLAB to define the cases and check the recorded decisions and trajectories. In Simulink we can repeat a whole mission with the archived planner and a proposed change on the same course. Simulink advances the car after each command, so a decision to brake changes the next scan and camera view. We use the physical car for selected tests where we need its actual sensor pipeline and motion. [Model and sensor signals](models/simulink/full-mission/field-test/SENSOR-MISSION.md)
 
+We used two tests to decide how to handle a colour reading that may belong to another pillar. The first varied both the colour reader and the approach in a closed-loop model. The second exercised the revised colour reader on the moving car, with the existing approach.
+
+| Test | Result |
+| --- | --- |
+| Matched Simulink missions | The combined policy met **6 of 6** required pass or hold outcomes, compared with **1 of 6** for the original controller. On the clockwise course, correct passes rose from **9 of 12 to 12 of 12**. The drive took 5.17 s longer. Clearance at the affected pillar rose from 87 to 101 mm, while the smallest gap across all pillars fell from 76 to 44 mm. [Rerun the comparison](models/simulink/REPRODUCE.md#rerun-the-headline-pair-in-simulink) |
+| Moving car with injected observations | The revised reader rejected **33 false red readings**, kept **38 green readings** and supplied the **12 observations** the planner used for confirmation. The optical record confirmed three left-side passages around the virtual green pillar. [Recorded readings and passes](models/simulink/full-mission/field-test/SIGHTLINE.md#paired-colour-readings-on-the-moving-car) |
+
+The native trajectories let us check when the car committed to a passing side, how close it came to the signs and whether it held without passing when colour stayed unavailable. We regenerated all six matched missions with both policies from a clean download in MATLAB R2026b. The six visibility cases also reproduced four holds and two passes followed by parking. The same command audited the five saved moving-car drives against their optical and camera records. [Editable MATLAB project](models/simulink/Carltron-Matrix-MATLAB-Project.zip) · [One-command verification](models/simulink/REPRODUCE.md#regenerate-the-result-in-matlab) · [Regenerated scores](models/simulink/native-award-checks.json)
+
+#### Model checks against field measurements
+
+The moving Matrix test checked the colour reader with the car's existing approach controller. For localisation and parking, we could also compare a modelled design choice directly with motion observed on the field.
+
+| Design decision | Field evidence |
+| --- | --- |
+| Use the beam midpoint as the time of a LiDAR fit. | Against the camera reference on four recorded missions, propagating from the beam midpoint reduced median position disagreement from **20–23 mm to 7.5–11 mm**. The production estimator retained the native beam clock. [Matched steering observations](models/simulink/localization-timing/) |
+| Start the parking launch ramp below the measured breakaway duty. | Two matched starts reached 5 mm of travel in **161 and 168 ms**, down from 632 and 531 ms. Logs from 12 later starts show the preload reached the first PWM update. [Parking launch and PWM records](models/simulink/parking-launch/) |
+| Use different turning radii and signed endpoint offsets for the reverse parking turn. | Against optical measurements of nine later turns, median endpoint prediction error fell from **17.66 to 7.46 mm**. The calibrated forecast was closer in eight turns. [Reverse-turn model and recorded missions](models/simulink/parking-arc/mission-transfer/) |
+
+We regenerated the localisation and reverse-turn comparisons in MATLAB R2026b. Both reproduced the archived summaries, including the optical clock shifts used to test sensitivity. [Native field-model run record](models/simulink/native-field-transfer.json) · [Run both comparisons](models/simulink/REPRODUCE.md#rerun-the-models-against-field-motion)
+
 #### A colour reading from the wrong pillar
 
 Our car uses LiDAR to locate a pillar and looks for its colour in the corresponding sector of the fisheye image. We wanted to know what would happen if LiDAR saw a near green pillar before the camera could see its face, while a farther red object was already visible in the same sector. That combination is difficult to stage repeatedly at the same point on a physical approach. In the Matrix we could keep the target, the background object and the reveal conditions fixed as we compared the two versions of the software.
@@ -1220,9 +1257,11 @@ On the matched clockwise course, the revised policy confirmed green, made **12 o
 
 #### Checking the correction on the moving car
 
-We then ran the revised colour reader on the moving car, using its existing approach policy. We injected the near pillar into LiDAR and the farther red object into the live camera data. We delayed the near pillar's green face in the camera. Both readers processed the same modified exposures. Before the green face appeared, the original reader returned red on **33 exposures**. The revised reader rejected all 33 and retained all **38 green readings** once the face was visible.
+We then ran the revised colour reader on the moving car, using its existing approach policy. The Pi projected measured LiDAR returns into the camera image at the time of exposure and used the same lower-face check as in Simulink. We injected the near pillar into LiDAR and the farther red object into the live camera data. We delayed the near pillar's green face in the camera. Both readers processed the same modified exposures. Before the green face appeared, the original reader returned red on **33 exposures**. The revised reader rejected all 33 and retained all **38 green readings** once the face was visible.
 
 The onboard planner used 12 of those green readings for its first confirmation. Optical Motion Tracking measured the rear axle about **200 mm to the left of the virtual pillar on each of three laps**, and the car parked. MATLAB can reconstruct the decision from the timestamped observations and the passes from the optical positions. This drive checked the colour reader in the isolated Pi build. We measured the effect of the new approach behaviour and its clearance trade-off in the matched Simulink test above. [Onboard source and recipe](models/simulink/full-mission/field-test/onboard/README.md) · [Recorded exposures and passes](models/simulink/full-mission/field-test/SIGHTLINE.md#paired-colour-readings-on-the-moving-car) · [Verify the drive in MATLAB](models/simulink/REPRODUCE.md#verify-the-moving-car-result)
+
+During the physical Obstacle campaign, one short sign could also appear in two nearby image regions. Candidate 55 resolved that field case using the distribution of colour and the depth returns at the two possible sign positions. The route selected the required lane and the car confirmed a park on both repeats with the physical bay dividers in place. The field record traces the position choice and lane lock in the competition application. [Candidate 55 field comparison](docs/testing/combined-field-release.md#resolving-one-short-sign-assigned-to-two-positions)
 
 ![Original and revised colour readings on the same onboard exposures, with the three measured passes beside the virtual pillar](models/simulink/full-mission/field-test/results/live-sightline-decision.png)
 
@@ -1241,6 +1280,8 @@ On the physical mat we first had to verify the test setup itself. One attempt st
 With that setup checked, we moved the red camera reveal line from **95 to 62 cm** and kept the LiDAR reveal fixed. The first usable red exposure was captured **0.39 s later** relative to the first LiDAR hit. The planner still confirmed red with the rear axle about 0.56 m before the pillar line and the car passed correctly on each lap before parking. The recorded timestamps let us check the time of the first usable exposure, the images used by the planner and the passage on the same drive. [Normal and delayed red runs](models/simulink/full-mission/field-test/PILLAR-MATRIX.md#moving-car-with-a-virtual-pillar)
 
 ![First LiDAR detection, usable camera exposure, colour confirmation and first crossing in the two moving red runs](models/simulink/full-mission/field-test/results/moving-transfer-timing.png)
+
+The same optical scoring method gives **0 of 3** correct passes for the original red injection and **3 of 3** for each of the two revised runs. All three runs parked. Checking the side of the measured crossing exposes the failure that the finish alone would miss. The desktop audit reconstructs those crossings from the saved positions and checks which camera votes were available at commitment. [Reproduce the audit](REPRODUCE.md#check-the-published-results-on-a-desktop)
 
 #### Camera timing on the car
 
@@ -1264,7 +1305,7 @@ We also tested errors that affect localisation. In Simulink we altered LiDAR ran
 
 [Camera and LiDAR delay results](models/simulink/full-mission/field-test/results/pillar-matrix-missions.json) · [Scene disturbance results](models/simulink/full-mission/field-test/results/matrix-scene-disturbances.json) · [MATLAB runner](models/simulink/full-mission/field-test/runPillarMatrix.m)
 
-We plan to use the Matrix on more layouts and arrival angles before the International Final. When a case exposes a problem, we can repeat the same inputs after a software change and check the decision time, passing side, clearance and recovery. Selected moving tests can then show how the change behaves on the physical car.
+The Matrix lets us repeat the same observations after a software change and compare decision time, passing side, clearance and recovery. The moving-car test above checks which colour readings reach the actual planner. The closed-loop simulations let us compare approach policies on the same course and under the same reveal conditions.
 
 ### Vehicle model and physical validation
 
@@ -1290,9 +1331,11 @@ Finally, we used two recorded LiDAR processing schedules to deliver simulated sc
 
 If a pillar comes into view late, stopping before contact may still leave too little room to back up and change sides. We used Simulink to test a lower speed limit while the colour was unknown. The speed calculation reserved distance for observation and command delays as well as braking. In one late-sighting case, it increased the chassis gap at the side decision from **36.0 to 73.7 mm**. The car had room to retreat, passed correctly on three laps and parked. With the shortest tested sighting distance, it held position and left the mission incomplete. [Braking reserve and failure cases](models/simulink/full-mission/envelope/)
 
+On the physical car, Optical Motion Tracking measured median travel from the brake decision to rest of **159 mm at 1.01 m/s** and **202 mm at 1.24 m/s** in the two straight-line full-brake groups. There were two stops per group. These measurements give the scale of the braking term. In the Simulink study the speed cap also reserves travel before braking and applies a separate allowance for the body and sign geometry. [Physical braking tests](docs/testing/drivetrain.md#braking-tests)
+
 We then asked whether the SEN0581 depth sensor could provide a range before LiDAR did. We verified 3,238 frames from six recordings and used the observed USB arrival intervals in Simulink. The depth model casts a 100 × 100 range image and applies the sensor's distance quantisation. Two consecutive fresh frames need to agree on a small cluster above the floor before the estimate can affect speed. The fisheye camera still determines colour.
 
-With LiDAR deliberately delayed, a qualified depth estimate arrived at 6.75 s. The speed cap first applied at 7.20 s, **100 ms earlier** than with LiDAR alone. Both simulated cars passed all 12 pillars correctly and parked, with about 101 mm minimum clearance at the first pillar. Making all the depth pixels invalid reproduced the LiDAR-only trajectory exactly. We verified continuous USB delivery from the mounted sensor with the car stationary. The clearance effect during a physical approach remains to be measured. [Depth model, recorded data and comparisons](models/simulink/full-mission/field-test/DEPTH-RESERVE.md) · [Stationary sensor check](#measuring-the-height-of-a-sign)
+With LiDAR deliberately delayed in Simulink, a qualified depth estimate arrived at 6.75 s. The speed cap first applied at 7.20 s, **100 ms earlier** than with LiDAR alone. Both simulated cars passed all 12 pillars correctly and parked, with about 101 mm minimum clearance at the first pillar. Making all the depth pixels invalid reproduced the LiDAR-only trajectory exactly. The mounted sensor also delivered frames continuously during the stationary USB check. [Depth model, recorded data and comparisons](models/simulink/full-mission/field-test/DEPTH-RESERVE.md) · [Stationary sensor check](#measuring-the-height-of-a-sign)
 
 ![Recorded and modelled depth returns alongside the two simulated speed requests for the same approach](models/simulink/full-mission/field-test/depth-reserve.png)
 
@@ -1310,7 +1353,7 @@ The new timestamp fixes one source of pose error. In one run, the published pose
 
 A scan can arrive on time and still wait too long to become a usable position correction. For steering, we measure the age of the latest accepted fit from the beam midpoint. The lap controller asks to coast at 200 ms and to brake at 300 ms. A separate watchdog checks the age of the safety data and expires at 60 ms.
 
-To find where the delay occurred, we drove the same preloaded course twice with recording and extra image and depth processing active. We disabled encoder acquisition and encoder velocity processing for the second drive. OTOS supplied speed and steering feedback in both. Scans still arrived about every 67 ms, but the 95th-percentile wait from arrival to submission for fitting fell from **85 to 13 ms**. At steering, the 95th-percentile age of the accepted fit fell from **228 to 143 ms**. Recorded lap coast requests fell from 389 to zero. Both drives parked and each recorded a watchdog expiry at a different stage. This sequential comparison points to a delay after scan receipt under the tested workload. We kept encoder acquisition off in that configuration. [Run settings and timing breakdown](models/simulink/mission-timing/)
+To find where the delay occurred, we made two passes on the same fixed test course with recording and extra image and depth processing active. We disabled encoder acquisition and encoder velocity processing for the second drive. OTOS supplied speed and steering feedback in both. Scans still arrived about every 67 ms, but the 95th-percentile wait from arrival to submission for fitting fell from **85 to 13 ms**. At steering, the 95th-percentile age of the accepted fit fell from **228 to 143 ms**. Recorded lap coast requests fell from 389 to zero. Both drives parked and each recorded a watchdog expiry at a different stage. This sequential comparison points to a delay after scan receipt under the tested workload. We kept encoder acquisition off in that configuration. [Run settings and timing breakdown](models/simulink/mission-timing/)
 
 Simulink reproduced the recorded coast requests on the lap updates that had correction-age data. Making each correction appear 34 ms younger reduced the number of updates above the coast threshold from 389 to 134 in the encoder-on replay. In a separate comparison we added 100 ms to correction age while keeping the watchdog input fixed. These comparisons isolate the effect of correction age on the commands issued along a recorded drive. A different command on the car can change the next pose and sensor observations. [Threshold replay and model](models/simulink/mission-timing/)
 
@@ -1320,7 +1363,7 @@ Parking requires us to get the car moving promptly and then control it at low sp
 
 Once the car is moving, the lane controller must follow a falling speed limit into the stop. In Simulink we replayed the same recorded speed limits through the archived Python controller and a version that starts slowing down based on the fitted motor response. Across three assumptions about the response at zero duty, the 95th-percentile speed error near the end fell from **0.089 m/s to 0.013–0.021 m/s**. The estimate of physical braking distance remained sensitive to the timing of the optical positions. [Lane-control comparison and braking measurements](models/simulink/parking-control/)
 
-The 22 November field build used the model-based controller for forward Drive/Brake. Both drives on the preloaded west-bay course completed three laps and parked on the first final turn. At a request of 0.90 m/s, onboard median speeds were 0.645 and 0.639 m/s. The controller reached its 40% duty ceiling on about 99% of samples at that request. The field test shows where the controller reached the configured limit. The reduction in speed error above comes from the matched Simulink comparison. [Controller choice and applied duty](docs/testing/drivetrain.md#competition-speed-feedforward) · [Field run settings](src/competition/field-results.json)
+The field comparison used the model-based controller for forward Drive/Brake. Both drives on the fixed west-bay test course completed three laps and parked on the first final turn. At a request of 0.90 m/s, onboard median speeds were 0.645 and 0.639 m/s. The controller reached its 40% duty ceiling on about 99% of samples at that request. The field test shows where the controller reached the configured limit. The reduction in speed error above comes from the matched Simulink comparison. [Controller choice and applied duty](docs/testing/drivetrain.md#competition-speed-feedforward) · [Field run settings](src/competition/field-results.json)
 
 For the reverse turn, we wanted a better estimate of where the chassis would end up. We compared the earlier symmetric arc with a forecast that uses separate effective radii and signed endpoint offsets. Both started from the same onboard pose before reversing. Across nine later turns with qualified optical tracking, the median endpoint disagreement fell from **17.66 to 7.46 mm**, with improvement in eight of the nine turns. [Reverse-arc model and field validation](models/simulink/parking-arc/mission-transfer/)
 
@@ -1331,7 +1374,7 @@ The MATLAB Project includes the editable Simulink model, the saved input cases a
 | What to reproduce | Evidence | Procedure |
 | --- | --- | --- |
 | Compare the two passing policies on the same simulated course | [Frozen cases](models/simulink/full-mission/field-test/results/sightline-frozen-fixtures.json) · [Decision and trajectory scores](models/simulink/full-mission/field-test/results/sightline-requirements-ledger.csv) | [Run the paired mission](models/simulink/REPRODUCE.md#run-the-paired-simulink-mission) |
-| Check which colour readings the moving car used and where it passed | [Pi build aaf83e95 and test recipe](models/simulink/full-mission/field-test/onboard/source-manifest.json) · [Timestamped observations and axle positions](models/simulink/full-mission/field-test/results/moving-transfer/) | [Verify the moving drive in MATLAB](models/simulink/REPRODUCE.md#verify-the-moving-car-result) |
+| Check which colour readings the moving car used and where it passed | [Recorded Pi build, reader source and test recipe](models/simulink/full-mission/field-test/onboard/README.md) · [Timestamped observations and axle positions](models/simulink/full-mission/field-test/results/moving-transfer/) | [Verify the moving drive in MATLAB](models/simulink/REPRODUCE.md#verify-the-moving-car-result) |
 | Recheck the physical LiDAR timing and parking launch decisions | [LiDAR timing comparison](models/simulink/localization-timing/) · [Measured launch response](models/simulink/parking-launch/launch/) | [Replay the recorded studies](models/simulink/REPRODUCE.md#reproduce-the-other-recorded-studies) |
 
 #### MathWorks product feedback
@@ -1344,10 +1387,13 @@ Team Carltron developed the competition software, designed the modelling approac
 
 A successful parking test starts from a known approach. In a complete run the car has to create that approach for itself. Its bay departure determines how it joins the first lane, and its speed and position after the last lap determine which reverse paths remain possible. We timed each handoff on the motor-command clock. That let us find where two missions diverged even when both eventually reported *parked*.
 
-We validated the system with full Obstacle runs and repeated parking trials. The live-sign campaign exercised recognition and route selection across layouts. Repeating the same six-sign course let us measure how changes to braking and staging affected the transition from the third lap to a parallel park. We also held the route fixed when comparing how recording and perception loads affected command timing. [Live-decision model](#closed-loop-mission-simulation)
+We varied the Open field to test whether the same startup and wall-discovery approach works from different starting positions and corridor widths. For Obstacle, we repeated one physical course while changing the launch and parking sequence. Holding the course fixed let us compare the time spent in each part of the run.
 
 | Test | What the car or controller had to do |
 | --- | --- |
+| [Open field qualification](#open-field-qualification) | Finish all 64 planned placements across six physical barrier arrangements and both directions. |
+| [Surprise Rule field qualification](#surprise-rule-field-qualification) | Exercise short and tall signs of both colours, both travel directions and two positions of the parking bay. |
+| [Obstacle from the button to the bay](#obstacle-from-the-button-to-the-bay) | Identify the mode and direction, find seven physical signs including a 50 mm surprise sign, complete three laps and parallel-park. |
 | [Live-sign field campaign](#6-open-and-obstacle-validation) | The car found the physical signs and chose its passing sides on board. It completed three laps and parked in 103 of 105 trials. |
 | [Open Challenge with the larger physical island](#three-open-laps-around-the-14-m-island) | The car completed three laps and confirmed rest in 16.97 s in one drive. In a separate 18.31 s drive, floor odometry carried the estimate through a rejected LiDAR fit. |
 | [Matched west-bay trials](#timing-on-the-moving-car) | The current car localised on board, drove the same test course twice and parallel-parked. The second drive added colour and depth processing. |
@@ -1357,6 +1403,51 @@ We validated the system with full Obstacle runs and repeated parking trials. The
 | [Startup replay](#isolating-the-bay-geometry) and [late-sign simulation](#leaving-room-for-the-front-of-the-car) | Replay added bay-panel returns to the same recorded beams. Simulation changed the time of a sign observation and checked the resulting route and clearance. |
 
 The archived v98 package also passed ten startup, obstacle and estimator checks and fourteen parking simulation checks. These exercise missed lane stops, loss of a fresh sample and stalled reverse arcs. Our repeated parking trials measured the complete manoeuvre on the mat. [Standalone parking trials](#recorded-bay-test-outcomes)
+
+### Open field qualification
+
+Different wall extensions make the first lap harder in different places. A wall alongside the starting box can be measured at rest, while an extension on the opposite side may stay hidden until the car rounds a corner. We built six physical barrier arrangements that cover the combinations of 0.60 m and 1.00 m corridors up to rotation. Across those arrangements we chose 64 starts, covering both directions and the applicable inner, middle and outer starting rows. The car reads its direction from LiDAR at the physical start, then checks the other corridors as they come into view. [Layout discovery and lane selection](#open-challenge-corridor)
+
+| Inner barrier | Positions finished | Three-lap time from the physical start |
+| --- | ---: | ---: |
+| 1.0 × 1.0 m, centred | 6 of 6 | 15.49–15.98 s |
+| 1.0 × 1.4 m, one narrow corridor | 20 of 20 | 17.03–18.83 s |
+| 1.0 × 1.8 m, opposite narrow corridors | 8 of 8 | 18.59–21.25 s |
+| 1.4 × 1.4 m, adjacent narrow corridors | 16 of 16 | 18.67–19.49 s |
+| 1.4 × 1.8 m, three narrow corridors | 12 of 12 | 20.11–20.46 s |
+| 1.8 × 1.8 m, all narrow corridors | 2 of 2 | 21.93–21.99 s |
+
+All 64 planned placements recorded a finish over the course of development. The ledger preserves stops and retries. The final six used the same identified Open build and confirmed the correct direction and all four corridor widths on each start. They finished with a median of 15.79 s and no unplanned braking or localisation coasts. In the 20-start mixed-width block, all 80 first-lap corridor decisions were ready before the point where the route committed to a lane. Six runs braked during the race and recovered to finish. Those events let us trace how a suspect floor-odometry reading passes from the motion controller to the estimator. [Run-by-run results, build fingerprint and offline check](docs/testing/current-field-results.md#open-placement-campaign)
+
+### Obstacle from the button to the bay
+
+On the seven-sign clockwise course, the car starts between the physical parking dividers. We start the sign worker and its cameras before the ready signal, so the Pi can process the first fresh observations while LiDAR determines the mode, direction and start pose. We also shortened the initial brake release. With these changes, the first measured movement came at about 1.14 s from the accepted start, compared with 2.06 s in the preceding run. [Layout and launch timing](docs/testing/current-field-results.md#clockwise-obstacle-repeats)
+
+In both repeats of the parking revision, the detector reported the west-side sign as green and 50 mm tall. Its height reverses the passing rule, so the planner locked the inner lane for a right-side pass. The car completed three laps on each run. After braking in the lane, it made a single reverse staging move and then the final reverse turn. From the physical input to confirmed parking, the two runs took **28.24 s and 28.29 s**. The parking sequence saved 0.7–1.0 s from the onset of the lane slowdown compared with the preceding revision on the same layout. [Short-sign decision and parking timings](docs/testing/current-field-results.md#clockwise-obstacle-repeats)
+
+### Surprise Rule field qualification
+
+The 105-run campaign established the car's ability to find physical signs and choose a route over repeated full drives. For the International Final, the Surprise Rule adds a decision: a sign can look red but still require a left-side pass because its height identifies it as originally green. We varied both sign heights and both visible colours, drove in both directions and placed the parking bay on two different sides of the mat. The campaign recorded **32 three-lap finishes with parking across 11 layouts**. [Field layouts and outcomes](docs/testing/b53/#full-obstacle-field-campaign)
+
+Within the eight-layout block on fixed software and calibration, all **15 checked decisions at modified signs** and all **74 at standard signs** matched the required side. On Layout 07, for example, the 50 mm red sign required a left-side pass in both directions. The car locked the lane 40 cm from the outer wall clockwise and 80 cm counterclockwise, so the two approaches passed opposite sides of the same field position. We checked physical passing sides trackside and on video. On a separate eight-sign course, Optical Motion Tracking confirmed all 24 crossings on the required side. Placing the body outline at the 224 recorded poses gave a minimum sampled sign gap of about **41 mm**. [Passing-side audit](docs/testing/b53/#modified-sign-decisions) · [Optical clearance check](docs/testing/field-evidence/#physical-passing-sides)
+
+![Eight Obstacle layouts with the sign positions, bay position, and Candidate 53 times by direction](docs/figures/b53-layout-campaign.png)
+
+*The cards show the physical arrangements we used for the same-build block. The highlighted signs are 50 or 150 mm tall. Each displayed time runs from the physical button to the onboard parked confirmation.*
+
+Four clockwise drives recovered from a LiDAR hard brake during the join out of the bay and finished. In the counterclockwise Layout 11 trial, the planner held at the gate when two observations placed the same short sign in different rows. We ended the drive during that hold. Candidate 55 resolved the same ambiguity on the repeat by checking where the green colour was centred and where depth returns passed through the competing position. It selected the 40 cm seat **1.68 s before the required lane lock** and confirmed parked at **38.67 s**, with the physical bay dividers in place. On Layout 03 clockwise it made the corresponding decision and confirmed parked at **34.99 s**. We checked the required passing sides in the footage. The field markers gave video-based estimates of **about 47 mm to the nearest sign and 86 mm to the nearest wall** at the closest observed points. [Paired short-sign field records](docs/testing/combined-field-release.md#resolving-one-short-sign-assigned-to-two-positions) · [Video review](docs/testing/field-evidence/#candidate-55-video-review)
+
+To check where the car drove after choosing a lane, we reconstructed its path from the logged rear-axle estimates. Both runs passed seven signs on each of three laps. In the reconstruction, **all 42 crossings** were on the required side. The modified sign appears green in both runs. Its reduced height identifies it as originally red, so the path passes it on the right in each direction of travel. [Pose samples, layout geometry and per-sign results](docs/testing/field-evidence/#candidate-55-video-review)
+
+![Logged rear-axle routes on the two seven-sign layouts, with the modified signs circled](docs/figures/candidate55-logged-routes.png)
+
+*The paths show the onboard rear-axle estimates from navigation handoff through the final lane stop. The squares show each sign's visible colour. The parking manoeuvre follows the part shown here.*
+
+#### Time available for a passing decision
+
+The planner has to know which side to pass before it commits to the lane. In all 15 checked modified-sign cases, the observation with the matching height and visible colour arrived before the planner locked that gate. The shortest interval was **1.03 s** and the median was **1.94 s**. We use both timestamps because observation and commitment are different events in the route planner.
+
+We also checked the logs from the same qualification build at the motor controller. Across **67,108 sampled powered commands**, the control loop still had at least **34.28 ms** before the command's authority expired. Separately, **34,031 recorded nonzero-duty motor updates** took at most **33.1 ms** from local submission to software completion, with 95% within **2.86 ms**. Those timings show how much time is spent issuing motor updates while the rest of the Pi processes the field. [Timing definitions and verification](docs/testing/b53/#decision-and-motor-timing)
 
 ### From bay departure to parked
 
@@ -1428,7 +1519,7 @@ After the third lap, navigation brings the car to a stop alongside the bay. The 
 
 ### Physical signs and bay dividers
 
-We used the physical bay dividers to check the handoff from the third-lap stop to the reverse entry. On both drives, the car estimated its motion and controlled steering, braking and parking on board. The six-sign course includes the short red sign shown in the walkthrough, where the depth view explains how its height changes the required passing side. [Film and sensor evidence](video/#obstacle-film-and-sensor-evidence) · [Field layout and run records](docs/testing/field-recipes/)
+We used the physical bay dividers to check the handoff from the third-lap stop to the reverse entry. On both drives, the car estimated its motion and controlled steering, braking and parking on board. In the walkthrough, a recorded depth frame shows why the short red sign requires a left pass. The timing comparison below measures the parking handoff. The [live-sign campaign](#6-open-and-obstacle-validation) records automatic startup and passing decisions. [Film and sensor evidence](video/#obstacle-film-and-sensor-evidence)
 
 | Selected clockwise runs with dividers | First drive command to confirmed park | Lane stop to parked | Final turn attempts |
 | --- | ---: | ---: | ---: |
@@ -1436,6 +1527,10 @@ We used the physical bay dividers to check the handoff from the third-lap stop t
 | `8eb24` | 40.09 s | 8.60 s | 1 |
 
 The car completed four observation holds and three laps in each run. In `8eb24` the first pull-forward command logged a pose 13.6 mm to the side of the staging target. The controller allows a short straight trim only within 12 mm of lateral error. A direct reverse connector reconstructed from that pose exceeds the controller's 3.0 m⁻¹ curvature limit. The car moved forward to create space, then reversed to a staging pose from which it could complete the final turn. The [parking trace](#parking-sequence-and-handoffs) shows where that extra time went. [Recorded pose, reconstruction and archive hashes](docs/testing/data/obstacle-physical-rehearsals-2026-11-24.json)
+
+### Live height and colour during driving
+
+We drove a separate fixed eight-sign course to check the joint detector. We started each trial with an empty sign map. The course included both colours at both 50 and 150 mm, so the car had to associate four modified signs with their slots and apply the reverse-colour rule. The planner selected the required side on **all 48 passes across two three-lap trials**. Optical Motion Tracking verified **24 of 24 correct-side crossings** in the second trial. Interpolating the measured rear-axle path at each sign line gave a smallest absolute lateral offset of 165 mm. That measures which side the axle took. [Optical samples, crossing brackets and checker](docs/testing/field-evidence/#physical-passing-sides)
 
 ### Three Open laps around the 1.4 m island
 
@@ -1460,13 +1555,13 @@ For the second question, we added a check on displacement under continuous braki
 
 ### Qualifying the pose at startup
 
-The first steering decision depends on knowing the challenge, the direction of travel and where the car has been placed. The startup classifier uses stationary LiDAR sweeps to fit the outer side and end walls. The walls fix the car's position and which way it faces, while the bay panels identify the Obstacle configuration. We generated scans for 32 Open placements across four straights and both directions, and for four Obstacle starts in or near the bay. The Open cases cover four combinations of lateral position and corridor width with an initial heading offset of about 4.6°. Each test supplies three copies of one scan and requires the expected direction and both coordinates within 35 mm of the simulated pose. The test controls the geometry. The next comparison checks what happens when the bay panels are missing from a recorded start. [Packaged startup classifier](src/competition/src/prod/robot_core/international_start.py#L78)
+The first steering decision depends on knowing the challenge, the direction of travel and where the car has been placed. The startup classifier uses stationary LiDAR sweeps to fit the outer side and end walls. The walls fix the car's position and which way it faces, while the bay panels identify the Obstacle configuration. In the physical live-sign campaign the classifier selected Obstacle mode and the direction on all 105 starts. We also tested the current classifier with generated LiDAR sweeps. Across 32 Open placements, the classifier selected the expected direction and found both coordinates within 35 mm. The four Obstacle cases checked mode, bay presence and position, with tolerances of 50 mm across one axis and 45 mm across the other. [Physical startup results](docs/testing/data/physical-start-campaign.json) · [Packaged startup tests](src/competition/src/tests/competition_international_simulation.py)
 
 #### Isolating the bay geometry
 
-The west-bay drive `30061` used a preloaded start. We had removed the two physical bay-end panels to leave room for the rear Optical Motion Tracking marker. When we replayed the 75 stationary sweeps without that preload, neither expected panel position had a median return count above zero. The original sweeps classified the bay in **0 of 66** overlapping ten-sweep windows. We then cast rays against the two missing panels along the original beam directions, retaining the nearer of the measured and simulated return for each beam. That single change produced the counterclockwise Obstacle bay classification in **66 of 66** of the same windows. Each window uses most of the previous window's sweeps, so the result isolates the missing geometry in one recorded start. [Window data and reproduction](docs/testing/REPRODUCING.md#checking-the-late-sign-and-bay-start-comparisons)
+To isolate the effect of the bay-end panels on startup classification, we replayed 75 stationary LiDAR sweeps from a west-bay trial. The two panels were removed to leave room for the rear Optical Motion Tracking marker. Neither expected panel position had a median return count above zero. The original sweeps classified the bay in **0 of 66** overlapping ten-sweep windows. We then cast rays against the two missing panels along the original beam directions, retaining the nearer of the measured and simulated return for each beam. That single change produced the counterclockwise Obstacle bay classification in **66 of 66** of the same windows. Each window uses most of the previous window's sweeps, so the result isolates the missing geometry in one recorded start. [Window data and reproduction](docs/testing/REPRODUCING.md#checking-the-late-sign-and-bay-start-comparisons)
 
-We replayed the same recording with the automatic start classifier enabled and the preset layout removed. The earlier candidate kept counting scans after the recorded car began to move. It selected Open 2.33 s into that motion, when the displayed speed was 0.106 m/s. These were offline replays with propulsion disabled. The revised classifier saves the pose where the car is waiting to start. It compares both the pose when a scan was measured and the newest floor-odometry pose with that saved start. Movement beyond 3 mm or 1°, stale odometry, or a tracking fault discards the accumulated evidence. On the original tape it kept waiting. In the panel intervention it locked the bay after 0.60 s of usable scans. [Stationary qualification and reset](models/simulink/full-mission/runtime/src/prod/robot_core/perception.py#L7481-L7506) · [Recorded startup results](docs/testing/data/route-and-startup-checks.json)
+We also used the recording to check that the automatic start classifier waits for stationary evidence. The earlier candidate kept counting scans after the recorded car began to move. It selected Open 2.33 s into that motion, when the displayed speed was 0.106 m/s. These were offline replays with propulsion disabled. The revised classifier saves the pose where the car is waiting to start. It compares both the pose when a scan was measured and the newest floor-odometry pose with that saved start. Movement beyond 3 mm or 1°, stale odometry, or a tracking fault discards the accumulated evidence. On the original tape it kept waiting. In the panel intervention it locked the bay after 0.60 s of usable scans. [Stationary qualification and reset](models/simulink/full-mission/runtime/src/prod/robot_core/perception.py#L7481-L7506) · [Recorded startup results](docs/testing/data/route-and-startup-checks.json)
 
 #### Recovering a qualified pose
 
@@ -1603,7 +1698,7 @@ Start with the [vehicle bill of materials](#vehicle-bill-of-materials) and the [
 
 | If you want to reproduce | Start here | Configuration that matters |
 | --- | --- | --- |
-| The west-bay timing drives | [Competition source, manifest and field results](src/competition/) | The launcher used the current motor's Drive/Brake model, a 0.90 m/s maximum request and a 40% forward duty ceiling. Encoder acquisition was off and the sign layout was preloaded. |
+| The west-bay timing drives | [Competition source, manifest and field results](src/competition/) | The launcher used the current motor's Drive/Brake model, a 0.90 m/s maximum request and a 40% forward duty ceiling. Encoder acquisition was off. The fixed-course trials measure drivetrain and controller timing. |
 | The parked-clearance calculation from run 2225a | [Recorded controller and optical measurements](docs/testing/field-2225a/) | The calculation places the body outline at each camera's estimate of the stopped rear-axle position. |
 | The 105-drive live-sign campaign | [Original-motor source](src/previous-version/) and [recorded launch arguments](docs/testing/REPRODUCING.md#matching-the-validation-settings) | The car detected live signs and parked perpendicular to the wall. The saved launch arguments identify each run's controller settings. |
 
@@ -1724,6 +1819,8 @@ The [systemd examples](config/pi5/#optional-systemd-setup-on-a-separate-pi) give
 
 ### Competition configuration
 
+The [combined application](src/competition/current/) uses one launcher for Open and Obstacle and can be supervised by the dedicated systemd unit. The live-field procedure below exercises the earlier commissioning adapter. Its saved launch settings remain useful for reproducing the associated experiments.
+
 #### Commissioning on a live field
 
 The [live-field launcher](src/competition/commission.py) uses the current-motor profile and a 0.90 m/s command ceiling. It keeps the physical start input, automatic mode and direction detection, onboard sign observations and the 60 ms command watchdog. Run `python3 src/competition/commission.py check` with the calibration arguments you intend to use. It needs NumPy and prints the resolved settings without opening devices. Check that preview reports `drive_enabled: false` and field reports `start_source: physical`, `start_gate: true`, automatic mode and direction, and `virtual_signs: false`. Pass the same calibration arguments to `preview` and `field`.
@@ -1731,6 +1828,8 @@ The [live-field launcher](src/competition/commission.py) uses the current-motor 
 After the raised-wheel checks in [assembly](#first-powered-checks), use a local Pi terminal and [check that Wi-Fi and Bluetooth are blocked](docs/operations/runbook.md#competition-and-development-radio-modes). The official-run profile checks this at startup. Start `python3 src/competition/commission.py field` in that foreground terminal for a supervised field check. Keep the main power switch accessible. In an empty Open layout, confirm that the car detects the direction, completes three laps and stops in the finish section. In an Obstacle layout, start in the bay with physical red and green traffic signs. Check the passing side at every sign, the three lap crossings and the parked footprint inside the bay.
 
 Keep the timestamped `logs/<run-id>/run_manifest.json` from the repository root with the field layout. It records the launch arguments, the active camera offset, the effective floor-sensor settings and the SHA-256 of a supplied primary profile. Record the observed start, passing sides and finish alongside the layout in the [FE Test Suite](https://carltron-aero.github.io/fe-test-suite/).
+
+The [Surprise Rule procedure](src/competition/sign-detector/#prepare-the-pi-and-check-the-profile) adds the two calibrated depth feeds to this same launch sequence. Its local sign profile record identifies the detector binary and calibration used for the run.
 
 The packaged field profile uses the conservative Open line. The adaptive option chooses between the inside and outside lines using the corridor measurements. [Open route logic](#open-challenge-corridor) · [Open profile settings](docs/operations/main-script-flags.md#open-challenge)
 
@@ -1805,7 +1904,7 @@ For a rebuild, use the [complete STEP assembly](models/#complete-competition-veh
 | Motor pinion | 1 | 21 teeth, opposed helical teeth, PETG-CF. [Gear files](models/#drivetrain-gears) |
 | Limited-slip ball differential centre gear | 1 | 60 teeth, double-helical PETG-CF gear with twelve steel-ball seats |
 | Differential clutch plates | 2 | One plate for each axle half, with adjustable clamp preload across the pair |
-| Differential balls | 1 set | Steel balls for the twelve-seat gear |
+| Differential balls | 12 | Steel balls matched to the clutch plates and the Ø3.46 mm bores in the printed centre gear. [Gear model](models/#drivetrain-gears) |
 | Rear differential axle | 1 | TS05042 split-axle assembly |
 | Bearings | 4 | MR105ZZ |
 | Bearings | 2 | SCY 16101 |

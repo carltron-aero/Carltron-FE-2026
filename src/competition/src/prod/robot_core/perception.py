@@ -12391,7 +12391,7 @@ class CameraColorAnalyzer:
         "camera_gain_override",
     ]
 
-    def __init__(self, args, *, camera_factory=None):
+    def __init__(self, args, *, camera_factory=None, frame_observer=None):
         self.args = args
         self.enabled = False
         self.reason = ""
@@ -12428,6 +12428,8 @@ class CameraColorAnalyzer:
         try:
             self.clock_offset_ns = now_boottime_ns() - time.monotonic_ns()
             observer = {}
+            if frame_observer is not None:
+                observer['frame_observer'] = frame_observer
             recording = getattr(args, "onboard_camera_recording", "")
             if recording:
                 from .motion_process import measurement_imports
@@ -20480,7 +20482,7 @@ def default_config(**overrides) -> RobotPerceptionConfig:
 
 
 class RobotPerception:
-    def __init__(self, args=None, color_analyzer: Optional[CameraColorAnalyzer] = None):
+    def __init__(self, args=None, color_analyzer: Optional[CameraColorAnalyzer] = None, *, live_signs=None):
         self.args = args if args is not None else default_config()
         self.competition_estimator = CompetitionEstimator(record_control_odometry=getattr(self.args, "record_control_odometry", False), motion_control=getattr(self.args, "motion_process", False)) if getattr(self.args, "competition_localization", "midpoint-xy") == "v98" else None
         self._otos_travel_near_field = None
@@ -20505,7 +20507,10 @@ class RobotPerception:
         self.lidar_processing_worker = LidarProcessingWorkerClient(self.args)
         self.lidar_pose_worker = None if self.lidar_processing_worker.enabled else LidarPoseWorkerClient(self.args)
         self.cloud_wall_diagnostic_worker = LidarCloudWallDiagnosticWorker(self.args, self.shared)
-        self.color_analyzer = color_analyzer if color_analyzer is not None else CameraColorAnalyzer(self.args)
+        camera_options = {} if live_signs is None else {
+            'frame_observer': live_signs.camera, 'camera_factory': live_signs.open_camera}
+        self.color_analyzer = color_analyzer if color_analyzer is not None else CameraColorAnalyzer(self.args, **camera_options)
+        self.live_signs = live_signs
         self.shared.sign_timing_log = None
         sign_timing_path = getattr(self.args, "sign_timing_log", "")
         if sign_timing_path:
@@ -23449,6 +23454,15 @@ class RobotPerception:
         runtime = self.shared.runtime_perception_snapshot()
         if self.args.lab_virtual_obstacles:
             obstacle_results = list(self.args.resume_obstacles)
+        elif self.live_signs is not None and init_locked and not effective_free_race(self.args, init_status):
+            obstacle_results, healthy = self.live_signs.sample(runtime.get('obstacles', []) or [])
+            if not healthy:
+                reason = 'waiting_for_fresh_sign_inputs'
+                navigation_debug = dict(enabled=False, reason=reason, pose_confidence_ok=True, path=[])
+                drive_command = self.shared.update_competition_wait_command(reason, now, brake=True, pause_parking=True)
+                navigation_debug['race_timing'] = self.shared.update_race_timing(navigation_debug, drive_command, self.args, now)
+                self.shared.record_timing('control_update', update_start)
+                return self._refresh_control_runtime_payload(navigation_debug, drive_command, now)
         else:
             passive_color_status = self.shared.update_unpark_passive_color_confirmation(display_pose, self.args, now, init_status)
             if passive_color_status.get("committed_color"):
@@ -23597,7 +23611,8 @@ class RobotPerception:
         next_id = navigation_debug.get("speed_policy_next_obstacle_id")
         pending = next((slot for slot in obstacle_results if slot["id"] == next_id and slot.get("height_pending")), None)
         distance = navigation_debug.get("speed_policy_next_obstacle_delta_m")
-        if pending and isinstance(distance, (float, int)) and 0 <= distance <= 0.30:
+        pending_distance_m = 0.60 if self.live_signs is not None else 0.30
+        if pending and isinstance(distance, (float, int)) and 0 <= distance <= pending_distance_m:
             drive_command = self.shared.update_competition_wait_command("sign_height_pending", now, brake=True)
         else:
             alignment = navigation_debug.get("smart_parking_alignment", {})

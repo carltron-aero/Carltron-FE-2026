@@ -13,7 +13,7 @@ from .competition_estimator import make_worker
 from .motion_process import FieldPose, LatestPacket, measurement_imports
 
 
-def enable_independent_estimator(perception, report_file, *, native_map_clock=False):
+def enable_independent_estimator(perception, report_file, *, native_map_clock=False, sign_input_directory=None):
     """Select the same owner before sensor delivery in the field runner and replay."""
     if not perception.args.motion_process or perception.competition_estimator is None:
         raise ValueError("Independent localization requires the competition motion owner and midpoint filter")
@@ -25,7 +25,8 @@ def enable_independent_estimator(perception, report_file, *, native_map_clock=Fa
                                      replay_map_transport=getattr(perception.args, "_replay_map_transport", False),
                                      replay_localization_cpu=getattr(perception.args, "_replay_localization_cpu", None),
                                      replay_fast_results=field_fast_results or
-                                     getattr(perception.args, "_replay_fast_results", False))
+                                     getattr(perception.args, "_replay_fast_results", False),
+                                     sign_input_directory=sign_input_directory)
     estimator.boot()
     perception.competition_estimator = estimator
 
@@ -71,7 +72,7 @@ class SensorTransport:
 
 
 def run_localization(bus, seeds, booted, shutdown, report_file, record_shadow, replay_map_transport=False,
-                     replay_localization_cpu=None, replay_fast_results=False):
+                     replay_localization_cpu=None, replay_fast_results=False, sign_input_directory=None):
     from .localization_schedule import enter_localization_group
     enter_localization_group()
     measurement_imports()
@@ -92,6 +93,7 @@ def run_localization(bus, seeds, booted, shutdown, report_file, record_shadow, r
     worker = shadow = None
     report = {}
     seed = None
+    sign_scan_tap = None
     delays = {"otos": deque(maxlen=100000), "scan": deque(maxlen=20000)}
     consumed = {"otos": 0, "scan": 0}
     supersede_old_scans = os.environ.get("CARLTRON_SUPERSEDE_STALE_SCANS") == "1"
@@ -108,6 +110,11 @@ def run_localization(bus, seeds, booted, shutdown, report_file, record_shadow, r
         worker.map_worker = hardware_free_map
         worker.defer_busy_scans = True
         worker.publish_motion_anchor = True
+        if sign_input_directory is not None:
+            from .live_signs import detector_imports
+            detector_imports()
+            from accepted_lidar_trial import attach
+            sign_scan_tap = attach(worker, sign_input_directory, seed, report)
         if record_shadow:
             from control_odometry import ControlOdometryRecorder
             shadow = ControlOdometryRecorder()
@@ -170,6 +177,8 @@ def run_localization(bus, seeds, booted, shutdown, report_file, record_shadow, r
             report.update(worker.close())
         else:
             hardware_free_map.close()
+        if sign_scan_tap is not None:
+            sign_scan_tap.close()
         if shadow is not None:
             report["control_odometry_shadow"] = shadow.report()
         report["actuator_authority"] = False
@@ -204,7 +213,7 @@ class PosteriorReader:
 class IndependentEstimator:
     """Mission-side view. The sensor and actuator owner uses its own posterior reader."""
     def __init__(self, report_file, *, record_shadow=False, native_map_clock=False, replay_map_transport=False,
-                 replay_localization_cpu=None, replay_fast_results=False):
+                 replay_localization_cpu=None, replay_fast_results=False, sign_input_directory=None):
         measurement_imports()
         self.ctx = mp.get_context("spawn")
         self.bus = SensorTransport(self.ctx)
@@ -214,6 +223,7 @@ class IndependentEstimator:
         self.replay_map_transport = replay_map_transport
         self.replay_localization_cpu = replay_localization_cpu
         self.replay_fast_results = replay_fast_results
+        self.sign_input_directory = sign_input_directory
         self.direct_scan_input = False
         self.guard = threading.RLock()
         self.process = None
@@ -230,7 +240,7 @@ class IndependentEstimator:
         from process_parent_lifetime import owned_child
         self.process = self.ctx.Process(target=owned_child, args=(os.getpid(), run_localization, self.bus, receive, booted,
             self.shutdown, self.report_file, self.record_shadow, self.replay_map_transport,
-            self.replay_localization_cpu, self.replay_fast_results),
+            self.replay_localization_cpu, self.replay_fast_results, self.sign_input_directory),
             name="competition-localization")
         self.process.start()
         receive.close()

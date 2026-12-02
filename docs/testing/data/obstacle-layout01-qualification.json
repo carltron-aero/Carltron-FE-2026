@@ -1,0 +1,813 @@
+{
+  "layout": "Layout 01",
+  "direction": "clockwise",
+  "metric": "Seconds from acceptance of the physical start input to onboard parked confirmation",
+  "cohorts": "Five successive powered finishes at a 1.0 m/s course cap on this layout, plus one opt-in straight-speed trial",
+  "startup_worker_ready_before_trigger_s": 5.853059238000242,
+  "trials": [
+    {
+      "forward_command_s": 1.6113330789999054,
+      "forward_duty_s": 1.8620238039998185,
+      "otos_above_002_s": 2.0613482649996513,
+      "parked_s": 29.880986065999878,
+      "candidate": 30
+    },
+    {
+      "forward_command_s": 0.9553458529999261,
+      "forward_duty_s": 1.0557594599999902,
+      "otos_above_002_s": 1.1373303000000305,
+      "parked_s": 28.995251696000196,
+      "candidate": 31,
+      "parking": {
+        "approach_cap_s": 21.747405300000082,
+        "terminal_target_duration_s": 0.6993691520001448,
+        "entry_brake_to_staging_s": 0.6600064019999081,
+        "final_arc_min_divider_mm": 34.80810292463654,
+        "safety_reasons": [],
+        "approach_to_parked_s": 7.247846396000114,
+        "staging_moves": 2
+      }
+    },
+    {
+      "forward_command_s": 0.9557558370001971,
+      "forward_duty_s": 1.06624081200016,
+      "otos_above_002_s": 1.1361828630001582,
+      "parked_s": 29.115377765000176,
+      "candidate": 31,
+      "parking": {
+        "approach_cap_s": 21.92620886299983,
+        "terminal_target_duration_s": 0.7890777890002028,
+        "entry_brake_to_staging_s": 0.6595993470000394,
+        "final_arc_min_divider_mm": 36.97807995672392,
+        "safety_reasons": [],
+        "approach_to_parked_s": 7.189168902000347,
+        "staging_moves": 2
+      }
+    },
+    {
+      "forward_command_s": 0.9427997869997853,
+      "forward_duty_s": 1.0440871939999852,
+      "otos_above_002_s": 1.1233965560004435,
+      "parked_s": 28.241788887999974,
+      "candidate": 32,
+      "parking": {
+        "approach_cap_s": 22.004070556000443,
+        "terminal_target_duration_s": 0.4797026129999722,
+        "entry_brake_to_staging_s": 0.31007539800066297,
+        "final_arc_min_divider_mm": 36.249455526812746,
+        "safety_reasons": [],
+        "approach_to_parked_s": 6.237718331999531,
+        "staging_moves": 1
+      },
+      "short_sign": {
+        "height_mm": 50,
+        "observed_colour": "green",
+        "passing_colour": "red",
+        "lane": "inner_pass",
+        "recorded_slot": "left_40_0",
+        "detector_publish_s": 3.6056836090001525,
+        "gate_lock_logged_s": 4.815351555999769
+      },
+      "race_laps": 3,
+      "locked_gates": 12
+    },
+    {
+      "forward_command_s": 0.9383941259993662,
+      "forward_duty_s": 1.048563705999186,
+      "otos_above_002_s": 1.1187359769992327,
+      "parked_s": 28.28865054799917,
+      "candidate": 32,
+      "parking": {
+        "approach_cap_s": 21.81918997699995,
+        "terminal_target_duration_s": 0.4587443800000983,
+        "entry_brake_to_staging_s": 0.2999682660001781,
+        "final_arc_min_divider_mm": 31.36226551291227,
+        "safety_reasons": [],
+        "approach_to_parked_s": 6.4694605709992175,
+        "staging_moves": 1
+      },
+      "short_sign": {
+        "height_mm": 50,
+        "observed_colour": "green",
+        "passing_colour": "red",
+        "lane": "inner_pass",
+        "recorded_slot": "left_40_0",
+        "detector_publish_s": 3.5868801389997316,
+        "gate_lock_logged_s": 4.8090539769991665
+      },
+      "race_laps": 3,
+      "locked_gates": 12
+    },
+    {
+      "forward_command_s": 0.9321294960000159,
+      "forward_duty_s": 1.0315269980001176,
+      "otos_above_002_s": 1.1118922329997076,
+      "parked_s": 27.761480160000247,
+      "candidate": 33
+    }
+  ],
+  "comparison_straights": {
+    "candidate32-powered-a.N0rVAs": {
+      "direction": "CLOCK",
+      "trigger": 4929.051531444,
+      "laps": [
+        {
+          "lap": 1,
+          "start_s": 1.9394879550000041,
+          "duration_s": 7.807432458999756,
+          "gates": [
+            {
+              "section": "bottom",
+              "gate": "exit_nose",
+              "time_s": 3.4920094339918935,
+              "speed_mps": 0.7947507680577018,
+              "target_mps": 0.6520415411609758
+            },
+            {
+              "section": "left",
+              "gate": "entry_axle",
+              "time_s": 4.749246194845462,
+              "speed_mps": 1.009268556431468,
+              "target_mps": 1.0
+            },
+            {
+              "section": "left",
+              "gate": "exit_nose",
+              "time_s": 5.60383072877385,
+              "speed_mps": 0.7108043134879564,
+              "target_mps": 0.6313261792010036
+            },
+            {
+              "section": "top",
+              "gate": "entry_axle",
+              "time_s": 6.582224630395386,
+              "speed_mps": 0.7896110602671023,
+              "target_mps": 0.947483776504034
+            },
+            {
+              "section": "top",
+              "gate": "exit_nose",
+              "time_s": 7.400499322759379,
+              "speed_mps": 1.003965157097589,
+              "target_mps": 1.0
+            },
+            {
+              "section": "right",
+              "gate": "entry_axle",
+              "time_s": 7.866286942407566,
+              "speed_mps": 0.9899143802091515,
+              "target_mps": 1.0
+            },
+            {
+              "section": "right",
+              "gate": "exit_nose",
+              "time_s": 8.710722195377995,
+              "speed_mps": 0.9922886225369832,
+              "target_mps": 1.0
+            },
+            {
+              "section": "bottom",
+              "gate": "entry_axle",
+              "time_s": 9.689576118412589,
+              "speed_mps": 0.9459691840455345,
+              "target_mps": 1.0
+            }
+          ],
+          "straight_peak_mps": 1.0769803091799446,
+          "corner_peak_mps": 1.020230908614253,
+          "requested_peak_mps": 1.0,
+          "corner_requested_peak_mps": 1.0,
+          "brake_ticks": 0,
+          "above_1p35_s": 0.0
+        },
+        {
+          "lap": 2,
+          "start_s": 9.74692041399976,
+          "duration_s": 6.272494384000311,
+          "gates": [
+            {
+              "section": "bottom",
+              "gate": "exit_nose",
+              "time_s": 10.505287052855437,
+              "speed_mps": 0.9546290378981699,
+              "target_mps": 1.0
+            },
+            {
+              "section": "left",
+              "gate": "entry_axle",
+              "time_s": 11.539769327771491,
+              "speed_mps": 0.9520654639475576,
+              "target_mps": 1.0
+            },
+            {
+              "section": "left",
+              "gate": "exit_nose",
+              "time_s": 12.364152597794412,
+              "speed_mps": 0.9975783500472266,
+              "target_mps": 1.0
+            },
+            {
+              "section": "top",
+              "gate": "entry_axle",
+              "time_s": 12.84224839272371,
+              "speed_mps": 0.9382511893322889,
+              "target_mps": 1.0
+            },
+            {
+              "section": "top",
+              "gate": "exit_nose",
+              "time_s": 13.666307297394358,
+              "speed_mps": 0.982718840350262,
+              "target_mps": 1.0
+            },
+            {
+              "section": "right",
+              "gate": "entry_axle",
+              "time_s": 14.129826681939333,
+              "speed_mps": 0.9670079512052557,
+              "target_mps": 1.0
+            },
+            {
+              "section": "right",
+              "gate": "exit_nose",
+              "time_s": 14.976875460199505,
+              "speed_mps": 1.0073092723452866,
+              "target_mps": 1.0
+            },
+            {
+              "section": "bottom",
+              "gate": "entry_axle",
+              "time_s": 15.968829273579404,
+              "speed_mps": 0.9549532148244935,
+              "target_mps": 1.0
+            }
+          ],
+          "straight_peak_mps": 1.0258463064787342,
+          "corner_peak_mps": 1.0127302815801362,
+          "requested_peak_mps": 1.0,
+          "corner_requested_peak_mps": 1.0,
+          "brake_ticks": 0,
+          "above_1p35_s": 0.0
+        },
+        {
+          "lap": 3,
+          "start_s": 16.01941479800007,
+          "duration_s": 7.444855063999967,
+          "gates": [
+            {
+              "section": "bottom",
+              "gate": "exit_nose",
+              "time_s": 16.787412556455656,
+              "speed_mps": 1.001308812853188,
+              "target_mps": 1.0
+            },
+            {
+              "section": "left",
+              "gate": "entry_axle",
+              "time_s": 17.820433312327904,
+              "speed_mps": 0.9449654845304457,
+              "target_mps": 1.0
+            },
+            {
+              "section": "left",
+              "gate": "exit_nose",
+              "time_s": 18.649409358118454,
+              "speed_mps": 0.9788484776621724,
+              "target_mps": 1.0
+            },
+            {
+              "section": "top",
+              "gate": "entry_axle",
+              "time_s": 19.12088930997298,
+              "speed_mps": 0.9658678658232758,
+              "target_mps": 1.0
+            },
+            {
+              "section": "top",
+              "gate": "exit_nose",
+              "time_s": 19.948060124563696,
+              "speed_mps": 1.010130297341481,
+              "target_mps": 1.0
+            },
+            {
+              "section": "right",
+              "gate": "entry_axle",
+              "time_s": 20.417752115078777,
+              "speed_mps": 0.9344520781687894,
+              "target_mps": 1.0
+            },
+            {
+              "section": "right",
+              "gate": "exit_nose",
+              "time_s": 21.26514531083804,
+              "speed_mps": 1.0152682099120984,
+              "target_mps": 1.0
+            },
+            {
+              "section": "bottom",
+              "gate": "entry_axle",
+              "time_s": 22.37388701560313,
+              "speed_mps": 0.6251752537949576,
+              "target_mps": 0.6576479498506245
+            }
+          ],
+          "straight_peak_mps": 1.032232212715848,
+          "corner_peak_mps": 1.0141848943503888,
+          "requested_peak_mps": 1.0,
+          "corner_requested_peak_mps": 1.0,
+          "brake_ticks": 0,
+          "above_1p35_s": 0.0
+        }
+      ],
+      "unavailable_command_reasons": [
+        "deadman",
+        "lap_stop",
+        "parked",
+        "parking_confirming_bay_faces",
+        "parking_entry",
+        "parking_final",
+        "parking_settling",
+        "parking_stage_adjust",
+        "physical_start_permission",
+        "start_delay",
+        "waiting_initial_pose"
+      ],
+      "exit_gate_speed_source": "Interpolated onboard fused speed at the physical gate plane"
+    },
+    "candidate32-powered-b.AztdYB": {
+      "direction": "CLOCK",
+      "trigger": 4979.619015023,
+      "laps": [
+        {
+          "lap": 1,
+          "start_s": 1.97963894699933,
+          "duration_s": 7.6538251860001765,
+          "gates": [
+            {
+              "section": "bottom",
+              "gate": "exit_nose",
+              "time_s": 3.5078271426412018,
+              "speed_mps": 0.7694109308957906,
+              "target_mps": 0.6912479154304338
+            },
+            {
+              "section": "left",
+              "gate": "entry_axle",
+              "time_s": 4.73558981731414,
+              "speed_mps": 1.0279526900439053,
+              "target_mps": 1.0
+            },
+            {
+              "section": "left",
+              "gate": "exit_nose",
+              "time_s": 5.602602611952446,
+              "speed_mps": 0.6052894240134008,
+              "target_mps": 0.6213354980294971
+            },
+            {
+              "section": "top",
+              "gate": "entry_axle",
+              "time_s": 6.475885115699533,
+              "speed_mps": 0.8463561773609112,
+              "target_mps": 1.0
+            },
+            {
+              "section": "top",
+              "gate": "exit_nose",
+              "time_s": 7.2867764415460705,
+              "speed_mps": 1.0015386853828663,
+              "target_mps": 1.0
+            },
+            {
+              "section": "right",
+              "gate": "entry_axle",
+              "time_s": 7.755282051380689,
+              "speed_mps": 0.9509236015658973,
+              "target_mps": 1.0
+            },
+            {
+              "section": "right",
+              "gate": "exit_nose",
+              "time_s": 8.591909262439632,
+              "speed_mps": 0.9917907112874028,
+              "target_mps": 1.0
+            },
+            {
+              "section": "bottom",
+              "gate": "entry_axle",
+              "time_s": 9.578597141182568,
+              "speed_mps": 0.9392778813503688,
+              "target_mps": 1.0
+            }
+          ],
+          "straight_peak_mps": 1.053280432486494,
+          "corner_peak_mps": 1.0172827476579918,
+          "requested_peak_mps": 1.0,
+          "corner_requested_peak_mps": 1.0,
+          "brake_ticks": 0,
+          "above_1p35_s": 0.0
+        },
+        {
+          "lap": 2,
+          "start_s": 9.633464132999507,
+          "duration_s": 6.268652308999663,
+          "gates": [
+            {
+              "section": "bottom",
+              "gate": "exit_nose",
+              "time_s": 10.390272516131272,
+              "speed_mps": 1.0156821600598107,
+              "target_mps": 1.0
+            },
+            {
+              "section": "left",
+              "gate": "entry_axle",
+              "time_s": 11.417725702631861,
+              "speed_mps": 0.9824774591575615,
+              "target_mps": 1.0
+            },
+            {
+              "section": "left",
+              "gate": "exit_nose",
+              "time_s": 12.24510589045961,
+              "speed_mps": 0.9902391683110988,
+              "target_mps": 1.0
+            },
+            {
+              "section": "top",
+              "gate": "entry_axle",
+              "time_s": 12.718073499852311,
+              "speed_mps": 0.95437740223028,
+              "target_mps": 1.0
+            },
+            {
+              "section": "top",
+              "gate": "exit_nose",
+              "time_s": 13.546950710844158,
+              "speed_mps": 0.9684818776604622,
+              "target_mps": 1.0
+            },
+            {
+              "section": "right",
+              "gate": "entry_axle",
+              "time_s": 14.021066157129574,
+              "speed_mps": 0.9436581734924819,
+              "target_mps": 1.0
+            },
+            {
+              "section": "right",
+              "gate": "exit_nose",
+              "time_s": 14.861782419114625,
+              "speed_mps": 1.0004838951809298,
+              "target_mps": 1.0
+            },
+            {
+              "section": "bottom",
+              "gate": "entry_axle",
+              "time_s": 15.846563021367006,
+              "speed_mps": 1.0131580664251496,
+              "target_mps": 1.0
+            }
+          ],
+          "straight_peak_mps": 1.042227360761798,
+          "corner_peak_mps": 1.022125590727841,
+          "requested_peak_mps": 1.0,
+          "corner_requested_peak_mps": 1.0,
+          "brake_ticks": 0,
+          "above_1p35_s": 0.0
+        },
+        {
+          "lap": 3,
+          "start_s": 15.90211644199917,
+          "duration_s": 7.444044976000441,
+          "gates": [
+            {
+              "section": "bottom",
+              "gate": "exit_nose",
+              "time_s": 16.665825266339414,
+              "speed_mps": 0.9756650086643401,
+              "target_mps": 1.0
+            },
+            {
+              "section": "left",
+              "gate": "entry_axle",
+              "time_s": 17.70113964314644,
+              "speed_mps": 0.9684236003431641,
+              "target_mps": 1.0
+            },
+            {
+              "section": "left",
+              "gate": "exit_nose",
+              "time_s": 18.530000772421086,
+              "speed_mps": 0.9893545983559435,
+              "target_mps": 1.0
+            },
+            {
+              "section": "top",
+              "gate": "entry_axle",
+              "time_s": 19.007205075114225,
+              "speed_mps": 0.9512578038967401,
+              "target_mps": 1.0
+            },
+            {
+              "section": "top",
+              "gate": "exit_nose",
+              "time_s": 19.83372042064936,
+              "speed_mps": 0.9937342114550429,
+              "target_mps": 1.0
+            },
+            {
+              "section": "right",
+              "gate": "entry_axle",
+              "time_s": 20.300117938226606,
+              "speed_mps": 0.955630334621728,
+              "target_mps": 1.0
+            },
+            {
+              "section": "right",
+              "gate": "exit_nose",
+              "time_s": 21.149701441245522,
+              "speed_mps": 0.9621057402524461,
+              "target_mps": 1.0
+            },
+            {
+              "section": "bottom",
+              "gate": "entry_axle",
+              "time_s": 22.245623877416268,
+              "speed_mps": 0.6482795650117814,
+              "target_mps": 0.6602942894609806
+            }
+          ],
+          "straight_peak_mps": 1.0173594797512788,
+          "corner_peak_mps": 1.0106288485438601,
+          "requested_peak_mps": 1.0,
+          "corner_requested_peak_mps": 1.0,
+          "brake_ticks": 0,
+          "above_1p35_s": 0.0
+        }
+      ],
+      "unavailable_command_reasons": [
+        "deadman",
+        "lap_stop",
+        "parking_confirming_bay_faces",
+        "parking_entry",
+        "parking_final",
+        "parking_final_otos_unqualified",
+        "parking_settling",
+        "parking_stage_adjust",
+        "physical_start_permission",
+        "start_delay",
+        "waiting_initial_pose"
+      ],
+      "exit_gate_speed_source": "Interpolated onboard fused speed at the physical gate plane"
+    },
+    "candidate33-powered-a.wxsG6U": {
+      "direction": "CLOCK",
+      "trigger": 5697.837924767,
+      "laps": [
+        {
+          "lap": 1,
+          "start_s": 2.262886620000245,
+          "duration_s": 7.903814508999858,
+          "gates": [
+            {
+              "section": "bottom",
+              "gate": "exit_nose",
+              "time_s": 3.851780310145251,
+              "speed_mps": 0.7040868492600866,
+              "target_mps": 0.6458328766295104
+            },
+            {
+              "section": "left",
+              "gate": "entry_axle",
+              "time_s": 5.226971233788138,
+              "speed_mps": 0.9759335615059633,
+              "target_mps": 1.0
+            },
+            {
+              "section": "left",
+              "gate": "exit_nose",
+              "time_s": 6.096527488962821,
+              "speed_mps": 0.6050495516564882,
+              "target_mps": 0.6377249511725718
+            },
+            {
+              "section": "top",
+              "gate": "entry_axle",
+              "time_s": 6.993219935525526,
+              "speed_mps": 0.8424188074878559,
+              "target_mps": 0.9959858764808505
+            },
+            {
+              "section": "top",
+              "gate": "exit_nose",
+              "time_s": 7.811606134436368,
+              "speed_mps": 0.9615819819978588,
+              "target_mps": 1.0
+            },
+            {
+              "section": "right",
+              "gate": "entry_axle",
+              "time_s": 8.279212373522101,
+              "speed_mps": 0.9393198518576114,
+              "target_mps": 1.0
+            },
+            {
+              "section": "right",
+              "gate": "exit_nose",
+              "time_s": 9.120239811395127,
+              "speed_mps": 0.9968658388329041,
+              "target_mps": 1.0
+            },
+            {
+              "section": "bottom",
+              "gate": "entry_axle",
+              "time_s": 10.113106734269477,
+              "speed_mps": 0.9367478834217552,
+              "target_mps": 1.0
+            }
+          ],
+          "straight_peak_mps": 1.0365597588244406,
+          "corner_peak_mps": 1.0293611438605839,
+          "requested_peak_mps": 1.0,
+          "corner_requested_peak_mps": 1.0,
+          "brake_ticks": 0,
+          "above_1p35_s": 0.0
+        },
+        {
+          "lap": 2,
+          "start_s": 10.166701129000103,
+          "duration_s": 5.696495660999972,
+          "gates": [
+            {
+              "section": "bottom",
+              "gate": "exit_nose",
+              "time_s": 10.797587593366078,
+              "speed_mps": 1.0310605422450396,
+              "target_mps": 1.0
+            },
+            {
+              "section": "left",
+              "gate": "entry_axle",
+              "time_s": 11.828461289348224,
+              "speed_mps": 0.9663586283753254,
+              "target_mps": 1.0
+            },
+            {
+              "section": "left",
+              "gate": "exit_nose",
+              "time_s": 12.515775254470563,
+              "speed_mps": 1.0711867640669617,
+              "target_mps": 1.0
+            },
+            {
+              "section": "top",
+              "gate": "entry_axle",
+              "time_s": 12.982879545609888,
+              "speed_mps": 0.9595695435620518,
+              "target_mps": 1.0
+            },
+            {
+              "section": "top",
+              "gate": "exit_nose",
+              "time_s": 13.675212428802567,
+              "speed_mps": 1.0243347687315163,
+              "target_mps": 1.0
+            },
+            {
+              "section": "right",
+              "gate": "entry_axle",
+              "time_s": 14.142007531819724,
+              "speed_mps": 0.9533035335932561,
+              "target_mps": 1.0
+            },
+            {
+              "section": "right",
+              "gate": "exit_nose",
+              "time_s": 14.836775563060154,
+              "speed_mps": 1.0564435467494442,
+              "target_mps": 1.0
+            },
+            {
+              "section": "bottom",
+              "gate": "entry_axle",
+              "time_s": 15.813960435672383,
+              "speed_mps": 0.9760822990577318,
+              "target_mps": 1.0
+            }
+          ],
+          "straight_peak_mps": 1.3998596103542367,
+          "corner_peak_mps": 1.0355062313859191,
+          "requested_peak_mps": 1.4,
+          "corner_requested_peak_mps": 1.0,
+          "brake_ticks": 0,
+          "above_1p35_s": 0.43723171500096214
+        },
+        {
+          "lap": 3,
+          "start_s": 15.863196790000075,
+          "duration_s": 6.836541280999882,
+          "gates": [
+            {
+              "section": "bottom",
+              "gate": "exit_nose",
+              "time_s": 16.487068959518243,
+              "speed_mps": 1.0915104986691544,
+              "target_mps": 1.0
+            },
+            {
+              "section": "left",
+              "gate": "entry_axle",
+              "time_s": 17.51985223969612,
+              "speed_mps": 0.9450007325193887,
+              "target_mps": 1.0
+            },
+            {
+              "section": "left",
+              "gate": "exit_nose",
+              "time_s": 18.201548796971228,
+              "speed_mps": 1.0827911238869887,
+              "target_mps": 1.0
+            },
+            {
+              "section": "top",
+              "gate": "entry_axle",
+              "time_s": 18.676653474479256,
+              "speed_mps": 0.9475703671467731,
+              "target_mps": 1.0
+            },
+            {
+              "section": "top",
+              "gate": "exit_nose",
+              "time_s": 19.359456214774458,
+              "speed_mps": 1.1249278232643705,
+              "target_mps": 1.0
+            },
+            {
+              "section": "right",
+              "gate": "entry_axle",
+              "time_s": 19.832445598184936,
+              "speed_mps": 0.9499443554694823,
+              "target_mps": 1.0
+            },
+            {
+              "section": "right",
+              "gate": "exit_nose",
+              "time_s": 20.633030419644445,
+              "speed_mps": 1.019220776666356,
+              "target_mps": 1.0
+            },
+            {
+              "section": "bottom",
+              "gate": "entry_axle",
+              "time_s": 21.71761012737597,
+              "speed_mps": 0.6420878921221049,
+              "target_mps": 0.6566605773336983
+            }
+          ],
+          "straight_peak_mps": 1.4006671638003418,
+          "corner_peak_mps": 1.0379890245799928,
+          "requested_peak_mps": 1.4,
+          "corner_requested_peak_mps": 1.0,
+          "brake_ticks": 16,
+          "above_1p35_s": 0.22190159900037543
+        }
+      ],
+      "unavailable_command_reasons": [
+        "bay_launch_otos_unqualified",
+        "deadman",
+        "lap_stop",
+        "parked",
+        "parking_confirming_bay_faces",
+        "parking_entry",
+        "parking_final",
+        "parking_settling",
+        "parking_stage_adjust",
+        "physical_start_permission",
+        "start_delay",
+        "waiting_initial_pose"
+      ],
+      "exit_gate_speed_source": "Interpolated onboard fused speed at the physical gate plane"
+    }
+  },
+  "sources_sha256": {
+    "layout01-candidate30-startup-audit.json": "5ed25614ee13e1cec934f3f6cf3e5f234e230b6914e310150fed9ab2951b357c",
+    "layout01-candidate31-launch-timing.json": "3cbb144f956d284be67a01fda993a7352e6b3567132c35b63fa0a9e07c3334cb",
+    "layout01-candidate32-parking-response.json": "6c247e55d5dc459316e9dd0552416d6cd65cce37d189391de1369593f9d192e0",
+    "layout01-candidate33-gate-straights.json": "c1b5e74e97ff88734a00b6a099b0ed6eb138ea3cfa237ec7c88800d8396214b9",
+    "candidate-32-1-drive.csv": "31a8a0025671e499bc24761424d734a427ab719cb55e8ad395d5e23e9fb262f1",
+    "candidate-32-1-decisions.jsonl": "e98a8384c19410b3cab29f1ace131b7ae2070b319e3a4c22de6892deccc0e75b",
+    "candidate-32-2-drive.csv": "c5b7b1bbea6a08e0bb11c791172b4c389950269d4de6b215cee9d6e1fb1b500c",
+    "candidate-32-2-decisions.jsonl": "4f90709640158251763610c145d8bfadfdf0f31bd82027320fdd4c703121cf1f"
+  },
+  "archive_sha256": {
+    "candidate-31": "c0db22d314c3ca10fca6d11f485158a46e60cfdf918ca57567884ead7a7da98e",
+    "candidate-32": "160a9290a6532cd72acc9e731d6896d29c8a21baafc34d96faa784a154f16ff2",
+    "candidate-33": "b34bef1b4522b0b5cd7f6e66f947a48e691d4bed2593e7484c82971f989377fc"
+  },
+  "package_sha256": {
+    "candidate-31": "3758c2e39acb38c9bc242d67d097344cdfd55f7e864ed5932544d753433e4d9d",
+    "candidate-32": "00f2dba5d8c0f7e464df4da607e384bf7e1464a169553077761d007c79e1d594",
+    "candidate-33": "446ea3aecb03cf92e4b43bcf26557fe659a0eb2f27145ea3e39dc6f366fefc2d"
+  }
+}

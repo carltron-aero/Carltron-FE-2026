@@ -1,0 +1,101 @@
+{
+  "start_pack_v": 8.4,
+  "shutdown_pack_v": 6.6,
+  "series_packs": 2,
+  "approximate_session_minutes": 180,
+  "reading_source": "Handheld per-pack measurements at the start and shutdown, and intermediate spot checks reported by the team. Intermediate readings do not have saved timestamps and values for a fit.",
+  "model": "Linear estimate anchored at power-on and approximate shutdown. Assumes the Pi clock uptime corresponds to time on the same pair of packs.",
+  "matched_runs": {
+    "CLOCK": {
+      "early": [
+        1,
+        2,
+        3
+      ],
+      "late": [
+        14,
+        15,
+        16
+      ]
+    },
+    "COUNTER": {
+      "early": [
+        4,
+        5,
+        6
+      ],
+      "late": [
+        9,
+        10,
+        11
+      ]
+    }
+  },
+  "sources_sha256": {
+    "physical-start-motion-response-audit.json": "656d7d045aea7761d6ccc57a965ebe13c77a00b3442dd259315e1b63179990c7",
+    "open-physical-start-20261130-01": {
+      "drive.csv": "3ebea0e12b625189eaf44ebc721feaaef5f4f10ea241edc4536cd713b11de9f7",
+      "run_manifest.json": "7e21b8fe60fd353d534a7c409854bb6d96353614e39e200801756e20ebf631a5"
+    },
+    "open-physical-start-20261130-02": {
+      "drive.csv": "cfcd4b30baa7abb118bfe332feb481c97d8980c3b930cd1cebc1ce9b86149516",
+      "run_manifest.json": "dac1e305a0cf5f38b1c310b5a2f9ca20746d094b8fae1cc571a5537a1cfe89fd"
+    },
+    "open-physical-start-20261130-03": {
+      "drive.csv": "8c2bd6e9b64b506d5e36cf3e43ca42451cd7e528e5d295d9df7bf714f9da5ec5",
+      "run_manifest.json": "72dfc41bbaa2421c9f889748a28f617c1089125f3eee87b173cca9a162bb792a"
+    },
+    "open-physical-start-20261130-04": {
+      "drive.csv": "c8579e0eb6eb6c966e64d5046393efb8c405b9693fc1d6e631d53c82cfd498cc",
+      "run_manifest.json": "78c1d6f7c4b8654ba1badb44ca46480a21969ffcffb32d77c42fecd4b1dc932b"
+    },
+    "open-physical-start-20261130-05": {
+      "drive.csv": "0c95db1c5302028f5fbb414d80346618b64485e29821dc577ee4261cfe1f2f0e",
+      "run_manifest.json": "af642a3438c4346e45a02dc839fe9f6a1b8bf611426a84ec252b14c31240c5e6"
+    },
+    "open-physical-start-20261130-06": {
+      "drive.csv": "5b704b67b2001f8696692bf662f4a98285e4a048c3d5ca62ffd2d1cf731ff47c",
+      "run_manifest.json": "c948c61d8755f7a12da0ff1158509b740a9210f53cbe2485f0ed4506ec2dfa0b"
+    },
+    "open-physical-start-20261130-07": {
+      "drive.csv": "eded4186197341329264674608969dccee46cacd6222ecc514ccef83f6c3fb8f",
+      "run_manifest.json": "3ed9ddab0b7689e56a16e98202644ca3e98ff8002641965470d534534d4c4d60"
+    },
+    "open-physical-start-20261130-08": {
+      "drive.csv": "633dbe92c065868ed23d1e9fdf49d7f1092dbe0687910d261f371c5712b1b128",
+      "run_manifest.json": "6a47f9ab08ae6308c38ff55ceebed2b5eca6b6ea991092eb78d59e36e2a8cd81"
+    },
+    "open-physical-start-20261130-09": {
+      "drive.csv": "aeff39e0a7c76e89289057e3f46c1d2c72c4be8d9652cb6071fa5a8809636e54",
+      "run_manifest.json": "8459a68a7221f63e97bbb500ea33d3ae42b633a436dba8c39a218dde9a37f11c"
+    },
+    "open-physical-start-20261130-10": {
+      "drive.csv": "fe6cb6bbe599d329dc10ccd87a28e39245b1b5d2ba64802cd6f83a5f0cd7d78f",
+      "run_manifest.json": "da7c3a31970f3e8fff138e8c2f4248c8d53b95f0198f9f67f12e233ee2229369"
+    },
+    "open-physical-start-20261130-11": {
+      "drive.csv": "6b7f4bb46b2c63202f5fe89ed613d01f5aa4575eb39518c8aa0ec2bd836c877d",
+      "run_manifest.json": "184230defa16c4f8bfb4bf3a79c8b1d41c7f9daa7948531966f12270e33c8247"
+    },
+    "open-physical-start-20261130-12": {
+      "drive.csv": "1fac4a9d6866b7afa30fc6dd6d0a4115b07910cc073c84df3bdc77450814c0db",
+      "run_manifest.json": "c516d4391b913f9a559a2ed6c998acf940f43cb0aa1dbdbf5ee6c2fb553c3d44"
+    },
+    "open-physical-start-20261130-13": {
+      "drive.csv": "4f1121dd4d6e932776964a2f1ad5b4c6a1325351b3909100b5d262a990d7a9f8",
+      "run_manifest.json": "d98b5d617749cf78d14e4026171788c493161ee4d3e4d48900a17dd5f00719fb"
+    },
+    "open-physical-start-20261130-14": {
+      "drive.csv": "8bb85167eef08c87a4ebb54caddab58d34951ec4d0f58e0050d0b0a75977790a",
+      "run_manifest.json": "b884960bdfba55877a9753eef9039942575ddb68bf3a6c20c20841d16010197f"
+    },
+    "open-physical-start-20261130-15": {
+      "drive.csv": "00d148e9a5c6d0ac9c0680ac290375c1a9203cdedb5ce73d3c77fd9cc6f63bd7",
+      "run_manifest.json": "dee4d8c31e50268fc85e7247491a2a3f1a939e85889216505eb9e68fdfe9730c"
+    },
+    "open-physical-start-20261130-16": {
+      "drive.csv": "a5ccad8b51727eac56bb4850497f1e64f20f581b4b185d95ecb7247796764693",
+      "run_manifest.json": "f32f3dbece877591c1a889be9965067c88a64403b1fc4133de97d447639c987f"
+    }
+  }
+}

@@ -51,7 +51,7 @@ For a rebuild, use the [complete STEP assembly](../models/#complete-competition-
 | Motor pinion | 1 | 21 teeth, opposed helical teeth, PETG-CF. [Gear files](../models/#drivetrain-gears) |
 | Limited-slip ball differential centre gear | 1 | 60 teeth, double-helical PETG-CF gear with twelve steel-ball seats |
 | Differential clutch plates | 2 | One plate for each axle half, with adjustable clamp preload across the pair |
-| Differential balls | 1 set | Steel balls for the twelve-seat gear |
+| Differential balls | 12 | Steel balls matched to the clutch plates and the Ø3.46 mm bores in the printed centre gear. [Gear model](../models/#drivetrain-gears) |
 | Rear differential axle | 1 | TS05042 split-axle assembly |
 | Bearings | 4 | MR105ZZ |
 | Bearings | 2 | SCY 16101 |

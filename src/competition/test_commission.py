@@ -14,6 +14,22 @@ import commission
 
 
 class CommissionTest(unittest.TestCase):
+    def test_surprise_check_reports_current_calibration_and_source(self):
+        argv = ['commission.py', 'check', '--surprise-rule',
+                '--depth-left', '/dev/left', '--depth-right', '/dev/right']
+        with patch.object(sys, 'argv', argv), redirect_stdout(io.StringIO()) as output:
+            commission.main()
+        preview, field, identity = [json.loads(line) for line in output.getvalue().splitlines()]
+        self.assertFalse(preview['drive_enabled'])
+        self.assertTrue(field['drive_enabled'])
+        self.assertEqual((field['race_mode'], field['direction'], field['start_source']), ('auto', 'auto', 'physical'))
+        calibration = (commission.ROOT / 'sign-detector/calibration.json').read_bytes()
+        self.assertEqual(identity['calibration_sha256'], hashlib.sha256(calibration).hexdigest())
+        self.assertEqual(identity['sign_source'], 'onboard_depth_rgb_lidar')
+        for name in ('source-manifest.json', 'dual-otos-manifest.json', 'live-signs-manifest.json'):
+            content = (commission.ROOT / name).read_bytes().replace(b'\r\n', b'\n')
+            self.assertEqual(identity['source_manifests_sha256'][name], hashlib.sha256(content).hexdigest())
+
     def test_calibration_reaches_both_modes_without_changing_field_start(self):
         with TemporaryDirectory() as folder:
             primary = Path(folder) / 'test-calibration.json'

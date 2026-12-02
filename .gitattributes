@@ -3,6 +3,7 @@
 /src/competition/tools/** -text
 /src/competition/priority_scope.py -text
 /src/competition/run_*.py -text
+/src/competition/current/** -text
 /src/competition/run_clean_pair.sh -text
 /tools/experiments/data/*.json -text
 /docs/testing/data/*.csv -text
@@ -26,3 +27,6 @@
 *.step binary
 *.slx binary
 *.dtbo binary
+
+# Preserve the recorded parking-body geometry checksum.
+/docs/testing/field-evidence/candidate55/parking_body.json -text

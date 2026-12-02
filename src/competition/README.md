@@ -1,5 +1,7 @@
 # International Final competition code
 
+Start with the [combined competition runtime](current/) for the current boot and foreground profile. The adapter below reproduces the earlier commissioning and matched field experiments.
+
 The [release notes](../../RELEASE.md) identify this export, its journal and the files needed to build the car. The [live-field launcher](commission.py) starts the onboard application with automatic mode and direction detection and a physical start input. The [mission entry point](src/tests/perception_web_test.py) runs the [onboard application](src/prod/robot_core/), including the optional second floor sensor.
 
 The west-bay timing experiment holds the obstacle map and route settings fixed while the Pi runs position estimation, steering, speed control and parking. The [experiment launcher](run_clean_pair.py) records its single-sensor settings separately from the live-field launcher.
@@ -45,4 +47,6 @@ The [Pi installation](../../config/pi5/#from-an-empty-sd-card) and [live-field c
 
 ### Height-qualified sign decisions
 
-`RobotPerception.observe_sign_height` accepts a time-stamped, calibrated height for a legal sign slot. After two agreeing observations, the planner can use a sign even when the LiDAR scan passes over it. The passing rule uses the ordinary colour for a 100 mm sign and inverts red or green for a qualified 50 or 150 mm sign. The packaged commissioning launcher uses live LiDAR and colour input. The height interface is exercised with supplied observations in the offline tests. The film's height examples come from selected recorded depth frames. [Sign input test](src/tests/competition_international_simulation.py#L196) · [Film observations](../../video/#obstacle-film-and-sensor-evidence)
+The `--surprise-rule` commissioning option connects the [onboard sign detector](sign-detector/) to the same automatic startup, motion controller and parking sequence. The detector uses two SEN0581 range images, a fisheye image and the pose from the matching accepted LiDAR sweep. A joint height, colour and slot decision reaches the route planner through the [live sign handoff](src/prod/robot_core/live_signs.py). A qualified 50 or 150 mm sign reverses the visible colour. A 100 mm sign retains it. A detected sign with ambiguous evidence stays unresolved. If the input stream loses freshness, the controller brakes and can resume when qualified input returns.
+
+The [sign bridge checks](test_live_signs.py) exercise height inversion, a slot conflict and recovery from stale inputs. The [physical validation campaign](../../docs/testing/german-final.md) covers the physical switch, autonomous direction selection and live colour on standard-height signs. The live height detector's [moving tests](../../docs/testing/international-integration.md#live-height-and-colour-during-driving) cover the passing decisions. The complete commissioning profile awaits a physical run from the start input through parking between dividers.

@@ -25,6 +25,8 @@ th { background: #edf3f4; color: #183944; }
 thead { display: table-header-group; }
 tr, pre, img { break-inside: avoid; }
 .short-table { break-inside: avoid; }
+#open-field-qualification { break-before: page; }
+#open-field-qualification + p + table { break-inside: avoid; }
 #selecting-the-battery-packs { break-before: page; }
 p:has(+ #selecting-and-placing-the-camera),
 #selecting-and-placing-the-camera + p { break-inside: avoid; }

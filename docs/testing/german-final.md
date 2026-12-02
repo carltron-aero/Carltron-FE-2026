@@ -2,9 +2,9 @@
 
 [Engineering journal · Contents](../../README.md#journal-contents)
 
-The car completed **103 of 105 full Obstacle drives** across the live-sign validation campaign. It found the physical signs, identified their colours and chose its own passing sides. We counted a finish after three laps and a confirmed park. The two timeouts showed that the car could stop safely after losing its position but needed a better way to resume. The current controller retains the colour-to-lane decision and resumes once it qualifies a fresh LiDAR reference.
+The car completed **103 of 105 full Obstacle drives** in the live-sign validation campaign. Every drive used the physical start switch. The onboard LiDAR classifier selected Obstacle mode and determined the driving direction. The car then found the signs, identified their colours and chose its own passing sides. It finished 60 of 61 clockwise drives and 43 of 44 counterclockwise drives, counting a finish after three laps and a confirmed park. The two timeouts showed that the car could stop safely after losing its position but needed a better way to resume. The current controller retains the colour-to-lane decision and resumes once it qualifies a fresh LiDAR reference. [Startup and completion tally](data/physical-start-campaign.json)
 
-The programme also established the parallel finish. We repeated the approach-to-park manoeuvre 119 times with the current motor and logged full three-lap missions through the same handoff. In either parking sequence, navigation brings the car to a stop alongside the bay. The current parking controller uses that stopped pose to plan the reverse entry. [Recorded passing decision](obstacle-decision.md) · [Full-run and parking evidence](international-integration.md#full-run-validation)
+For the International Final, we then added the Surprise Rule's modified-height signs and a parallel finish. That field campaign recorded **32 three-lap finishes with parking across 11 layouts**. We also repeated the approach-to-park manoeuvre 119 times with the current motor. In both parking sequences, navigation brings the car to a stop alongside the bay. The parallel-parking controller uses that stopped pose to plan its reverse entry. [Surprise Rule qualification](international-integration.md#surprise-rule-field-qualification) · [Full-run parking evidence](international-integration.md#full-run-validation)
 
 We also wanted to know what the car had faced on the way. Passing outside the last sign on one straight and inside the first sign on the next can require a lane change through the corner. Moving a sign on the opposite side of the mat leaves that corner unchanged. We therefore tracked which transitions we exercised as well as how often the car finished.
 
@@ -53,7 +53,7 @@ For Open, the planner tracks corridor widths, the width pairs before and after a
 
 ## Validation runs
 
-All 32 Open validation runs finished. The car measured corridor widths on lap one and changed lanes where it had space. In Obstacle, **103 of 105 runs** completed three laps and parked after choosing a route from live sign detections. Median recorded driving time was **36.4 s**. The other two runs hit the time limit. [Check the results from the saved runs](../../REPRODUCE.md#check-the-published-results-on-a-desktop)
+All 32 Open validation runs in this campaign finished. The car measured corridor widths on lap one and changed lanes where it had space. In Obstacle, **103 of 105 runs** completed three laps and parked after choosing a route from live sign detections. The median time to the three-lap stop command was **36.4 s**. The other two runs hit the time limit. [Check the results from the saved runs](../../REPRODUCE.md#check-the-published-results-on-a-desktop) · [64-placement Open qualification](international-integration.md#open-field-qualification)
 
 ![Recorded driving times for individual Obstacle runs, grouped by test phase, with confirmed finishes marked](../figures/june-obstacle-validation.svg)
 

@@ -1,0 +1,689 @@
+{
+  "metric": "Powered sessions with an archived verification receipt. Parked is the onboard finish verdict.",
+  "secondary": "A separate read-only process recorded the secondary OTOS in these runs.",
+  "cohorts": [
+    {
+      "candidate": 52,
+      "runtime_manifest_sha256": "dc0a3f799ce5bf26796ff6bd2ff81567b87d1f8f333482ea77b61527f9348dbb",
+      "package_sha256": "13f4d38e6d513cbca31ea1c9ec326a575d3203960216a10b361301fd87a999eb",
+      "runs": [
+        {
+          "run": "obstacle-validation-20261202T085343Z-91-CCW.SzGDEn",
+          "layout": "91",
+          "expected_direction": "COUNTER",
+          "detected_direction": "COUNTER",
+          "parked": true,
+          "confirmed_park_s": 36.7924953239999,
+          "discovery_end_s": 14.760525495000365,
+          "timed_laps": [
+            12.262630229000024,
+            6.807510230999469,
+            8.291458612000497
+          ],
+          "collision_brake_commands": 108,
+          "archive_sha256": "5f81f4ab4c0d0cae4ba3dc6ecb38cb69bdb36153a8327255ee45edf8daff05c0",
+          "files_verified": 93,
+          "local_summary_sha256": "15eca0aa45ce222b6131254e059b08885efd49818700d819f89b1ba8ab0c6d27",
+          "secondary_read_only": {
+            "samples": 7826,
+            "errors": 0
+          },
+          "recorder_drops": 0
+        },
+        {
+          "run": "obstacle-validation-20261202T085722Z-01-CCW.dF6L3j",
+          "layout": "01",
+          "expected_direction": "COUNTER",
+          "detected_direction": "COUNTER",
+          "parked": true,
+          "confirmed_park_s": null,
+          "discovery_end_s": 14.57507653599987,
+          "timed_laps": [
+            12.265266837000127,
+            7.382254963000378,
+            8.946685311999317
+          ],
+          "collision_brake_commands": 0,
+          "archive_sha256": "030182879efef3b44223091f888a7a3a636d9de046e9bd183ca7b457649861fd",
+          "files_verified": 94,
+          "local_summary_sha256": "5ab56e15940ee951c445c45dad20e50d95279ebfcbcbbf43a3087d66e0dfc953",
+          "secondary_read_only": {
+            "samples": 8037,
+            "errors": 0
+          },
+          "recorder_drops": 0
+        },
+        {
+          "run": "obstacle-validation-20261202T091136Z-01-CCW.65Qbei",
+          "layout": "01",
+          "expected_direction": "COUNTER",
+          "detected_direction": "COUNTER",
+          "parked": true,
+          "confirmed_park_s": 40.583543251000265,
+          "discovery_end_s": 16.77138294999986,
+          "timed_laps": [
+            14.299155572000018,
+            7.442709036999986,
+            8.950158953000027
+          ],
+          "collision_brake_commands": 13,
+          "archive_sha256": "33847d82ed22b3745bb1a9d9260e100eff6b5c439a69fcdb0b1db763a2d375bc",
+          "files_verified": 98,
+          "local_summary_sha256": "faa4ce89bdd175c6463f6b4e2555eee4cdd351a3e917aa70547b0c4e4f6f00c3",
+          "secondary_read_only": {
+            "samples": 8406,
+            "errors": 0
+          },
+          "recorder_drops": 0
+        },
+        {
+          "run": "obstacle-validation-20261202T091418Z-02-CCW.D0ltnE",
+          "layout": "02",
+          "expected_direction": "COUNTER",
+          "detected_direction": "COUNTER",
+          "parked": true,
+          "confirmed_park_s": 35.539589236999745,
+          "discovery_end_s": 13.397497047999423,
+          "timed_laps": [
+            10.94403260800027,
+            6.737111432999882,
+            8.228372076000596
+          ],
+          "collision_brake_commands": 0,
+          "archive_sha256": "2a56cd784d6decabfd3b4d42bed707361e8ca44aa933ae10c290491fb27dffb8",
+          "files_verified": 91,
+          "local_summary_sha256": "2fd18ef95f6dcdac956f409aa5c12077e3732de01fd888867d763b7407a66fac",
+          "secondary_read_only": {
+            "samples": 7582,
+            "errors": 0
+          },
+          "recorder_drops": 0
+        },
+        {
+          "run": "obstacle-validation-20261202T091757Z-03-CCW.7IFGN8",
+          "layout": "03",
+          "expected_direction": "COUNTER",
+          "detected_direction": "COUNTER",
+          "parked": true,
+          "confirmed_park_s": 37.778747103999194,
+          "discovery_end_s": 14.51973362499939,
+          "timed_laps": [
+            12.106554940999558,
+            7.358656885000528,
+            8.711993170999449
+          ],
+          "collision_brake_commands": 15,
+          "archive_sha256": "a13a2f5a96f9216f5fd6841725b938fe47ebda29f6fbc394dd9665eb757667ec",
+          "files_verified": 94,
+          "local_summary_sha256": "a2926b561c6135a0f2a4e75ae55643411688ba4a08e03aceec5d57512c3f258f",
+          "secondary_read_only": {
+            "samples": 7893,
+            "errors": 0
+          },
+          "recorder_drops": 0
+        },
+        {
+          "run": "obstacle-validation-20261202T094116Z-01-CCW.E3bFtW",
+          "layout": "01",
+          "expected_direction": "COUNTER",
+          "detected_direction": "COUNTER",
+          "parked": true,
+          "confirmed_park_s": 44.769934957999794,
+          "discovery_end_s": 21.412787043000208,
+          "timed_laps": [
+            18.75733051700081,
+            6.933201179999742,
+            8.420114841999748
+          ],
+          "collision_brake_commands": 0,
+          "archive_sha256": "1df5b83d06bbb42bddc8c99fcbffb38f10ca9c34a6143ceaf5e300f954994d12",
+          "files_verified": 103,
+          "local_summary_sha256": "3d78f089ec987ccf053dbab54706c63313ea760eebec68bae05e387f73956c5b",
+          "secondary_read_only": {
+            "samples": 9100,
+            "errors": 0
+          },
+          "recorder_drops": 0
+        },
+        {
+          "run": "obstacle-validation-20261202T094247Z-01-CW.2bxS7n",
+          "layout": "01",
+          "expected_direction": "CLOCK",
+          "detected_direction": "CLOCK",
+          "parked": false,
+          "confirmed_park_s": null,
+          "discovery_end_s": null,
+          "timed_laps": [
+            null,
+            null,
+            null
+          ],
+          "collision_brake_commands": 0,
+          "archive_sha256": "6e30b3b3be17aef279484af24e8771929a7fcc1a312e8356d6d036847bd8c68c",
+          "files_verified": 82,
+          "local_summary_sha256": "2cfb5e207cdd6200eafdacb24877763722c0f644654d49a3f756d23943112f30",
+          "secondary_read_only": {
+            "samples": 6760,
+            "errors": 0
+          },
+          "recorder_drops": 0
+        }
+      ]
+    },
+    {
+      "candidate": 53,
+      "runtime_manifest_sha256": "81a3f5df8c6b08d3df833cf19465972514d2da12d3922a30631674dac977bdd2",
+      "package_sha256": "1df817461950c6913be010d9c3723c6cd0df87d7a44c667162a57fac8ba3020a",
+      "runs": [
+        {
+          "run": "obstacle-validation-20261202T095615Z-01-CW.TsYoqK",
+          "layout": "01",
+          "expected_direction": "CLOCK",
+          "detected_direction": "CLOCK",
+          "parked": true,
+          "confirmed_park_s": 37.9104768219986,
+          "discovery_end_s": 17.593644587999734,
+          "timed_laps": [
+            15.473109000000477,
+            6.6522321930006,
+            7.294421743999919
+          ],
+          "collision_brake_commands": 0,
+          "archive_sha256": "cdbbca795d219716516fe1bc9246ef16a038c6d7bf53bcd4cd1e584ef954439a",
+          "files_verified": 95,
+          "local_summary_sha256": "4ea06c902975d9600dd23b8d9577ef57779ca2d0776b0d81d6de3bfb8821196d",
+          "secondary_read_only": {
+            "samples": 8063,
+            "errors": 0
+          },
+          "recorder_drops": 0
+        },
+        {
+          "run": "obstacle-validation-20261202T095833Z-01-CCW.vYeKQI",
+          "layout": "01",
+          "expected_direction": "COUNTER",
+          "detected_direction": "COUNTER",
+          "parked": true,
+          "confirmed_park_s": 43.7921843160002,
+          "discovery_end_s": 20.434862279998924,
+          "timed_laps": [
+            17.28274033299931,
+            7.23788148300082,
+            8.392646932999924
+          ],
+          "collision_brake_commands": 0,
+          "archive_sha256": "4890e8f5e343be346599b876553c8f994792792b9ce381b90a616fc63da663b6",
+          "files_verified": 102,
+          "local_summary_sha256": "49fcc503e0937cd0cee2d3f599aa1f2a77d03730fd112059728efdbacde71e8d",
+          "secondary_read_only": {
+            "samples": 8835,
+            "errors": 0
+          },
+          "recorder_drops": 0
+        },
+        {
+          "run": "obstacle-validation-20261202T101032Z-01-CCW.jpcDlv",
+          "layout": "01",
+          "expected_direction": "COUNTER",
+          "detected_direction": "COUNTER",
+          "parked": true,
+          "confirmed_park_s": 38.77970078100043,
+          "discovery_end_s": 14.888099320000038,
+          "timed_laps": [
+            12.323771270001089,
+            6.992982589999883,
+            8.435672030000205
+          ],
+          "collision_brake_commands": 0,
+          "archive_sha256": "cef23ffa629f9e97c5f0aeb08a84f5835336b8313e6de5353f6ecee48ae1921a",
+          "files_verified": 95,
+          "local_summary_sha256": "42fada969504d2cc1acfa05ee3732a4d6e8291f210d682f43aba6cc347493124",
+          "secondary_read_only": {
+            "samples": 8167,
+            "errors": 0
+          },
+          "recorder_drops": 0
+        },
+        {
+          "run": "obstacle-validation-20261202T101715Z-02-CW.eDMG95",
+          "layout": "02",
+          "expected_direction": "CLOCK",
+          "detected_direction": "CLOCK",
+          "parked": true,
+          "confirmed_park_s": 72.26958745699994,
+          "discovery_end_s": 11.752070619000733,
+          "timed_laps": null,
+          "collision_brake_commands": null,
+          "archive_sha256": "a8d3ea375e3b1a1c438cf67e638de89ae5f4a8fdb1c22bd12ca4786c33384120",
+          "files_verified": 139,
+          "local_summary_sha256": null,
+          "secondary_read_only": {
+            "samples": 13183,
+            "errors": 0
+          },
+          "recorder_drops": 0
+        },
+        {
+          "run": "obstacle-validation-20261202T102227Z-03-CW.sdMXMQ",
+          "layout": "03",
+          "expected_direction": "CLOCK",
+          "detected_direction": null,
+          "parked": false,
+          "confirmed_park_s": null,
+          "discovery_end_s": null,
+          "timed_laps": null,
+          "collision_brake_commands": null,
+          "archive_sha256": "d28459326f2eef9fb98ce17c5e1accc341574e164e8e95a2dae12245dc050a8d",
+          "files_verified": 110,
+          "local_summary_sha256": null,
+          "secondary_read_only": {
+            "samples": 10935,
+            "errors": 0
+          },
+          "recorder_drops": 0
+        },
+        {
+          "run": "obstacle-validation-20261202T103453Z-03-CW.3qBY06",
+          "layout": "03",
+          "expected_direction": "CLOCK",
+          "detected_direction": "CLOCK",
+          "parked": false,
+          "confirmed_park_s": null,
+          "discovery_end_s": null,
+          "timed_laps": [
+            null,
+            null,
+            null
+          ],
+          "collision_brake_commands": 0,
+          "archive_sha256": "7ef92f0cb4732d06a93c5fbbf8a543c6a0bed4504c8af2055557061677d118c1",
+          "files_verified": 96,
+          "local_summary_sha256": "9e3a10e6e5a8bb2dc35ad94cc5f51cd7558a12ea46bbd7d5c475e52a79216f49",
+          "secondary_read_only": {
+            "samples": 8183,
+            "errors": 0
+          },
+          "recorder_drops": 0
+        },
+        {
+          "run": "obstacle-validation-20261202T110008Z-04-CW.LDD4qG",
+          "layout": "04",
+          "expected_direction": "CLOCK",
+          "detected_direction": "CLOCK",
+          "parked": true,
+          "confirmed_park_s": 34.18025998700023,
+          "discovery_end_s": 14.877043015000254,
+          "timed_laps": null,
+          "collision_brake_commands": null,
+          "archive_sha256": "1f4cfe18fa6acf2a3463b0aac8cc8ed77b7a0dd7e703df8cbbb507fbd0ec30f0",
+          "files_verified": 90,
+          "local_summary_sha256": null,
+          "secondary_read_only": {
+            "samples": 7503,
+            "errors": 0
+          },
+          "recorder_drops": 0
+        },
+        {
+          "run": "obstacle-validation-20261202T110119Z-04-CCW.nu0UPn",
+          "layout": "04",
+          "expected_direction": "COUNTER",
+          "detected_direction": "COUNTER",
+          "parked": true,
+          "confirmed_park_s": 37.110459912999886,
+          "discovery_end_s": 14.566794538000067,
+          "timed_laps": null,
+          "collision_brake_commands": null,
+          "archive_sha256": "d059e3479f602a7428f7216df520fa17be7e1cf3a0aa3be32c0d421bf1998dbe",
+          "files_verified": 93,
+          "local_summary_sha256": null,
+          "secondary_read_only": {
+            "samples": 7916,
+            "errors": 0
+          },
+          "recorder_drops": 0
+        },
+        {
+          "run": "obstacle-validation-20261202T110442Z-05-CCW.jQY8yW",
+          "layout": "05",
+          "expected_direction": "COUNTER",
+          "detected_direction": "COUNTER",
+          "parked": true,
+          "confirmed_park_s": 37.49339901199983,
+          "discovery_end_s": 14.164766250999946,
+          "timed_laps": null,
+          "collision_brake_commands": null,
+          "archive_sha256": "bf48e6affe2aea13cd80d88f54d59e69f0bfebd2f23bcf880487e9b41786b949",
+          "files_verified": 94,
+          "local_summary_sha256": null,
+          "secondary_read_only": {
+            "samples": 7944,
+            "errors": 0
+          },
+          "recorder_drops": 0
+        },
+        {
+          "run": "obstacle-validation-20261202T110828Z-05-CW.9PNoxW",
+          "layout": "05",
+          "expected_direction": "CLOCK",
+          "detected_direction": "CLOCK",
+          "parked": true,
+          "confirmed_park_s": 47.622392495999975,
+          "discovery_end_s": 23.984819404000064,
+          "timed_laps": null,
+          "collision_brake_commands": null,
+          "archive_sha256": "7d3c8cd52c7a90694d84ea3dcb480409a3630b272fbffcc6c22d508e3aff7642",
+          "files_verified": 107,
+          "local_summary_sha256": null,
+          "secondary_read_only": {
+            "samples": 9427,
+            "errors": 0
+          },
+          "recorder_drops": 0
+        },
+        {
+          "run": "obstacle-validation-20261202T111115Z-06-CW.Oichs2",
+          "layout": "06",
+          "expected_direction": "CLOCK",
+          "detected_direction": "CLOCK",
+          "parked": true,
+          "confirmed_park_s": 32.980695492999985,
+          "discovery_end_s": 13.317649327999789,
+          "timed_laps": null,
+          "collision_brake_commands": null,
+          "archive_sha256": "df75c3c12a580f0933da709f25100c301c0d7db688d3d4318e86ebda00db3a58",
+          "files_verified": 88,
+          "local_summary_sha256": null,
+          "secondary_read_only": {
+            "samples": 7233,
+            "errors": 0
+          },
+          "recorder_drops": 0
+        },
+        {
+          "run": "obstacle-validation-20261202T111302Z-06-CCW.cE4n3X",
+          "layout": "06",
+          "expected_direction": "COUNTER",
+          "detected_direction": "COUNTER",
+          "parked": true,
+          "confirmed_park_s": 33.71382349900023,
+          "discovery_end_s": 11.132251114000155,
+          "timed_laps": null,
+          "collision_brake_commands": null,
+          "archive_sha256": "002027ac78505876d5f75669b824b57641cef7cd99939ed984892db9c194c38b",
+          "files_verified": 89,
+          "local_summary_sha256": null,
+          "secondary_read_only": {
+            "samples": 7481,
+            "errors": 0
+          },
+          "recorder_drops": 0
+        },
+        {
+          "run": "obstacle-validation-20261202T111600Z-07-CCW.PeGnhj",
+          "layout": "07",
+          "expected_direction": "COUNTER",
+          "detected_direction": "COUNTER",
+          "parked": true,
+          "confirmed_park_s": 38.04949333800005,
+          "discovery_end_s": 19.039608489999864,
+          "timed_laps": null,
+          "collision_brake_commands": null,
+          "archive_sha256": "4c6b73dd422fbc3462a0afa8ad635dfec658acab1d404754b8fb6d33be92c6bd",
+          "files_verified": 94,
+          "local_summary_sha256": null,
+          "secondary_read_only": {
+            "samples": 7906,
+            "errors": 0
+          },
+          "recorder_drops": 0
+        },
+        {
+          "run": "obstacle-validation-20261202T111859Z-07-CW.yCcgvg",
+          "layout": "07",
+          "expected_direction": "CLOCK",
+          "detected_direction": "CLOCK",
+          "parked": true,
+          "confirmed_park_s": 31.56987755199998,
+          "discovery_end_s": 11.453413328999886,
+          "timed_laps": null,
+          "collision_brake_commands": null,
+          "archive_sha256": "10c5630ed1f0cf451dfa15e5422a6247a1322eecc4fc14d54a33890ffba24d1e",
+          "files_verified": 86,
+          "local_summary_sha256": null,
+          "secondary_read_only": {
+            "samples": 7033,
+            "errors": 0
+          },
+          "recorder_drops": 0
+        },
+        {
+          "run": "obstacle-validation-20261202T112218Z-08-CW.m2jv8u",
+          "layout": "08",
+          "expected_direction": "CLOCK",
+          "detected_direction": "CLOCK",
+          "parked": true,
+          "confirmed_park_s": 59.406802724000045,
+          "discovery_end_s": 39.30174927999997,
+          "timed_laps": [
+            37.25893165999969,
+            6.653226706000169,
+            7.910637395999856
+          ],
+          "collision_brake_commands": 944,
+          "archive_sha256": "5c284160ed72da56aa4509238351e3a20a55f579e740cf160717102220896e92",
+          "files_verified": 122,
+          "local_summary_sha256": "ffc84ce0ea483424f7fdb1e45267be7900af66682dd69173f8ca1e114183f3c1",
+          "secondary_read_only": {
+            "samples": 11174,
+            "errors": 0
+          },
+          "recorder_drops": 0
+        },
+        {
+          "run": "obstacle-validation-20261202T113038Z-08-CCW.UoyO12",
+          "layout": "08",
+          "expected_direction": "COUNTER",
+          "detected_direction": "COUNTER",
+          "parked": true,
+          "confirmed_park_s": 35.9867155489992,
+          "discovery_end_s": 16.034326354999394,
+          "timed_laps": null,
+          "collision_brake_commands": null,
+          "archive_sha256": "d4d796e61ad24413baef9c8feeade0e9501a4c43ecc2a068b70479b923fca340",
+          "files_verified": 92,
+          "local_summary_sha256": null,
+          "secondary_read_only": {
+            "samples": 7786,
+            "errors": 0
+          },
+          "recorder_drops": 0
+        },
+        {
+          "run": "obstacle-validation-20261202T113328Z-09-CW.c11zPt",
+          "layout": "09",
+          "expected_direction": "CLOCK",
+          "detected_direction": "CLOCK",
+          "parked": true,
+          "confirmed_park_s": 49.75300766999953,
+          "discovery_end_s": 29.433195006999995,
+          "timed_laps": null,
+          "collision_brake_commands": null,
+          "archive_sha256": "49c94cac01c46f3690baec25aa2520bb013542b303dd9eb74835e80b39570562",
+          "files_verified": 110,
+          "local_summary_sha256": null,
+          "secondary_read_only": {
+            "samples": 9677,
+            "errors": 0
+          },
+          "recorder_drops": 0
+        },
+        {
+          "run": "obstacle-validation-20261202T113507Z-09-CCW.BR8iEy",
+          "layout": "09",
+          "expected_direction": "COUNTER",
+          "detected_direction": "COUNTER",
+          "parked": true,
+          "confirmed_park_s": 33.42010563599979,
+          "discovery_end_s": 13.371347637000326,
+          "timed_laps": null,
+          "collision_brake_commands": null,
+          "archive_sha256": "447289e442319bcc5d23da0bd2d661bef75a06756f4fad49385a587c6b79d89b",
+          "files_verified": 89,
+          "local_summary_sha256": null,
+          "secondary_read_only": {
+            "samples": 7226,
+            "errors": 0
+          },
+          "recorder_drops": 0
+        },
+        {
+          "run": "obstacle-validation-20261202T113729Z-10-CCW.p4cN2v",
+          "layout": "10",
+          "expected_direction": "COUNTER",
+          "detected_direction": "COUNTER",
+          "parked": true,
+          "confirmed_park_s": 38.81919528399976,
+          "discovery_end_s": 16.02528318199984,
+          "timed_laps": null,
+          "collision_brake_commands": null,
+          "archive_sha256": "e33a69b91712ecb0d786a3c70c5555ca92a5ad528f5aac13eeeff3da70edbfd5",
+          "files_verified": 95,
+          "local_summary_sha256": null,
+          "secondary_read_only": {
+            "samples": 8020,
+            "errors": 0
+          },
+          "recorder_drops": 0
+        },
+        {
+          "run": "obstacle-validation-20261202T113846Z-10-CW.5E9I64",
+          "layout": "10",
+          "expected_direction": "CLOCK",
+          "detected_direction": "CLOCK",
+          "parked": true,
+          "confirmed_park_s": 36.91794636100076,
+          "discovery_end_s": 16.14613633299996,
+          "timed_laps": null,
+          "collision_brake_commands": null,
+          "archive_sha256": "8ef1fb6a1a0701bd8e9010acad848e2e5856252dde04dad6555d0a8683d9a278",
+          "files_verified": 93,
+          "local_summary_sha256": null,
+          "secondary_read_only": {
+            "samples": 7880,
+            "errors": 0
+          },
+          "recorder_drops": 0
+        },
+        {
+          "run": "obstacle-validation-20261202T114121Z-11-CW.xBGi3R",
+          "layout": "11",
+          "expected_direction": "CLOCK",
+          "detected_direction": "CLOCK",
+          "parked": true,
+          "confirmed_park_s": 45.496942398999636,
+          "discovery_end_s": 23.26123855700007,
+          "timed_laps": null,
+          "collision_brake_commands": null,
+          "archive_sha256": "45fb2dab49db65a5074ff425f114df6844be2f7127c5a1ddd60dbed1f831da55",
+          "files_verified": 104,
+          "local_summary_sha256": null,
+          "secondary_read_only": {
+            "samples": 9162,
+            "errors": 0
+          },
+          "recorder_drops": 0
+        },
+        {
+          "run": "obstacle-validation-20261202T114332Z-11-CCW.ludN8f",
+          "layout": "11",
+          "expected_direction": "COUNTER",
+          "detected_direction": "COUNTER",
+          "parked": false,
+          "confirmed_park_s": null,
+          "discovery_end_s": null,
+          "timed_laps": [
+            null,
+            null,
+            null
+          ],
+          "collision_brake_commands": 0,
+          "archive_sha256": "71bb80465963c3895ee3f857a7722f53e71e65a5c62cd47775ce394a9b0ae928",
+          "files_verified": 114,
+          "local_summary_sha256": "dbcf9efc1d3895fdd0be9a53c6142ffa96fa4dfb9d2331619e2ea6195e083379",
+          "secondary_read_only": {
+            "samples": 10378,
+            "errors": 0
+          },
+          "recorder_drops": 0
+        }
+      ]
+    },
+    {
+      "candidate": 55,
+      "runtime_manifest_sha256": "ec4eb56667a942d099bd00e7bbe155661751f96d410ddef48e6ebe8fa66689fa",
+      "package_sha256": "efcacf4dc04afa29acebd0bd527b95ce592524b73379843c93a88696a3c6af7f",
+      "runs": [
+        {
+          "run": "obstacle-validation-20261202T105025Z-03-CW.Y6OUan",
+          "layout": "03",
+          "expected_direction": "CLOCK",
+          "detected_direction": "CLOCK",
+          "parked": true,
+          "confirmed_park_s": 34.98724852100008,
+          "discovery_end_s": 16.199138800000128,
+          "timed_laps": [
+            14.136868863000018,
+            6.376568989999896,
+            7.668292014000144
+          ],
+          "collision_brake_commands": 0,
+          "archive_sha256": "03723fcb502faa29ee0c79cc183b23b2e87ca9c13c92433f62917b44708c6ef5",
+          "files_verified": 91,
+          "local_summary_sha256": "f65e36cf6bc073f9044d16ddc5dfecc70d909a8e26a653c21d4285bf5f6a1696",
+          "secondary_read_only": {
+            "samples": 7605,
+            "errors": 0
+          },
+          "recorder_drops": 0
+        },
+        {
+          "run": "obstacle-validation-20261202T114927Z-11-CCW.PbJYYm",
+          "layout": "11",
+          "expected_direction": "COUNTER",
+          "detected_direction": "COUNTER",
+          "parked": true,
+          "confirmed_park_s": 38.66551424099998,
+          "discovery_end_s": 16.529678879999665,
+          "timed_laps": [
+            13.88974866999979,
+            7.506313046000287,
+            9.068533630000275
+          ],
+          "collision_brake_commands": 0,
+          "archive_sha256": "87025a2d0c719a47710a0d9fc6b72075ac18ca3bcea970daac23c9703c5fa16b",
+          "files_verified": 95,
+          "local_summary_sha256": "377afc0142ea8dbb67e854472330e391531eda4b742c2b2dd095721cf7c06ea2",
+          "secondary_read_only": {
+            "samples": 8055,
+            "errors": 0
+          },
+          "recorder_drops": 0
+        }
+      ]
+    }
+  ],
+  "candidate55_seat_resolution": {
+    "run": "obstacle-validation-20261202T105025Z-03-CW.Y6OUan",
+    "selected_seat": "right_40_100",
+    "competing_seat": "right_60_100",
+    "visible_colour": "green",
+    "rgb_frames": 3,
+    "depth_frames": 2,
+    "decision_s": 12.989581305000002,
+    "pass_gate_s": 14.062510096000096,
+    "required_colour": "red",
+    "lane": "inner_pass",
+    "source_sha256": "75e8ea2ad576e22f6e2b5afb7b64374c7664d699fc5e1f0569288f7ecac7671b"
+  }
+}

@@ -1,8 +1,8 @@
 {
   "archive": "Carltron-Matrix-MATLAB-Project.zip",
-  "sha256": "14f89da67aaf38bb13726738d3b24673cc455cc18253caaeefb0d60d624e7b47",
-  "bytes": 35545864,
-  "files_with_sha256": 412,
+  "sha256": "d5b7b9d98d18baa034b36e097184d7dcecd4be7a7729a19e9a256aa753287c01",
+  "bytes": 36662002,
+  "files_with_sha256": 420,
   "project_file": "CarltronMatrix.prj",
   "editable_mission_model": "full-mission/field-test/results/carltron_sensor_mission.slx",
   "mission_model_sha256": "bef0bda857586eb72055d708f81062a24bc935bfb1bdcb8cd89e52665a1960d0",
@@ -51,5 +51,29 @@
       "minimum_pillar_gap_mm": 43.52,
       "elapsed_s": 67.51
     }
+  },
+  "native_entry_point": "models/simulink/runAwardChecks.m",
+  "native_entry_point_executed": true,
+  "saved_trajectory_rescore": {
+    "checker": "models/simulink/check_saved_trajectories.py",
+    "native_trajectories": 8,
+    "moving_runs": 5,
+    "verified_from_clean_archive": true
+  },
+  "native_award_checks": {
+    "record": "native-award-checks.json",
+    "sha256": "868ee6f4399c1327f8a65885454fa6f4bf810596f8ac2b4b59d517d6ad6ed99c"
+  },
+  "documentation_refresh": {
+    "native_test_archive_sha256": "f4a044f660edc13926bf239896d214ca7d6012264aeb8c59e1e0675ce7a61548",
+    "updated_members": [
+      "README.md",
+      "models/simulink/README.md",
+      "models/simulink/REPRODUCE.md",
+      "models/simulink/full-mission/field-test/PILLAR-MATRIX.md",
+      "models/simulink/full-mission/field-test/SENSOR-MISSION.md",
+      "models/simulink/sign-holds/README.md"
+    ],
+    "other_members_byte_identical": 414
   }
 }

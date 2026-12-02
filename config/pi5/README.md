@@ -10,7 +10,7 @@ These files prepare a Raspberry Pi 5 for the onboard application on 64-bit Ubunt
 
 ```bash
 sudo apt install device-tree-compiler gpiod i2c-tools git build-essential util-linux \
-    python3-venv python3-numpy python3-opencv python3-gpiozero \
+    python3-venv python3-numpy python3-opencv python3-gpiozero python3-serial \
     python3-colcon-common-extensions ros-jazzy-ros-base ros-jazzy-sensor-msgs
 python3 -m venv --system-site-packages .venv
 .venv/bin/python -m pip install --require-hashes --only-binary=:all: \
@@ -18,6 +18,24 @@ python3 -m venv --system-site-packages .venv
 ```
 
 Continue with the [live-field profile and bench checks](../../docs/setup.md#checking-the-sensors-before-driving). The recorded platform and wheel versions give a baseline for the replacement Pi. Use the on-car checks to confirm the new kernel's device assignments and sensor delivery.
+
+## Depth devices for the recorded Obstacle packages
+
+Candidate 53 and Candidate 55 open the two SEN0581 sensors by their recorded Linux serial paths. For replacement sensors, keep the application archive intact and create aliases for the new devices. With the drive motor and steering servo disconnected, plug in each sensor separately and run `ls -l /dev/serial/by-id/` to identify its path. Left and right are relative to the car's forward direction.
+
+```bash
+recorded_left=/dev/serial/by-id/usb-SIPEED_SIPEED_Meta_Sense_Lite_202206_D1D912-if00-port0
+recorded_right=/dev/serial/by-id/usb-SIPEED_SIPEED_Meta_Sense_Lite_202206_29F412-if00-port0
+actual_left=/dev/serial/by-id/REPLACE_WITH_LEFT_ID
+actual_right=/dev/serial/by-id/REPLACE_WITH_RIGHT_ID
+
+test -c "$actual_left" && test -c "$actual_right" && ! test "$actual_left" -ef "$actual_right" &&
+    { test "$actual_left" -ef "$recorded_left" || sudo ln -sT "$actual_left" "$recorded_left"; } &&
+    { test "$actual_right" -ef "$recorded_right" || sudo ln -sT "$actual_right" "$recorded_right"; } &&
+    ls -l "$recorded_left" "$recorded_right"
+```
+
+An existing alias to a different device causes the command to fail. Check the physical left and right connections before correcting that mapping. These aliases live under `/dev` and must be recreated after a reboot. Confirm `python -c 'import serial'` inside the robot environment, then use the motor-disconnected `--stationary` check from the [field start procedure](../../docs/testing/b53/#repeat-a-field-start).
 
 ## Boot configuration and PWM
 
@@ -160,6 +178,8 @@ journalctl -u carltron-robot@carl.service -b --no-pager
 The example uses the original-motor source defaults. The recorded service wrapper appended `--navigation-party-mode`, which changes obstacle confirmation and corner holds. For a particular recording, use the matching source and saved arguments as shown in the [setup guide](../../docs/setup.md#checking-a-recorded-launch-configuration). The integration trials used separate field packages.
 
 The example files were verified offline for unit syntax and launcher arguments. Confirm startup and actuator behaviour on the rebuilt Pi before enabling the application at boot.
+
+The [combined boot unit](systemd/carltron-competition@.service) uses the same PWM and LiDAR units. Its first command checks the combined profile without opening devices. Its start command launches the same profile with the physical input and no HTTP portal. Set `CARLTRON_SECONDARY_OTOS_BUS` to the verified Linux adapter and `CARLTRON_RUNS` to a recording directory writable by the service account. Set `CARLTRON_DEPTH_LEFT` and `CARLTRON_DEPTH_RIGHT` together when the fitted serial names differ. A measured secondary mount file or an updated camera and depth calibration can be supplied as `CARLTRON_SECONDARY_OTOS_PROFILE` or `CARLTRON_OBSTACLE_CALIBRATION`. [Combined release startup procedure](../../src/competition/current/)
 
 ## Restoring the radio controls
 

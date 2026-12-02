@@ -2,6 +2,46 @@
 
 The two main checks answer different questions. The paired Simulink mission tests how the two policies drive the same course. The moving-car audit checks the colour readings that reached the real planner and where the car passed. Both run offline in MATLAB R2026b. The project includes the editable model, recorded inputs and verification shortcuts. [Download the MATLAB Project](Carltron-Matrix-MATLAB-Project.zip) · [Release checksum and verification](project-release.json)
 
+## Rerun the headline pair in Simulink
+
+Run the following from the top level of the extracted MATLAB project in R2026b with Simulink. Set `pyenv` to use in-process Python 3.12 with NumPy, OpenCV and Pillow. This runs the two policies on the same clockwise course and writes new trajectories and scores to the selected output directory.
+
+```matlab
+addpath("models/simulink/full-mission/field-test")
+env = pyenv;
+runSightlineComparison(string(env.Executable), string(tempname), "late_cw")
+```
+
+We ran this on a clean extraction of the downloadable project. Both simulated cars parked. The reference chose an unsupported colour and passed correctly **9 of 12** times in **62.34 s**. The revised policy passed correctly **12 of 12** times in **67.51 s**. The gap at the affected pillar rose from **86.84 to 101.36 mm**, while the smallest gap across all pillars fell from **75.91 to 43.52 mm**. The resulting `paired-scores.json` separates those two clearances. [Native run receipt](native-headline-receipt.json) · [Scenario and evidence](full-mission/field-test/SIGHTLINE.md)
+
+## Recompute the saved outcomes
+
+From the repository root, `python -B models/simulink/check_matrix_archive.py` verifies the download, checks the editable model fingerprint and recounts the six-pair case ledger. Then run the command below from the extracted MATLAB Project with Python 3.12 and NumPy. It reads the saved native trajectories and decision timestamps, checks them against the frozen inputs and chassis outline, and recomputes the scores. It also recomputes the five moving-car audits from the stored camera votes and optical positions.
+
+```sh
+python -B models/simulink/check_saved_trajectories.py
+```
+
+| Check | Expected outcome |
+| --- | --- |
+| Matched clockwise Simulink case | Original 9/12 passes and rejected. Revised 12/12 passes and accepted. |
+| Six visibility cases in Simulink | Holds at 240 and 280 mm, pass and park at 320 mm, each at two delivery delays. |
+| Five moving-car audits | Four accepted drives and one rejected drive. The rejected drive parked after passing the virtual pillar on the wrong side three times. |
+
+[Saved clockwise trajectories](full-mission/field-test/results/sightline-headline/) · [Saved boundary trajectories and fixtures](full-mission/field-test/results/sightline-boundary/)
+
+## Regenerate the result in MATLAB
+
+For a fresh native run, open MATLAB in the extracted ZIP's top-level folder and run the following. Set `pyenv` to use in-process Python 3.12 with NumPy, OpenCV and Pillow. Use a new destination on each run.
+
+```matlab
+addpath("models/simulink")
+environment = pyenv;
+runAwardChecks(string(environment.Executable), string(tempname))
+```
+
+We ran this command from the clean download in MATLAB R2026b. It writes the six matched comparisons, six visibility cases and five saved moving-car audits to separate folders. The original policy meets one matched expectation and the combined policy meets all six. The visibility checks give four holds and two passes with parking. The moving-car audit verifies the twelve observations used for the corrected colour decision and its three passing sides. The regenerated run preserves all recorded crossing counts and decisions. Two simulated wall-clearance minima differ by at most 0.03 mm. [Native check results and input fingerprints](native-award-checks.json)
+
 ## Run the paired Simulink mission
 
 Open the extracted project in MATLAB with Simulink, or add `full-mission/field-test` to the MATLAB path from this directory. Use Python 3.12 with NumPy, OpenCV and Pillow. The first comparison runs the archived and revised planners on the same clockwise course. The second keeps the revised planner and course fixed while changing when the camera sees the pillar and how long delivery takes.
@@ -27,6 +67,21 @@ matrixAuditMovingTransfer(fullfile(tempdir,"carltron-moving-transfer"))
 [Moving-car test method and recorded samples](full-mission/field-test/PILLAR-MATRIX.md#moving-car-with-a-virtual-pillar)
 
 The output includes five archived drives. For `association-b-eed5f`, it should report 33 rejected red readings, 38 retained green readings, 12 timely green observations supporting the planner's first confirmation, and three correct-side crossings. The original red drive should fail the side check even though it parked.
+
+## Rerun the models against field motion
+
+From the engineering repository root, run these two comparisons in MATLAB with Simulink. The first uses the same archived LiDAR fits and odometry for both clock choices and scores the resulting steering poses against the field cameras. The second compares the original and calibrated predictions of each reverse turn with its camera-measured endpoint.
+
+~~~matlab
+addpath("models/simulink")
+runRecordedStudies("localization")
+arc = fullfile(pwd,"models","simulink","parking-arc","mission-transfer");
+addpath(arc)
+result = runMissionTransfer(arc,tempname);
+disp(result(result.shiftMs == 0 & result.startSource == "onboard" & ~result.usesObservedFinalYaw, :))
+~~~
+
+The localisation output reproduces 15 per-camera and clock-shift rows from four drives. The reverse-turn output reproduces nine summary rows, including the primary comparison of **17.66 mm against 7.46 mm median position error** across nine turns. [Native comparison record](native-field-transfer.json)
 
 ## Reproduce the other recorded studies
 

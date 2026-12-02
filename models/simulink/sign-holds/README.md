@@ -16,7 +16,7 @@ The existing catalogue covers 88 archived runs. Thirty-five contain 43 recorded 
 | Green | 15 | 15 | 14 |
 | Needed further evidence | 13 | 13 | 13 |
 
-For the 22 colour decisions, the first conclusive camera result preceded the recorded response by a median 0.37 s. Among the 20 with a conclusive earlier planner tally visible, the median lead from that tally was 0.21 s. For the 13 inconclusive windows the corresponding medians were 3.65 s from camera completion and **3.43 s from a recorded controller tally**. All 13 produced this warning before the original response. The controller time uses the earliest bound on the first observed retry or decision and the latest read bound on the earlier tally. These intervals quantify a diagnostic opportunity. Physical time saved by an intervention remains unmeasured. [All stops and time bounds](reproduced/decision-comparison.csv)
+For the 22 colour decisions, the first conclusive camera result preceded the recorded response by a median 0.37 s. Among the 20 with a conclusive earlier planner tally visible, the median lead from that tally was 0.21 s. For the 13 inconclusive windows the corresponding medians were 3.65 s from camera completion and **3.43 s from a recorded controller tally**. All 13 produced this warning before the original response. We time the warning from the latest read bound on the earlier tally to the earliest bound on the first observed retry or decision. [All stops and time bounds](reproduced/decision-comparison.csv)
 
 ![Lead time from the camera and planner evidence, and exposure alerts compared with recorded actions](field-evidence.png)
 
@@ -31,7 +31,7 @@ We applied the preserved exposure evidence thresholds to the first six and first
 | Check once after six results | 9 of 11 | 0 | 2 | 3.62 s |
 | Check once after ten results | 11 of 11 | 1 | 0 | 3.33 s |
 
-All eleven recorded changes addressed overexposure. These runs provide no field validation for an underexposure correction. The additional alert occurred in `2026-06-15_13-30-14-01`, the stop described above. The replay supports reporting an inconclusive window while the existing controller continues gathering evidence. The effect of an intervention on hold duration, chosen side and clearance remains unmeasured. The archives supply controller outcomes but no independent sign-colour or passing-side label. [All exposure checks](reproduced/exposure-comparison.csv)
+All eleven recorded changes addressed overexposure. The additional alert occurred in `2026-06-15_13-30-14-01`, the stop described above. The replay scores the warning against the controller's recorded response and shows when we can report an inconclusive window while it continues gathering evidence. [All exposure checks](reproduced/exposure-comparison.csv)
 
 ## Why two 150 ms limits give different answers
 

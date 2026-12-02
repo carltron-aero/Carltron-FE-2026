@@ -1,0 +1,302 @@
+{
+  "candidate_manifest_sha256": "ec4eb56667a942d099bd00e7bbe155661751f96d410ddef48e6ebe8fa66689fa",
+  "body_source": "src/prod/robot_core/parking_body.json",
+  "body_sha256": "c5c5b2af849fe30d567c80149a3a806562995edf0fcf4975d14e46ad4206583f",
+  "geometry_calculator_source": "tools/experiments/clearance_geometry.py",
+  "geometry_calculator_sha256": "5286c57b1ff9c9c319066aebefb3ec52e6850601f0340cfd53ca1713b5fbee6a",
+  "layout_source": "docs/testing/b53/layouts.json",
+  "layout_card_sha256": "38aef88b35e811b9a5ab91c47f175db34383029c7b7054855276b930bcdb26b7",
+  "layout_card_revision": 2,
+  "field_m": 3.0,
+  "island_bounds_m": [
+    1.0,
+    1.0,
+    2.0,
+    2.0
+  ],
+  "sign_width_m": 0.05,
+  "normalized_bay_dividers_bounds_m": {
+    "bottom-left": [
+      1.635,
+      0.0,
+      1.655,
+      0.2
+    ],
+    "bottom-right": [
+      2.0,
+      0.0,
+      2.02,
+      0.2
+    ]
+  },
+  "normalized_bay_dimensions_m": {
+    "inner_gap": 0.345,
+    "depth": 0.2,
+    "divider_thickness": 0.02,
+    "center_x_from_field_bottom_left": 1.8275
+  },
+  "geometry_reference": [
+    "Candidate 55 src/prod/robot_core/navigation_global.py outer and inner track dimensions",
+    "Candidate 55 src/prod/robot_core/competition_parking.py BODY, Bay.divider_clearances and defaults",
+    "Candidate 55 src/prod/robot_core/perception.py parking_right_x default 0.5 m from field centre",
+    "Physical layout cards, nominal centres and 50 mm square signs"
+  ],
+  "runs": [
+    {
+      "id": "Y6OUan",
+      "run": "obstacle-validation-20261202T105025Z-03-CW.Y6OUan",
+      "archive_file": "obstacle-validation-20261202T105025Z-03-CW.Y6OUan.tar.gz",
+      "archive_size_bytes": 434222603,
+      "archive_sha256": "03723fcb502faa29ee0c79cc183b23b2e87ca9c13c92433f62917b44708c6ef5",
+      "source_members": {
+        "localization-pose.jsonl": {
+          "path_in_archive": "obstacle-validation-20261202T105025Z-03-CW.Y6OUan/combined-cit8c5vl/obstacle/localization-pose.jsonl",
+          "sha256": "bee565bcffa8422a35ca3bf4de8637c9094df8790d3cc38144494b8d0726e97f"
+        },
+        "drive.csv": {
+          "path_in_archive": "obstacle-validation-20261202T105025Z-03-CW.Y6OUan/combined-cit8c5vl/pi/drive.csv",
+          "sha256": "2a9edbbe496c83dc4fee897efd45ddf58cfa3d2e104c49b57e11dc9a88c459e3"
+        },
+        "drive_commands.csv": {
+          "path_in_archive": "obstacle-validation-20261202T105025Z-03-CW.Y6OUan/combined-cit8c5vl/pi/drive_commands.csv",
+          "sha256": "5868af7d11702db958434da6db613aca9381e1fcf00f1c4c3e472d6863e4de74"
+        },
+        "competition-estimator.json": {
+          "path_in_archive": "obstacle-validation-20261202T105025Z-03-CW.Y6OUan/combined-cit8c5vl/pi/robot/2026-12-02_11-50-28/competition-estimator.json",
+          "sha256": "63f59f9c2a3dbde9bee383127ce71d2b014cf7aca2bd47da6b37624d16dee7d1"
+        }
+      },
+      "physical_layout": "03",
+      "physical_bay": "South",
+      "signs": [
+        {
+          "id": "bottom-1-60",
+          "section": "bottom",
+          "seat": 1,
+          "row": 60,
+          "x": 1.0,
+          "y": 0.6,
+          "original": "G",
+          "visible": "G",
+          "height": 100
+        },
+        {
+          "id": "bottom-3-60",
+          "section": "bottom",
+          "seat": 3,
+          "row": 60,
+          "x": 2.0,
+          "y": 0.6,
+          "original": "G",
+          "visible": "G",
+          "height": 100
+        },
+        {
+          "id": "right-1-40",
+          "section": "right",
+          "seat": 1,
+          "row": 40,
+          "x": 2.6,
+          "y": 1.0,
+          "original": "R",
+          "visible": "R",
+          "height": 100
+        },
+        {
+          "id": "right-3-40",
+          "section": "right",
+          "seat": 3,
+          "row": 40,
+          "x": 2.6,
+          "y": 2.0,
+          "original": "R",
+          "visible": "G",
+          "height": 50
+        },
+        {
+          "id": "top-2-60",
+          "section": "top",
+          "seat": 2,
+          "row": 60,
+          "x": 1.5,
+          "y": 2.4,
+          "original": "R",
+          "visible": "R",
+          "height": 100
+        },
+        {
+          "id": "left-1-60",
+          "section": "left",
+          "seat": 1,
+          "row": 60,
+          "x": 0.6,
+          "y": 2.0,
+          "original": "G",
+          "visible": "G",
+          "height": 100
+        },
+        {
+          "id": "left-3-40",
+          "section": "left",
+          "seat": 3,
+          "row": 40,
+          "x": 0.4,
+          "y": 1.0,
+          "original": "R",
+          "visible": "R",
+          "height": 100
+        }
+      ],
+      "direction": "CLOCK",
+      "trigger_pi_s": 1776.659303904,
+      "clocks": {
+        "race_initialization_complete_t": 1777.6130473,
+        "race_navigation_start_t": 1778.721573841,
+        "race_lap1_time_s": 14.136868863000018,
+        "race_lap2_time_s": 6.376568989999896,
+        "race_obstacle_lap3_to_stop_s": 7.668292014000144,
+        "race_ranking_time_s": 30.24399980400017,
+        "race_total_to_parked_s": 34.98724852100008
+      },
+      "posterior_file": "Y6OUan-localization-pose.jsonl.gz",
+      "posterior_sha256_uncompressed": "bee565bcffa8422a35ca3bf4de8637c9094df8790d3cc38144494b8d0726e97f",
+      "parking_owner_file": "Y6OUan-parking-owner.csv.gz",
+      "parking_owner_sha256_uncompressed": "0678fd24884d30e82d11428fc9010a60e1941acd3b77cb45209682e5eacc804a",
+      "command_selected_archive_csv_lines": [
+        3323,
+        3799
+      ],
+      "optical_reference_input": false,
+      "dynamic_optical_reference_input": false,
+      "source_calibration_sha256": "fd35afd08441ac0b48b780664f943e3d10fdb598881abc29cc31970948185d86"
+    },
+    {
+      "id": "PbJYYm",
+      "run": "obstacle-validation-20261202T114927Z-11-CCW.PbJYYm",
+      "archive_file": "obstacle-validation-20261202T114927Z-11-CCW.PbJYYm.tar.gz",
+      "archive_size_bytes": 480091880,
+      "archive_sha256": "87025a2d0c719a47710a0d9fc6b72075ac18ca3bcea970daac23c9703c5fa16b",
+      "source_members": {
+        "localization-pose.jsonl": {
+          "path_in_archive": "obstacle-validation-20261202T114927Z-11-CCW.PbJYYm/combined-3bybi9w2/obstacle/localization-pose.jsonl",
+          "sha256": "9cb01b5f449b00b28191ad2460a7da96e674de2ee00786d5e82ff01d73e1fa94"
+        },
+        "drive.csv": {
+          "path_in_archive": "obstacle-validation-20261202T114927Z-11-CCW.PbJYYm/combined-3bybi9w2/pi/drive.csv",
+          "sha256": "ff361797c9ef3bc48d12f15388ad6dbf37fc8a7218b27e929ed06b1a1e015b49"
+        },
+        "drive_commands.csv": {
+          "path_in_archive": "obstacle-validation-20261202T114927Z-11-CCW.PbJYYm/combined-3bybi9w2/pi/drive_commands.csv",
+          "sha256": "25a6caa456c40278c3fde4a0d29af34d5a8426f3b49efdb9d29c2448e922d4d7"
+        },
+        "competition-estimator.json": {
+          "path_in_archive": "obstacle-validation-20261202T114927Z-11-CCW.PbJYYm/combined-3bybi9w2/pi/robot/2026-12-02_12-49-29/competition-estimator.json",
+          "sha256": "91acfebf7a6b76c1a8a1c283e56e4a24a0186cbde2fd1c739497856f2ea71710"
+        }
+      },
+      "physical_layout": "11",
+      "physical_bay": "North",
+      "signs": [
+        {
+          "id": "bottom-1-40",
+          "section": "bottom",
+          "seat": 1,
+          "row": 40,
+          "x": 1.0,
+          "y": 0.4,
+          "original": "R",
+          "visible": "G",
+          "height": 50
+        },
+        {
+          "id": "bottom-3-40",
+          "section": "bottom",
+          "seat": 3,
+          "row": 40,
+          "x": 2.0,
+          "y": 0.4,
+          "original": "G",
+          "visible": "G",
+          "height": 100
+        },
+        {
+          "id": "right-1-40",
+          "section": "right",
+          "seat": 1,
+          "row": 40,
+          "x": 2.6,
+          "y": 1.0,
+          "original": "R",
+          "visible": "R",
+          "height": 100
+        },
+        {
+          "id": "right-3-60",
+          "section": "right",
+          "seat": 3,
+          "row": 60,
+          "x": 2.4,
+          "y": 2.0,
+          "original": "G",
+          "visible": "G",
+          "height": 100
+        },
+        {
+          "id": "top-1-60",
+          "section": "top",
+          "seat": 1,
+          "row": 60,
+          "x": 2.0,
+          "y": 2.4,
+          "original": "R",
+          "visible": "R",
+          "height": 100
+        },
+        {
+          "id": "top-3-60",
+          "section": "top",
+          "seat": 3,
+          "row": 60,
+          "x": 1.0,
+          "y": 2.4,
+          "original": "R",
+          "visible": "R",
+          "height": 100
+        },
+        {
+          "id": "left-2-60",
+          "section": "left",
+          "seat": 2,
+          "row": 60,
+          "x": 0.6,
+          "y": 1.5,
+          "original": "G",
+          "visible": "G",
+          "height": 100
+        }
+      ],
+      "direction": "COUNTER",
+      "trigger_pi_s": 5317.273174666,
+      "clocks": {
+        "race_initialization_complete_t": 5318.21152671,
+        "race_navigation_start_t": 5319.913104876,
+        "race_lap1_time_s": 13.88974866999979,
+        "race_lap2_time_s": 7.506313046000287,
+        "race_obstacle_lap3_to_stop_s": 9.068533630000275,
+        "race_ranking_time_s": 33.104525556000226,
+        "race_total_to_parked_s": 38.66551424099998
+      },
+      "posterior_file": "PbJYYm-localization-pose.jsonl.gz",
+      "posterior_sha256_uncompressed": "9cb01b5f449b00b28191ad2460a7da96e674de2ee00786d5e82ff01d73e1fa94",
+      "parking_owner_file": "PbJYYm-parking-owner.csv.gz",
+      "parking_owner_sha256_uncompressed": "f08ca4a711f6656dce5bf6bb16e9924fcd4ec515356fd4528233562a67ff3a41",
+      "command_selected_archive_csv_lines": [
+        3609,
+        4165
+      ],
+      "optical_reference_input": false,
+      "dynamic_optical_reference_input": false,
+      "source_calibration_sha256": "fd35afd08441ac0b48b780664f943e3d10fdb598881abc29cc31970948185d86"
+    }
+  ]
+}

@@ -43,7 +43,7 @@ A recoverable interruption can be retried a limited number of times after stoppi
 
 For the later lap tests, we chose a common home position at X = 1.5 m, Y = 0.5 m, measured at the rear axle midpoint. The robot approaches the route slowly and returns to this area at the end. This saves us from placing it by hand after every test. The approach uses the current pose and checks that the car has room to join the route.
 
-We checked new recording functions while stationary and with dummy actuator interfaces before trying short drives. That catches recording and shutdown problems without moving the robot. Driving, braking and the complete test sequence still need physical checks. These test programs and API services run separately from the older competition program included in this repository.
+We checked the recording functions while stationary and exercised shutdown on dummy actuator interfaces before trying short drives. The measurement programs and API services operate separately from the competition application.
 
 ## Clock synchronisation
 

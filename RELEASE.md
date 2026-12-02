@@ -1,21 +1,36 @@
-# International Final edition 1.2
+# International Final edition 1.4
 
 [Engineering journal](README.md#journal-contents) · [PDF](docs/Carltron-Engineering-Journal-2026.pdf) · [Check the results and repeat a drive](REPRODUCE.md)
 
-Edition 1.2 brings together the challenge videos, the moving Matrix audit and the Raspberry Pi installation and commissioning procedures. The desktop check recounts the campaign results, verifies the filmed runs' timings and reruns a recorded passing decision with the packaged planner. The release manifest identifies the journal, models, wiring, software and evidence as one set of files.
+Candidate 55 is our current Obstacle build. It starts from the physical button, identifies the challenge and direction from its own sensors, and builds its route as it drives. It adds a check for competing positions of a short sign. Candidate 53 is the separately downloadable application used for the fixed-build qualification campaign. [Download Candidate 55](docs/testing/b53/candidate-55.tgz) · [Download Candidate 53](docs/testing/b53/candidate-53.tgz) · [Start the car](docs/testing/b53/#repeat-a-field-start)
 
-## Choose the configuration
+## Field results and checks
+
+| Field evidence | Result |
+| --- | --- |
+| Repeated live-sign validation | **103 of 105 runs** completed three laps and a perpendicular park. [Run results](docs/testing/german-final.md#validation-runs) |
+| International Final Surprise Rule campaign | **32 three-lap finishes with parking in 42 powered sessions** across 11 layouts and multiple development builds. [Campaign ledger](docs/testing/b53/#full-obstacle-field-campaign) |
+| Candidate 53 qualification | **19 of 22 powered sessions** ended in a three-lap finish with parking, across 10 layouts. In the planned eight-layout block, **15 of 16 scheduled starts** parked and we stopped one during an observation hold. All **89 of 89 checked gate decisions** matched the required passing side, including **15 of 15 at modified signs**. [Candidate 53 results and package check](docs/testing/b53/#candidate-53-qualification) |
+| Candidate 55 short-sign repeats | The logged axle paths show **42 of 42** crossings on the required side. We checked the passing sides in the field footage. The car parked with the dividers in place in **34.99 s** on Layout 03 clockwise and **38.67 s** on Layout 11 counterclockwise. [Field review and per-crossing evidence](docs/testing/field-evidence/#candidate-55-video-review) |
+| Open placement campaign | All **64 planned placements** finished. The Candidate 53 archive names the Open base package used for the final six placements, which finished in 15.49–15.98 s. [Open field records](docs/testing/international-integration.md#open-field-qualification) |
+
+On Layout 07, the same short red sign called for a left-side pass in both directions. Candidate 53 locked the lane 40 cm from the outer wall clockwise and 80 cm counterclockwise, then parked after three laps in **31.57 s** and **38.05 s**. On a separate eight-sign course, Optical Motion Tracking confirmed all **24 physical crossings** on the required side. [Layout 07 records](docs/testing/b53/#modified-sign-decisions) · [Optical passing and clearance check](docs/testing/field-evidence/#physical-passing-sides)
+
+The desktop checks match the downloadable archives and their calibration to the field records. The nine common controller checks cover modified signs, observation holds, recovery and command expiry. Two additional checks run the Candidate 55 resolver with substituted sensor observations to confirm that it selects a supported seat and holds the conflict when observations disagree or expire. [Run the checks](REPRODUCE.md#check-the-competition-application-on-a-desktop)
+
+## Build and verification
 
 | What you want to do | Which files to use |
 | --- | --- |
-| Build and set up the car | Use the [fitted parts list](docs/components.md), [assembly sequence](docs/operations/chassis-assembly.md), [CAD](models/) and [mainboard files](schemes/). The [Pi setup](config/pi5/) covers drivers and connections. |
-| Start with the onboard sensors | Use the [Open or Obstacle commissioning procedure](docs/setup.md#commissioning-on-a-live-field) with the [packaged planner and controller](src/competition/). The Pi detects the mode and receives the start signal locally. |
+| Build and set up the car | The [rebuild and acceptance guide](docs/operations/rebuild-and-acceptance.md) links the parts, assembly order, CAD, wiring, empty-SD-card setup and sensor checks. The fitter uses [recorded calibration inputs](docs/operations/rebuild-and-acceptance.md#check-the-fitter-on-recorded-inputs). |
+| Start the competition application | Follow the [setup and recorded launch steps for either candidate](docs/testing/b53/#repeat-a-field-start). |
+| Check the Surprise Rule | Use the [driven sign results](docs/testing/international-integration.md#live-height-and-colour-during-driving) and the [Candidate 53 gate table](docs/testing/b53/occupied-gates.csv). |
 | Repeat the west-bay timing drive | Use the [west-bay reference procedure](docs/setup.md#repeating-the-unloaded-west-bay-trial). The reference drive completes three laps and parallel-parks in 46.24 s. |
 | Trace the 103 finishes from 105 physical live-sign drives | Use the [validation records](docs/testing/german-final.md) and [recorded launch settings](docs/testing/REPRODUCING.md#matching-the-validation-settings). This profile uses the original motor and perpendicular parking. |
 | Check parking repeatability and the third-lap handoff | Use the [119 standalone parking trials](docs/testing/parallel-parking.md#recorded-bay-test-outcomes) and the [full-run parking examples](docs/testing/international-integration.md#full-run-validation). |
 | Follow the Open film | Use the [wall-observation walkthrough](video/#open-film-and-wall-evidence) and the [measured lane changes](docs/testing/open-layout-matching.md#recorded-route-changes). |
 | Check the six-sign drive and parking results | Use the [film observations](video/#obstacle-film-and-sensor-evidence) and [field timings](docs/testing/international-integration.md#physical-signs-and-bay-dividers). |
-| Run the MathWorks evidence checks | Extract the [MATLAB project](models/simulink/Carltron-Matrix-MATLAB-Project.zip). Verify the simulated missions or recompute the physical virtual-sign passages from the recorded inputs. [Award guide](models/simulink/REPRODUCE.md) |
+| Run the MathWorks evidence checks | Extract the [MATLAB project](models/simulink/Carltron-Matrix-MATLAB-Project.zip). Run the six paired missions and six visibility cases in Simulink, then audit the five saved moving drives. [Full native verification](models/simulink/REPRODUCE.md#regenerate-the-result-in-matlab) · [Short version](models/simulink/REPRODUCE.md#rerun-the-headline-pair-in-simulink) |
 
 ## Identify this edition
 

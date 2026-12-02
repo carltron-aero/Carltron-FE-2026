@@ -1,0 +1,2304 @@
+{
+  "seed": 3038820707,
+  "revision": 2,
+  "layouts": [
+    {
+      "number": "01",
+      "bay": "South",
+      "signs": [
+        {
+          "id": "bottom-1-60",
+          "section": "bottom",
+          "seat": 1,
+          "row": 60,
+          "x": 1.0,
+          "y": 0.6,
+          "original": "G",
+          "visible": "G",
+          "height": 100
+        },
+        {
+          "id": "bottom-3-60",
+          "section": "bottom",
+          "seat": 3,
+          "row": 60,
+          "x": 2.0,
+          "y": 0.6,
+          "original": "G",
+          "visible": "G",
+          "height": 100
+        },
+        {
+          "id": "right-1-40",
+          "section": "right",
+          "seat": 1,
+          "row": 40,
+          "x": 2.6,
+          "y": 1.0,
+          "original": "R",
+          "visible": "R",
+          "height": 100
+        },
+        {
+          "id": "top-3-40",
+          "section": "top",
+          "seat": 3,
+          "row": 40,
+          "x": 1.0,
+          "y": 2.6,
+          "original": "R",
+          "visible": "R",
+          "height": 100
+        },
+        {
+          "id": "left-1-60",
+          "section": "left",
+          "seat": 1,
+          "row": 60,
+          "x": 0.6,
+          "y": 2.0,
+          "original": "R",
+          "visible": "R",
+          "height": 100
+        },
+        {
+          "id": "left-3-40",
+          "section": "left",
+          "seat": 3,
+          "row": 40,
+          "x": 0.4,
+          "y": 1.0,
+          "original": "R",
+          "visible": "G",
+          "height": 50
+        }
+      ],
+      "kind": "Baseline",
+      "purpose": "Recorded bay-exit reference from the earlier field setup.",
+      "changes": 0,
+      "routes": {
+        "CW": {
+          "corners": [
+            {
+              "entry": "South",
+              "exit": "West",
+              "lanes": [
+                40,
+                60
+              ]
+            },
+            {
+              "entry": "West",
+              "exit": "North",
+              "lanes": [
+                80,
+                60
+              ]
+            },
+            {
+              "entry": "North",
+              "exit": "East",
+              "lanes": [
+                60,
+                60
+              ]
+            },
+            {
+              "entry": "East",
+              "exit": "South",
+              "lanes": [
+                60,
+                40
+              ]
+            }
+          ],
+          "gate_lanes": {
+            "South": [
+              40,
+              40,
+              40
+            ],
+            "West": [
+              60,
+              80,
+              80
+            ],
+            "North": [
+              60,
+              50,
+              60
+            ],
+            "East": [
+              60,
+              60,
+              60
+            ]
+          },
+          "first": "bottom-1-60",
+          "departure_lane": null,
+          "first_sign_lane": 40,
+          "pullout_angle": 60,
+          "first_sign_timing": "second_gate",
+          "heading": "West",
+          "lane_changes": 6
+        },
+        "CCW": {
+          "corners": [
+            {
+              "entry": "South",
+              "exit": "East",
+              "lanes": [
+                80,
+                20
+              ]
+            },
+            {
+              "entry": "East",
+              "exit": "North",
+              "lanes": [
+                40,
+                20
+              ]
+            },
+            {
+              "entry": "North",
+              "exit": "West",
+              "lanes": [
+                20,
+                40
+              ]
+            },
+            {
+              "entry": "West",
+              "exit": "South",
+              "lanes": [
+                20,
+                80
+              ]
+            }
+          ],
+          "gate_lanes": {
+            "South": [
+              80,
+              80,
+              80
+            ],
+            "East": [
+              20,
+              50,
+              40
+            ],
+            "North": [
+              20,
+              20,
+              20
+            ],
+            "West": [
+              40,
+              20,
+              20
+            ]
+          },
+          "first": "bottom-3-60",
+          "departure_lane": 80,
+          "first_sign_lane": 80,
+          "pullout_angle": 90,
+          "first_sign_timing": "first_gate",
+          "heading": "East",
+          "lane_changes": 7
+        }
+      }
+    },
+    {
+      "number": "02",
+      "bay": "South",
+      "signs": [
+        {
+          "id": "bottom-1-60",
+          "section": "bottom",
+          "seat": 1,
+          "row": 60,
+          "x": 1.0,
+          "y": 0.6,
+          "original": "G",
+          "visible": "G",
+          "height": 100
+        },
+        {
+          "id": "bottom-3-60",
+          "section": "bottom",
+          "seat": 3,
+          "row": 60,
+          "x": 2.0,
+          "y": 0.6,
+          "original": "G",
+          "visible": "G",
+          "height": 100
+        },
+        {
+          "id": "right-1-40",
+          "section": "right",
+          "seat": 1,
+          "row": 40,
+          "x": 2.6,
+          "y": 1.0,
+          "original": "R",
+          "visible": "R",
+          "height": 100
+        },
+        {
+          "id": "top-2-60",
+          "section": "top",
+          "seat": 2,
+          "row": 60,
+          "x": 1.5,
+          "y": 2.4,
+          "original": "R",
+          "visible": "R",
+          "height": 100
+        },
+        {
+          "id": "left-1-60",
+          "section": "left",
+          "seat": 1,
+          "row": 60,
+          "x": 0.6,
+          "y": 2.0,
+          "original": "R",
+          "visible": "R",
+          "height": 100
+        },
+        {
+          "id": "left-3-40",
+          "section": "left",
+          "seat": 3,
+          "row": 40,
+          "x": 0.4,
+          "y": 1.0,
+          "original": "R",
+          "visible": "G",
+          "height": 50
+        }
+      ],
+      "kind": "Empty control",
+      "purpose": "Use counterclockwise first. The East north gate is empty, with the modified sign still ahead in West.",
+      "changes": 2,
+      "routes": {
+        "CW": {
+          "corners": [
+            {
+              "entry": "South",
+              "exit": "West",
+              "lanes": [
+                40,
+                60
+              ]
+            },
+            {
+              "entry": "West",
+              "exit": "North",
+              "lanes": [
+                80,
+                80
+              ]
+            },
+            {
+              "entry": "North",
+              "exit": "East",
+              "lanes": [
+                80,
+                60
+              ]
+            },
+            {
+              "entry": "East",
+              "exit": "South",
+              "lanes": [
+                60,
+                40
+              ]
+            }
+          ],
+          "gate_lanes": {
+            "South": [
+              40,
+              40,
+              40
+            ],
+            "West": [
+              60,
+              80,
+              80
+            ],
+            "North": [
+              80,
+              80,
+              80
+            ],
+            "East": [
+              60,
+              60,
+              60
+            ]
+          },
+          "first": "bottom-1-60",
+          "departure_lane": null,
+          "first_sign_lane": 40,
+          "pullout_angle": 60,
+          "first_sign_timing": "second_gate",
+          "heading": "West",
+          "lane_changes": 4
+        },
+        "CCW": {
+          "corners": [
+            {
+              "entry": "South",
+              "exit": "East",
+              "lanes": [
+                80,
+                20
+              ]
+            },
+            {
+              "entry": "East",
+              "exit": "North",
+              "lanes": [
+                40,
+                40
+              ]
+            },
+            {
+              "entry": "North",
+              "exit": "West",
+              "lanes": [
+                40,
+                40
+              ]
+            },
+            {
+              "entry": "West",
+              "exit": "South",
+              "lanes": [
+                20,
+                80
+              ]
+            }
+          ],
+          "gate_lanes": {
+            "South": [
+              80,
+              80,
+              80
+            ],
+            "East": [
+              20,
+              50,
+              40
+            ],
+            "North": [
+              40,
+              40,
+              40
+            ],
+            "West": [
+              40,
+              20,
+              20
+            ]
+          },
+          "first": "bottom-3-60",
+          "departure_lane": 80,
+          "first_sign_lane": 80,
+          "pullout_angle": 90,
+          "first_sign_timing": "first_gate",
+          "heading": "East",
+          "lane_changes": 5
+        }
+      }
+    },
+    {
+      "number": "03",
+      "bay": "South",
+      "signs": [
+        {
+          "id": "bottom-1-60",
+          "section": "bottom",
+          "seat": 1,
+          "row": 60,
+          "x": 1.0,
+          "y": 0.6,
+          "original": "G",
+          "visible": "G",
+          "height": 100
+        },
+        {
+          "id": "bottom-3-60",
+          "section": "bottom",
+          "seat": 3,
+          "row": 60,
+          "x": 2.0,
+          "y": 0.6,
+          "original": "G",
+          "visible": "G",
+          "height": 100
+        },
+        {
+          "id": "right-1-40",
+          "section": "right",
+          "seat": 1,
+          "row": 40,
+          "x": 2.6,
+          "y": 1.0,
+          "original": "R",
+          "visible": "R",
+          "height": 100
+        },
+        {
+          "id": "right-3-40",
+          "section": "right",
+          "seat": 3,
+          "row": 40,
+          "x": 2.6,
+          "y": 2.0,
+          "original": "R",
+          "visible": "G",
+          "height": 50
+        },
+        {
+          "id": "top-2-60",
+          "section": "top",
+          "seat": 2,
+          "row": 60,
+          "x": 1.5,
+          "y": 2.4,
+          "original": "R",
+          "visible": "R",
+          "height": 100
+        },
+        {
+          "id": "left-1-60",
+          "section": "left",
+          "seat": 1,
+          "row": 60,
+          "x": 0.6,
+          "y": 2.0,
+          "original": "G",
+          "visible": "G",
+          "height": 100
+        },
+        {
+          "id": "left-3-40",
+          "section": "left",
+          "seat": 3,
+          "row": 40,
+          "x": 0.4,
+          "y": 1.0,
+          "original": "R",
+          "visible": "R",
+          "height": 100
+        }
+      ],
+      "kind": "50 mm control",
+      "purpose": "Use counterclockwise first. Test East north occupied. The West north sign also changes to green to exercise a later lane change.",
+      "changes": 3,
+      "routes": {
+        "CW": {
+          "corners": [
+            {
+              "entry": "South",
+              "exit": "West",
+              "lanes": [
+                40,
+                60
+              ]
+            },
+            {
+              "entry": "West",
+              "exit": "North",
+              "lanes": [
+                40,
+                80
+              ]
+            },
+            {
+              "entry": "North",
+              "exit": "East",
+              "lanes": [
+                80,
+                60
+              ]
+            },
+            {
+              "entry": "East",
+              "exit": "South",
+              "lanes": [
+                60,
+                40
+              ]
+            }
+          ],
+          "gate_lanes": {
+            "South": [
+              40,
+              40,
+              40
+            ],
+            "West": [
+              60,
+              40,
+              40
+            ],
+            "North": [
+              80,
+              80,
+              80
+            ],
+            "East": [
+              60,
+              60,
+              60
+            ]
+          },
+          "first": "bottom-1-60",
+          "departure_lane": null,
+          "first_sign_lane": 40,
+          "pullout_angle": 60,
+          "first_sign_timing": "second_gate",
+          "heading": "West",
+          "lane_changes": 5
+        },
+        "CCW": {
+          "corners": [
+            {
+              "entry": "South",
+              "exit": "East",
+              "lanes": [
+                80,
+                20
+              ]
+            },
+            {
+              "entry": "East",
+              "exit": "North",
+              "lanes": [
+                20,
+                40
+              ]
+            },
+            {
+              "entry": "North",
+              "exit": "West",
+              "lanes": [
+                40,
+                80
+              ]
+            },
+            {
+              "entry": "West",
+              "exit": "South",
+              "lanes": [
+                20,
+                80
+              ]
+            }
+          ],
+          "gate_lanes": {
+            "South": [
+              80,
+              80,
+              80
+            ],
+            "East": [
+              20,
+              20,
+              20
+            ],
+            "North": [
+              40,
+              40,
+              40
+            ],
+            "West": [
+              80,
+              20,
+              20
+            ]
+          },
+          "first": "bottom-3-60",
+          "departure_lane": 80,
+          "first_sign_lane": 80,
+          "pullout_angle": 90,
+          "first_sign_timing": "first_gate",
+          "heading": "East",
+          "lane_changes": 5
+        }
+      }
+    },
+    {
+      "number": "04",
+      "bay": "South",
+      "signs": [
+        {
+          "id": "bottom-1-60",
+          "section": "bottom",
+          "seat": 1,
+          "row": 60,
+          "x": 1.0,
+          "y": 0.6,
+          "original": "G",
+          "visible": "G",
+          "height": 100
+        },
+        {
+          "id": "bottom-3-60",
+          "section": "bottom",
+          "seat": 3,
+          "row": 60,
+          "x": 2.0,
+          "y": 0.6,
+          "original": "G",
+          "visible": "G",
+          "height": 100
+        },
+        {
+          "id": "right-1-40",
+          "section": "right",
+          "seat": 1,
+          "row": 40,
+          "x": 2.6,
+          "y": 1.0,
+          "original": "R",
+          "visible": "R",
+          "height": 100
+        },
+        {
+          "id": "right-3-40",
+          "section": "right",
+          "seat": 3,
+          "row": 40,
+          "x": 2.6,
+          "y": 2.0,
+          "original": "R",
+          "visible": "G",
+          "height": 150
+        },
+        {
+          "id": "top-2-60",
+          "section": "top",
+          "seat": 2,
+          "row": 60,
+          "x": 1.5,
+          "y": 2.4,
+          "original": "R",
+          "visible": "R",
+          "height": 100
+        },
+        {
+          "id": "left-1-60",
+          "section": "left",
+          "seat": 1,
+          "row": 60,
+          "x": 0.6,
+          "y": 2.0,
+          "original": "G",
+          "visible": "G",
+          "height": 100
+        },
+        {
+          "id": "left-3-40",
+          "section": "left",
+          "seat": 3,
+          "row": 40,
+          "x": 0.4,
+          "y": 1.0,
+          "original": "R",
+          "visible": "R",
+          "height": 100
+        }
+      ],
+      "kind": "150 mm control",
+      "purpose": "Swap only the modified sign at East north to check the tall version from the same approach.",
+      "changes": 1,
+      "routes": {
+        "CW": {
+          "corners": [
+            {
+              "entry": "South",
+              "exit": "West",
+              "lanes": [
+                40,
+                60
+              ]
+            },
+            {
+              "entry": "West",
+              "exit": "North",
+              "lanes": [
+                40,
+                80
+              ]
+            },
+            {
+              "entry": "North",
+              "exit": "East",
+              "lanes": [
+                80,
+                60
+              ]
+            },
+            {
+              "entry": "East",
+              "exit": "South",
+              "lanes": [
+                60,
+                40
+              ]
+            }
+          ],
+          "gate_lanes": {
+            "South": [
+              40,
+              40,
+              40
+            ],
+            "West": [
+              60,
+              40,
+              40
+            ],
+            "North": [
+              80,
+              80,
+              80
+            ],
+            "East": [
+              60,
+              60,
+              60
+            ]
+          },
+          "first": "bottom-1-60",
+          "departure_lane": null,
+          "first_sign_lane": 40,
+          "pullout_angle": 60,
+          "first_sign_timing": "second_gate",
+          "heading": "West",
+          "lane_changes": 5
+        },
+        "CCW": {
+          "corners": [
+            {
+              "entry": "South",
+              "exit": "East",
+              "lanes": [
+                80,
+                20
+              ]
+            },
+            {
+              "entry": "East",
+              "exit": "North",
+              "lanes": [
+                20,
+                40
+              ]
+            },
+            {
+              "entry": "North",
+              "exit": "West",
+              "lanes": [
+                40,
+                80
+              ]
+            },
+            {
+              "entry": "West",
+              "exit": "South",
+              "lanes": [
+                20,
+                80
+              ]
+            }
+          ],
+          "gate_lanes": {
+            "South": [
+              80,
+              80,
+              80
+            ],
+            "East": [
+              20,
+              20,
+              20
+            ],
+            "North": [
+              40,
+              40,
+              40
+            ],
+            "West": [
+              80,
+              20,
+              20
+            ]
+          },
+          "first": "bottom-3-60",
+          "departure_lane": 80,
+          "first_sign_lane": 80,
+          "pullout_angle": 90,
+          "first_sign_timing": "first_gate",
+          "heading": "East",
+          "lane_changes": 5
+        }
+      }
+    },
+    {
+      "number": "05",
+      "bay": "South",
+      "signs": [
+        {
+          "id": "bottom-2-60",
+          "section": "bottom",
+          "seat": 2,
+          "row": 60,
+          "x": 1.5,
+          "y": 0.6,
+          "original": "R",
+          "visible": "R",
+          "height": 100
+        },
+        {
+          "id": "right-2-40",
+          "section": "right",
+          "seat": 2,
+          "row": 40,
+          "x": 2.6,
+          "y": 1.5,
+          "original": "G",
+          "visible": "G",
+          "height": 100
+        },
+        {
+          "id": "top-1-60",
+          "section": "top",
+          "seat": 1,
+          "row": 60,
+          "x": 2.0,
+          "y": 2.4,
+          "original": "G",
+          "visible": "G",
+          "height": 100
+        },
+        {
+          "id": "top-3-40",
+          "section": "top",
+          "seat": 3,
+          "row": 40,
+          "x": 1.0,
+          "y": 2.6,
+          "original": "G",
+          "visible": "G",
+          "height": 100
+        },
+        {
+          "id": "left-1-40",
+          "section": "left",
+          "seat": 1,
+          "row": 40,
+          "x": 0.4,
+          "y": 2.0,
+          "original": "R",
+          "visible": "R",
+          "height": 100
+        },
+        {
+          "id": "left-3-60",
+          "section": "left",
+          "seat": 3,
+          "row": 60,
+          "x": 0.6,
+          "y": 1.0,
+          "original": "G",
+          "visible": "R",
+          "height": 150
+        }
+      ],
+      "kind": "CW red middle gate",
+      "purpose": "Run clockwise first. Red at the bay middle gate calls for the 80 cm lane and a 90\u00b0 pullout.",
+      "changes": 13,
+      "routes": {
+        "CW": {
+          "corners": [
+            {
+              "entry": "South",
+              "exit": "West",
+              "lanes": [
+                80,
+                40
+              ]
+            },
+            {
+              "entry": "West",
+              "exit": "North",
+              "lanes": [
+                60,
+                20
+              ]
+            },
+            {
+              "entry": "North",
+              "exit": "East",
+              "lanes": [
+                40,
+                20
+              ]
+            },
+            {
+              "entry": "East",
+              "exit": "South",
+              "lanes": [
+                20,
+                80
+              ]
+            }
+          ],
+          "gate_lanes": {
+            "South": [
+              80,
+              80,
+              80
+            ],
+            "West": [
+              40,
+              60,
+              60
+            ],
+            "North": [
+              20,
+              40,
+              40
+            ],
+            "East": [
+              20,
+              20,
+              20
+            ]
+          },
+          "first": "bottom-2-60",
+          "departure_lane": 80,
+          "first_sign_lane": 80,
+          "pullout_angle": 90,
+          "first_sign_timing": "first_gate",
+          "heading": "West",
+          "lane_changes": 6
+        },
+        "CCW": {
+          "corners": [
+            {
+              "entry": "South",
+              "exit": "East",
+              "lanes": [
+                40,
+                60
+              ]
+            },
+            {
+              "entry": "East",
+              "exit": "North",
+              "lanes": [
+                60,
+                80
+              ]
+            },
+            {
+              "entry": "North",
+              "exit": "West",
+              "lanes": [
+                60,
+                20
+              ]
+            },
+            {
+              "entry": "West",
+              "exit": "South",
+              "lanes": [
+                80,
+                40
+              ]
+            }
+          ],
+          "gate_lanes": {
+            "South": [
+              40,
+              40,
+              40
+            ],
+            "East": [
+              60,
+              60,
+              60
+            ],
+            "North": [
+              80,
+              60,
+              60
+            ],
+            "West": [
+              20,
+              80,
+              80
+            ]
+          },
+          "first": "right-2-40",
+          "departure_lane": null,
+          "first_sign_lane": null,
+          "pullout_angle": 60,
+          "first_sign_timing": "after_corner",
+          "heading": "East",
+          "lane_changes": 6
+        }
+      }
+    },
+    {
+      "number": "06",
+      "bay": "South",
+      "signs": [
+        {
+          "id": "bottom-2-60",
+          "section": "bottom",
+          "seat": 2,
+          "row": 60,
+          "x": 1.5,
+          "y": 0.6,
+          "original": "G",
+          "visible": "G",
+          "height": 100
+        },
+        {
+          "id": "right-2-40",
+          "section": "right",
+          "seat": 2,
+          "row": 40,
+          "x": 2.6,
+          "y": 1.5,
+          "original": "R",
+          "visible": "R",
+          "height": 100
+        },
+        {
+          "id": "top-1-40",
+          "section": "top",
+          "seat": 1,
+          "row": 40,
+          "x": 2.0,
+          "y": 2.6,
+          "original": "G",
+          "visible": "G",
+          "height": 100
+        },
+        {
+          "id": "top-3-40",
+          "section": "top",
+          "seat": 3,
+          "row": 40,
+          "x": 1.0,
+          "y": 2.6,
+          "original": "R",
+          "visible": "G",
+          "height": 150
+        },
+        {
+          "id": "left-1-40",
+          "section": "left",
+          "seat": 1,
+          "row": 40,
+          "x": 0.4,
+          "y": 2.0,
+          "original": "R",
+          "visible": "R",
+          "height": 100
+        },
+        {
+          "id": "left-3-60",
+          "section": "left",
+          "seat": 3,
+          "row": 60,
+          "x": 0.6,
+          "y": 1.0,
+          "original": "G",
+          "visible": "G",
+          "height": 100
+        }
+      ],
+      "kind": "CW green middle gate",
+      "purpose": "Run clockwise first. Use the same middle gate with green to check the 60\u00b0 pullout.",
+      "changes": 6,
+      "routes": {
+        "CW": {
+          "corners": [
+            {
+              "entry": "South",
+              "exit": "West",
+              "lanes": [
+                40,
+                40
+              ]
+            },
+            {
+              "entry": "West",
+              "exit": "North",
+              "lanes": [
+                60,
+                60
+              ]
+            },
+            {
+              "entry": "North",
+              "exit": "East",
+              "lanes": [
+                20,
+                60
+              ]
+            },
+            {
+              "entry": "East",
+              "exit": "South",
+              "lanes": [
+                60,
+                40
+              ]
+            }
+          ],
+          "gate_lanes": {
+            "South": [
+              40,
+              40,
+              40
+            ],
+            "West": [
+              40,
+              60,
+              60
+            ],
+            "North": [
+              60,
+              20,
+              20
+            ],
+            "East": [
+              60,
+              60,
+              60
+            ]
+          },
+          "first": "bottom-2-60",
+          "departure_lane": null,
+          "first_sign_lane": 40,
+          "pullout_angle": 60,
+          "first_sign_timing": "first_gate",
+          "heading": "West",
+          "lane_changes": 4
+        },
+        "CCW": {
+          "corners": [
+            {
+              "entry": "South",
+              "exit": "East",
+              "lanes": [
+                80,
+                20
+              ]
+            },
+            {
+              "entry": "East",
+              "exit": "North",
+              "lanes": [
+                20,
+                60
+              ]
+            },
+            {
+              "entry": "North",
+              "exit": "West",
+              "lanes": [
+                20,
+                20
+              ]
+            },
+            {
+              "entry": "West",
+              "exit": "South",
+              "lanes": [
+                80,
+                80
+              ]
+            }
+          ],
+          "gate_lanes": {
+            "South": [
+              80,
+              80,
+              80
+            ],
+            "East": [
+              20,
+              20,
+              20
+            ],
+            "North": [
+              60,
+              20,
+              20
+            ],
+            "West": [
+              20,
+              80,
+              80
+            ]
+          },
+          "first": "right-2-40",
+          "departure_lane": null,
+          "first_sign_lane": null,
+          "pullout_angle": 60,
+          "first_sign_timing": "after_corner",
+          "heading": "East",
+          "lane_changes": 4
+        }
+      }
+    },
+    {
+      "number": "07",
+      "bay": "South",
+      "signs": [
+        {
+          "id": "bottom-3-60",
+          "section": "bottom",
+          "seat": 3,
+          "row": 60,
+          "x": 2.0,
+          "y": 0.6,
+          "original": "R",
+          "visible": "R",
+          "height": 100
+        },
+        {
+          "id": "right-3-60",
+          "section": "right",
+          "seat": 3,
+          "row": 60,
+          "x": 2.4,
+          "y": 2.0,
+          "original": "G",
+          "visible": "G",
+          "height": 100
+        },
+        {
+          "id": "top-2-60",
+          "section": "top",
+          "seat": 2,
+          "row": 60,
+          "x": 1.5,
+          "y": 2.4,
+          "original": "G",
+          "visible": "R",
+          "height": 50
+        },
+        {
+          "id": "left-1-40",
+          "section": "left",
+          "seat": 1,
+          "row": 40,
+          "x": 0.4,
+          "y": 2.0,
+          "original": "R",
+          "visible": "R",
+          "height": 100
+        },
+        {
+          "id": "left-3-40",
+          "section": "left",
+          "seat": 3,
+          "row": 40,
+          "x": 0.4,
+          "y": 1.0,
+          "original": "G",
+          "visible": "G",
+          "height": 100
+        }
+      ],
+      "kind": "CCW red at first gate",
+      "purpose": "Counterclockwise starts toward red. Clockwise has a clear bay straight ahead and first sees a sign after the corner.",
+      "changes": 9,
+      "routes": {
+        "CW": {
+          "corners": [
+            {
+              "entry": "South",
+              "exit": "West",
+              "lanes": [
+                60,
+                20
+              ]
+            },
+            {
+              "entry": "West",
+              "exit": "North",
+              "lanes": [
+                60,
+                40
+              ]
+            },
+            {
+              "entry": "North",
+              "exit": "East",
+              "lanes": [
+                40,
+                40
+              ]
+            },
+            {
+              "entry": "East",
+              "exit": "South",
+              "lanes": [
+                60,
+                80
+              ]
+            }
+          ],
+          "gate_lanes": {
+            "South": [
+              80,
+              50,
+              60
+            ],
+            "West": [
+              20,
+              60,
+              60
+            ],
+            "North": [
+              40,
+              40,
+              40
+            ],
+            "East": [
+              40,
+              50,
+              60
+            ]
+          },
+          "first": "left-3-40",
+          "departure_lane": null,
+          "first_sign_lane": null,
+          "pullout_angle": 60,
+          "first_sign_timing": "after_corner",
+          "heading": "West",
+          "lane_changes": 8
+        },
+        "CCW": {
+          "corners": [
+            {
+              "entry": "South",
+              "exit": "East",
+              "lanes": [
+                40,
+                80
+              ]
+            },
+            {
+              "entry": "East",
+              "exit": "North",
+              "lanes": [
+                80,
+                80
+              ]
+            },
+            {
+              "entry": "North",
+              "exit": "West",
+              "lanes": [
+                80,
+                20
+              ]
+            },
+            {
+              "entry": "West",
+              "exit": "South",
+              "lanes": [
+                60,
+                40
+              ]
+            }
+          ],
+          "gate_lanes": {
+            "South": [
+              40,
+              40,
+              40
+            ],
+            "East": [
+              80,
+              80,
+              80
+            ],
+            "North": [
+              80,
+              80,
+              80
+            ],
+            "West": [
+              20,
+              60,
+              60
+            ]
+          },
+          "first": "bottom-3-60",
+          "departure_lane": null,
+          "first_sign_lane": 40,
+          "pullout_angle": 60,
+          "first_sign_timing": "first_gate",
+          "heading": "East",
+          "lane_changes": 4
+        }
+      }
+    },
+    {
+      "number": "08",
+      "bay": "South",
+      "signs": [
+        {
+          "id": "bottom-1-60",
+          "section": "bottom",
+          "seat": 1,
+          "row": 60,
+          "x": 1.0,
+          "y": 0.6,
+          "original": "R",
+          "visible": "R",
+          "height": 100
+        },
+        {
+          "id": "bottom-3-60",
+          "section": "bottom",
+          "seat": 3,
+          "row": 60,
+          "x": 2.0,
+          "y": 0.6,
+          "original": "G",
+          "visible": "G",
+          "height": 100
+        },
+        {
+          "id": "right-1-40",
+          "section": "right",
+          "seat": 1,
+          "row": 40,
+          "x": 2.6,
+          "y": 1.0,
+          "original": "G",
+          "visible": "G",
+          "height": 100
+        },
+        {
+          "id": "right-3-60",
+          "section": "right",
+          "seat": 3,
+          "row": 60,
+          "x": 2.4,
+          "y": 2.0,
+          "original": "R",
+          "visible": "R",
+          "height": 100
+        },
+        {
+          "id": "top-2-60",
+          "section": "top",
+          "seat": 2,
+          "row": 60,
+          "x": 1.5,
+          "y": 2.4,
+          "original": "G",
+          "visible": "G",
+          "height": 100
+        },
+        {
+          "id": "left-1-60",
+          "section": "left",
+          "seat": 1,
+          "row": 60,
+          "x": 0.6,
+          "y": 2.0,
+          "original": "R",
+          "visible": "G",
+          "height": 50
+        }
+      ],
+      "kind": "Delayed CW inside line",
+      "purpose": "The clockwise middle gate is empty. The later red sign still calls for the 80 cm lane after a 60\u00b0 pullout.",
+      "changes": 8,
+      "routes": {
+        "CW": {
+          "corners": [
+            {
+              "entry": "South",
+              "exit": "West",
+              "lanes": [
+                80,
+                80
+              ]
+            },
+            {
+              "entry": "West",
+              "exit": "North",
+              "lanes": [
+                80,
+                40
+              ]
+            },
+            {
+              "entry": "North",
+              "exit": "East",
+              "lanes": [
+                40,
+                80
+              ]
+            },
+            {
+              "entry": "East",
+              "exit": "South",
+              "lanes": [
+                20,
+                40
+              ]
+            }
+          ],
+          "gate_lanes": {
+            "South": [
+              40,
+              80,
+              80
+            ],
+            "West": [
+              80,
+              80,
+              80
+            ],
+            "North": [
+              40,
+              40,
+              40
+            ],
+            "East": [
+              80,
+              20,
+              20
+            ]
+          },
+          "first": "bottom-1-60",
+          "departure_lane": null,
+          "first_sign_lane": 80,
+          "pullout_angle": 60,
+          "first_sign_timing": "second_gate",
+          "heading": "West",
+          "lane_changes": 5
+        },
+        "CCW": {
+          "corners": [
+            {
+              "entry": "South",
+              "exit": "East",
+              "lanes": [
+                80,
+                60
+              ]
+            },
+            {
+              "entry": "East",
+              "exit": "North",
+              "lanes": [
+                40,
+                80
+              ]
+            },
+            {
+              "entry": "North",
+              "exit": "West",
+              "lanes": [
+                80,
+                40
+              ]
+            },
+            {
+              "entry": "West",
+              "exit": "South",
+              "lanes": [
+                60,
+                40
+              ]
+            }
+          ],
+          "gate_lanes": {
+            "South": [
+              40,
+              80,
+              80
+            ],
+            "East": [
+              60,
+              40,
+              40
+            ],
+            "North": [
+              80,
+              80,
+              80
+            ],
+            "West": [
+              40,
+              50,
+              60
+            ]
+          },
+          "first": "bottom-3-60",
+          "departure_lane": 80,
+          "first_sign_lane": 80,
+          "pullout_angle": 90,
+          "first_sign_timing": "first_gate",
+          "heading": "East",
+          "lane_changes": 8
+        }
+      }
+    },
+    {
+      "number": "09",
+      "bay": "North",
+      "signs": [
+        {
+          "id": "bottom-2-60",
+          "section": "bottom",
+          "seat": 2,
+          "row": 60,
+          "x": 1.5,
+          "y": 0.6,
+          "original": "G",
+          "visible": "R",
+          "height": 150
+        },
+        {
+          "id": "right-1-40",
+          "section": "right",
+          "seat": 1,
+          "row": 40,
+          "x": 2.6,
+          "y": 1.0,
+          "original": "G",
+          "visible": "G",
+          "height": 100
+        },
+        {
+          "id": "top-1-60",
+          "section": "top",
+          "seat": 1,
+          "row": 60,
+          "x": 2.0,
+          "y": 2.4,
+          "original": "R",
+          "visible": "R",
+          "height": 100
+        },
+        {
+          "id": "top-3-60",
+          "section": "top",
+          "seat": 3,
+          "row": 60,
+          "x": 1.0,
+          "y": 2.4,
+          "original": "G",
+          "visible": "G",
+          "height": 100
+        },
+        {
+          "id": "left-3-60",
+          "section": "left",
+          "seat": 3,
+          "row": 60,
+          "x": 0.6,
+          "y": 1.0,
+          "original": "R",
+          "visible": "R",
+          "height": 100
+        }
+      ],
+      "kind": "North bay \u00b7 tall middle sign",
+      "purpose": "Move the bay to North. Check a tall modified sign isolated at the South middle gate.",
+      "changes": 9,
+      "routes": {
+        "CW": {
+          "corners": [
+            {
+              "entry": "North",
+              "exit": "East",
+              "lanes": [
+                80,
+                20
+              ]
+            },
+            {
+              "entry": "East",
+              "exit": "South",
+              "lanes": [
+                20,
+                40
+              ]
+            },
+            {
+              "entry": "South",
+              "exit": "West",
+              "lanes": [
+                40,
+                80
+              ]
+            },
+            {
+              "entry": "West",
+              "exit": "North",
+              "lanes": [
+                60,
+                40
+              ]
+            }
+          ],
+          "gate_lanes": {
+            "North": [
+              40,
+              80,
+              80
+            ],
+            "East": [
+              20,
+              20,
+              20
+            ],
+            "South": [
+              40,
+              40,
+              40
+            ],
+            "West": [
+              80,
+              50,
+              60
+            ]
+          },
+          "first": "top-1-60",
+          "departure_lane": null,
+          "first_sign_lane": 80,
+          "pullout_angle": 60,
+          "first_sign_timing": "second_gate",
+          "heading": "East",
+          "lane_changes": 7
+        },
+        "CCW": {
+          "corners": [
+            {
+              "entry": "North",
+              "exit": "West",
+              "lanes": [
+                80,
+                40
+              ]
+            },
+            {
+              "entry": "West",
+              "exit": "South",
+              "lanes": [
+                40,
+                80
+              ]
+            },
+            {
+              "entry": "South",
+              "exit": "East",
+              "lanes": [
+                80,
+                60
+              ]
+            },
+            {
+              "entry": "East",
+              "exit": "North",
+              "lanes": [
+                60,
+                40
+              ]
+            }
+          ],
+          "gate_lanes": {
+            "North": [
+              40,
+              80,
+              80
+            ],
+            "West": [
+              40,
+              40,
+              40
+            ],
+            "South": [
+              80,
+              80,
+              80
+            ],
+            "East": [
+              60,
+              50,
+              60
+            ]
+          },
+          "first": "top-3-60",
+          "departure_lane": 80,
+          "first_sign_lane": 80,
+          "pullout_angle": 90,
+          "first_sign_timing": "first_gate",
+          "heading": "West",
+          "lane_changes": 7
+        }
+      }
+    },
+    {
+      "number": "10",
+      "bay": "North",
+      "signs": [
+        {
+          "id": "bottom-1-40",
+          "section": "bottom",
+          "seat": 1,
+          "row": 40,
+          "x": 1.0,
+          "y": 0.4,
+          "original": "G",
+          "visible": "G",
+          "height": 100
+        },
+        {
+          "id": "right-1-40",
+          "section": "right",
+          "seat": 1,
+          "row": 40,
+          "x": 2.6,
+          "y": 1.0,
+          "original": "R",
+          "visible": "G",
+          "height": 150
+        },
+        {
+          "id": "right-3-60",
+          "section": "right",
+          "seat": 3,
+          "row": 60,
+          "x": 2.4,
+          "y": 2.0,
+          "original": "R",
+          "visible": "R",
+          "height": 100
+        },
+        {
+          "id": "top-1-60",
+          "section": "top",
+          "seat": 1,
+          "row": 60,
+          "x": 2.0,
+          "y": 2.4,
+          "original": "G",
+          "visible": "G",
+          "height": 100
+        },
+        {
+          "id": "top-3-60",
+          "section": "top",
+          "seat": 3,
+          "row": 60,
+          "x": 1.0,
+          "y": 2.4,
+          "original": "R",
+          "visible": "R",
+          "height": 100
+        },
+        {
+          "id": "left-2-60",
+          "section": "left",
+          "seat": 2,
+          "row": 60,
+          "x": 0.6,
+          "y": 1.5,
+          "original": "R",
+          "visible": "R",
+          "height": 100
+        }
+      ],
+      "kind": "North bay \u00b7 tall outer-row sign",
+      "purpose": "Check the tall green sign from both directions on the 40 cm row.",
+      "changes": 8,
+      "routes": {
+        "CW": {
+          "corners": [
+            {
+              "entry": "North",
+              "exit": "East",
+              "lanes": [
+                40,
+                80
+              ]
+            },
+            {
+              "entry": "East",
+              "exit": "South",
+              "lanes": [
+                60,
+                20
+              ]
+            },
+            {
+              "entry": "South",
+              "exit": "West",
+              "lanes": [
+                20,
+                80
+              ]
+            },
+            {
+              "entry": "West",
+              "exit": "North",
+              "lanes": [
+                80,
+                80
+              ]
+            }
+          ],
+          "gate_lanes": {
+            "North": [
+              80,
+              40,
+              40
+            ],
+            "East": [
+              80,
+              60,
+              60
+            ],
+            "South": [
+              20,
+              20,
+              20
+            ],
+            "West": [
+              80,
+              80,
+              80
+            ]
+          },
+          "first": "top-1-60",
+          "departure_lane": null,
+          "first_sign_lane": 40,
+          "pullout_angle": 60,
+          "first_sign_timing": "second_gate",
+          "heading": "East",
+          "lane_changes": 5
+        },
+        "CCW": {
+          "corners": [
+            {
+              "entry": "North",
+              "exit": "West",
+              "lanes": [
+                40,
+                40
+              ]
+            },
+            {
+              "entry": "West",
+              "exit": "South",
+              "lanes": [
+                40,
+                60
+              ]
+            },
+            {
+              "entry": "South",
+              "exit": "East",
+              "lanes": [
+                60,
+                20
+              ]
+            },
+            {
+              "entry": "East",
+              "exit": "North",
+              "lanes": [
+                40,
+                80
+              ]
+            }
+          ],
+          "gate_lanes": {
+            "North": [
+              80,
+              40,
+              40
+            ],
+            "West": [
+              40,
+              40,
+              40
+            ],
+            "South": [
+              60,
+              50,
+              60
+            ],
+            "East": [
+              20,
+              40,
+              40
+            ]
+          },
+          "first": "top-3-60",
+          "departure_lane": null,
+          "first_sign_lane": 40,
+          "pullout_angle": 60,
+          "first_sign_timing": "first_gate",
+          "heading": "West",
+          "lane_changes": 7
+        }
+      }
+    },
+    {
+      "number": "11",
+      "bay": "North",
+      "signs": [
+        {
+          "id": "bottom-1-40",
+          "section": "bottom",
+          "seat": 1,
+          "row": 40,
+          "x": 1.0,
+          "y": 0.4,
+          "original": "R",
+          "visible": "G",
+          "height": 50
+        },
+        {
+          "id": "bottom-3-40",
+          "section": "bottom",
+          "seat": 3,
+          "row": 40,
+          "x": 2.0,
+          "y": 0.4,
+          "original": "G",
+          "visible": "G",
+          "height": 100
+        },
+        {
+          "id": "right-1-40",
+          "section": "right",
+          "seat": 1,
+          "row": 40,
+          "x": 2.6,
+          "y": 1.0,
+          "original": "R",
+          "visible": "R",
+          "height": 100
+        },
+        {
+          "id": "right-3-60",
+          "section": "right",
+          "seat": 3,
+          "row": 60,
+          "x": 2.4,
+          "y": 2.0,
+          "original": "G",
+          "visible": "G",
+          "height": 100
+        },
+        {
+          "id": "top-1-60",
+          "section": "top",
+          "seat": 1,
+          "row": 60,
+          "x": 2.0,
+          "y": 2.4,
+          "original": "R",
+          "visible": "R",
+          "height": 100
+        },
+        {
+          "id": "top-3-60",
+          "section": "top",
+          "seat": 3,
+          "row": 60,
+          "x": 1.0,
+          "y": 2.4,
+          "original": "R",
+          "visible": "R",
+          "height": 100
+        },
+        {
+          "id": "left-2-60",
+          "section": "left",
+          "seat": 2,
+          "row": 60,
+          "x": 0.6,
+          "y": 1.5,
+          "original": "G",
+          "visible": "G",
+          "height": 100
+        }
+      ],
+      "kind": "North bay \u00b7 short outer-row sign",
+      "purpose": "Check a short green sign on the South 40 cm row on the opposite side from the bay.",
+      "changes": 6,
+      "routes": {
+        "CW": {
+          "corners": [
+            {
+              "entry": "North",
+              "exit": "East",
+              "lanes": [
+                80,
+                40
+              ]
+            },
+            {
+              "entry": "East",
+              "exit": "South",
+              "lanes": [
+                60,
+                20
+              ]
+            },
+            {
+              "entry": "South",
+              "exit": "West",
+              "lanes": [
+                60,
+                40
+              ]
+            },
+            {
+              "entry": "West",
+              "exit": "North",
+              "lanes": [
+                40,
+                80
+              ]
+            }
+          ],
+          "gate_lanes": {
+            "North": [
+              80,
+              80,
+              80
+            ],
+            "East": [
+              40,
+              60,
+              60
+            ],
+            "South": [
+              20,
+              60,
+              60
+            ],
+            "West": [
+              40,
+              40,
+              40
+            ]
+          },
+          "first": "top-1-60",
+          "departure_lane": null,
+          "first_sign_lane": 80,
+          "pullout_angle": 60,
+          "first_sign_timing": "second_gate",
+          "heading": "East",
+          "lane_changes": 6
+        },
+        "CCW": {
+          "corners": [
+            {
+              "entry": "North",
+              "exit": "West",
+              "lanes": [
+                40,
+                80
+              ]
+            },
+            {
+              "entry": "West",
+              "exit": "South",
+              "lanes": [
+                80,
+                20
+              ]
+            },
+            {
+              "entry": "South",
+              "exit": "East",
+              "lanes": [
+                60,
+                20
+              ]
+            },
+            {
+              "entry": "East",
+              "exit": "North",
+              "lanes": [
+                80,
+                40
+              ]
+            }
+          ],
+          "gate_lanes": {
+            "North": [
+              40,
+              40,
+              40
+            ],
+            "West": [
+              80,
+              80,
+              80
+            ],
+            "South": [
+              20,
+              60,
+              60
+            ],
+            "East": [
+              20,
+              80,
+              80
+            ]
+          },
+          "first": "top-3-60",
+          "departure_lane": null,
+          "first_sign_lane": 40,
+          "pullout_angle": 60,
+          "first_sign_timing": "first_gate",
+          "heading": "West",
+          "lane_changes": 6
+        }
+      }
+    }
+  ],
+  "formal_layouts": [
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09",
+    "10",
+    "11"
+  ]
+}

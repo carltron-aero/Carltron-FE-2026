@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-02",
+  "matlab_release": "R2026b",
+  "matlab_version": "26.2.0.3386108",
+  "platform": "Windows",
+  "python": "3.12.14",
+  "python_packages": {
+    "numpy": "2.5.5",
+    "opencv": "5.1.0",
+    "pillow": "13.0.0"
+  },
+  "source_archive": "Carltron-Matrix-MATLAB-Project.zip",
+  "source_archive_sha256": "f4a044f660edc13926bf239896d214ca7d6012264aeb8c59e1e0675ce7a61548",
+  "editable_model_sha256": "bef0bda857586eb72055d708f81062a24bc935bfb1bdcb8cd89e52665a1960d0",
+  "case": "late_cw",
+  "entry_point": "runSightlineComparison",
+  "scope": "Native Simulink regeneration of one matched mission with the archived controller and each policy.",
+  "fixture_sha256": "928fd59242a91f146e4d75ceef4ee462c347f97b2b346e4220bbf4c299c3305d",
+  "paired_scores_sha256": "b6065e7d0d12be7b29ccda2a0c410f3e97dfaa0d50c72955c378dfe5e1da01bc",
+  "matches_archived_result": true,
+  "native_scores": {
+    "expectation": "park",
+    "reference": {
+      "accepted": false,
+      "parked": true,
+      "correct_crossings": 9,
+      "total_crossings": 12,
+      "minimum_pillar_gap_mm": 75.91,
+      "target_gap_mm": 86.84,
+      "minimum_wall_gap_mm": 29.4,
+      "target_crossings": 3,
+      "target_commitments": [
+        [
+          12.8,
+          "RED"
+        ]
+      ],
+      "first_delivered_visible_vote_s": 35.44,
+      "unsupported_commitment": true,
+      "pre_reveal_registration_vetoes": 0,
+      "contact": [],
+      "final_speed_mps": 0.0,
+      "watchdog_ticks": 0,
+      "elapsed_s": 62.34,
+      "revealed": {
+        "lidar": {
+          "time_s": 8.540000000004369,
+          "axle_lead_m": 0.5284382198240146
+        },
+        "camera": {
+          "time_s": 14.750000000007546,
+          "axle_lead_m": 0.2203117485323875
+        }
+      },
+      "creep_requests": 0,
+      "lowest_candidate_cap_mps": null,
+      "target_hold": false
+    },
+    "candidate": {
+      "accepted": true,
+      "parked": true,
+      "correct_crossings": 12,
+      "total_crossings": 12,
+      "minimum_pillar_gap_mm": 43.52,
+      "target_gap_mm": 101.36,
+      "minimum_wall_gap_mm": 29.4,
+      "target_crossings": 3,
+      "target_commitments": [
+        [
+          14.6,
+          "GREEN"
+        ]
+      ],
+      "first_delivered_visible_vote_s": 13.99,
+      "unsupported_commitment": false,
+      "pre_reveal_registration_vetoes": 37,
+      "contact": [],
+      "final_speed_mps": 0.0,
+      "watchdog_ticks": 0,
+      "elapsed_s": 67.51,
+      "revealed": {
+        "lidar": {
+          "time_s": 8.540000000004369,
+          "axle_lead_m": 0.5284382198240146
+        },
+        "camera": {
+          "time_s": 13.900000000007111,
+          "axle_lead_m": 0.30964281822379075
+        }
+      },
+      "creep_requests": 124,
+      "lowest_candidate_cap_mps": 0.062,
+      "target_hold": false
+    }
+  }
+}

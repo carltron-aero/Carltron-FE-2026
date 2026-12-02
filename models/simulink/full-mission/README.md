@@ -36,7 +36,7 @@ python check_missions.py MATLAB_OUTPUT_DIRECTORY
 python make_replay.py MATLAB_OUTPUT_DIRECTORY
 ```
 
-The recorded field work measured real estimator timing and real parking and used external Optical Motion Tracking for comparison. The mission simulation tests how the controller reacts when motion feeds back into the next decision. The preloaded physical course in the journal used known sign sides. That evidence cannot establish physical clearance for a late-discovery manoeuvre. This model also leaves tyre slip, electrical behavior and Linux scheduling outside the vehicle loop.
+We used Optical Motion Tracking to measure estimator timing and parking on the field. The controlled parking trial follows known sign sides, allowing a comparison of the approaches into the bay. The closed-loop mission simulation below changes when a sign becomes visible and scores the resulting passes and clearance. [Field parking comparison](../../../docs/testing/international-integration.md#physical-signs-and-bay-dividers)
 
 ## Results
 

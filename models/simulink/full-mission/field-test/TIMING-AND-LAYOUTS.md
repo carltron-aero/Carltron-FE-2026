@@ -14,7 +14,7 @@ We held the field, steering, vehicle response, colour classifier and noise setti
 | Encoder-on field schedule | 510 ms | 1,568 / 648 | 12/12 | Yes |
 | Encoder-off field schedule | 193 ms | 208 / 0 | 12/12 | Yes |
 
-The encoder-off simulation used 14 scans from the median continuation. The encoder-on run ended within its recording. The results show that a fixed delay can conceal long periods of old wall support. The worker application timestamp is upstream of the controller's accepted-map observation. The camera, OTOS and Linux scheduling paths have their own timing. This model uses a simplified estimator and the 200/300 ms columns are diagnostics. On the physical car those thresholds request coasting and braking. A successful run here therefore cannot establish that the deployed estimator or motion owner would complete the same route under that schedule. [Scores and timing coverage](results/pi-consumer-timing-scores.json) · [Native trajectories, sensor signals and model](results/pi-consumer-timing-native.zip)
+The encoder-off simulation used 14 scans from the median continuation. The encoder-on run ended within its recording. The comparison shows how a fixed delay can conceal long periods of old wall support. We measured the age in a simplified estimator from the worker application timestamp, upstream of the controller's acceptance of the fit. The table counts when this age crosses the 200 and 300 ms thresholds. Those same thresholds request coasting and braking on the physical car. [Scores and timing coverage](results/pi-consumer-timing-scores.json) · [Native trajectories, sensor signals and model](results/pi-consumer-timing-native.zip)
 
 ## Layout draw
 

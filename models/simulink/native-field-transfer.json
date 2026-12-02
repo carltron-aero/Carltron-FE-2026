@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-02",
+  "matlab_release": "R2026b",
+  "matlab_version": "26.2.0.3386108",
+  "scope": "Native Simulink runs scored against archived Optical Motion Tracking.",
+  "localization": {
+    "model_sha256": "75e754b66240ece6f98608394dd0a20625a6938e1504dbe3888e6ec91e5a7dd1",
+    "recorded_inputs_sha256": "0fa9aff6e677416e5549ad688a80ae4bdb786aa6fc1cfe25162f8290cb2ad932",
+    "optical_reference_sha256": "089af0fa3dcc672089996a6bdab385464bfd23d06aead2f971591ed26c0f046c",
+    "summary_sha256": "74f3593daac223ae5495d21bdb387d3af554e0e465515a7dca864af9695686e9",
+    "regenerated_summary_rows_matching": 15,
+    "camera_2_unshifted": [
+      {
+        "run": "2225a",
+        "frames": 258,
+        "late_median_mm": 21.7711651218541,
+        "midpoint_median_mm": 9.47951333262438
+      },
+      {
+        "run": "2cf37",
+        "frames": 255,
+        "late_median_mm": 22.8884070116058,
+        "midpoint_median_mm": 10.3679993375547
+      },
+      {
+        "run": "b5c4d",
+        "frames": 268,
+        "late_median_mm": 20.3508937493569,
+        "midpoint_median_mm": 10.9956518441559
+      },
+      {
+        "run": "c4a32",
+        "frames": 454,
+        "late_median_mm": 23.2887189518537,
+        "midpoint_median_mm": 7.51112648613078
+      }
+    ]
+  },
+  "reverse_arc": {
+    "model_sha256": "cd34af3c148e26feded04f5a8502c8677529296db7025ca57cb83f0ad4f431e3",
+    "summary_sha256": "320a1363aa7af0facc8a8e3c1d133090e765bf987f6807f9a72a76164ca63ebe",
+    "regenerated_summary_rows_matching": 9,
+    "turns": 9,
+    "closer_forecasts": 8,
+    "symmetric_median_mm": 17.6552143308674,
+    "calibrated_median_mm": 7.45861484786351
+  }
+}

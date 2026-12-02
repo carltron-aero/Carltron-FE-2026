@@ -1,0 +1,200 @@
+{
+  "packages": {
+    "53": {
+      "file": "candidate-53.tgz",
+      "sha256": "1df817461950c6913be010d9c3723c6cd0df87d7a44c667162a57fac8ba3020a",
+      "manifest_sha256": "81a3f5df8c6b08d3df833cf19465972514d2da12d3922a30631674dac977bdd2",
+      "pi_dry_check": {
+        "profile": "combined",
+        "mode": "auto",
+        "direction": "auto",
+        "physical_start": true,
+        "open_radius_m": 0.55,
+        "open_speed_mps": 1.4,
+        "native_discovery": true,
+        "forward_command_limit_mps": 1.4,
+        "drivetrain_forward_limit_mps": 1.4,
+        "stationary_imu_calibration": true,
+        "obstacle_fast_straights": true,
+        "obstacle_80_to_20_corner_cap_mps": 1.0,
+        "async_control_telemetry": true,
+        "optimized_map": true,
+        "obstacle_map_disagreement": false,
+        "obstacle_short_seat_rgb": true,
+        "obstacle_floor_clearance": true,
+        "obstacle_volume_clearance": true,
+        "obstacle_rolling_observation": true,
+        "obstacle_rolling_preview": true,
+        "obstacle_processing": "lean-rules-nofoot-sweep-native-fast-colour",
+        "hardware_accessed": false
+      }
+    },
+    "55": {
+      "file": "candidate-55.tgz",
+      "sha256": "efcacf4dc04afa29acebd0bd527b95ce592524b73379843c93a88696a3c6af7f",
+      "manifest_sha256": "ec4eb56667a942d099bd00e7bbe155661751f96d410ddef48e6ebe8fa66689fa",
+      "pi_dry_check": {
+        "profile": "combined",
+        "mode": "auto",
+        "direction": "auto",
+        "physical_start": true,
+        "open_radius_m": 0.55,
+        "open_speed_mps": 1.4,
+        "native_discovery": true,
+        "forward_command_limit_mps": 1.4,
+        "drivetrain_forward_limit_mps": 1.4,
+        "stationary_imu_calibration": true,
+        "obstacle_fast_straights": true,
+        "obstacle_80_to_20_corner_cap_mps": 1.0,
+        "async_control_telemetry": true,
+        "optimized_map": true,
+        "obstacle_map_disagreement": false,
+        "obstacle_short_seat_rgb": true,
+        "obstacle_short_seat_resolution": true,
+        "obstacle_floor_clearance": true,
+        "obstacle_volume_clearance": true,
+        "obstacle_rolling_observation": true,
+        "obstacle_rolling_preview": true,
+        "obstacle_processing": "lean-rules-nofoot-sweep-native-fast-colour",
+        "hardware_accessed": false
+      }
+    }
+  },
+  "runs": {
+    "obstacle-validation-20261202T095615Z-01-CW.TsYoqK": {
+      "file": "signals/obstacle-validation-20261202T095615Z-01-CW.TsYoqK.json.gz",
+      "build": 53,
+      "sha256": "2ce85fa975d96674880d1e48e84ffdc28bfbce9aa21b07c3d0a3d6b4c3372623"
+    },
+    "obstacle-validation-20261202T095833Z-01-CCW.vYeKQI": {
+      "file": "signals/obstacle-validation-20261202T095833Z-01-CCW.vYeKQI.json.gz",
+      "build": 53,
+      "sha256": "fe6e81aa879848b3a4e271e49df50bdba57ebb961c1800a7d363da2c8994a217"
+    },
+    "obstacle-validation-20261202T101032Z-01-CCW.jpcDlv": {
+      "file": "signals/obstacle-validation-20261202T101032Z-01-CCW.jpcDlv.json.gz",
+      "build": 53,
+      "sha256": "20a75901d2e8b7ca2a5afb1ab7b6bec61809e2afd2237416b5e2e5b492cc0296"
+    },
+    "obstacle-validation-20261202T101715Z-02-CW.eDMG95": {
+      "file": "signals/obstacle-validation-20261202T101715Z-02-CW.eDMG95.json.gz",
+      "build": 53,
+      "sha256": "61dade2ff105b09da87b9a20c1091af8d0d19e8bc1d27e01819721b7cc1030ca"
+    },
+    "obstacle-validation-20261202T102227Z-03-CW.sdMXMQ": {
+      "file": "signals/obstacle-validation-20261202T102227Z-03-CW.sdMXMQ.json.gz",
+      "build": 53,
+      "sha256": "f382f19b908cb4a8e78a7baa56f4b103cf725bb52bd172217e446ec22781540b"
+    },
+    "obstacle-validation-20261202T103453Z-03-CW.3qBY06": {
+      "file": "signals/obstacle-validation-20261202T103453Z-03-CW.3qBY06.json.gz",
+      "build": 53,
+      "sha256": "ea9c57f15d5039aeced4f3e39198cf225535b1e0390ac55bb1119fae008e1312"
+    },
+    "obstacle-validation-20261202T105025Z-03-CW.Y6OUan": {
+      "file": "signals/obstacle-validation-20261202T105025Z-03-CW.Y6OUan.json.gz",
+      "build": 55,
+      "sha256": "b304aac5c32b3c0903491dd85284a18d15f58c21e5b1030b8752c71577261229"
+    },
+    "obstacle-validation-20261202T110008Z-04-CW.LDD4qG": {
+      "file": "signals/obstacle-validation-20261202T110008Z-04-CW.LDD4qG.json.gz",
+      "build": 53,
+      "sha256": "ba66a72f728a8b7782bd90df790a1b4194cb66357a86dcb661ee7e954da4972a"
+    },
+    "obstacle-validation-20261202T110119Z-04-CCW.nu0UPn": {
+      "file": "signals/obstacle-validation-20261202T110119Z-04-CCW.nu0UPn.json.gz",
+      "build": 53,
+      "sha256": "9ab780ceaae2098675aec6e501dba7d0caf14e5b525659c61fbf4d96606f6826"
+    },
+    "obstacle-validation-20261202T110442Z-05-CCW.jQY8yW": {
+      "file": "signals/obstacle-validation-20261202T110442Z-05-CCW.jQY8yW.json.gz",
+      "build": 53,
+      "sha256": "597b7f24b40d04a9aba2b8c6e6edad36a95b4cacc97958df1278a6e035fadfff"
+    },
+    "obstacle-validation-20261202T110828Z-05-CW.9PNoxW": {
+      "file": "signals/obstacle-validation-20261202T110828Z-05-CW.9PNoxW.json.gz",
+      "build": 53,
+      "sha256": "edf59cf85369fd80bbdecf0845fbc97f34b0b8f84f6659c5144f52f55864fc5a"
+    },
+    "obstacle-validation-20261202T111115Z-06-CW.Oichs2": {
+      "file": "signals/obstacle-validation-20261202T111115Z-06-CW.Oichs2.json.gz",
+      "build": 53,
+      "sha256": "3c83c8ccce67b7ee500459050b362e7f5e40f86d531339c3d5121e7fb26e6cd7"
+    },
+    "obstacle-validation-20261202T111302Z-06-CCW.cE4n3X": {
+      "file": "signals/obstacle-validation-20261202T111302Z-06-CCW.cE4n3X.json.gz",
+      "build": 53,
+      "sha256": "6e0715f4ae636007d563d6f605568baea2ace439c63925c4c7a8943b0d3821bd"
+    },
+    "obstacle-validation-20261202T111600Z-07-CCW.PeGnhj": {
+      "file": "signals/obstacle-validation-20261202T111600Z-07-CCW.PeGnhj.json.gz",
+      "build": 53,
+      "sha256": "57a82f3bb5010dd76746463bb3fc9a9527050f1409fe5d48f8155cc175542a26"
+    },
+    "obstacle-validation-20261202T111859Z-07-CW.yCcgvg": {
+      "file": "signals/obstacle-validation-20261202T111859Z-07-CW.yCcgvg.json.gz",
+      "build": 53,
+      "sha256": "b4848edb231f2f0ed64e44523b9c25cf9d183b78085cb22c4175473147b7ca23"
+    },
+    "obstacle-validation-20261202T112218Z-08-CW.m2jv8u": {
+      "file": "signals/obstacle-validation-20261202T112218Z-08-CW.m2jv8u.json.gz",
+      "build": 53,
+      "sha256": "12ac2316cf8ee85ccdad31ef9fce0d1026565ec323aa8999bb21d4397cf43001"
+    },
+    "obstacle-validation-20261202T113038Z-08-CCW.UoyO12": {
+      "file": "signals/obstacle-validation-20261202T113038Z-08-CCW.UoyO12.json.gz",
+      "build": 53,
+      "sha256": "229a873dcfdaadd5937286a176d12e003bdf3a9accae3f9fa008af6df88cf81c"
+    },
+    "obstacle-validation-20261202T113328Z-09-CW.c11zPt": {
+      "file": "signals/obstacle-validation-20261202T113328Z-09-CW.c11zPt.json.gz",
+      "build": 53,
+      "sha256": "2fe52741bce7e569c47f2c735cb9f484eb9fad0b3cfe8f6f5a32361d519da754"
+    },
+    "obstacle-validation-20261202T113507Z-09-CCW.BR8iEy": {
+      "file": "signals/obstacle-validation-20261202T113507Z-09-CCW.BR8iEy.json.gz",
+      "build": 53,
+      "sha256": "1cb042614ce5374373df6278cb79cb19403e02c4e4578c9a8af16a7cdda25e6b"
+    },
+    "obstacle-validation-20261202T113729Z-10-CCW.p4cN2v": {
+      "file": "signals/obstacle-validation-20261202T113729Z-10-CCW.p4cN2v.json.gz",
+      "build": 53,
+      "sha256": "421afb022b7b8cba9d1a874fe0f4ebd2df12a914fb281b7a5bd242841eb980d1"
+    },
+    "obstacle-validation-20261202T113846Z-10-CW.5E9I64": {
+      "file": "signals/obstacle-validation-20261202T113846Z-10-CW.5E9I64.json.gz",
+      "build": 53,
+      "sha256": "bf39665a4585b0a3d3266b2f7588b7474f52720d1878ab9a1caacef3330eaf07"
+    },
+    "obstacle-validation-20261202T114121Z-11-CW.xBGi3R": {
+      "file": "signals/obstacle-validation-20261202T114121Z-11-CW.xBGi3R.json.gz",
+      "build": 53,
+      "sha256": "73f95811e4a5e33668b678547ad4bdd38e79b8137c756d3d5f5f4cb41e44efc2"
+    },
+    "obstacle-validation-20261202T114332Z-11-CCW.ludN8f": {
+      "file": "signals/obstacle-validation-20261202T114332Z-11-CCW.ludN8f.json.gz",
+      "build": 53,
+      "sha256": "504db2a72b26d8982f5f51b2ce26f7aa981892e1fe9136a6572de0121fb49348"
+    },
+    "obstacle-validation-20261202T114927Z-11-CCW.PbJYYm": {
+      "file": "signals/obstacle-validation-20261202T114927Z-11-CCW.PbJYYm.json.gz",
+      "build": 55,
+      "sha256": "67960b17c1d8238046fd36e030fdbbed0b4353582db7eb58ac6ed2b44a575213"
+    }
+  },
+  "layouts_sha256": "38aef88b35e811b9a5ab91c47f175db34383029c7b7054855276b930bcdb26b7",
+  "launcher": [
+    "--obstacle-fast-straights",
+    "--obstacle-short-seat-rgb",
+    "--obstacle-volume-clearance",
+    "--obstacle-rolling-observation",
+    "--obstacle-rolling-preview",
+    "--obstacle-record-mib",
+    "2048",
+    "--qualification-speed-cap",
+    "1.4"
+  ],
+  "operator_observations_sha256": "631da863ec14d60e453f1769ed7a9f7e3e09aec42c4459745f2757a9e10ed92e",
+  "field_campaign_sha256": "6985541b547a3ac23fb196442daa232100c0512ab9bcea77f1baad0ade1966a1",
+  "motor_update_receipts_sha256": "3cd4dc02bd86be71d35a97c2387bc583fa8cb54659623c99d91fceede3a68fb8"
+}

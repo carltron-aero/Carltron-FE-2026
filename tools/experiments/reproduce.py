@@ -99,7 +99,17 @@ def summary():
     runs = [row for group in profiles.values() for row in group]
     finished = [row for row in runs if obstacle_finished(row)]
     print(f'Obstacle validation campaign: {len(finished)}/{len(runs)} completed three laps and parked.', flush=True)
-    print(f'Median recorded driving time: {obstacle_median_driving_time(finished):.1f} s')
+    print(f'Median time to the three-lap stop command: {obstacle_median_driving_time(finished):.1f} s')
+    startup = read_json('physical-start-campaign.json')
+    by_direction = startup['directions']
+    if (not all(startup[key] == len(runs) for key in (
+            'attempts', 'physical_start_input', 'onboard_obstacle_mode_selected', 'onboard_direction_selected'))
+            or sum(row['attempts'] for row in by_direction.values()) != len(runs)
+            or sum(row['finished'] for row in by_direction.values()) != len(finished)):
+        raise ValueError('Physical startup tally differs from the campaign totals')
+    print('Verified physical startup tally against the campaign totals: '
+          + ', '.join(f"{row['finished']}/{row['attempts']} {direction}"
+                      for direction, row in by_direction.items()))
     finished_ids = {row['run_id'] for row in finished}
     for profile, group in profiles.items():
         for row in group:

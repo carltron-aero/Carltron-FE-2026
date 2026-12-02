@@ -27,6 +27,9 @@ As we extended the tests, we also started using tracking during the measurement 
 | [Parallel parking tests](parallel-parking.md) | Calibrating the reverse arc, measuring launch delay and parked poses, and tracing a missed staging handoff to the lane stop. |
 | [LiDAR translation during parking](parking-translation.md) | Comparing the response to accumulated odometry error and individual biased LiDAR fits on two saved parking runs. |
 | [International runtime integration](international-integration.md) | Testing start classification, estimator recovery with saved inputs and the body envelope along the planned Open loop. |
+| [Open and Obstacle field qualification](current-field-results.md) | Checking all 64 Open placements, two matched surprise-sign runs and the change in motor duty across an Open block. |
+| [Same-build Obstacle campaign](b53/) | Repeating the eight-layout physical start block and checking each build, finish and occupied-gate decision. |
+| [Combined competition field campaign](combined-field-release.md) | Checking the startup, discovery and parking results across the latest Obstacle layouts. |
 | [Full-brake model](../../models/simulink/braking/) | Fitting a sustained brake response, testing it on separate campaigns and checking travel against Optical Motion Tracking. |
 
 ## What changed on the car

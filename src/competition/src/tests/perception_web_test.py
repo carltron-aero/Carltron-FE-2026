@@ -6511,7 +6511,7 @@ def make_handler(perception: RobotPerception, args):
     return Handler
 
 
-def main(argv=None) -> int:
+def main(argv=None, *, live_signs=None, sign_profile_identity=None) -> int:
     args = parse_args(argv)
     terminal_fd = args.lab_terminal_control_fd
     timing = os.environ.get("CARLTRON_TIMING_DIR")
@@ -6542,7 +6542,15 @@ def main(argv=None) -> int:
     if args.external_optical_url:
         optical_veto = OpticalVeto(args.external_optical_url, args.external_optical_key_file,
                                    args.external_optical_require_fresh)
-    perception = RobotPerception(args)
+    if live_signs is not None:
+        from robot_core.perception import obstacle_slots, obstacle_slot_allowed_by_start_section_rule
+        if not args.independent_localization or args.lab_virtual_obstacles or args.external_optical_url:
+            raise RuntimeError('Live sign decisions require independent onboard localization')
+        live_signs.start(slot for slot in obstacle_slots(args)
+                         if obstacle_slot_allowed_by_start_section_rule(slot, args))
+        if sign_profile_identity is not None:
+            live_signs.record_profile(args.log_run_dir, sign_profile_identity)
+    perception = RobotPerception(args, live_signs=live_signs)
     clean_result = None
     if args.lab_clean_field:
         from robot_core.clean_field import BayStartCheck
@@ -6557,7 +6565,10 @@ def main(argv=None) -> int:
         report.parent.mkdir(parents=True, exist_ok=True)
         try:
             enable_independent_estimator(perception, report.with_name("localization-owner.json"),
-                                         native_map_clock=args.native_map_clock)
+                                         native_map_clock=args.native_map_clock,
+                                         sign_input_directory=live_signs.mail if live_signs is not None else None)
+            if live_signs is not None:
+                live_signs.bind_estimator(perception.competition_estimator)
         except BaseException:
             perception.close()
             raise

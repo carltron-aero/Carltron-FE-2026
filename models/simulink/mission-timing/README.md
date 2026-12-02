@@ -4,7 +4,7 @@ A scan can arrive on time and still wait before the software accepts a pose corr
 
 ## What happened on the car
 
-We drove the same preloaded course twice, with a 0.90 m/s ceiling, a 100 Hz motion loop, onboard and external recording, and added processing at 37.5 Hz for the image worker and 25 Hz for paired depth fixtures. The second drive disabled the encoder edge reader, its decoder and its velocity estimator. Steering and speed feedback still used OTOS during the laps. Both drives completed three laps and parked on the first final turn.
+We kept the configured route fixed for both drives to compare the processing workload. Both used a 0.90 m/s ceiling, a 100 Hz motion loop, onboard and external recording, and added processing at 37.5 Hz for the image worker and 25 Hz for paired depth fixtures. The second drive disabled the encoder edge reader, its decoder and its velocity estimator. Steering and speed feedback used OTOS during the laps. Both drives completed three laps and parked on the first final turn.
 
 | Recorded measure | Encoder on, `a0f5a` | Encoder off, `38e16` |
 | --- | ---: | ---: |

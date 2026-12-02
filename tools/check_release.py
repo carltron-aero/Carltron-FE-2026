@@ -9,7 +9,7 @@ import subprocess
 
 ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = ROOT / "release-manifest.json"
-EDITION = "International Final edition 1.2"
+EDITION = "International Final edition 1.4"
 
 
 def checksum(path, normalize):
