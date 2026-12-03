@@ -38,7 +38,7 @@
   },
   {
     "file": "models/simulink/README.md",
-    "description": "Recreating a false colour reading and checking the correction in Simulink and on the moving car."
+    "description": "Changing the route with simulated sensor data, checking it with a real sign and comparing passing policies in Simulink."
   },
   {
     "file": "docs/testing/international-integration.md",

@@ -39,3 +39,11 @@ From the journal root, use Python 3.12 to recompute the voltage estimates, duty 
 ```sh
 python -B tools/experiments/check_field_context.py
 ```
+
+## Open power session continuity
+
+We used the 16 logged starts on the 1.4 m island to check whether the Pi and LiDAR kept working as motor duty rose during battery discharge. All 16 logs include the third-lap stop. Subtracting Pi uptime from each process start time gives inferred boot times within 0.72 s of one another, consistent with one boot. The median of the rolling three-second LiDAR arrival rate, calculated separately over the navigation portion of each drive, is 15.3 sweeps/s for all 16.
+
+[Start and stop records](stop-and-boot.csv) · [3,203 navigation samples](navigation-lidar-samples.csv) · [Offline check](../../../REPRODUCE.md#check-the-published-results-on-a-desktop)
+
+The start and stop file gives the original process wall time and uptime, the stop timestamp, the first source row marked `free_done` with a recorded final-lap stop time, and the original drive CSV's SHA-256. The navigation extract retains the source rows and rolling rates used for the medians. Source row 1 is the first data record after the header.

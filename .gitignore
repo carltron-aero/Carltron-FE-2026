@@ -28,5 +28,7 @@ tmp/
 *.p12
 *.pfx
 *.mp4
+!/models/simulink/layout-08/matrix-real-vs-virtual-green.mp4
+!/models/simulink/layout-08/matrix-sign-control.mp4
 *.mov
 *.avi

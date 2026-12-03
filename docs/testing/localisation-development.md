@@ -54,9 +54,11 @@ The recordings were concentrated around one speed and turning direction. We reta
 
 ## Lap tests
 
+After measuring the floor sensor in isolation, we wanted to see how localisation and steering behaved together as speed increased. We requested one lap at each speed from 1.0 to 1.3 m/s and used the field cameras to compare the axle with both the onboard estimate and the planned route.
+
 ![Requested and observed speed, and localisation disagreement over four completed laps](images/curve-pilot.png)
 
-In the four-lap test shown above, we requested one lap each at speeds from 1.0 to 1.3 m/s. The robot completed all four. On the final lap, Optical Motion Tracking measured a steady median of about 1.23 m/s, with the controller at its 75% PWM limit for approximately 97% of the settled interval.
+The robot completed all four laps. On the final lap, Optical Motion Tracking measured a steady median of about 1.23 m/s, with the controller at its 75% PWM limit for approximately 97% of the settled interval.
 
 Across the run, we compared the rear-axle positions from the combined OTOS and LiDAR estimate with the positions measured by Optical Motion Tracking. With the original clock alignment, the median separation on the mat was 13.4 mm, and 95% of the comparisons were within 35.8 mm. On the last lap, the median was 232 mm for OTOS alone and 25 mm for the combined estimate. Both estimates use the same recorded motion and the same camera reference. [Effect of clock alignment](measurement-system.md#clock-synchronisation)
 

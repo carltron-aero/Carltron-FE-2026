@@ -1,6 +1,20 @@
 # Reproduce the recorded studies
 
-The two main checks answer different questions. The paired Simulink mission tests how the two policies drive the same course. The moving-car audit checks the colour readings that reached the real planner and where the car passed. Both run offline in MATLAB R2026b. The project includes the editable model, recorded inputs and verification shortcuts. [Download the MATLAB Project](Carltron-Matrix-MATLAB-Project.zip) · [Release checksum and verification](project-release.json)
+Use the [Layout 08 reader kit](layout-08/Layout-08-reader-kit.zip) to check the controls and the physical sign at the west gate. The full MATLAB Project contains the [paired Simulink course](#rerun-the-headline-pair-in-simulink) and the [moving-car optical audit](#verify-the-moving-car-result), which checks the camera readings used by the real planner and where the car passed. Both downloads include saved inputs and run offline in MATLAB R2026b. [Full MATLAB Project](Carltron-Matrix-MATLAB-Project.zip) · [Project checksum and verification](project-release.json)
+
+## Check the Layout 08 controls and physical sign
+
+Extract the [Layout 08 reader kit](layout-08/Layout-08-reader-kit.zip) into a writable folder and make that folder current in MATLAB R2026b. Run these commands.
+
+```matlab
+addpath(fullfile(pwd, "code"))
+verifyLayout08Crossings(pwd)
+verifyWestGateResult(string(pwd))
+```
+
+`verifyLayout08Crossings` recounts the nine west-gate crossings from the three control drives. The virtual red sign and empty gate should show three inside crossings each, and the virtual green sign should show three outside crossings. `verifyWestGateResult` compares the first approach with its saved prediction. The sign qualified 1.24 s later than predicted, and the car crossed the gate 0.26 s earlier. All three checks, including the axle position at crossing, should fall within their preset tolerances. The script writes `matlab-field-verification.json` with `checks_passed` set to `true`.
+
+To rebuild the first-approach model in Simulink from its two inputs, follow the README in the kit. [Layout 08 prediction and physical results](README.md#would-a-real-sign-produce-the-same-result)
 
 ## Rerun the headline pair in Simulink
 

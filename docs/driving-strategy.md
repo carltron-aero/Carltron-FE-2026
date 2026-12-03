@@ -50,6 +50,8 @@ The first query accepted as red came at 3.34 s, when 18 of 26 usable pixels vote
 
 ## Building a route
 
+The planner needs to decide where the car should cross each sign position and whether it can reach the next one from there. The course gives us a finite set of sign positions. We use those positions to define where the planner makes lane choices, then join the chosen points with a path the car can steer through.
+
 ### Gates, slots and lanes
 
 The allowed sign positions give us three useful cross-sections on each straight. We call these *gates*. One crosses the centre of the straight and the other two are 0.50 m before and after it. A gate can contain a sign *slot* at either 0.40 or 0.60 m from the outer wall. On the parking straight, the rule excludes the three slots nearest the outer wall, so our map uses only the 0.60 m row there. Gate labels stay fixed in field coordinates. Driving direction decides the order in which the car reaches them. [Slot geometry](../src/competition/src/prod/robot_core/perception.py#L11786-L11804) · [International parking-straight clarification](https://wro-association.org/competition/questions-answers/)

@@ -4,7 +4,7 @@ Start with the exact application for the drive you want to repeat. The release g
 
 ## Check the published results on a desktop
 
-Use Python 3.12 from the top-level folder. These commands verify the downloaded files, recount the Obstacle field campaign, reproduce the optical crossings and session voltage estimates, and check the supporting field studies. They use the files in the download and require only the Python standard library.
+Use Python 3.12 from the folder that contains `README.md`. Run `check_release.py` first. It prints the edition and manifest fingerprint when every listed file matches. The rest of the commands recount the Obstacle campaign, reproduce the optical crossings and session voltage estimates, and check the supporting field studies. All seven commands use the files in the download and require only the Python standard library.
 
 ```sh
 python -B tools/check_release.py
@@ -12,6 +12,7 @@ python -B tools/experiments/check_b53_campaign.py
 python -B tools/experiments/check_short_sign_transfer.py
 python -B tools/experiments/check_candidate55_geometry.py
 python -B tools/experiments/check_field_context.py
+python -B tools/experiments/check_field_crossings_and_continuity.py
 python -B tools/experiments/reproduce.py
 ```
 
@@ -21,6 +22,8 @@ python -B tools/experiments/reproduce.py
 | **32 three-lap finishes with parking on 11 International Final layouts**. | Counts runs with three recorded lap splits and a confirmed park. In the fixed-build block it checks the required passing side for all four combinations of modified height and colour. [Surprise Rule campaign](docs/testing/b53/#modified-sign-decisions) |
 | **34.99 s and 38.67 s** to the Candidate 55 parked confirmations. | Matches the sign position to the physical layout card and checks the order of the detector choice, required lane lock and recorded park on both repeats. [Short-sign comparison](docs/testing/combined-field-release.md#resolving-one-short-sign-assigned-to-two-positions) |
 | **42 of 42** reconstructed crossings on the required side on the Candidate 55 repeats. | Checks the direction and lateral side at each sign plane from the saved rear-axle estimates and the original sign colours. It also recomputes the smallest sampled footprint gaps to the nominal field geometry. [Pose records, geometry and video review](docs/testing/field-evidence/#candidate-55-video-review) |
+| **288 of 288 reconstructed sign crossings** were on the required side in the 16 finished drives across the planned Obstacle layouts. | Interpolates the onboard axle pose at each sign plane, checks the side against the layout card, and ties the starts and retry to their recorded application fingerprints. [Campaign evidence](docs/testing/planned-obstacle/) |
+| **16 Open drives reached the third-lap stop** in one discharge session. | Matches the start clocks and uptimes, checks the saved stop rows and recalculates the median LiDAR arrival rate for each drive. [Continuity records](docs/testing/field-evidence/#open-power-session-continuity) |
 | **At least 34.28 ms of command authority remained at each logged powered check.** | Reads the remaining lease at 67,108 motion-control checks and recalculates timing from 34,031 separately logged motor updates. [Control timing and source records](docs/testing/b53/#decision-and-motor-timing) |
 | **24 correct-side crossings on the optical course.** | Interpolates the axle position at each sign plane, then places the body outline at the observed positions and headings to measure the smallest sampled gap to a nominal sign footprint. [Optical clearance check](docs/testing/field-evidence/#physical-passing-sides) |
 | **112 of 119** current-motor parallel-parking attempts finished inside the bay. | Recounts the contained finishes from 30 campaigns on the mat. [Parking campaign](docs/testing/parallel-parking.md#recorded-bay-test-outcomes) |

@@ -1,0 +1,416 @@
+{
+  "scope": "Archived planned layouts 04\u201311 in both directions. Crossings scored on parked drives.",
+  "method": "Qualified onboard rear-axle estimates and nominal field card, using the design layout coordinates.",
+  "receipts": [
+    {
+      "layout": "04",
+      "direction": "CW",
+      "candidate": 53,
+      "manifest": "81a3f5df8c6b08d3df833cf19465972514d2da12d3922a30631674dac977bdd2",
+      "run": "obstacle-validation-20261202T110008Z-04-CW.LDD4qG",
+      "parked": true,
+      "seconds": 34.18025998700023,
+      "scores": {
+        "expected_crossings": 21,
+        "crossings": 21,
+        "correct": 21,
+        "laps_recovered": 3,
+        "rejected_brackets": 0,
+        "largest_bracket_ms": 19.7584940001434
+      },
+      "trigger_pi_s": 2359.086647717,
+      "navigation_window_pi_s": [
+        2361.006686132,
+        2388.19126007
+      ],
+      "pose_sha256": "b8225024879bc61fb76ad69e9c112df57bcaae27878b4cfecc8a1cbae7267440",
+      "samples": 2290,
+      "nonmonotonic_pose_records": 0
+    },
+    {
+      "layout": "04",
+      "direction": "CCW",
+      "candidate": 53,
+      "manifest": "81a3f5df8c6b08d3df833cf19465972514d2da12d3922a30631674dac977bdd2",
+      "run": "obstacle-validation-20261202T110119Z-04-CCW.nu0UPn",
+      "parked": true,
+      "seconds": 37.110459912999886,
+      "scores": {
+        "expected_crossings": 21,
+        "crossings": 21,
+        "correct": 21,
+        "laps_recovered": 3,
+        "rejected_brackets": 0,
+        "largest_bracket_ms": 14.539509000314865
+      },
+      "trigger_pi_s": 2429.866800972,
+      "navigation_window_pi_s": [
+        2433.119808195,
+        2460.475376924
+      ],
+      "pose_sha256": "33c93b52d02edb60362022e79768864e15720ff74d982be5a6d28a02a0eea51a",
+      "samples": 2301,
+      "nonmonotonic_pose_records": 0
+    },
+    {
+      "layout": "05",
+      "direction": "CW",
+      "candidate": 53,
+      "manifest": "81a3f5df8c6b08d3df833cf19465972514d2da12d3922a30631674dac977bdd2",
+      "run": "obstacle-validation-20261202T110828Z-05-CW.9PNoxW",
+      "parked": true,
+      "seconds": 47.622392495999975,
+      "scores": {
+        "expected_crossings": 18,
+        "crossings": 18,
+        "correct": 18,
+        "laps_recovered": 3,
+        "rejected_brackets": 0,
+        "largest_bracket_ms": 19.80912699991677
+      },
+      "trigger_pi_s": 2858.97563561,
+      "navigation_window_pi_s": [
+        2861.3324069,
+        2900.635459196
+      ],
+      "pose_sha256": "6aaef6a23ad474533d6a98b0672bb90c22cc13aede49c5979442d2ac2a600126",
+      "samples": 3280,
+      "nonmonotonic_pose_records": 0
+    },
+    {
+      "layout": "05",
+      "direction": "CCW",
+      "candidate": 53,
+      "manifest": "81a3f5df8c6b08d3df833cf19465972514d2da12d3922a30631674dac977bdd2",
+      "run": "obstacle-validation-20261202T110442Z-05-CCW.jQY8yW",
+      "parked": true,
+      "seconds": 37.49339901199983,
+      "scores": {
+        "expected_crossings": 18,
+        "crossings": 18,
+        "correct": 18,
+        "laps_recovered": 3,
+        "rejected_brackets": 0,
+        "largest_bracket_ms": 20.153048999873135
+      },
+      "trigger_pi_s": 2632.823063533,
+      "navigation_window_pi_s": [
+        2634.719529767,
+        2661.793770225
+      ],
+      "pose_sha256": "75fdf7edc420d602b15081a077700e926594c8ceba0bd56343010c158d776fe6",
+      "samples": 2227,
+      "nonmonotonic_pose_records": 0
+    },
+    {
+      "layout": "06",
+      "direction": "CW",
+      "candidate": 53,
+      "manifest": "81a3f5df8c6b08d3df833cf19465972514d2da12d3922a30631674dac977bdd2",
+      "run": "obstacle-validation-20261202T111115Z-06-CW.Oichs2",
+      "parked": true,
+      "seconds": 32.980695492999985,
+      "scores": {
+        "expected_crossings": 18,
+        "crossings": 18,
+        "correct": 18,
+        "laps_recovered": 3,
+        "rejected_brackets": 0,
+        "largest_bracket_ms": 19.902636000097118
+      },
+      "trigger_pi_s": 3025.541605545,
+      "navigation_window_pi_s": [
+        3027.530811833,
+        3053.099461443
+      ],
+      "pose_sha256": "b443562c1cce72b2cfc52c92d08ed09d99c2fd492daa3b1d1bf2ab1cfc55c408",
+      "samples": 2124,
+      "nonmonotonic_pose_records": 0
+    },
+    {
+      "layout": "06",
+      "direction": "CCW",
+      "candidate": 53,
+      "manifest": "81a3f5df8c6b08d3df833cf19465972514d2da12d3922a30631674dac977bdd2",
+      "run": "obstacle-validation-20261202T111302Z-06-CCW.cE4n3X",
+      "parked": true,
+      "seconds": 33.71382349900023,
+      "scores": {
+        "expected_crossings": 18,
+        "crossings": 18,
+        "correct": 18,
+        "laps_recovered": 3,
+        "rejected_brackets": 0,
+        "largest_bracket_ms": 19.983194999895204
+      },
+      "trigger_pi_s": 3133.719706899,
+      "navigation_window_pi_s": [
+        3135.678696155,
+        3160.727127869
+      ],
+      "pose_sha256": "bf59f19d39f68a0be6af90b681cf1c6411c74ba2922970d3056313a5257a4a52",
+      "samples": 2134,
+      "nonmonotonic_pose_records": 0
+    },
+    {
+      "layout": "07",
+      "direction": "CW",
+      "candidate": 53,
+      "manifest": "81a3f5df8c6b08d3df833cf19465972514d2da12d3922a30631674dac977bdd2",
+      "run": "obstacle-validation-20261202T111859Z-07-CW.yCcgvg",
+      "parked": true,
+      "seconds": 31.56987755199998,
+      "scores": {
+        "expected_crossings": 15,
+        "crossings": 15,
+        "correct": 15,
+        "laps_recovered": 3,
+        "rejected_brackets": 0,
+        "largest_bracket_ms": 20.313314000304672
+      },
+      "trigger_pi_s": 3489.38072125,
+      "navigation_window_pi_s": [
+        3491.498207275,
+        3515.010721056
+      ],
+      "pose_sha256": "c282714ca16bc98a60343582cf0ec36b217363c3082e944878cc0b48b5366e9a",
+      "samples": 1984,
+      "nonmonotonic_pose_records": 0
+    },
+    {
+      "layout": "07",
+      "direction": "CCW",
+      "candidate": 53,
+      "manifest": "81a3f5df8c6b08d3df833cf19465972514d2da12d3922a30631674dac977bdd2",
+      "run": "obstacle-validation-20261202T111600Z-07-CCW.PeGnhj",
+      "parked": true,
+      "seconds": 38.04949333800005,
+      "scores": {
+        "expected_crossings": 15,
+        "crossings": 15,
+        "correct": 15,
+        "laps_recovered": 3,
+        "rejected_brackets": 0,
+        "largest_bracket_ms": 16.229858999849966
+      },
+      "trigger_pi_s": 3310.366505975,
+      "navigation_window_pi_s": [
+        3314.223777755,
+        3343.571191151
+      ],
+      "pose_sha256": "7284efba6c4fabbf4d282a6ad42ad7ca22c641b7c5b5867e3b51af00ac3c93e2",
+      "samples": 2465,
+      "nonmonotonic_pose_records": 0
+    },
+    {
+      "layout": "08",
+      "direction": "CW",
+      "candidate": 53,
+      "manifest": "81a3f5df8c6b08d3df833cf19465972514d2da12d3922a30631674dac977bdd2",
+      "run": "obstacle-validation-20261202T112218Z-08-CW.m2jv8u",
+      "parked": true,
+      "seconds": 59.406802724000045,
+      "scores": {
+        "expected_crossings": 18,
+        "crossings": 18,
+        "correct": 18,
+        "laps_recovered": 3,
+        "rejected_brackets": 0,
+        "largest_bracket_ms": 27.951966999808064
+      },
+      "trigger_pi_s": 3688.202927297,
+      "navigation_window_pi_s": [
+        3690.245744917,
+        3742.068540679
+      ],
+      "pose_sha256": "652feaaae9c02b1223c3a766bc1fad42d06ab0afd8557a71ad0810884fbea40e",
+      "samples": 4348,
+      "nonmonotonic_pose_records": 0
+    },
+    {
+      "layout": "08",
+      "direction": "CCW",
+      "candidate": 53,
+      "manifest": "81a3f5df8c6b08d3df833cf19465972514d2da12d3922a30631674dac977bdd2",
+      "run": "obstacle-validation-20261202T113038Z-08-CCW.UoyO12",
+      "parked": true,
+      "seconds": 35.9867155489992,
+      "scores": {
+        "expected_crossings": 18,
+        "crossings": 18,
+        "correct": 18,
+        "laps_recovered": 3,
+        "rejected_brackets": 0,
+        "largest_bracket_ms": 27.114751000226534
+      },
+      "trigger_pi_s": 4188.673149586,
+      "navigation_window_pi_s": [
+        4191.171209456,
+        4219.539531461
+      ],
+      "pose_sha256": "e0126ddc89ee58856ca8b3688b0179b18ef87f87df30b59aad6ba09bf388cd81",
+      "samples": 2411,
+      "nonmonotonic_pose_records": 0
+    },
+    {
+      "layout": "09",
+      "direction": "CW",
+      "candidate": 53,
+      "manifest": "81a3f5df8c6b08d3df833cf19465972514d2da12d3922a30631674dac977bdd2",
+      "run": "obstacle-validation-20261202T113328Z-09-CW.c11zPt",
+      "parked": true,
+      "seconds": 49.75300766999953,
+      "scores": {
+        "expected_crossings": 15,
+        "crossings": 15,
+        "correct": 15,
+        "laps_recovered": 3,
+        "rejected_brackets": 0,
+        "largest_bracket_ms": 20.26241299972753
+      },
+      "trigger_pi_s": 4357.665729115,
+      "navigation_window_pi_s": [
+        4359.776681321,
+        4401.93566993
+      ],
+      "pose_sha256": "6d6b424517fe03dda925a1bc88ef1a61ab841221cd5a3fb24ca98a529f088a21",
+      "samples": 3587,
+      "nonmonotonic_pose_records": 0
+    },
+    {
+      "layout": "09",
+      "direction": "CCW",
+      "candidate": 53,
+      "manifest": "81a3f5df8c6b08d3df833cf19465972514d2da12d3922a30631674dac977bdd2",
+      "run": "obstacle-validation-20261202T113507Z-09-CCW.BR8iEy",
+      "parked": true,
+      "seconds": 33.42010563599979,
+      "scores": {
+        "expected_crossings": 15,
+        "crossings": 15,
+        "correct": 15,
+        "laps_recovered": 3,
+        "rejected_brackets": 0,
+        "largest_bracket_ms": 21.488061000127345
+      },
+      "trigger_pi_s": 4457.179239401,
+      "navigation_window_pi_s": [
+        4459.531486969,
+        4485.456415802
+      ],
+      "pose_sha256": "c0025653564c3144ea2a0d776f02f1ba5e489e6a599c263b9998200683d6c949",
+      "samples": 2191,
+      "nonmonotonic_pose_records": 0
+    },
+    {
+      "layout": "10",
+      "direction": "CW",
+      "candidate": 53,
+      "manifest": "81a3f5df8c6b08d3df833cf19465972514d2da12d3922a30631674dac977bdd2",
+      "run": "obstacle-validation-20261202T113846Z-10-CW.5E9I64",
+      "parked": true,
+      "seconds": 36.91794636100076,
+      "scores": {
+        "expected_crossings": 18,
+        "crossings": 18,
+        "correct": 18,
+        "laps_recovered": 3,
+        "rejected_brackets": 0,
+        "largest_bracket_ms": 20.038995000504656
+      },
+      "trigger_pi_s": 4676.539435086,
+      "navigation_window_pi_s": [
+        4678.697641114,
+        4707.066380409
+      ],
+      "pose_sha256": "61afa327ad9fa028f9b29c15926ce3b3ce828a97a5ff10f237628f3d08da56d2",
+      "samples": 2325,
+      "nonmonotonic_pose_records": 1
+    },
+    {
+      "layout": "10",
+      "direction": "CCW",
+      "candidate": 53,
+      "manifest": "81a3f5df8c6b08d3df833cf19465972514d2da12d3922a30631674dac977bdd2",
+      "run": "obstacle-validation-20261202T113729Z-10-CCW.p4cN2v",
+      "parked": true,
+      "seconds": 38.81919528399976,
+      "scores": {
+        "expected_crossings": 18,
+        "crossings": 18,
+        "correct": 18,
+        "laps_recovered": 3,
+        "rejected_brackets": 0,
+        "largest_bracket_ms": 16.883448000044154
+      },
+      "trigger_pi_s": 4598.961835698,
+      "navigation_window_pi_s": [
+        4600.953050814,
+        4630.587634213
+      ],
+      "pose_sha256": "cc6cab045e37b5bd0efcb480737f4eaf936a4dfdcef4ccd40504ba1f7ad8206c",
+      "samples": 2490,
+      "nonmonotonic_pose_records": 0
+    },
+    {
+      "layout": "11",
+      "direction": "CW",
+      "candidate": 53,
+      "manifest": "81a3f5df8c6b08d3df833cf19465972514d2da12d3922a30631674dac977bdd2",
+      "run": "obstacle-validation-20261202T114121Z-11-CW.xBGi3R",
+      "parked": true,
+      "seconds": 45.496942398999636,
+      "scores": {
+        "expected_crossings": 21,
+        "crossings": 21,
+        "correct": 21,
+        "laps_recovered": 3,
+        "rejected_brackets": 0,
+        "largest_bracket_ms": 27.372049999939918
+      },
+      "trigger_pi_s": 4831.86347171,
+      "navigation_window_pi_s": [
+        4834.015466928,
+        4871.097526571
+      ],
+      "pose_sha256": "8a8b6f27cbc80d7ca48d9c40e9d64a66c6ca29a7aa50fd4d6719660087e1544d",
+      "samples": 3041,
+      "nonmonotonic_pose_records": 0
+    },
+    {
+      "layout": "11",
+      "direction": "CCW",
+      "candidate": 53,
+      "manifest": "81a3f5df8c6b08d3df833cf19465972514d2da12d3922a30631674dac977bdd2",
+      "run": "obstacle-validation-20261202T114332Z-11-CCW.ludN8f",
+      "parked": false,
+      "seconds": null,
+      "scores": null
+    },
+    {
+      "layout": "11",
+      "direction": "CCW",
+      "candidate": 55,
+      "manifest": "ec4eb56667a942d099bd00e7bbe155661751f96d410ddef48e6ebe8fa66689fa",
+      "run": "obstacle-validation-20261202T114927Z-11-CCW.PbJYYm",
+      "parked": true,
+      "seconds": 38.66551424099998,
+      "scores": {
+        "expected_crossings": 21,
+        "crossings": 21,
+        "correct": 21,
+        "laps_recovered": 3,
+        "rejected_brackets": 0,
+        "largest_bracket_ms": 26.06316700075695
+      },
+      "trigger_pi_s": 5317.273174666,
+      "navigation_window_pi_s": [
+        5319.913104876,
+        5350.377700222
+      ],
+      "pose_sha256": "9cb01b5f449b00b28191ad2460a7da96e674de2ee00786d5e82ff01d73e1fa94",
+      "samples": 2449,
+      "nonmonotonic_pose_records": 0
+    }
+  ]
+}

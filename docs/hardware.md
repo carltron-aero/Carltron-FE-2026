@@ -8,7 +8,7 @@ On a straight, the LiDAR tells us how far the car is from the side walls. That d
 
 ### Sizing the supply
 
-We sized the supply for short bursts of load and the batteries for an hour between changes in a test session. For the original motor and sensor set we combined component specifications and bench observations into the following peak design budget. The allowances include estimated conversion losses.
+The car can accelerate and turn at the same time. The drive motor and servo then call for more current while the Pi and sensors still need a stable supply. We sized the supply for those short bursts and the batteries for an hour between changes in a test session. For the original motor and sensor set we combined component specifications and bench observations into the peak budget below, including estimated conversion losses.
 
 | Load | Peak power allowance |
 | --- | ---: |
@@ -63,6 +63,8 @@ The original 48 W budget guided the pack choice. For the current car, the table 
 | 5.1 V logic, rated 5 A | 3.0 A for the Pi, 0.8 A for LiDAR startup and 0.5 A of supply allowance per USB depth module. Total **4.8 A**, about 24.5 W at the output. | 0.2 A above the combined allowance |
 | 8.4 V steering and cooling, rated 3 A | 1.4 A for the servo near peak load and 0.25 A per fan. Total **1.9 A**, about 16 W at the output. | 1.1 A above the combined allowance |
 
+During the Open discharge session, all 16 logged drives reached the third-lap stop. The start clocks and recorded uptimes were consistent with one Pi boot, and the median LiDAR arrival rate during navigation was 15.3 sweeps/s in every drive. [Open continuity records](testing/field-evidence/#open-power-session-continuity)
+
 | Mainboard top before module installation | Mainboard underside before module installation |
 | --- | --- |
 | ![M01 mainboard with the GPIO headers and edge connectors visible before fitting the plug-in modules](figures/mainboard-before-modules-top.jpg) | ![Underside of the M01 mainboard showing the header joints and battery contacts before fitting the carrier](figures/mainboard-before-modules-bottom.jpg) |
@@ -99,7 +101,7 @@ A traffic sign has to stand out from neighbouring returns before the planner can
 
 ### Selecting the LiDAR
 
-We chose the Slamtec RPLIDAR S3 because it provides enough angular samples at 15 sweeps/s and fits above the front steering. It measures the time for a laser pulse to travel to the surface and back. Slamtec specifies returns at 10% reflectivity up to 15 m for the S3. That was useful when comparing scanners for the dark field walls. We still had to measure the returns at the angles the car actually sees while turning and parking.
+The dark field walls also matter. The car depends on them for position corrections, including when it sees a wall at a shallow angle in a corner. We chose the Slamtec RPLIDAR S3 because it provides enough angular samples at 15 sweeps/s and fits above the front steering. It measures the time for a laser pulse to travel to a surface and back. Its specified range of up to 15 m at 10% reflectivity helped us compare scanners for dark surfaces. We then checked the returns at the angles the car actually sees while turning and parking.
 
 | Scanner considered | Manufacturer scan specification | Consequence for our layout |
 | --- | --- | --- |

@@ -30,3 +30,8 @@
 
 # Preserve the recorded parking-body geometry checksum.
 /docs/testing/field-evidence/candidate55/parking_body.json -text
+
+# Preserve exact archived field CSV bytes.
+/docs/testing/field-evidence/navigation-lidar-samples.csv -text
+/docs/testing/field-evidence/stop-and-boot.csv -text
+/docs/testing/planned-obstacle/crossings.csv -text

@@ -56,7 +56,7 @@ We translated the robot's centred coordinates by (1500, 1500) mm into the field-
 
 ## First measurements
 
-We use three checks because the camera can be consistent and still have a spatial or timing error.
+Before using the cameras to judge a steering change, we needed to know how much disagreement the measuring system could introduce. A stationary marker lets us check the field mapping. Comparing the two cameras shows how much the result changes with the view. On a moving car we also vary the reference time, because even a small timing shift changes where we place the axle along the route.
 
 | Check | What we compare | How we use it |
 | --- | --- | --- |

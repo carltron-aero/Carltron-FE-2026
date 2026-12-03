@@ -2,7 +2,7 @@
 
 [Engineering journal · Contents](../README.md#journal-contents)
 
-The Raspberry Pi 5 runs Ubuntu 24.04, Python 3.12 and ROS 2 Jazzy. We chose Ubuntu for ROS 2 driver support and Python so we could iterate in a language the team already used. The packaged field build gives the LiDAR its own ROS 2 subscriber process so localisation can receive scans independently of planning and camera work. To reproduce a recorded drive, match the source and launch settings before changing the device setup. A change in the scan timestamp changes where the estimator places the wall points on the moving car. [Device setup](#devices-and-services-on-the-prepared-pi) · [Recorded startup options](#checking-a-recorded-launch-configuration)
+The same program can place a wall differently if the LiDAR driver gives its scan a different timestamp. To reproduce a recorded drive, start with the source, launch settings and device setup used for that drive. The Raspberry Pi 5 runs Ubuntu 24.04 for ROS 2 Jazzy driver support. We used Python 3.12 because the team could develop and test in a language we already knew. In the packaged field build, the LiDAR has its own ROS 2 subscriber process so localisation can receive scans independently of planning and camera work. [Device setup](#devices-and-services-on-the-prepared-pi) · [Recorded startup options](#checking-a-recorded-launch-configuration)
 
 ## Source and build reference
 

@@ -60,7 +60,7 @@ Across the car's development, we recovered **about 18.1 km of driving from 2,096
 
 ## Choosing the gear ratio
 
-For the International Final we set two drivetrain targets. We wanted **2.0 m/s** where the car has room to accelerate, and a controllable 0.15 m/s for parking. The external gears have to support both. A larger reduction gives the rear axle more torque for a given motor torque, while a smaller reduction needs less motor speed to reach the same road speed. The current drivetrain pairs the Pololu 25D HP gearmotor with the same 21-tooth pinion and 60-tooth differential gear, a **2.86:1 reduction**.
+The gearing has to work at both ends of a run. We targeted **2.0 m/s** where the car has room to accelerate and a controllable 0.15 m/s for parking, where it has to reverse and settle at a precise position. A larger reduction gives the rear axle more torque for a given motor torque, but the motor then has to turn faster to reach the same road speed. We kept the 21-tooth pinion and 60-tooth differential gear when we fitted the Pololu 25D HP gearmotor. That gave us a **2.86:1 reduction** to assess against both targets.
 
 | Configuration | Motor | Pinion → differential | Measured high-speed reference |
 | --- | --- | ---: | --- |
